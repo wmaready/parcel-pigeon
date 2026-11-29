@@ -1,5 +1,5 @@
 {
- "run": "2026-11-29T08:42Z",
+ "run": "2026-11-29T13:28Z",
  "clock_add": [],
  "clock_link": [
   {
@@ -8,8 +8,8 @@
   }
  ],
  "clock_unlink": [],
- "link_cursor": 221,
- "doc_cursor": 344,
+ "link_cursor": 261,
+ "doc_cursor": 57,
  "checked_pairs": [
   "558e73ee4967",
   "0ca410a667f8",
@@ -558,6 +558,15 @@
     "aa27e61a622d0"
    ],
    "fixed": false
+  },
+  {
+   "sev": "low",
+   "type": "link-broken",
+   "msg": "Source link failed (HTTPSConnectionPool(host='tntribune.com', port=443): Read timed out. (read timeout=15)): https://tntribune.com/fedex-names-jamere-jackson-cfo/",
+   "ids": [
+    "a398b5c0c867b"
+   ],
+   "fixed": false
   }
  ],
  "open": [
@@ -971,6 +980,15 @@
    "msg": "\"USPS fuel surcharge narrows carrier cost gap, industry analysis says\" is 17 days old; check whether it has been announced",
    "ids": [
     "aa27e61a622d0"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "low",
+   "type": "link-broken",
+   "msg": "Source link failed (HTTPSConnectionPool(host='tntribune.com', port=443): Read timed out. (read timeout=15)): https://tntribune.com/fedex-names-jamere-jackson-cfo/",
+   "ids": [
+    "a398b5c0c867b"
    ],
    "fixed": false
   }
