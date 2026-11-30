@@ -1,5 +1,5 @@
 {
- "run": "2026-11-30T15:33Z",
+ "run": "2026-11-30T21:19Z",
  "clock_add": [],
  "clock_link": [
   {
@@ -282,447 +282,7 @@
   {
    "sev": "high",
    "type": "watch-blocked",
-   "msg": "Carrier site is turning our reader away (bot protection), so changes on this page are not being seen: FedEx Surcharges and fees https://www.fedex.com/en-us/shipping/rate-changes/additional-shipping-fees.html. Fix: add an unblocking proxy as the PP_FETCH_PROXY secret (see pipeline/fetch.py).",
-   "ids": [],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "watch-stale",
-   "msg": "Carrier page not read in over a day: USPS PRC daily filings (404 Client Error: Not Found for url: https://www.prc.gov/dockets/daily) https://www.prc.gov/dockets/daily",
-   "ids": [],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "feed-dead",
-   "msg": "5 news feeds failing or empty: SEC: UPS 8-K; SEC: FedEx 8-K; SEC: Amazon 8-K; SEC: Pitney Bowes 8-K; Federal Register: de minimis and postal imports",
-   "ids": [],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"Amazon extends 3.5% fuel surcharge to AWD, Multi-Channel Distribution\" and \"Amazon extends 3.5% fuel surcharge to distribution fees from Feb. 1\"",
-   "ids": [
-    "a2cf4b58caa41",
-    "aa2b69f7ae47d"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"Amazon extends 3.5% fuel surcharge to AWD, Multi-Channel Distribution\" and \"Amazon extends 3.5% fuel and logistics surcharge to more seller services\"",
-   "ids": [
-    "a2cf4b58caa41",
-    "acfad007d564b"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"Wing to invest $125M in Fort Worth drone plant over two years\" and \"Wing to invest up to $125M in Texas drone manufacturing\"",
-   "ids": [
-    "a8aa90b423c4a",
-    "ab483d15094ae"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"FedEx adds four weekly China-US air cargo flights on Boeing 777F\" and \"FedEx adds weekly China-US air routes from Shanghai and Guangzhou\"",
-   "ids": [
-    "ada0476433eae",
-    "a348dd40fe288"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"Wing outlines Walmart drone delivery plan for Union Township\" and \"Wing starts Walmart drone delivery in Memphis area, free in apps\"",
-   "ids": [
-    "a679a283e8a36",
-    "a7445a06ce8cb"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"Amazon opens Prime Air drone delivery center in Markham, Ill.\" and \"Amazon launches Prime Air drone delivery from Markham, Illinois\"",
-   "ids": [
-    "a73e290a90706",
-    "afc24e3e3a5e6"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"Amazon opens Prime Air drone delivery center in Markham, Ill.\" and \"Amazon opens Markham drone delivery center, flights due this fall\"",
-   "ids": [
-    "a73e290a90706",
-    "a8e7ea871bfc7"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"Amazon opens Prime Air drone delivery center in Markham, Ill.\" and \"Amazon starts Prime Air drone deliveries in Atlanta; no Georgia FAA file\"",
-   "ids": [
-    "a73e290a90706",
-    "a743e307cb77c"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"Amazon launches Prime Air drone delivery from Markham, Illinois\" and \"Amazon Prime Air drones deliver from North Randall, Ohio, site\"",
-   "ids": [
-    "afc24e3e3a5e6",
-    "a3de5c6ac088c"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"Amazon Prime Air drones deliver from North Randall, Ohio, site\" and \"Amazon starts Prime Air drone delivery in eastern Columbus, Ohio\"",
-   "ids": [
-    "a3de5c6ac088c",
-    "a258cb77ab792"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"USPS plans 11% fuel surcharge, near 6% average rise for 2027\" and \"USPS files permanent 11% fuel surcharge, 5.9% rate rise for Jan. 17\"",
-   "ids": [
-    "a9303a60a74b3",
-    "af027f4014177"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"Retailers adjust free-shipping terms as USPS proposes 11% fuel surcharge\" and \"Small sellers rework free shipping as USPS sets 11% fuel fee\"",
-   "ids": [
-    "a98dc9ba3a102",
-    "ab193e6648b0f"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"UPS raises fuel surcharge percentages for each price band, effective Nov 16, 2026\" and \"UPS raises fuel surcharge table percentages for Nov 16, 2026 (Ground and Domestic Air)\"",
-   "ids": [
-    "w08701235bf24",
-    "w4657840c16ef"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"UPS raises fuel surcharge percentages for each price band, effective Nov 16, 2026\" and \"UPS adds revised Surge Emergency Fees notice effective Nov 12, 2026\"",
-   "ids": [
-    "w08701235bf24",
-    "w7c65824b4bde"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"UPS raises fuel surcharge table percentages for Nov 16, 2026 (Ground and Domestic Air)\" and \"UPS raises fuel surcharge tables for Nov 16, 2026 and adds international tables\"",
-   "ids": [
-    "w4657840c16ef",
-    "wa61ef102d1b2"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"Amazon starts Prime Air drone deliveries in Atlanta; no Georgia FAA file\" and \"Amazon starts Prime Air drone delivery in eastern Columbus, Ohio\"",
-   "ids": [
-    "a743e307cb77c",
-    "a258cb77ab792"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"DOJ set to review DoorDash's $17bn Instacart deal, Reuters says\" and \"Justice Department to review DoorDash's $17B Instacart deal, sources say\"",
-   "ids": [
-    "a17c2b53e66e5",
-    "aee5be6ce4062"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"DHL Express launches AI item identification for U.S. international shipments\" and \"DHL Express launches AI item-identification tool for customs forms\"",
-   "ids": [
-    "a16f218767654",
-    "a1ec24ff9702c"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"NY Post editorial opposes NYC Delivery Protection Act\" and \"Amazon runs in-app notices opposing NYC Delivery Protection Act\"",
-   "ids": [
-    "a748343696456",
-    "a88ad1820dfba"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"Wing starts Walmart drone delivery in Ponchatoula, Louisiana\" and \"Wing targets 2027 Walmart drone delivery launch in Salt Lake City\"",
-   "ids": [
-    "abf82fcdf8fa5",
-    "a0cdd3528f2e6"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"Amazon starts Prime Air drone delivery in eastern Columbus, Ohio\" and \"Amazon Prime Air to launch drone delivery in Suffolk, Virginia\"",
-   "ids": [
-    "a258cb77ab792",
-    "a5cb136f38f3b"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"Amazon starts Prime Air drone delivery in eastern Columbus, Ohio\" and \"Amazon launches Prime Air drone delivery in Toledo area from Rossford\"",
-   "ids": [
-    "a258cb77ab792",
-    "a36d59d9b3c9f"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"Amazon delays Tallahassee Prime Air drone launch to end of year\" and \"Amazon pushes Tallahassee, Jacksonville drone launch to 'coming months'\"",
-   "ids": [
-    "aeafeee4b17da",
-    "ae4ef12cf16bb"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"Amazon warns NYC customers Intro 518 could add up to $5 per order\" and \"Amazon says NYC delivery bill could add up to $5 per order\"",
-   "ids": [
-    "a65867ee1ae2e",
-    "ad70e5d1d5b7e"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "high",
-   "type": "superseded",
-   "msg": "\"USPS 11% fuel surcharge to replace 8% charge on Jan. 17, pending review\" may be out of date: newer story \"Retailers raise free-shipping minimums ahead of USPS 11% fuel surcharge\"",
-   "ids": [
-    "a0ef7c3f1b1ff",
-    "a9fbb927a026c"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "low",
-   "type": "superseded",
-   "msg": "\"USPS fuel surcharge narrows carrier cost gap, industry analysis says\" is 18 days old; check whether it has been announced",
-   "ids": [
-    "aa27e61a622d0"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "low",
-   "type": "link-broken",
-   "msg": "Source link failed (404 Client Error: Not Found for url: https://verticalavi.org/vai-daily/part-108-final-rule-sent-to-oira-for-review/): https://verticalavi.org/vai-daily/part-108-final-rule-sent-to-oira-for-review/",
-   "ids": [
-    "g26"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "low",
-   "type": "link-broken",
-   "msg": "Source link failed (404 Client Error: Not Found for url: https://www.ajc.com/news/2026/08/a-surprise-credit-after-an-overseas-purchase-the-tariff-refunds-now-flowing-through-shippers/): https://www.ajc.com/news/2026/08/a-surprise-credit-after-an-overseas-purchase-the-tariff-refunds-now-flowing-through-shippers/",
-   "ids": [
-    "g31"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "doc-link-wrong-page",
-   "msg": "Library link lands on the wrong page (redirected to an error page): GLS US fuel surcharge matrix https://gls-group.eu/US/downloads/GLSUSFuelSurchargeMatrix.pdf -> https://gls-group.eu/GROUP/en/error/404/",
-   "ids": [],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "doc-link-broken",
-   "msg": "Library document no longer opens (HTTP 404): GLS US fuel surcharge, ground and priority, Sep 2024 https://gls-us.com/getmedia/3f87caf2-038f-4035-b828-8f8f1d5a333f/GLSUS_Fuel_Surcharge_Ground_Priority_2024_Sept.pdf",
-   "ids": [],
-   "fixed": false
-  }
- ],
- "open": [
-  {
-   "sev": "high",
-   "type": "price-no-date",
-   "msg": "Price increase has no effective date, so it is not on the rate clock: \"FedEx reclassifies 239 ZIP codes into higher delivery area tiers and adds EU inbound fee\"",
-   "ids": [
-    "nrb01db6"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "high",
-   "type": "price-no-date",
-   "msg": "Price increase has no effective date, so it is not on the rate clock: \"ConsumerAffairs says higher rates, surcharges raise 2026 holiday shipping bills\"",
-   "ids": [
-    "ac3a182b6b020"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "high",
-   "type": "price-no-date",
-   "msg": "Price increase has no effective date, so it is not on the rate clock: \"USPS files to raise Ground Advantage, Priority Mail prices for 2027\"",
-   "ids": [
-    "a0740b56c6649"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "high",
-   "type": "price-no-date",
-   "msg": "Price increase has no effective date, so it is not on the rate clock: \"Small retailers report higher holiday shipping costs as fuel rises\"",
-   "ids": [
-    "adbdc9a506e95"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "high",
-   "type": "no-primary",
-   "msg": "No carrier source for a price story; figures rest on press reports: \"FedEx reclassifies 239 ZIP codes into higher delivery area tiers and adds EU inbound fee\"",
-   "ids": [
-    "nrb01db6"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "high",
-   "type": "no-primary",
-   "msg": "No carrier source for a price story; figures rest on press reports: \"Retailers raise free-shipping minimums ahead of USPS 11% fuel surcharge\"",
-   "ids": [
-    "a9fbb927a026c"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "high",
-   "type": "no-primary",
-   "msg": "No carrier source for a price story; figures rest on press reports: \"ConsumerAffairs says higher rates, surcharges raise 2026 holiday shipping bills\"",
-   "ids": [
-    "ac3a182b6b020"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "high",
-   "type": "no-primary",
-   "msg": "No carrier source for a price story; figures rest on press reports: \"USPS plans 11% fuel surcharge, near 6% average rise for 2027\"",
-   "ids": [
-    "a9303a60a74b3"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "high",
-   "type": "no-primary",
-   "msg": "No carrier source for a price story; figures rest on press reports: \"Retailers adjust free-shipping terms as USPS proposes 11% fuel surcharge\"",
-   "ids": [
-    "a98dc9ba3a102"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "high",
-   "type": "no-primary",
-   "msg": "No carrier source for a price story; figures rest on press reports: \"USPS files permanent 11% fuel surcharge, 5.9% rate rise for Jan. 17\"",
-   "ids": [
-    "af027f4014177"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "high",
-   "type": "no-primary",
-   "msg": "No carrier source for a price story; figures rest on press reports: \"Small retailers report higher holiday shipping costs as fuel rises\"",
-   "ids": [
-    "adbdc9a506e95"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "high",
-   "type": "no-primary",
-   "msg": "No carrier source for a price story; figures rest on press reports: \"Depop ends independent shipping for new US listings\"",
-   "ids": [
-    "a3d768115c0e6"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "high",
-   "type": "no-primary",
-   "msg": "No carrier source for a price story; figures rest on press reports: \"EBay cuts Depop shipping rates, adds delivery features\"",
-   "ids": [
-    "a74df5c94691e"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "high",
-   "type": "no-primary",
-   "msg": "No carrier source for a price story; figures rest on press reports: \"Whatnot makes US sellers pay USPS weight adjustments from Nov. 4\"",
-   "ids": [
-    "a260cc6a2e05e"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "watch-thin",
-   "msg": "Carrier page reads back almost empty (probably hidden behind scripts or drop-downs): UPS Developer portal https://developer.ups.com/. Server said: HTTP 403, text/html, 369 bytes, starts: '<HTML><HEAD>\\n<TITLE>Access Denied</TITLE>\\n</HEAD><BODY>\\n<H1>Access Denied</H1>\\n \\nYou don\\'t have permission to access \"http&#58;&#47;&#47;dev'",
+   "msg": "Carrier site is turning our reader away (bot protection), so changes on this page are not being seen: FedEx Service Guide https://www.fedex.com/en-us/service-guide.html. Fix: add an unblocking proxy as the PP_FETCH_PROXY secret (see pipeline/fetch.py).",
    "ids": [],
    "fixed": false
   },
@@ -1005,37 +565,427 @@
     "aa27e61a622d0"
    ],
    "fixed": false
-  },
+  }
+ ],
+ "open": [
   {
-   "sev": "low",
-   "type": "link-broken",
-   "msg": "Source link failed (404 Client Error: Not Found for url: https://verticalavi.org/vai-daily/part-108-final-rule-sent-to-oira-for-review/): https://verticalavi.org/vai-daily/part-108-final-rule-sent-to-oira-for-review/",
+   "sev": "high",
+   "type": "price-no-date",
+   "msg": "Price increase has no effective date, so it is not on the rate clock: \"FedEx reclassifies 239 ZIP codes into higher delivery area tiers and adds EU inbound fee\"",
    "ids": [
-    "g26"
+    "nrb01db6"
    ],
    "fixed": false
   },
   {
-   "sev": "low",
-   "type": "link-broken",
-   "msg": "Source link failed (404 Client Error: Not Found for url: https://www.ajc.com/news/2026/08/a-surprise-credit-after-an-overseas-purchase-the-tariff-refunds-now-flowing-through-shippers/): https://www.ajc.com/news/2026/08/a-surprise-credit-after-an-overseas-purchase-the-tariff-refunds-now-flowing-through-shippers/",
+   "sev": "high",
+   "type": "price-no-date",
+   "msg": "Price increase has no effective date, so it is not on the rate clock: \"ConsumerAffairs says higher rates, surcharges raise 2026 holiday shipping bills\"",
    "ids": [
-    "g31"
+    "ac3a182b6b020"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "high",
+   "type": "price-no-date",
+   "msg": "Price increase has no effective date, so it is not on the rate clock: \"USPS files to raise Ground Advantage, Priority Mail prices for 2027\"",
+   "ids": [
+    "a0740b56c6649"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "high",
+   "type": "price-no-date",
+   "msg": "Price increase has no effective date, so it is not on the rate clock: \"Small retailers report higher holiday shipping costs as fuel rises\"",
+   "ids": [
+    "adbdc9a506e95"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "high",
+   "type": "no-primary",
+   "msg": "No carrier source for a price story; figures rest on press reports: \"FedEx reclassifies 239 ZIP codes into higher delivery area tiers and adds EU inbound fee\"",
+   "ids": [
+    "nrb01db6"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "high",
+   "type": "no-primary",
+   "msg": "No carrier source for a price story; figures rest on press reports: \"Retailers raise free-shipping minimums ahead of USPS 11% fuel surcharge\"",
+   "ids": [
+    "a9fbb927a026c"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "high",
+   "type": "no-primary",
+   "msg": "No carrier source for a price story; figures rest on press reports: \"ConsumerAffairs says higher rates, surcharges raise 2026 holiday shipping bills\"",
+   "ids": [
+    "ac3a182b6b020"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "high",
+   "type": "no-primary",
+   "msg": "No carrier source for a price story; figures rest on press reports: \"USPS plans 11% fuel surcharge, near 6% average rise for 2027\"",
+   "ids": [
+    "a9303a60a74b3"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "high",
+   "type": "no-primary",
+   "msg": "No carrier source for a price story; figures rest on press reports: \"Retailers adjust free-shipping terms as USPS proposes 11% fuel surcharge\"",
+   "ids": [
+    "a98dc9ba3a102"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "high",
+   "type": "no-primary",
+   "msg": "No carrier source for a price story; figures rest on press reports: \"USPS files permanent 11% fuel surcharge, 5.9% rate rise for Jan. 17\"",
+   "ids": [
+    "af027f4014177"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "high",
+   "type": "no-primary",
+   "msg": "No carrier source for a price story; figures rest on press reports: \"Small retailers report higher holiday shipping costs as fuel rises\"",
+   "ids": [
+    "adbdc9a506e95"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "high",
+   "type": "no-primary",
+   "msg": "No carrier source for a price story; figures rest on press reports: \"Depop ends independent shipping for new US listings\"",
+   "ids": [
+    "a3d768115c0e6"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "high",
+   "type": "no-primary",
+   "msg": "No carrier source for a price story; figures rest on press reports: \"EBay cuts Depop shipping rates, adds delivery features\"",
+   "ids": [
+    "a74df5c94691e"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "high",
+   "type": "no-primary",
+   "msg": "No carrier source for a price story; figures rest on press reports: \"Whatnot makes US sellers pay USPS weight adjustments from Nov. 4\"",
+   "ids": [
+    "a260cc6a2e05e"
    ],
    "fixed": false
   },
   {
    "sev": "med",
-   "type": "doc-link-wrong-page",
-   "msg": "Library link lands on the wrong page (redirected to an error page): GLS US fuel surcharge matrix https://gls-group.eu/US/downloads/GLSUSFuelSurchargeMatrix.pdf -> https://gls-group.eu/GROUP/en/error/404/",
+   "type": "watch-thin",
+   "msg": "Carrier page reads back almost empty (probably hidden behind scripts or drop-downs): UPS Developer portal https://developer.ups.com/. Server said: HTTP 403, text/html, 369 bytes, starts: '<HTML><HEAD>\\n<TITLE>Access Denied</TITLE>\\n</HEAD><BODY>\\n<H1>Access Denied</H1>\\n \\nYou don\\'t have permission to access \"http&#58;&#47;&#47;dev'",
+   "ids": [],
+   "fixed": false
+  },
+  {
+   "sev": "high",
+   "type": "watch-blocked",
+   "msg": "Carrier site is turning our reader away (bot protection), so changes on this page are not being seen: FedEx Service Guide https://www.fedex.com/en-us/service-guide.html. Fix: add an unblocking proxy as the PP_FETCH_PROXY secret (see pipeline/fetch.py).",
+   "ids": [],
+   "fixed": false
+  },
+  {
+   "sev": "high",
+   "type": "watch-blocked",
+   "msg": "Carrier site is turning our reader away (bot protection), so changes on this page are not being seen: FedEx Surcharges and fees https://www.fedex.com/en-us/shipping/rate-changes/additional-shipping-fees.html. Fix: add an unblocking proxy as the PP_FETCH_PROXY secret (see pipeline/fetch.py).",
    "ids": [],
    "fixed": false
   },
   {
    "sev": "med",
-   "type": "doc-link-broken",
-   "msg": "Library document no longer opens (HTTP 404): GLS US fuel surcharge, ground and priority, Sep 2024 https://gls-us.com/getmedia/3f87caf2-038f-4035-b828-8f8f1d5a333f/GLSUS_Fuel_Surcharge_Ground_Priority_2024_Sept.pdf",
+   "type": "watch-stale",
+   "msg": "Carrier page not read in over a day: USPS PRC daily filings (404 Client Error: Not Found for url: https://www.prc.gov/dockets/daily) https://www.prc.gov/dockets/daily",
    "ids": [],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "feed-dead",
+   "msg": "5 news feeds failing or empty: SEC: UPS 8-K; SEC: FedEx 8-K; SEC: Amazon 8-K; SEC: Pitney Bowes 8-K; Federal Register: de minimis and postal imports",
+   "ids": [],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"Amazon extends 3.5% fuel surcharge to AWD, Multi-Channel Distribution\" and \"Amazon extends 3.5% fuel surcharge to distribution fees from Feb. 1\"",
+   "ids": [
+    "a2cf4b58caa41",
+    "aa2b69f7ae47d"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"Amazon extends 3.5% fuel surcharge to AWD, Multi-Channel Distribution\" and \"Amazon extends 3.5% fuel and logistics surcharge to more seller services\"",
+   "ids": [
+    "a2cf4b58caa41",
+    "acfad007d564b"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"Wing to invest $125M in Fort Worth drone plant over two years\" and \"Wing to invest up to $125M in Texas drone manufacturing\"",
+   "ids": [
+    "a8aa90b423c4a",
+    "ab483d15094ae"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"FedEx adds four weekly China-US air cargo flights on Boeing 777F\" and \"FedEx adds weekly China-US air routes from Shanghai and Guangzhou\"",
+   "ids": [
+    "ada0476433eae",
+    "a348dd40fe288"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"Wing outlines Walmart drone delivery plan for Union Township\" and \"Wing starts Walmart drone delivery in Memphis area, free in apps\"",
+   "ids": [
+    "a679a283e8a36",
+    "a7445a06ce8cb"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"Amazon opens Prime Air drone delivery center in Markham, Ill.\" and \"Amazon launches Prime Air drone delivery from Markham, Illinois\"",
+   "ids": [
+    "a73e290a90706",
+    "afc24e3e3a5e6"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"Amazon opens Prime Air drone delivery center in Markham, Ill.\" and \"Amazon opens Markham drone delivery center, flights due this fall\"",
+   "ids": [
+    "a73e290a90706",
+    "a8e7ea871bfc7"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"Amazon opens Prime Air drone delivery center in Markham, Ill.\" and \"Amazon starts Prime Air drone deliveries in Atlanta; no Georgia FAA file\"",
+   "ids": [
+    "a73e290a90706",
+    "a743e307cb77c"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"Amazon launches Prime Air drone delivery from Markham, Illinois\" and \"Amazon Prime Air drones deliver from North Randall, Ohio, site\"",
+   "ids": [
+    "afc24e3e3a5e6",
+    "a3de5c6ac088c"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"Amazon Prime Air drones deliver from North Randall, Ohio, site\" and \"Amazon starts Prime Air drone delivery in eastern Columbus, Ohio\"",
+   "ids": [
+    "a3de5c6ac088c",
+    "a258cb77ab792"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"USPS plans 11% fuel surcharge, near 6% average rise for 2027\" and \"USPS files permanent 11% fuel surcharge, 5.9% rate rise for Jan. 17\"",
+   "ids": [
+    "a9303a60a74b3",
+    "af027f4014177"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"Retailers adjust free-shipping terms as USPS proposes 11% fuel surcharge\" and \"Small sellers rework free shipping as USPS sets 11% fuel fee\"",
+   "ids": [
+    "a98dc9ba3a102",
+    "ab193e6648b0f"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"UPS raises fuel surcharge percentages for each price band, effective Nov 16, 2026\" and \"UPS raises fuel surcharge table percentages for Nov 16, 2026 (Ground and Domestic Air)\"",
+   "ids": [
+    "w08701235bf24",
+    "w4657840c16ef"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"UPS raises fuel surcharge percentages for each price band, effective Nov 16, 2026\" and \"UPS adds revised Surge Emergency Fees notice effective Nov 12, 2026\"",
+   "ids": [
+    "w08701235bf24",
+    "w7c65824b4bde"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"UPS raises fuel surcharge table percentages for Nov 16, 2026 (Ground and Domestic Air)\" and \"UPS raises fuel surcharge tables for Nov 16, 2026 and adds international tables\"",
+   "ids": [
+    "w4657840c16ef",
+    "wa61ef102d1b2"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"Amazon starts Prime Air drone deliveries in Atlanta; no Georgia FAA file\" and \"Amazon starts Prime Air drone delivery in eastern Columbus, Ohio\"",
+   "ids": [
+    "a743e307cb77c",
+    "a258cb77ab792"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"DOJ set to review DoorDash's $17bn Instacart deal, Reuters says\" and \"Justice Department to review DoorDash's $17B Instacart deal, sources say\"",
+   "ids": [
+    "a17c2b53e66e5",
+    "aee5be6ce4062"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"DHL Express launches AI item identification for U.S. international shipments\" and \"DHL Express launches AI item-identification tool for customs forms\"",
+   "ids": [
+    "a16f218767654",
+    "a1ec24ff9702c"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"NY Post editorial opposes NYC Delivery Protection Act\" and \"Amazon runs in-app notices opposing NYC Delivery Protection Act\"",
+   "ids": [
+    "a748343696456",
+    "a88ad1820dfba"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"Wing starts Walmart drone delivery in Ponchatoula, Louisiana\" and \"Wing targets 2027 Walmart drone delivery launch in Salt Lake City\"",
+   "ids": [
+    "abf82fcdf8fa5",
+    "a0cdd3528f2e6"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"Amazon starts Prime Air drone delivery in eastern Columbus, Ohio\" and \"Amazon Prime Air to launch drone delivery in Suffolk, Virginia\"",
+   "ids": [
+    "a258cb77ab792",
+    "a5cb136f38f3b"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"Amazon starts Prime Air drone delivery in eastern Columbus, Ohio\" and \"Amazon launches Prime Air drone delivery in Toledo area from Rossford\"",
+   "ids": [
+    "a258cb77ab792",
+    "a36d59d9b3c9f"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"Amazon delays Tallahassee Prime Air drone launch to end of year\" and \"Amazon pushes Tallahassee, Jacksonville drone launch to 'coming months'\"",
+   "ids": [
+    "aeafeee4b17da",
+    "ae4ef12cf16bb"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"Amazon warns NYC customers Intro 518 could add up to $5 per order\" and \"Amazon says NYC delivery bill could add up to $5 per order\"",
+   "ids": [
+    "a65867ee1ae2e",
+    "ad70e5d1d5b7e"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "high",
+   "type": "superseded",
+   "msg": "\"USPS 11% fuel surcharge to replace 8% charge on Jan. 17, pending review\" may be out of date: newer story \"Retailers raise free-shipping minimums ahead of USPS 11% fuel surcharge\"",
+   "ids": [
+    "a0ef7c3f1b1ff",
+    "a9fbb927a026c"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "low",
+   "type": "superseded",
+   "msg": "\"USPS fuel surcharge narrows carrier cost gap, industry analysis says\" is 18 days old; check whether it has been announced",
+   "ids": [
+    "aa27e61a622d0"
+   ],
    "fixed": false
   }
  ]
