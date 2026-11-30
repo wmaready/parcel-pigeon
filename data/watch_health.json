@@ -68,7 +68,7 @@
   "carrier": "UPS",
   "name": "Developer portal",
   "fails": 0,
-  "thin": 307,
+  "thin": 308,
   "err": null,
   "last_try": "2026-11-29",
   "blocked": false,
@@ -82,20 +82,20 @@
  "https://www.fedex.com/en-us/service-guide.html": {
   "carrier": "FedEx",
   "name": "Service Guide",
-  "fails": 0,
+  "fails": 1,
   "thin": 0,
-  "err": null,
+  "err": "blocked by the carrier's site (block page after rendering; no proxy or archive copy)",
   "last_try": "2026-11-29",
   "chars": 1732,
   "last_ok": "2026-11-29",
-  "blocked": false,
+  "blocked": true,
   "via": "archive",
   "copy_of": "2026-11-16"
  },
  "https://www.fedex.com/en-us/shipping/rate-changes/additional-shipping-fees.html": {
   "carrier": "FedEx",
   "name": "Surcharges and fees",
-  "fails": 593,
+  "fails": 594,
   "thin": 0,
   "err": "blocked by the carrier's site (block page after rendering; no proxy or archive copy)",
   "last_try": "2026-11-29",
@@ -114,7 +114,7 @@
   "last_ok": "2026-11-29",
   "blocked": false,
   "via": "archive",
-  "copy_of": "2026-11-16"
+  "copy_of": "2026-11-24"
  },
  "https://www.fedex.com/en-us/shipping/fuel-surcharge.html": {
   "carrier": "FedEx",
@@ -140,7 +140,7 @@
   "last_ok": "2026-11-29",
   "blocked": false,
   "via": "archive",
-  "copy_of": "2026-11-21"
+  "copy_of": "2026-11-29"
  },
  "https://www.fedex.com/en-us/shipping/rate-changes.html": {
   "carrier": "FedEx",
@@ -153,7 +153,7 @@
   "last_ok": "2026-11-29",
   "blocked": false,
   "via": "archive",
-  "copy_of": "2026-11-24"
+  "copy_of": "2026-11-26"
  },
  "https://www.fedex.com/content/dam/fedex/us-united-states/services/surcharge_and_fee_changes_2027.pdf": {
   "carrier": "FedEx",
