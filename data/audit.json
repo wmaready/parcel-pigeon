@@ -1,5 +1,5 @@
 {
- "run": "2026-12-01T10:48Z",
+ "run": "2026-12-01T22:46Z",
  "clock_add": [],
  "clock_link": [
   {
@@ -8,8 +8,8 @@
   }
  ],
  "clock_unlink": [],
- "link_cursor": 301,
- "doc_cursor": 87,
+ "link_cursor": 341,
+ "doc_cursor": 117,
  "checked_pairs": [
   "558e73ee4967",
   "0ca410a667f8",
@@ -572,6 +572,87 @@
     "aa27e61a622d0"
    ],
    "fixed": false
+  },
+  {
+   "sev": "low",
+   "type": "link-broken",
+   "msg": "Source link failed (HTTPSConnectionPool(host='www.businesswire.com', port=443): Read timed out. (read timeout=15)): https://www.businesswire.com/news/home/20240417690112/en",
+   "ids": [
+    "h408"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "low",
+   "type": "link-broken",
+   "msg": "Source link failed (HTTPSConnectionPool(host='www.businesswire.com', port=443): Read timed out. (read timeout=15)): https://www.businesswire.com/news/home/20240723590067/en/UPS-Releases-2Q-2024-Earnings/",
+   "ids": [
+    "h414"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "low",
+   "type": "link-broken",
+   "msg": "Source link failed (HTTPSConnectionPool(host='www.businesswire.com', port=443): Read timed out. (read timeout=15)): https://www.businesswire.com/news/home/20250108660127/en/UPS-Completes-Acquisitions-of-Healthcare-Cold-Chain-Logistics-Providers-Frigo-Trans-and-BPL",
+   "ids": [
+    "h502"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "low",
+   "type": "link-broken",
+   "msg": "Source link failed (HTTPSConnectionPool(host='www.businesswire.com', port=443): Read timed out. (read timeout=15)): https://www.businesswire.com/news/home/20250519981127/en",
+   "ids": [
+    "h519"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "low",
+   "type": "link-broken",
+   "msg": "Source link failed (HTTPSConnectionPool(host='www.businesswire.com', port=443): Read timed out. (read timeout=15)): https://www.businesswire.com/news/home/20260610322824/en/From-Cart-to-Cookout-Omaha-Steaks-and-Roadie-Power-Same-Day-Delivery-for-Fathers-Day",
+   "ids": [
+    "g12"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "low",
+   "type": "link-broken",
+   "msg": "Source link failed (HTTPSConnectionPool(host='www.businesswire.com', port=443): Read timed out. (read timeout=15)): https://www.businesswire.com/news/home/20260921920176/en/Amazon-Invests-Another-%241.9-Billion-in-the-Delivery-Service-Partner-Program-with-New-Safety-Initiatives-and-AI-Powered-Technology",
+   "ids": [
+    "nr59b2c5"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "low",
+   "type": "link-broken",
+   "msg": "Source link failed (HTTPSConnectionPool(host='www.businesswire.com', port=443): Read timed out. (read timeout=15)): https://www.businesswire.com/news/home/20261104124607/en/ShipStation-and-Acumatica-Expand-Strategic-Partnership-to-Deliver-AI-Powered-Fulfillment-to-Mid-Market-Merchants",
+   "ids": [
+    "a2f60a03dddd7"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "low",
+   "type": "link-broken",
+   "msg": "Source link failed (HTTPSConnectionPool(host='www.businesswire.com', port=443): Read timed out. (read timeout=15)): https://www.businesswire.com/news/home/20261117872136/en/UPS-Announces-Agreement-to-Acquire-Smartways-Logistics",
+   "ids": [
+    "a0f33fb01d0d5"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "low",
+   "type": "link-broken",
+   "msg": "Source link failed (HTTPSConnectionPool(host='www.businesswire.com', port=443): Read timed out. (read timeout=15)): https://www.businesswire.com/news/home/20261118748771/en/EasyPost-the-Leading-Shipping-AI-and-API-Platform-for-Modern-Commerce-to-Go-Public-on-Nasdaq-Through-Business-Combination-with-American-Drive-Acquisition-Company",
+   "ids": [
+    "af554b135ab19"
+   ],
+   "fixed": false
   }
  ],
  "open": [
@@ -999,6 +1080,87 @@
    "msg": "\"USPS fuel surcharge narrows carrier cost gap, industry analysis says\" is 19 days old; check whether it has been announced",
    "ids": [
     "aa27e61a622d0"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "low",
+   "type": "link-broken",
+   "msg": "Source link failed (HTTPSConnectionPool(host='www.businesswire.com', port=443): Read timed out. (read timeout=15)): https://www.businesswire.com/news/home/20240417690112/en",
+   "ids": [
+    "h408"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "low",
+   "type": "link-broken",
+   "msg": "Source link failed (HTTPSConnectionPool(host='www.businesswire.com', port=443): Read timed out. (read timeout=15)): https://www.businesswire.com/news/home/20240723590067/en/UPS-Releases-2Q-2024-Earnings/",
+   "ids": [
+    "h414"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "low",
+   "type": "link-broken",
+   "msg": "Source link failed (HTTPSConnectionPool(host='www.businesswire.com', port=443): Read timed out. (read timeout=15)): https://www.businesswire.com/news/home/20250108660127/en/UPS-Completes-Acquisitions-of-Healthcare-Cold-Chain-Logistics-Providers-Frigo-Trans-and-BPL",
+   "ids": [
+    "h502"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "low",
+   "type": "link-broken",
+   "msg": "Source link failed (HTTPSConnectionPool(host='www.businesswire.com', port=443): Read timed out. (read timeout=15)): https://www.businesswire.com/news/home/20250519981127/en",
+   "ids": [
+    "h519"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "low",
+   "type": "link-broken",
+   "msg": "Source link failed (HTTPSConnectionPool(host='www.businesswire.com', port=443): Read timed out. (read timeout=15)): https://www.businesswire.com/news/home/20260610322824/en/From-Cart-to-Cookout-Omaha-Steaks-and-Roadie-Power-Same-Day-Delivery-for-Fathers-Day",
+   "ids": [
+    "g12"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "low",
+   "type": "link-broken",
+   "msg": "Source link failed (HTTPSConnectionPool(host='www.businesswire.com', port=443): Read timed out. (read timeout=15)): https://www.businesswire.com/news/home/20260921920176/en/Amazon-Invests-Another-%241.9-Billion-in-the-Delivery-Service-Partner-Program-with-New-Safety-Initiatives-and-AI-Powered-Technology",
+   "ids": [
+    "nr59b2c5"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "low",
+   "type": "link-broken",
+   "msg": "Source link failed (HTTPSConnectionPool(host='www.businesswire.com', port=443): Read timed out. (read timeout=15)): https://www.businesswire.com/news/home/20261104124607/en/ShipStation-and-Acumatica-Expand-Strategic-Partnership-to-Deliver-AI-Powered-Fulfillment-to-Mid-Market-Merchants",
+   "ids": [
+    "a2f60a03dddd7"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "low",
+   "type": "link-broken",
+   "msg": "Source link failed (HTTPSConnectionPool(host='www.businesswire.com', port=443): Read timed out. (read timeout=15)): https://www.businesswire.com/news/home/20261117872136/en/UPS-Announces-Agreement-to-Acquire-Smartways-Logistics",
+   "ids": [
+    "a0f33fb01d0d5"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "low",
+   "type": "link-broken",
+   "msg": "Source link failed (HTTPSConnectionPool(host='www.businesswire.com', port=443): Read timed out. (read timeout=15)): https://www.businesswire.com/news/home/20261118748771/en/EasyPost-the-Leading-Shipping-AI-and-API-Platform-for-Modern-Commerce-to-Go-Public-on-Nasdaq-Through-Business-Combination-with-American-Drive-Acquisition-Company",
+   "ids": [
+    "af554b135ab19"
    ],
    "fixed": false
   }
