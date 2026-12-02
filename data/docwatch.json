@@ -1,5 +1,5 @@
 {
- "cursor": 93,
+ "cursor": 108,
  "docs": {
   "https://m.media-amazon.com/images/G/01/amazonshipping/Guides/US_Service_Guide.pdf": {
    "hash": "2b6d3ac0bc55",
@@ -380,14 +380,14 @@
   },
   "https://www.dhl.com/content/dam/dhl/global/dhl-express/documents/pdf/service-and-rate-guide-us-en.pdf": {
    "n": "2026 DHL Express Service and Rate Guide, U.S.",
-   "fails": 599,
+   "fails": 600,
    "err": "cryptography>=3.1 is required for AES algorithm",
    "blocked": false,
    "last_try": "2026-12-02"
   },
   "https://www.dhl.com/content/dam/dhl/global/dhl-express/documents/pdf/retail-rate-guide-us-en.pdf": {
    "n": "2026 DHL Express U.S. domestic retail rate and service guide",
-   "fails": 599,
+   "fails": 600,
    "err": "cryptography>=3.1 is required for AES algorithm",
    "blocked": false,
    "last_try": "2026-12-02"
@@ -403,7 +403,8 @@
     "txt": "data/snapshots/5fe5c90a413f/2026-12-02.txt",
     "prev_d": "2026-12-01"
    },
-   "changed": "2026-11-13"
+   "changed": "2026-11-13",
+   "pic_try": "2026-12-02"
   },
   "https://www.fedex.com/content/dam/fedex/us-united-states/services/FGE_MediaMail_2026.pdf": {
    "hash": "7b21b70dcaec",
@@ -416,7 +417,8 @@
     "txt": "data/snapshots/d891fbd0b966/2026-12-02.txt",
     "prev_d": "2026-12-01"
    },
-   "changed": "2026-11-13"
+   "changed": "2026-11-13",
+   "pic_try": "2026-12-02"
   },
   "https://www.fedex.com/content/dam/fedex/us-united-states/services/FGE_ByOunce_2026.pdf": {
    "hash": "881d27575ab8",
@@ -429,7 +431,8 @@
     "txt": "data/snapshots/4b47fe9ee7cb/2026-12-02.txt",
     "prev_d": "2026-12-01"
    },
-   "changed": "2026-11-13"
+   "changed": "2026-11-13",
+   "pic_try": "2026-12-02"
   },
   "https://www.fedex.com/content/dam/fedex/us-united-states/services/FGE_ByPound_2026.pdf": {
    "hash": "95210a9d584c",
@@ -442,7 +445,8 @@
     "txt": "data/snapshots/7027e9aaf648/2026-12-02.txt",
     "prev_d": "2026-12-01"
    },
-   "changed": "2026-11-13"
+   "changed": "2026-11-13",
+   "pic_try": "2026-12-02"
   },
   "https://www.fedex.com/content/dam/fedex/us-united-states/services/FedEx_Retail_Rates_2026.pdf": {
    "hash": "1eb3b5b8a4eb",
@@ -455,7 +459,8 @@
     "txt": "data/snapshots/3baad68751ad/2026-12-02.txt",
     "prev_d": "2026-12-01"
    },
-   "changed": "2026-11-13"
+   "changed": "2026-11-13",
+   "pic_try": "2026-12-02"
   },
   "https://www.fedex.com/content/dam/fedex/us-united-states/services/Service_Guide_2026.pdf": {
    "hash": "e6e67068433b",
@@ -469,7 +474,8 @@
     "prev_d": "2026-12-01"
    },
    "last_try": "2026-11-04",
-   "changed": "2026-11-19"
+   "changed": "2026-11-19",
+   "pic_try": "2026-12-02"
   },
   "https://www.fedex.com/content/dam/fedex/us-united-states/services/FedEx_Standard_List_Rates_2026.pdf": {
    "hash": "b494efbdeb2d",
@@ -482,7 +488,8 @@
     "txt": "data/snapshots/ae150d6897dc/2026-12-02.txt",
     "prev_d": "2026-12-01"
    },
-   "changed": "2026-11-13"
+   "changed": "2026-11-13",
+   "pic_try": "2026-12-02"
   },
   "https://www.fedex.com/en-us/service-guide.html": {
    "hash": "e6e67068433b",
@@ -1167,7 +1174,8 @@
     "txt": "data/snapshots/4e47138847fc/2026-12-02.txt",
     "prev_d": "2026-12-01"
    },
-   "changed": "2026-11-13"
+   "changed": "2026-11-13",
+   "pic_try": "2026-12-02"
   },
   "https://www.fedex.com/en-us/shipping/rate-changes.html": {
    "hash": "b494efbdeb2d",
@@ -1478,7 +1486,7 @@
   "https://public-inspection.federalregister.gov/2026-17656.pdf": {
    "hash": "d032e4e6bd31",
    "first": "2026-10-26",
-   "checked": "2026-11-28",
+   "checked": "2026-12-02",
    "n": "PRC Order 9703, Docket CP2026-10 (2026 holiday prices)",
    "snap": {
     "d": "2026-10-26",
@@ -1595,7 +1603,7 @@
   "https://s21.q4cdn.com/665674268/files/doc_financials/2025/q1/790c5b9a-16dd-40fb-9a3f-5615be8b081a.pdf": {
    "hash": "b358c79c4a0f",
    "first": "2026-10-30",
-   "checked": "2026-11-28",
+   "checked": "2026-12-02",
    "n": "FedEx Fiscal Q1 2025 (Jun–Aug 2024) 10-Q filing",
    "snap": {
     "d": "2026-11-06",
@@ -1609,7 +1617,7 @@
   "https://investors.fedex.com/news-and-events/investor-news/investor-news-details/2024/FedEx-Reports-First-Quarter-Diluted-EPS-of-3.21-and-Adjusted-Diluted-EPS-of-3.60/default.aspx": {
    "hash": "56c850a1dd2f",
    "first": "2026-10-30",
-   "checked": "2026-11-28",
+   "checked": "2026-12-02",
    "n": "FedEx Fiscal Q1 2025 (Jun–Aug 2024) results release",
    "snap": {
     "d": "2026-11-16",
@@ -1622,7 +1630,7 @@
   "https://s21.q4cdn.com/665674268/files/doc_financials/2026/q1/edf17e3e-640b-438c-808f-99664c427646.pdf": {
    "hash": "74e90f22afc4",
    "first": "2026-10-30",
-   "checked": "2026-11-28",
+   "checked": "2026-12-02",
    "n": "FedEx Fiscal Q1 2026 (Jun–Aug 2025) 10-Q filing",
    "snap": {
     "d": "2026-10-30",
@@ -1633,7 +1641,7 @@
   "https://s21.q4cdn.com/665674268/files/doc_financials/2026/q1/FDX-Q1-FY26-Earnings-Call-Transcript.pdf": {
    "hash": "8ba6b61d9f95",
    "first": "2026-10-30",
-   "checked": "2026-11-28",
+   "checked": "2026-12-02",
    "n": "FedEx Fiscal Q1 2026 (Jun–Aug 2025) call transcript",
    "snap": {
     "d": "2026-10-30",
@@ -1643,15 +1651,15 @@
   },
   "https://events.q4inc.com/attendee/622711393": {
    "n": "FedEx Fiscal Q1 2026 (Jun–Aug 2025) earnings call",
-   "fails": 37,
+   "fails": 38,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
-   "last_try": "2026-11-28"
+   "last_try": "2026-12-02"
   },
   "https://investors.fedex.com/news-and-events/investor-news/investor-news-details/2025/FedEx-Reports-First-Quarter-Earnings-Growth-Year-Over-Year/default.aspx": {
    "hash": "2af5fcbbdb62",
    "first": "2026-10-30",
-   "checked": "2026-11-28",
+   "checked": "2026-12-02",
    "n": "FedEx Fiscal Q1 2026 (Jun–Aug 2025) results release",
    "snap": {
     "d": "2026-10-30",
@@ -1662,7 +1670,7 @@
   "https://s21.q4cdn.com/665674268/files/doc_financials/2025/q2/1f3ac603-1839-4c15-8875-dcbcd2494084.pdf": {
    "hash": "b4550d0ef0fd",
    "first": "2026-10-30",
-   "checked": "2026-11-28",
+   "checked": "2026-12-02",
    "n": "FedEx Fiscal Q2 2025 (Sep–Nov 2024) 10-Q filing",
    "snap": {
     "d": "2026-10-30",
@@ -1673,7 +1681,7 @@
   "https://investors.fedex.com/news-and-events/investor-news/investor-news-details/2024/FedEx-Reports-Second-Quarter-Diluted-EPS-of-3.03-and-Adjusted-Diluted-EPS-of-4.05/default.aspx": {
    "hash": "90320d13c5f2",
    "first": "2026-10-30",
-   "checked": "2026-11-28",
+   "checked": "2026-12-02",
    "n": "FedEx Fiscal Q2 2025 (Sep–Nov 2024) results release",
    "snap": {
     "d": "2026-11-14",
@@ -1686,7 +1694,7 @@
   "https://s21.q4cdn.com/665674268/files/doc_financials/2026/q2/f3731273-fa15-493d-8274-c5df40f0e885.pdf": {
    "hash": "2fa1596d42d4",
    "first": "2026-10-30",
-   "checked": "2026-11-28",
+   "checked": "2026-12-02",
    "n": "FedEx Fiscal Q2 2026 (Sep–Nov 2025) 10-Q filing",
    "snap": {
     "d": "2026-10-31",
@@ -1697,7 +1705,7 @@
   "https://s21.q4cdn.com/665674268/files/doc_financials/2026/q2/Earnings-Transcript-Q2FY26.pdf": {
    "hash": "4a6b7dd0d875",
    "first": "2026-10-30",
-   "checked": "2026-11-28",
+   "checked": "2026-12-02",
    "n": "FedEx Fiscal Q2 2026 (Sep–Nov 2025) call transcript",
    "snap": {
     "d": "2026-11-14",
@@ -2257,7 +2265,7 @@
   "https://www.federalregister.gov/documents/2026/11/03/2026-22409/new-postal-products": {
    "hash": "c52c3f46992b",
    "first": "2026-11-03",
-   "checked": "2026-11-28",
+   "checked": "2026-12-02",
    "n": "Postal Regulatory Commission notice: New Postal Products (91 FR 69281)",
    "snap": {
     "d": "2026-11-18",
@@ -2362,14 +2370,14 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 110626 - Postage Statement Draft Redlines.zip": {
    "n": "January 2027 Postage Statements Redlines",
-   "fails": 161,
+   "fails": 162,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-02"
   },
   "https://pe.usps.com/resources/PriceChange/July 2026 - 062626 - Final Postage Statements.zip": {
    "n": "July 2026 Postage Statements",
-   "fails": 161,
+   "fails": 162,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-02"
@@ -2426,7 +2434,7 @@
   "https://www.federalregister.gov/documents/2026/11/12/2026-22963/product-change-priority-mail-express-priority-mail-and-usps-ground-advantage-negotiated-service": {
    "hash": "a1fa6ece4680",
    "first": "2026-11-11",
-   "checked": "2026-11-28",
+   "checked": "2026-12-02",
    "n": "Product Change: Priority Mail Express, Priority Mail, and USPS Ground Advantage Negotiated Service Agreement (2026)",
    "snap": {
     "d": "2026-11-18",
@@ -2463,7 +2471,7 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 11122026 - SKU Price Files - Piped.zip": {
    "n": "January 2027 Price Change - SKU Price Files - Pipe-Delimited",
-   "fails": 79,
+   "fails": 80,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-02"
@@ -2475,7 +2483,7 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 11122026 - Notice 123.zip": {
    "n": "January 2027 Price Files - CSV",
-   "fails": 79,
+   "fails": 80,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-02"
@@ -2550,7 +2558,7 @@
   "https://www.federalregister.gov/documents/2026/11/17/2026-23363/periodic-reporting": {
    "hash": "dc4bfd81a01f",
    "first": "2026-11-20",
-   "checked": "2026-11-28",
+   "checked": "2026-12-02",
    "n": "Periodic Reporting, Notice of proposed rulemaking (Docket No. RM2027-3), 91 FR 73729",
    "snap": {
     "d": "2026-11-20",
@@ -2584,7 +2592,7 @@
   "https://www.federalregister.gov/documents/2026/11/23/2026-23737/product-change-priority-mail-and-usps-ground-advantage-negotiated-service-agreements-priority-mail": {
    "hash": "27c014e59dce",
    "first": "2026-11-21",
-   "checked": "2026-11-28",
+   "checked": "2026-12-02",
    "n": "Product Change: Priority Mail and USPS Ground Advantage Negotiated Service Agreements (2026)",
    "snap": {
     "d": "2026-11-21",
