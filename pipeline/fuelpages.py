@@ -125,6 +125,12 @@ UPS_MAP = {s: s for s in ("ground", "air", "intlExport", "intlImport", "intlGrou
 
 def fail(fuel, carrier, why):
     prev = (fuel.setdefault("health", {}).get(carrier) or {})
+    now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
+    if prev.get("ok") and prev.get("via") != "page":      # the fuel-price service read this carrier fine earlier: note the page miss, don't mark it failed
+        prev.update({"page_why": str(why)[:300], "page_at": now})
+        fuel["health"][carrier] = prev
+        print(f"::warning title={carrier} fuel page::{str(why)[:200]}")
+        return
     fuel["health"][carrier] = {"ok": False, "via": "page", "why": str(why)[:300], "at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
                                "last_ok": prev.get("last_ok"), "latest": prev.get("latest")}
     print(f"::warning title={carrier} fuel page::{str(why)[:200]}")
