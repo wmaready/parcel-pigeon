@@ -1,5 +1,530 @@
 [
  {
+  "id": "w06eafffd070f",
+  "date": "2026-12-05",
+  "c": [
+   "OnTrac"
+  ],
+  "title": "OnTrac posts a 2027 List Shipping Rates download on its rates page",
+  "sum": "OnTrac's Rates & Surcharges page now offers a \"2027 List Shipping Rates\" download next to the existing List Shipping Rates button. The weekly fuel surcharge was also updated to 25.00% for Nov 30-Dec 6, 2026 and 24.50% for Dec 7-13, 2026. The surcharge tables listed on the page, including the $595.00 Over Max Limits charge, are unchanged.",
+  "plain": "Shippers on OnTrac list rates will have a 2027 rate file to review, but its prices cannot be seen from the page text. The fuel update is routine and lowers the weekly percentage by 0.75 points.",
+  "imp": "watch",
+  "lvl": 2,
+  "cat": "Pricing & GRI",
+  "act": null,
+  "inferred": null,
+  "detected": "2026-12-05",
+  "changes": [
+   {
+    "what": "New 2027 list rate file posted alongside the existing list rates download",
+    "before": "A single \"List Shipping Rates\" download",
+    "after": "\"List Shipping Rates\" plus a \"2027 List Shipping Rates\" download",
+    "effective": null,
+    "who": "Shippers paying OnTrac list rates or negotiating discounts off list rates",
+    "impact": null
+   },
+   {
+    "what": "Routine weekly fuel surcharge update (fuel index table not changed)",
+    "before": "25.75% (Nov 23, 2026 week)",
+    "after": "25.00% (Nov 30-Dec 6, 2026), then 24.50% (Dec 7-13, 2026)",
+    "effective": "2026-11-30",
+    "who": "All OnTrac shipments subject to the fuel surcharge",
+    "impact": "25.75% -> 25.00%, -0.75 points week over week"
+   }
+  ],
+  "verdict": "new document",
+  "unknowns": [
+   "Contents, prices and effective date of the 2027 List Shipping Rates file cannot be confirmed from the page text",
+   "Whether the 2027 rates replace the current list rates or sit alongside them is not stated"
+  ],
+  "dates": [
+   {
+    "d": "2026-11-30",
+    "w": "OnTrac: Routine weekly fuel surcharge update (fuel index table not changed)",
+    "imp": "info"
+   }
+  ],
+  "kind": "Alert",
+  "src": "OnTrac Surcharges and rates (spotted by Parcel Pigeon)",
+  "url": "https://www.ontrac.com/surchargesandrates/",
+  "srcs": [
+   {
+    "src": "OnTrac Surcharges and rates",
+    "url": "https://www.ontrac.com/surchargesandrates/"
+   }
+  ],
+  "auto": true,
+  "audit": {
+   "verdicts": "price change (ontrac-2027-List-Rates.pdf), new document",
+   "dropped": 0,
+   "compared": []
+  },
+  "exclusive": true,
+  "primary": true
+ },
+ {
+  "id": "w4bd2059c0444",
+  "date": "2026-12-05",
+  "c": [
+   "Spee-Dee"
+  ],
+  "title": "Spee-Dee 2027 rate chart: base rates up about 4%, accessorial fees raised, Zone 1 added",
+  "sum": "Spee-Dee's standard rate chart effective January 4, 2027 replaces the January 5, 2026 chart. Zone 2-6 weight rates rise about 4% at the weights checked (1 lb Zone 2 $6.90 -> $7.18). Most accessorial fees, scheduled-pickup charges and the oversize rates also go up, and a new Zone 1 column and an Extended delivery area surcharge appear.",
+  "plain": "Shippers using Spee-Dee standard service pay roughly 4% more on base rates in Zones 2-6, plus higher fees on COD, corrections, signatures, declared value, unboxed parcels and delivery area surcharges. Only the new Zone 1 column holds at the old Zone 2 prices.",
+  "imp": "up",
+  "lvl": 3,
+  "cat": "Pricing & GRI",
+  "act": "2027-01-04",
+  "inferred": null,
+  "detected": "2026-12-05",
+  "changes": [
+   {
+    "what": "Chart effective date",
+    "before": "January 5, 2026",
+    "after": "January 4, 2027",
+    "effective": "2027-01-04",
+    "who": "All Spee-Dee standard-rate shipments",
+    "impact": "New annual rate chart"
+   },
+   {
+    "what": "1 lb weight rate, Zones 2-6",
+    "before": "Zone 2 $6.90, Zone 3 $7.49, Zone 4 $8.58, Zone 5 $8.96, Zone 6 $9.28",
+    "after": "Zone 2 $7.18, Zone 3 $7.79, Zone 4 $8.92, Zone 5 $9.32, Zone 6 $9.65",
+    "effective": "2027-01-04",
+    "who": "Packages up to 1 lb in Zones 2-6",
+    "impact": "+$0.28 (Zone 2) to +$0.37 (Zone 6) per package, about +4%"
+   },
+   {
+    "what": "51 lb weight rate, Zones 2-6",
+    "before": "Zone 2 $19.19, Zone 3 $24.07, Zone 4 $28.20, Zone 5 $35.37, Zone 6 $43.33",
+    "after": "Zone 2 $19.96, Zone 3 $25.03, Zone 4 $29.33, Zone 5 $36.78, Zone 6 $45.06",
+    "effective": "2027-01-04",
+    "who": "Packages up to 51 lb in Zones 2-6",
+    "impact": "+$0.77 (Zone 2) to +$1.73 (Zone 6) per package, about +4%"
+   },
+   {
+    "what": "101 lb weight rate, Zones 2-6",
+    "before": "Zone 2 $46.63, Zone 3 $56.98, Zone 4 $63.10, Zone 5 $68.18, Zone 6 $76.99",
+    "after": "Zone 2 $48.50, Zone 3 $59.26, Zone 4 $65.62, Zone 5 $70.91, Zone 6 $80.07",
+    "effective": "2027-01-04",
+    "who": "Heavy packages (101 lb class) in Zones 2-6",
+    "impact": "+$1.87 (Zone 2) to +$3.08 (Zone 6) per package, about +4%"
+   },
+   {
+    "what": "Oversize rate (130-170 inches)",
+    "before": "Zone 2 $91.05, Zone 3 $96.41, Zone 4 $101.76, Zone 5 $107.12, Zone 6 $112.48",
+    "after": "Zone 1 $91.05, Zone 2 $94.69, Zone 3 $100.27, Zone 4 $105.83, Zone 5 $111.40, Zone 6 $116.98",
+    "effective": "2027-01-04",
+    "who": "Packages measuring 130-170 inches length plus girth",
+    "impact": "+$3.64 (Zone 2) to +$4.50 (Zone 6) per package"
+   },
+   {
+    "what": "Weekly service charge for scheduled pickups (billing $50.00 and over)",
+    "before": "1-2 days $10.00, 3-4 days $11.00, 5 days $13.00",
+    "after": "1-2 days $10.50, 3-4 days $11.50, 5 days $13.50",
+    "effective": "2027-01-04",
+    "who": "Shippers with scheduled pickups and weekly billing of $50.00 or more",
+    "impact": "+$0.50 per week at each pickup frequency"
+   },
+   {
+    "what": "Weekly service charge for scheduled pickups (billing $0.01-$49.99)",
+    "before": "1-2 days $11.00, 3-4 days $13.00, 5 days $17.00",
+    "after": "1-2 days $11.50, 3-4 days $13.50, 5 days $17.50",
+    "effective": "2027-01-04",
+    "who": "Shippers with scheduled pickups and weekly billing under $50.00",
+    "impact": "+$0.50 per week at each pickup frequency"
+   },
+   {
+    "what": "Weekly service charge for scheduled pickups (no billing, $0.00)",
+    "before": "$35.00 at each frequency",
+    "after": "$36.50 at each frequency",
+    "effective": "2027-01-04",
+    "who": "Shippers with scheduled pickups and no weekly billing",
+    "impact": "+$1.50 per week"
+   },
+   {
+    "what": "COD collection fee (2 delivery attempts)",
+    "before": "$17.00",
+    "after": "$20.00",
+    "effective": "2027-01-04",
+    "who": "COD shipments",
+    "impact": "+$3.00 per COD"
+   },
+   {
+    "what": "Address correction and package correction fees",
+    "before": "Address correction $14.00; package correction $7.00",
+    "after": "Address correction $14.50; package correction $7.50",
+    "effective": "2027-01-04",
+    "who": "Packages needing address or package corrections",
+    "impact": "+$0.50 each"
+   }
+  ],
+  "verdict": "price change",
+  "unknowns": [
+   "Which ZIP codes or destinations fall in the new Zone 1 and Zone 2 is not shown on the chart",
+   "The 2027 weight rates above 101 lb are only partly shown, and the 2027 rate-per-hundred-pounds table for 200+ lb shipments is not visible, so those changes could not be compared",
+   "Weight and size limits (150 lb, 170 in, 10 ft) appear unchanged but fuel surcharge terms are not stated",
+   "Older version not on file"
+  ],
+  "dates": [
+   {
+    "d": "2027-01-04",
+    "w": "Spee-Dee: Chart effective date",
+    "imp": "up",
+    "fees": [
+     [
+      "Spee-Dee",
+      "1 lb weight rate, Zones 2-6",
+      "+$0.28 (Zone 2) to +$0.37 (Zone 6) per package, about +4%"
+     ],
+     [
+      "Spee-Dee",
+      "51 lb weight rate, Zones 2-6",
+      "+$0.77 (Zone 2) to +$1.73 (Zone 6) per package, about +4%"
+     ],
+     [
+      "Spee-Dee",
+      "101 lb weight rate, Zones 2-6",
+      "+$1.87 (Zone 2) to +$3.08 (Zone 6) per package, about +4%"
+     ],
+     [
+      "Spee-Dee",
+      "Oversize rate (130-170 inches)",
+      "+$3.64 (Zone 2) to +$4.50 (Zone 6) per package"
+     ],
+     [
+      "Spee-Dee",
+      "Weekly service charge for scheduled pickups (billing $50.00 and over)",
+      "+$0.50 per week at each pickup frequency"
+     ],
+     [
+      "Spee-Dee",
+      "Weekly service charge for scheduled pickups (billing $0.01-$49.99)",
+      "+$0.50 per week at each pickup frequency"
+     ],
+     [
+      "Spee-Dee",
+      "Weekly service charge for scheduled pickups (no billing, $0.00)",
+      "+$1.50 per week"
+     ],
+     [
+      "Spee-Dee",
+      "COD collection fee (2 delivery attempts)",
+      "+$3.00 per COD"
+     ],
+     [
+      "Spee-Dee",
+      "Address correction and package correction fees",
+      "+$0.50 each"
+     ]
+    ]
+   }
+  ],
+  "kind": "Alert",
+  "src": "Spee-Dee Service updates (spotted by Parcel Pigeon)",
+  "url": "https://speedeedelivery.com/files/2027/Rates/2027-STANDARD-RATE-CHART-11X17.pdf",
+  "srcs": [
+   {
+    "src": "Spee-Dee Service updates",
+    "url": "https://speedeedelivery.com/service-updates/"
+   },
+   {
+    "src": "Spee-Dee: 2027-STANDARD-RATE-CHART-11X17.pdf",
+    "url": "https://speedeedelivery.com/files/2027/Rates/2027-STANDARD-RATE-CHART-11X17.pdf"
+   }
+  ],
+  "auto": true,
+  "audit": {
+   "verdicts": "price change (2027-ONCALL-RATE-CHART-11X17.pdf), new document (2027-SHIPMENT-WEIGHT-RATES.pdf), price change (2027-STANDARD-RATE-CHART-11X17.pdf), price change (2027-WALK-IN-COUNTER-RATE-CHART-11X17.pdf), price change (LTL-RATES-2027-VERSION-31.pdf), price change (2027-RATES-LETTER.pdf), new document",
+   "dropped": 1,
+   "compared": [
+    {
+     "new": "https://speedeedelivery.com/files/2027/Rates/2027-STANDARD-RATE-CHART-11X17.pdf",
+     "old": "https://speedeedelivery.com/wp-content/uploads/2025/11/2026-STANDARD-RATE-CHART.pdf"
+    }
+   ]
+  },
+  "exclusive": true,
+  "primary": true
+ },
+ {
+  "id": "w63ccf805303f",
+  "date": "2026-12-05",
+  "c": [
+   "UPS"
+  ],
+  "title": "UPS pushes back start of revised Surge Emergency Fees from Nov 12 to Nov 30, 2026",
+  "sum": "UPS's Rate and Service Guides page now says revised Surge Emergency Fees on selected services and lanes take effect November 30, 2026. The earlier listing said November 12, 2026. The fee amounts, the Demand Surcharge date (November 22, 2026), the fuel surcharge date (November 16, 2026) and the Ground Saver increase (average net 5.9% on December 21, 2026) are unchanged.",
+  "plain": "Shippers on the affected services and lanes have 18 more days before the revised Surge Emergency Fees apply. The size of the fees is not shown on the page.",
+  "imp": "down",
+  "lvl": 1,
+  "cat": "Fees & rules",
+  "act": "2026-11-30",
+  "inferred": null,
+  "detected": "2026-12-05",
+  "changes": [
+   {
+    "what": "Effective date of revised Surge Emergency Fees on selected services and lanes",
+    "before": "November 12, 2026",
+    "after": "November 30, 2026",
+    "effective": "2026-11-30",
+    "who": "Shipments on the selected services and lanes covered by the revised Surge Emergency Fees",
+    "impact": "Start date moved 18 days later (Nov 12 -> Nov 30, 2026)"
+   }
+  ],
+  "verdict": "price change",
+  "unknowns": [
+   "The amounts of the revised Surge Emergency Fees and which services and lanes are covered are not shown in the page text",
+   "Whether the fee amounts themselves changed along with the date"
+  ],
+  "dates": [
+   {
+    "d": "2026-11-30",
+    "w": "UPS: Effective date of revised Surge Emergency Fees on selected services and lanes",
+    "imp": "down"
+   }
+  ],
+  "kind": "Alert",
+  "src": "UPS Rate and Service Guides (spotted by Parcel Pigeon)",
+  "url": "https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates",
+  "srcs": [
+   {
+    "src": "UPS Rate and Service Guides",
+    "url": "https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates"
+   }
+  ],
+  "auto": true,
+  "audit": {
+   "verdicts": "price change",
+   "dropped": 0,
+   "compared": []
+  },
+  "exclusive": true,
+  "primary": true,
+  "offc": true
+ },
+ {
+  "id": "w6ddda5705aa4",
+  "date": "2026-12-05",
+  "c": [
+   "FedEx"
+  ],
+  "title": "FedEx posts domestic fuel surcharge tables effective Nov. 9, 2026",
+  "sum": "FedEx posted domestic fuel surcharge tables effective Nov. 9, 2026. Package services run 34.00% to 35.50% across a jet fuel band of $4.46 to $4.81. Ground, Home Delivery and International Ground services run 30.00% to 31.50% across a diesel band of $6.07 to $6.70.",
+  "plain": "This affects shippers using FedEx domestic package, Express Freight, Ground, Home Delivery and International Ground services, since the surcharge is applied to their shipments. No earlier table is on file, so the size of any change from the prior percentages can't be stated.",
+  "imp": "info",
+  "lvl": 2,
+  "cat": "Fuel",
+  "act": "2026-11-09",
+  "inferred": null,
+  "detected": "2026-12-05",
+  "changes": [
+   {
+    "what": "Domestic and U.S. to Puerto Rico package services fuel surcharge table (jet fuel)",
+    "before": null,
+    "after": "34.00% at jet fuel $4.46 to under $4.51, rising 0.25% per $0.05 band to 35.50% at $4.76 to under $4.81",
+    "effective": "2026-11-09",
+    "who": "FedEx domestic and U.S. to Puerto Rico package shipments",
+    "impact": null
+   },
+   {
+    "what": "Package services table step size and extension rule",
+    "before": null,
+    "after": "Below $3.51 jet fuel, 0.25% per $0.21 change; at and above $3.51, 0.25% per $0.05 change. The table is extended if the index falls below $4.46 or rises above $4.81.",
+    "effective": "2026-11-09",
+    "who": "FedEx domestic package services",
+    "impact": null
+   },
+   {
+    "what": "Domestic Express Freight fuel surcharge table (per rated pound)",
+    "before": null,
+    "after": "$0.740 per lb. at jet fuel $4.46 to under $4.51, rising to $0.764 per lb. at $4.76 to under $4.81",
+    "effective": "2026-11-09",
+    "who": "FedEx domestic and U.S. to Puerto Rico Express Freight shipments",
+    "impact": null
+   },
+   {
+    "what": "Express Freight table step size",
+    "before": null,
+    "after": "Below $3.51 jet fuel, $0.004 per lb. per $0.21 change; at and above $3.51, $0.004 per lb. per $0.05 change",
+    "effective": "2026-11-09",
+    "who": "FedEx domestic Express Freight",
+    "impact": null
+   },
+   {
+    "what": "Ground, Home Delivery, International Ground and pickup services fuel surcharge table (diesel)",
+    "before": null,
+    "after": "30.00% at diesel $6.07 to under $6.16, rising 0.25% per $0.09 band to 31.50% at $6.61 to under $6.70",
+    "effective": "2026-11-09",
+    "who": "FedEx Ground, FedEx Home Delivery, FedEx International Ground and pickup services shipments",
+    "impact": null
+   },
+   {
+    "what": "Ground table step size and extension rule",
+    "before": null,
+    "after": "Below $5.71 diesel, 0.25% per $0.27 change; at and above $5.71, 0.25% per $0.09 change. The table is extended if the index falls below $6.07 or rises above $6.70.",
+    "effective": "2026-11-09",
+    "who": "FedEx Ground, Home Delivery and International Ground services",
+    "impact": null
+   }
+  ],
+  "verdict": "new document",
+  "unknowns": [
+   "Prior fuel surcharge percentages and index bands are not available, so any increase or decrease versus the previous table can't be calculated",
+   "Which row of the table applies to current fuel prices is not stated",
+   "Older version not on file"
+  ],
+  "dates": [
+   {
+    "d": "2026-11-09",
+    "w": "FedEx: Domestic and U.S. to Puerto Rico package services fuel surcharge table (jet fuel)",
+    "imp": "info",
+    "fees": [
+     [
+      "FedEx",
+      "Package services table step size and extension rule",
+      "Below $3.51 jet fuel, 0.25% per $0.21 change; at and above $3.51, 0.25% per $0.05 change. The table is extended if the index falls below $4.46 or rises above $4.81."
+     ],
+     [
+      "FedEx",
+      "Domestic Express Freight fuel surcharge table (per rated pound)",
+      "$0.740 per lb. at jet fuel $4.46 to under $4.51, rising to $0.764 per lb. at $4.76 to under $4.81"
+     ],
+     [
+      "FedEx",
+      "Express Freight table step size",
+      "Below $3.51 jet fuel, $0.004 per lb. per $0.21 change; at and above $3.51, $0.004 per lb. per $0.05 change"
+     ],
+     [
+      "FedEx",
+      "Ground, Home Delivery, International Ground and pickup services fuel surcharge table (diesel)",
+      "30.00% at diesel $6.07 to under $6.16, rising 0.25% per $0.09 band to 31.50% at $6.61 to under $6.70"
+     ],
+     [
+      "FedEx",
+      "Ground table step size and extension rule",
+      "Below $5.71 diesel, 0.25% per $0.27 change; at and above $5.71, 0.25% per $0.09 change. The table is extended if the index falls below $6.07 or rises above $6.70."
+     ]
+    ]
+   }
+  ],
+  "kind": "Alert",
+  "src": "FedEx Rate changes hub (spotted by Parcel Pigeon)",
+  "url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/fuel_surcharge_effective_11-9-26.pdf",
+  "srcs": [
+   {
+    "src": "FedEx Rate changes hub",
+    "url": "https://www.fedex.com/en-us/shipping/rate-changes.html"
+   },
+   {
+    "src": "FedEx: fuel_surcharge_effective_11-9-26.pdf",
+    "url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/fuel_surcharge_effective_11-9-26.pdf"
+   }
+  ],
+  "auto": true,
+  "audit": {
+   "verdicts": "new document (fuel_surcharge_effective_11-9-26.pdf), price change",
+   "dropped": 0,
+   "compared": [
+    {
+     "new": "https://www.fedex.com/content/dam/fedex/us-united-states/services/fuel_surcharge_effective_11-9-26.pdf",
+     "old": "https://www.fedex.com/en-us/shipping/fuel-surcharge.html"
+    }
+   ]
+  },
+  "exclusive": true,
+  "primary": true
+ },
+ {
+  "id": "wcebd7b607366",
+  "date": "2026-12-05",
+  "c": [
+   "FedEx"
+  ],
+  "title": "FedEx raises Vietnam-to-U.S. import Demand Surcharge to $0.73/$0.54 per lb. from Dec. 1",
+  "sum": "FedEx's updated U.S. import Demand Surcharge sheet (Nov. 24, 2026) raises the Vietnam-to-U.S. rates from Dec. 1, 2026 until further notice. The earlier version kept Vietnam at $0.36 (express/priority/freight) and $0.27 (economy/deferred) from Nov. 2 until further notice. Those rates now run only Nov. 2–Nov. 30, 2026. All other origins, rates and minimum charges are unchanged.",
+  "plain": "Importers shipping from Vietnam to the U.S. pay about double the per-lb. surcharge from Dec. 1. It rises $0.37/lb. on express, priority and priority freight, and $0.27/lb. on economy and deferred freight. The $1 parcel and $50 freight minimums are unchanged.",
+  "imp": "up",
+  "lvl": 2,
+  "cat": "Pricing & GRI",
+  "act": "2026-12-01",
+  "inferred": null,
+  "detected": "2026-12-05",
+  "changes": [
+   {
+    "what": "Vietnam to U.S. Demand Surcharge, International First, Priority Express, Priority, Connect Plus and Priority Freight",
+    "before": "$0.36 per lb., effective Nov. 2, 2026 until further notice",
+    "after": "$0.73 per lb., effective Dec. 1, 2026 until further notice",
+    "effective": "2026-12-01",
+    "who": "Shipments from Vietnam to the U.S. on FedEx International First, Priority Express, Priority, Connect Plus and Priority Freight",
+    "impact": "$0.36 -> $0.73 per lb., +$0.37 per lb."
+   },
+   {
+    "what": "Vietnam to U.S. Demand Surcharge, International Economy, Economy Freight and Deferred Freight",
+    "before": "$0.27 per lb., effective Nov. 2, 2026 until further notice",
+    "after": "$0.54 per lb., effective Dec. 1, 2026 until further notice",
+    "effective": "2026-12-01",
+    "who": "Shipments from Vietnam to the U.S. on FedEx International Economy, Economy Freight and Deferred Freight",
+    "impact": "$0.27 -> $0.54 per lb., +$0.27 per lb."
+   },
+   {
+    "what": "End date of the interim Vietnam rates ($0.36 and $0.27 per lb.)",
+    "before": "Open-ended: effective Nov. 2, 2026 until further notice",
+    "after": "Effective Nov. 2, 2026–Nov. 30, 2026",
+    "effective": "2026-11-30",
+    "who": "Shipments from Vietnam to the U.S.",
+    "impact": "Lower rates now last only through Nov. 30, 2026"
+   }
+  ],
+  "verdict": "price change",
+  "unknowns": [],
+  "dates": [
+   {
+    "d": "2026-11-30",
+    "w": "FedEx: End date of the interim Vietnam rates ($0.36 and $0.27 per lb.)",
+    "imp": "up"
+   },
+   {
+    "d": "2026-12-01",
+    "w": "FedEx: Vietnam to U.S. Demand Surcharge, International First, Priority Express, Priority, Connect Plus and Priority Freight",
+    "imp": "up",
+    "fees": [
+     [
+      "FedEx",
+      "Vietnam to U.S. Demand Surcharge, International Economy, Economy Freight and Deferred Freight",
+      "$0.27 -> $0.54 per lb., +$0.27 per lb."
+     ]
+    ]
+   }
+  ],
+  "kind": "Alert",
+  "src": "FedEx Demand surcharges (spotted by Parcel Pigeon)",
+  "url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/12-1-26_US-Import-Demand-Surcharges.pdf",
+  "srcs": [
+   {
+    "src": "FedEx Demand surcharges",
+    "url": "https://www.fedex.com/en-us/shipping/rate-changes/demand-surcharges.html"
+   },
+   {
+    "src": "FedEx: 12-1-26_US-Import-Demand-Surcharges.pdf",
+    "url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/12-1-26_US-Import-Demand-Surcharges.pdf"
+   }
+  ],
+  "auto": true,
+  "audit": {
+   "verdicts": "price change (12-1-26_US-Import-Demand-Surcharges.pdf), cosmetic",
+   "dropped": 0,
+   "compared": [
+    {
+     "new": "https://www.fedex.com/content/dam/fedex/us-united-states/services/12-1-26_US-Import-Demand-Surcharges.pdf",
+     "old": "https://www.fedex.com/content/dam/fedex/us-united-states/services/11-2-26_US-Import-Demand-Surcharges.pdf"
+    }
+   ]
+  },
+  "exclusive": true,
+  "primary": true
+ },
+ {
   "id": "ac26e41a9b9eb",
   "date": "2026-12-04",
   "c": [
@@ -137,6 +662,48 @@
   "exclusive": true
  },
  {
+  "id": "a3bef44f80d95",
+  "date": "2026-12-03",
+  "c": [
+   "Regional"
+  ],
+  "cat": "Technology & tools",
+  "kind": "News",
+  "title": "Veho appoints Tal Huss as Vice President of AI Products and New Ventures",
+  "sum": "Veho said on Dec. 3, 2026 that it appointed Tal Huss as Vice President of AI Products and New Ventures. Huss will lead the company-wide AI strategy, with a goal of making Veho an AI-native company over the next 12 months, according to the company.",
+  "imp": "info",
+  "lvl": 1,
+  "plain": "No change to rates or service. The appointment concerns Veho's internal use of AI.",
+  "why": "The hire shows how Veho, a parcel delivery platform serving brands such as Macy's and Sephora, plans to use AI in its own operations.",
+  "score": 4,
+  "tie": null,
+  "act": null,
+  "dates": [],
+  "added": "2026-12-05T03:13:48Z",
+  "src": "PR Newswire",
+  "url": "https://www.prnewswire.com/news-releases/veho-appoints-tal-huss-as-vice-president-of-ai-302956248.html",
+  "srcs": [
+   {
+    "src": "PR Newswire",
+    "url": "https://www.prnewswire.com/news-releases/veho-appoints-tal-huss-as-vice-president-of-ai-302956248.html"
+   }
+  ],
+  "auto": true,
+  "ann": "2026-12-03",
+  "syn": "Veho, a parcel delivery platform for e-commerce, appointed Tal Huss as Vice President of AI Products and New Ventures, the company said on Dec. 3, 2026. Huss will lead its company-wide AI strategy, which aims to change how the company operates over the next 12 months. Veho President and Co-founder Fred Cook said the goal is to make Veho an AI-native company in that period. The announcement describes internal operations and does not mention changes to delivery services or pricing.",
+  "aff": [
+   {
+    "who": "Shippers",
+    "what": "No change to rates or service."
+   },
+   {
+    "who": "Veho employees",
+    "what": "Staff in all functions are to use AI to build tools and automate processes over the next 12 months."
+   }
+  ],
+  "exclusive": true
+ },
+ {
   "id": "a62e5c6338b0f",
   "date": "2026-12-03",
   "c": [
@@ -188,6 +755,90 @@
    }
   ],
   "edge": true
+ },
+ {
+  "id": "aec564d7564e8",
+  "date": "2026-12-03",
+  "c": [
+   "FedEx"
+  ],
+  "cat": "Peak season",
+  "kind": "News",
+  "title": "FedEx details AI and meteorology tools for holiday peak",
+  "sum": "FedEx said its network handles about 18 million shipments a day and that its 13-person Memphis meteorology team can flag weather risks up to 72 hours ahead. The company said it pairs forecasts with AI tools such as FedEx Surround and SenseAware to identify shipments at risk of delay and reroute them.",
+  "imp": "info",
+  "lvl": 1,
+  "plain": "No change to rates or service. FedEx described the tools it uses to anticipate weather disruption during the holiday peak.",
+  "why": "FedEx handles about 18 million shipments a day, and it says weather forecasting and AI rerouting are meant to limit peak-season delays.",
+  "score": 6,
+  "tie": null,
+  "act": null,
+  "dates": [],
+  "added": "2026-12-05T03:12:42Z",
+  "src": "FedEx newsroom",
+  "url": "https://newsroom.fedex.com/newsroom/europe-english/fedex-prepares-for-the-holiday-peak-ai-and-meteorologists-help-anticipate-disruption",
+  "srcs": [
+   {
+    "src": "FedEx newsroom",
+    "url": "https://newsroom.fedex.com/newsroom/europe-english/fedex-prepares-for-the-holiday-peak-ai-and-meteorologists-help-anticipate-disruption"
+   }
+  ],
+  "auto": true,
+  "ann": "2026-12-03",
+  "syn": "FedEx said it is using AI combined with weather forecasting to prepare its network for the holiday peak. The company said the network handles approximately 18 million shipments a day and generates two petabytes of shipment-flow data daily. Its 13-person Memphis meteorology team identifies potential issues up to 72 hours in advance, and tools such as FedEx Surround and SenseAware flag at-risk shipments for rerouting. FedEx also said a Krakow data team of nearly 100 specialists is developing an AI platform to anticipate and respond to disruption.",
+  "aff": [
+   {
+    "who": "Shippers",
+    "what": "No change to rates or service."
+   },
+   {
+    "who": "At-risk shipments",
+    "what": "FedEx said individual shipments can be rerouted before a forecast disruption, such as a winter storm near a hub."
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "a3bd00f52b121",
+  "date": "2026-12-02",
+  "c": [
+   "Regional"
+  ],
+  "cat": "Cold chain",
+  "kind": "News",
+  "title": "PeriShip partners with U-PIC on insurance for perishable shipments",
+  "sum": "PeriShip, a logistics management provider for perishable and time-sensitive shipments, has partnered with U-PIC Shipping Insurance to offer customers added coverage, according to a Business Wire release dated Dec. 2, 2026. Coverage applies to eligible shipments for loss, damage, theft and spoilage caused by covered transit and weather-related delays.",
+  "imp": "info",
+  "lvl": 1,
+  "plain": "PeriShip customers can add U-PIC insurance for eligible perishable shipments, with claims handled through the PeriShip portal. No change to carrier rates or service was announced.",
+  "why": "PeriShip customers shipping perishables such as meat and seafood get an insurance option paired with claims management through the PeriShip portal.",
+  "score": 4,
+  "tie": null,
+  "act": null,
+  "dates": [],
+  "added": "2026-12-05T03:13:58Z",
+  "src": "Business Wire",
+  "url": "https://www.businesswire.com/news/home/20261202821399/en/PeriShip-Expands-Customer-Protection-with-U-PIC-Shipping-Insurance-Partnership",
+  "srcs": [
+   {
+    "src": "Business Wire",
+    "url": "https://www.businesswire.com/news/home/20261202821399/en/PeriShip-Expands-Customer-Protection-with-U-PIC-Shipping-Insurance-Partnership"
+   }
+  ],
+  "auto": true,
+  "ann": "2026-12-02",
+  "syn": "PeriShip, which manages perishable and time-sensitive shipments, has partnered with U-PIC Shipping Insurance to offer customers added coverage, according to a Dec. 2, 2026 release. The program covers eligible shipments against loss, damage, theft and spoilage caused by covered transit and weather-related delays. It pairs U-PIC insurance with PeriShip Claims Management, and claims can be started and managed through the PeriShip portal. PeriShip said it has worked on these risks for more than 25 years, and U-PIC said it has provided parcel shipping insurance since 1989.",
+  "aff": [
+   {
+    "who": "PeriShip customers",
+    "what": "Can use U-PIC insurance for eligible shipments against loss, damage, theft and spoilage from covered delays."
+   },
+   {
+    "who": "Perishable shippers",
+    "what": "Claims are initiated and managed through the PeriShip portal, paired with PeriShip Claims Management."
+   }
+  ],
+  "exclusive": true
  },
  {
   "id": "a7b7c2211b1df",
@@ -273,6 +924,146 @@
   ]
  },
  {
+  "id": "a25c7d601bcfe",
+  "date": "2026-12-01",
+  "c": [
+   "Industry"
+  ],
+  "cat": "Technology & tools",
+  "kind": "News",
+  "title": "Scurri launches agentic AI delivery platform, enters US market",
+  "sum": "Scurri, a multi-carrier parcel management technology company, announced Scurri AI on Dec. 1, 2026, marking its entry into the US ecommerce market. The company said the agentic platform identifies and resolves delivery inefficiencies such as avoidable surcharges, address errors and billing discrepancies. Scurri said it draws on delivery data from more than one billion shipments globally.",
+  "imp": "info",
+  "lvl": 1,
+  "plain": "No change to carrier rates or service. Retailers in the US can use Scurri's new software to detect and act on shipment issues, according to the company.",
+  "why": "The tool targets surcharges, address errors and billing discrepancies that retailers incur on parcel shipments, according to Scurri.",
+  "score": 5,
+  "tie": "Scurri said the launch builds on its 2024 acquisition of conversational AI platform HelloDone.",
+  "act": null,
+  "dates": [],
+  "added": "2026-12-05T03:12:59Z",
+  "src": "Business Wire",
+  "url": "https://www.businesswire.com/news/home/20261201181321/en/Scurri-Challenges-the-Economics-of-US-Parcel-Delivery-With-Launch-of-Agentic-AI-Delivery-Orchestration-Technology",
+  "srcs": [
+   {
+    "src": "Business Wire",
+    "url": "https://www.businesswire.com/news/home/20261201181321/en/Scurri-Challenges-the-Economics-of-US-Parcel-Delivery-With-Launch-of-Agentic-AI-Delivery-Orchestration-Technology"
+   }
+  ],
+  "auto": true,
+  "ann": "2026-12-01",
+  "syn": "Scurri, a multi-carrier parcel management technology company, announced the launch of Scurri AI on Dec. 1, 2026, in New York, marking its entry into the US ecommerce market. The company said the agentic AI platform uses multiple agents to identify, prevent and resolve issues such as inappropriate carrier allocation, avoidable surcharges, address problems and gaps between contracted and actual carrier charges. Scurri said it draws on delivery data from more than one billion shipments globally and acts within parameters set by the retailer. Founder and CEO Rory O'Connor said retailers have historically accepted some margin erosion in parcel delivery.",
+  "aff": [
+   {
+    "who": "US ecommerce retailers",
+    "what": "Gain access to Scurri AI, which the company says automates fixes for surcharges, address issues and billing discrepancies."
+   },
+   {
+    "who": "Shippers",
+    "what": "No change to carrier rates or service."
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "a49947f85bf13",
+  "date": "2026-12-01",
+  "c": [
+   "Industry"
+  ],
+  "cat": "Technology & tools",
+  "kind": "News",
+  "title": "nuVizz launches zero-integration TMS switch for retail shippers",
+  "sum": "nuVizz, an Atlanta-based last-mile transportation management provider, launched a zero-integration switch for retail shippers on Dec. 1, 2026. The company said retailers can move store distribution to its last-mile TMS without integration work, using the carrier, cross-dock and store connections they already run.",
+  "imp": "info",
+  "lvl": 1,
+  "plain": "No change to carrier rates or surcharges. nuVizz said retail shippers can move store distribution to its last-mile TMS without integration effort on their side.",
+  "why": "nuVizz says retail shippers can move store distribution to its last-mile TMS without an IT rebuild, which bears on the cost of switching systems.",
+  "score": 4,
+  "tie": null,
+  "act": null,
+  "dates": [],
+  "added": "2026-12-05T03:14:30Z",
+  "src": "GlobeNewswire",
+  "url": "https://www.globenewswire.com/news-release/2026/12/01/3413116/0/en/nuvizz-launches-zero-integration-switch-for-retail-shippers-built-around-the-connections-they-already-run.html",
+  "srcs": [
+   {
+    "src": "GlobeNewswire",
+    "url": "https://www.globenewswire.com/news-release/2026/12/01/3413116/0/en/nuvizz-launches-zero-integration-switch-for-retail-shippers-built-around-the-connections-they-already-run.html"
+   }
+  ],
+  "auto": true,
+  "ann": "2026-12-01",
+  "syn": "nuVizz announced on Dec. 1, 2026 a zero-integration switch for retail shippers. The company said it lets them move store distribution to the nuVizz last-mile TMS with zero integration lift. According to nuVizz, the platform works with a retailer's existing carrier, cross-dock and store integrations. The company said switching transportation management systems typically forces retailers into lengthy, resource-heavy IT rebuilds.",
+  "aff": [
+   {
+    "who": "Retail shippers",
+    "what": "Can move store distribution to the nuVizz last-mile TMS with no integration effort on their side, nuVizz said."
+   },
+   {
+    "who": "Existing carrier, cross-dock and store integrations",
+    "what": "nuVizz said its TMS works with the connections a retailer already runs."
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "a626f55d7e64a",
+  "date": "2026-12-01",
+  "c": [
+   "Regional"
+  ],
+  "cat": "Pricing & GRI",
+  "kind": "News",
+  "title": "GOFO sets 5.2% average increase for U.S. shipments in 2027",
+  "sum": "GOFO announced a general rate increase averaging 5.2% for U.S. shipments on Dec. 1, 2026, effective Jan. 4, 2027. The company said actual charges may vary with shipment characteristics, destination zones and service agreements.",
+  "imp": "up",
+  "lvl": 3,
+  "plain": "GOFO's U.S. rates rise an average of 5.2% from Jan. 4, 2027, with actual charges varying by shipment, zone and agreement. Customers will get details from their GOFO account representatives.",
+  "why": "The increase applies to U.S. shipments on GOFO's network, which spans 47 states and more than 300 hubs and stations, according to the company.",
+  "score": 6,
+  "tie": null,
+  "act": "2027-01-04",
+  "dates": [
+   {
+    "d": "2027-01-04",
+    "w": "GOFO 5.2% average GRI takes effect for U.S. shipments",
+    "imp": "up",
+    "fx": {
+     "t": "gri",
+     "car": "GOFO",
+     "pct": 5.2
+    }
+   }
+  ],
+  "added": "2026-12-05T03:12:49Z",
+  "src": "PR Newswire",
+  "url": "https://www.prnewswire.com/news-releases/gofo-announces-2027-rate-adjustment-for-us-shipments-302954573.html",
+  "srcs": [
+   {
+    "src": "PR Newswire",
+    "url": "https://www.prnewswire.com/news-releases/gofo-announces-2027-rate-adjustment-for-us-shipments-302954573.html"
+   }
+  ],
+  "auto": true,
+  "ann": "2026-12-01",
+  "thread": "gofo-us-expansion",
+  "upd": 3,
+  "new": "GOFO announced a 5.2% average general rate increase for U.S. shipments effective Jan. 4, 2027, the first pricing change in this storyline; its customers will receive updated rates from account representatives.",
+  "syn": "GOFO, a last-mile delivery carrier founded in Los Angeles in August 2023, announced a general rate increase averaging 5.2% for U.S. shipments on Dec. 1, 2026. It takes effect Jan. 4, 2027. The company cited rising labor and employee benefit costs and continued investment in network expansion, intelligent automation, safety infrastructure and sustainable logistics. GOFO said it conducts annual pricing reviews.",
+  "aff": [
+   {
+    "who": "GOFO U.S. shippers",
+    "what": "Rates rise an average of 5.2% from Jan. 4, 2027; actual charges vary by shipment, zone and agreement."
+   },
+   {
+    "who": "GOFO account customers",
+    "what": "Account representatives will provide detailed updated rates; details are also on gofo.com, per GOFO."
+   }
+  ],
+  "exclusive": true
+ },
+ {
   "id": "a8d87d32b355f",
   "date": "2026-12-01",
   "c": [
@@ -333,6 +1124,109 @@
    }
   ],
   "edge": true
+ },
+ {
+  "id": "a73c6fd8f43be",
+  "date": "2026-11-30",
+  "c": [
+   "Regional"
+  ],
+  "cat": "Network & operations",
+  "kind": "News",
+  "title": "GOFO details hub automation and 300-site network ahead of 2026 peak",
+  "sum": "GOFO said on Nov. 30, 2026 that it has completed automation upgrades at its Los Angeles and New Jersey Super Hubs, with capacities of 100,000 and 120,000 parcels per hour. The company said it operates in 47 U.S. states with more than 300 hubs and stations, and began Canadian operations in August 2026.",
+  "imp": "info",
+  "lvl": 1,
+  "plain": "No change to rates or fees was announced. GOFO said it has added sortation capacity and a Canadian network ahead of the 2026 holiday peak.",
+  "why": "GOFO says its U.S. network covers over 12,000 ZIP codes and about 75% of the population, giving shippers an added last-mile option for peak.",
+  "score": 5,
+  "tie": "The company's Nov. 16, 2026 Charlotte lease of 374,220 square feet from Constellation Real Estate Partners and the Nov. 12, 2026 Capitol Forum report on its expansion preceded this announcement.",
+  "act": null,
+  "dates": [],
+  "added": "2026-12-05T03:13:27Z",
+  "src": "PR Newswire",
+  "url": "https://www.prnewswire.com/news-releases/gofo-strengthens-north-american-delivery-network-ahead-of-peak-season-302953040.html",
+  "srcs": [
+   {
+    "src": "PR Newswire",
+    "url": "https://www.prnewswire.com/news-releases/gofo-strengthens-north-american-delivery-network-ahead-of-peak-season-302953040.html"
+   }
+  ],
+  "auto": true,
+  "ann": "2026-11-30",
+  "thread": "gofo-us-expansion",
+  "upd": 4,
+  "new": "GOFO itself gave capacity, coverage and performance figures for its network; the company's statements do not address the labor allegations, and no rate changes were announced.",
+  "syn": "GOFO, a last-mile carrier founded in Los Angeles in August 2023, announced on Nov. 30, 2026 network expansions and automation upgrades ahead of the 2026 holiday peak. It said its Los Angeles and New Jersey Super Hubs reached 100,000 and 120,000 parcels per hour, and its Dallas hub doubled daily capacity in August. The company said its U.S. network spans 47 states, over 300 hubs and stations, and more than 500 linehaul routes, with Canadian service in five provinces since August 2026.",
+  "aff": [
+   {
+    "who": "U.S. shippers using GOFO",
+    "what": "Network covers 47 states, over 12,000 ZIP codes and about 75% of the population, per GOFO."
+   },
+   {
+    "who": "Peak-season sortation capacity",
+    "what": "LA Super Hub 100,000 and New Jersey 120,000 parcels per hour; Dallas at 45,000 per hour."
+   },
+   {
+    "who": "Canadian shipments",
+    "what": "Service in Ontario, Quebec, British Columbia, Alberta and Manitoba, launched August 2026."
+   },
+   {
+    "who": "ShipMonk Economy-tier volume",
+    "what": "GOFO said it handled about 50.8% within 90 days; transit improved from 2.56 to 2.10 business days."
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "abca677ac4202",
+  "date": "2026-11-30",
+  "c": [
+   "USPS"
+  ],
+  "cat": "Peak season",
+  "kind": "News",
+  "title": "USPS lists 2026 holiday ship-by dates, issues scam warning",
+  "sum": "The U.S. Postal Service said on Nov. 30, 2026 that it is ready to help businesses meet Cyber Monday demand, and listed ship-by dates for delivery by December 25. USPS Ground Advantage and First-Class Mail should ship by December 17, Priority Mail by December 18 and Priority Mail Express by December 19. The Postal Inspection Service also warned of scams that impersonate USPS.",
+  "imp": "info",
+  "lvl": 1,
+  "plain": "No change to USPS rates or fees. USPS recommends shipping Ground Advantage by December 17, Priority Mail by December 18 and Priority Mail Express by December 19 for delivery by December 25.",
+  "why": "The ship-by dates set the cutoffs for USPS Ground Advantage, First-Class, Priority Mail and Priority Mail Express parcels meant to arrive by December 25.",
+  "score": 4,
+  "tie": null,
+  "act": null,
+  "dates": [],
+  "added": "2026-12-05T03:14:36Z",
+  "src": "USPS",
+  "url": "https://about.usps.com/newsroom/local-releases/ca/2026/1130-usps-read-to-help-businesses-meet-cyber-monday-demand.htm",
+  "srcs": [
+   {
+    "src": "USPS",
+    "url": "https://about.usps.com/newsroom/local-releases/ca/2026/1130-usps-read-to-help-businesses-meet-cyber-monday-demand.htm"
+   }
+  ],
+  "auto": true,
+  "ann": "2026-11-30",
+  "syn": "The U.S. Postal Service said on Nov. 30, 2026 that it is ready to help businesses of all sizes meet holiday demand, pointing to Priority Mail, USPS Ground Advantage, online shipping tools, tracking, package pickup and free supplies for eligible services. It published recommended ship-by dates for delivery by December 25. The Postal Inspection Service, under its \"Don't Get Hit by Holiday Crime\" campaign, said USPS will not contact customers by phone or email to request payment or personal information to release a package.",
+  "aff": [
+   {
+    "who": "USPS Ground Advantage and First-Class Mail shippers",
+    "what": "USPS recommends shipping by December 17 for delivery by December 25."
+   },
+   {
+    "who": "Priority Mail shippers",
+    "what": "USPS recommends shipping by December 18 for delivery by December 25."
+   },
+   {
+    "who": "Priority Mail Express shippers",
+    "what": "USPS recommends shipping by December 19 for delivery by December 25."
+   },
+   {
+    "who": "Ground Advantage to Alaska, Hawaii and territories",
+    "what": "Packages to or from the contiguous U.S. have a service expectation of 10 days or more."
+   }
+  ],
+  "exclusive": true
  },
  {
   "id": "ace4695bdf13d",
@@ -12509,812 +13403,6 @@
    {
     "who": "Amazon Prime Air in Westborough, Mass.",
     "what": "Amazon withdrew its pad application on Oct. 30, eleven days after a 510 to 13 town vote; it says it will resubmit."
-   }
-  ],
-  "exclusive": true
- },
- {
-  "id": "a9c683935be22",
-  "date": "2026-11-05",
-  "c": [
-   "Regional"
-  ],
-  "cat": "Same-day & gig delivery",
-  "kind": "News",
-  "title": "Uber launches Deliveries parcel service in 12 Spanish cities",
-  "sum": "Uber announced the launch of 'Deliveries', an in-app same-city parcel service in Spain, operating for now in 12 cities including Madrid and Barcelona. Items are limited to 40x30x20 cm, 15 kg and an estimated value of 100 euros, and are carried by couriers on two-wheeled vehicles, according to the company's statement.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "Individuals and small businesses in 12 Spanish cities can send parcels within the same city through the Uber app, up to 15 kg and 100 euros in value. No prices were given in the source.",
-  "why": "Uber adds a same-city courier option in 12 Spanish cities for individuals and small businesses, within set size, weight and value limits.",
-  "score": 4,
-  "tie": null,
-  "act": null,
-  "dates": [],
-  "added": "2026-11-05T13:40:09Z",
-  "src": "Demócrata",
-  "url": "https://www.democrata.es/en/economy/uber-launches-deliveries-its-parcel-shipping-service-in-12-spanish-cities/",
-  "srcs": [
-   {
-    "src": "Demócrata",
-    "url": "https://www.democrata.es/en/economy/uber-launches-deliveries-its-parcel-shipping-service-in-12-spanish-cities/"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-05",
-  "syn": "Uber announced the launch in Spain of 'Deliveries', a parcel service built into its app, operating for now in 12 cities. Couriers on two-wheeled vehicles carry items within the same city. Parcels must not exceed 40x30x20 cm, 15 kg or an estimated value of 100 euros. Uber said the service targets individuals and small local businesses, and includes PIN verification at delivery, direct contact with the courier and return to sender if the recipient is absent.",
-  "aff": [
-   {
-    "who": "Individuals in 12 Spanish cities",
-    "what": "Can send and receive parcels within the same city via the Uber app, with real-time tracking."
-   },
-   {
-    "who": "Small local businesses",
-    "what": "Can send products to customers in the same city through the service, per Uber."
-   },
-   {
-    "who": "Parcel limits",
-    "what": "Maximum 40x30x20 cm, 15 kg and an estimated value of 100 euros."
-   }
-  ],
-  "edge": true,
-  "exclusive": true
- },
- {
-  "id": "aa2b69f7ae47d",
-  "date": "2026-11-05",
-  "c": [
-   "Amazon"
-  ],
-  "cat": "Fees & rules",
-  "kind": "News",
-  "title": "Amazon extends 3.5% fuel surcharge to distribution fees from Feb. 1",
-  "sum": "Amazon told sellers on Nov. 5 that its 3.5% fuel and logistics surcharge will apply to transportation fees for Multi-Channel Distribution and Warehousing and Distribution in the U.S. from Feb. 1, 2027. It also plans to raise Fulfillment by Amazon fees by $0.19 per unit on average from Jan. 15, 2027, according to the report.",
-  "imp": "up",
-  "lvl": 2,
-  "plain": "From Jan. 15, 2027, FBA fees rise by $0.19 per unit on average. From Feb. 1, 2027, the 3.5% surcharge also applies to Multi-Channel Distribution and Warehousing and Distribution transportation fees in the U.S.",
-  "why": "The surcharge and a $0.19 average FBA fee increase raise costs for sellers using Amazon fulfillment and distribution services in early 2027.",
-  "score": 6,
-  "tie": "Amazon introduced the 3.5% surcharge in April 2026 for U.S. and Canada fulfillment fees, and the Nov. 5 notice widens it to more services.",
-  "act": "2027-02-01",
-  "dates": [
-   {
-    "d": "2027-01-15",
-    "w": "Amazon FBA fees rise $0.19 per unit on average",
-    "imp": "up",
-    "fx": null
-   },
-   {
-    "d": "2027-02-01",
-    "w": "Amazon 3.5% surcharge extends to MCD and WD transportation fees",
-    "imp": "up",
-    "fx": null
-   }
-  ],
-  "added": "2026-11-23T22:11:12Z",
-  "src": "USPS",
-  "url": "https://news.usps.com/2026/11/12/usps-recommends-shipping-price-changes/",
-  "srcs": [
-   {
-    "src": "USPS",
-    "url": "https://news.usps.com/2026/11/12/usps-recommends-shipping-price-changes/"
-   },
-   {
-    "src": "Supply Chain Dive",
-    "url": "https://www.supplychaindive.com/news/amazon-to-expand-fuel-and-logistics-surcharge-to-more-services/874693/"
-   },
-   {
-    "src": "Wisevoter",
-    "url": "https://wisevoter.com/world/us/2026/11/17/amazon-expands-fuel-surcharge-more-services"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-05",
-  "new": "Coverage adds the Jan. 15, 2027 FBA increase of $0.19 per unit on average, the storage fee restructuring and Amazon's 11% third-quarter shipping cost rise, on top of the Feb. 1, 2027 surcharge extension.",
-  "syn": "Amazon announced to sellers on Nov. 5 that its 3.5% fuel and logistics surcharge, introduced in April 2026, will extend to transportation fees for Multi-Channel Distribution and Warehousing and Distribution in the U.S. from Feb. 1, 2027. The company also plans to raise Fulfillment by Amazon fees by $0.19 per unit on average from Jan. 15, 2027, compared with an $0.08 average increase at the start of 2026. Amazon's shipping costs rose 11% year over year in the third quarter, with three percentage points tied to fuel and linehaul inflation, according to the report. Amazon has not said how long the surcharge will stay in effect beyond saying it will keep reviewing it.",
-  "aff": [
-   {
-    "who": "Fulfillment by Amazon sellers",
-    "what": "FBA fees rise by $0.19 per unit on average from Jan. 15, 2027; some products rise and others fall."
-   },
-   {
-    "who": "Multi-Channel Distribution and Warehousing and Distribution ",
-    "what": "The 3.5% surcharge applies to U.S. transportation fees from Feb. 1, 2027."
-   },
-   {
-    "who": "Sellers paying storage fees",
-    "what": "Amazon is ending the storage utilization surcharge and merging aged inventory surcharge with monthly storage into one age-based rate."
-   }
-  ]
- },
- {
-  "id": "aa51e82b50d12",
-  "date": "2026-11-05",
-  "c": [
-   "Amazon",
-   "UPS"
-  ],
-  "cat": "Peak season",
-  "kind": "News",
-  "title": "Amazon, UPS plan seasonal hiring for 2026 peak, Forbes reports",
-  "sum": "Forbes reported on Nov. 5, 2026 that Amazon and UPS plan to hire seasonal workers this year. The article's headline gives 400,000 workers, while its URL and social title give 470,000. Forbes said both companies and their sectors have spent months cutting permanent staff.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "No change to rates or service. Forbes reports seasonal hiring plans at Amazon and UPS for this year's holiday period.",
-  "why": "Seasonal hiring at Amazon and UPS makes up part of their peak-season workforce, according to Forbes, which also notes recent permanent staff cuts at both.",
-  "score": 6,
-  "tie": null,
-  "act": null,
-  "dates": [],
-  "added": "2026-11-05T13:36:49Z",
-  "src": "Forbes",
-  "url": "https://www.forbes.com/sites/maryroeloffs/2026/11/05/amazon-and-ups-will-hire-470000-seasonal-workers-as-holiday-hiring-improves-after-dismal-2025/",
-  "srcs": [
-   {
-    "src": "Forbes",
-    "url": "https://www.forbes.com/sites/maryroeloffs/2026/11/05/amazon-and-ups-will-hire-470000-seasonal-workers-as-holiday-hiring-improves-after-dismal-2025/"
-   }
-  ],
-  "auto": true,
-  "syn": "Forbes reported on Nov. 5, 2026 that Amazon and UPS plan to hire seasonal workers this year. The article's headline cites 400,000 workers, while its URL and social media title cite 470,000, so the combined total is stated inconsistently in the source. Forbes said seasonal opportunities may be more plentiful at the two companies, but both and their broader sectors have spent months cutting permanent staff. The piece is tagged with peak-season warehouse jobs and a Challenger Gray employment report.",
-  "aff": [
-   {
-    "who": "Amazon and UPS peak workforce",
-    "what": "Both companies plan seasonal hiring this year; Forbes gives totals of 400,000 and 470,000 in different places."
-   },
-   {
-    "who": "Permanent staffing at both companies",
-    "what": "Forbes said both companies and their sectors have spent months aggressively cutting permanent staff."
-   }
-  ],
-  "exclusive": true
- },
- {
-  "id": "abd0735982ae7",
-  "date": "2026-11-05",
-  "c": [
-   "Industry"
-  ],
-  "cat": "Regulation & trade",
-  "kind": "News",
-  "title": "Shein to invest €500m in Poland logistics hub near Wroclaw",
-  "sum": "Shein said it is investing €500m to expand its European logistics hub near Wroclaw, Poland, according to Retail Gazette. The workforce at the site is to pass 10,000 by the end of 2026, with 6,500 autonomous robots deployed. Shein said customers in certain European markets could receive hub-stored products within 48 hours.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "No change to carrier rates or fees. Shein said customers in certain European markets could get products stored at the Polish hub within 48 hours.",
-  "why": "Shein is moving more fulfilment inside the EU as a €3 duty and a €2 fee hit low-value parcels shipped from outside the bloc.",
-  "score": 4,
-  "tie": null,
-  "act": null,
-  "dates": [],
-  "added": "2026-11-05T13:40:23Z",
-  "src": "Logistics Manager",
-  "url": "https://www.logisticsmanager.com/shein-invests-e500m-into-polish-logistics-hub/",
-  "srcs": [
-   {
-    "src": "Logistics Manager",
-    "url": "https://www.logisticsmanager.com/shein-invests-e500m-into-polish-logistics-hub/"
-   },
-   {
-    "src": "Retail Gazette",
-    "url": "https://www.retailgazette.co.uk/blog/2026/11/shein-to-invest-e500m-in-european-hub-as-eu-parcel-charges-hit-profits/"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-05",
-  "new": "Shein said it is investing €500m in its Poland hub to fulfil more orders from inside the EU, a response to the charges that took effect in July and on 1 November; no new rate or rule change is announced for shippers.",
-  "syn": "Shein said it is investing €500m to expand its European logistics hub near Wroclaw, Poland, to fulfil more orders from within the EU, Retail Gazette reported. The workforce at the facility is to exceed 10,000 by the end of 2026, with 6,500 autonomous robots deployed. The move follows a €3 EU charge on parcels under €150 from July and a further €2 levy on 1 November. Retail Gazette reported that Shein's European sales fell sharply in the second quarter, contributing to a 67 per cent drop in net profits.",
-  "aff": [
-   {
-    "who": "Shein customers in Europe",
-    "what": "Shein said customers in certain European markets could receive hub-stored products within 48 hours."
-   },
-   {
-    "who": "Low-value parcels from outside the EU",
-    "what": "EU €3 charge on parcels under €150 since July, plus a €2 levy added 1 November, per Retail Gazette."
-   },
-   {
-    "who": "Poland hub workforce",
-    "what": "Staff to exceed 10,000 by end of 2026, with 6,500 autonomous robots deployed."
-   }
-  ],
-  "edge": true,
-  "exclusive": true,
-  "tried": "2026-11-05",
-  "updated": "2026-11-05"
- },
- {
-  "id": "acfad007d564b",
-  "date": "2026-11-05",
-  "c": [
-   "Amazon"
-  ],
-  "cat": "Amazon",
-  "kind": "News",
-  "title": "Amazon extends 3.5% fuel and logistics surcharge to more seller services",
-  "sum": "Amazon will apply its 3.5% fuel and logistics surcharge to transportation fees for Multi-Channel Distribution and Warehousing and Distribution in the U.S. from Feb. 1, 2027, according to its website. Amazon announced the change to sellers on Nov. 5. The surcharge, introduced in April 2026, currently covers fulfillment fees for Fulfillment by Amazon in the U.S. and Canada, among other offerings.",
-  "imp": "up",
-  "lvl": 2,
-  "plain": "From Feb. 1, 2027, sellers using Amazon's Multi-Channel Distribution and Warehousing and Distribution services in the U.S. will pay the 3.5% surcharge on transportation fees. Fulfillment by Amazon fulfillment fees already carry it.",
-  "why": "Third-party sellers using Multi-Channel Distribution and Warehousing and Distribution face the 3.5% surcharge on U.S. transportation fees.",
-  "score": 6,
-  "tie": "Amazon introduced the surcharge in April 2026 and said costs have stayed elevated since then.",
-  "act": "2027-02-01",
-  "dates": [
-   {
-    "d": "2027-01-15",
-    "w": "FBA fulfillment fees rise $0.19 per unit on average",
-    "imp": "up",
-    "fx": null
-   },
-   {
-    "d": "2027-02-01",
-    "w": "3.5% surcharge extends to MCF and WD U.S. transportation fees",
-    "imp": "up",
-    "fx": null
-   }
-  ],
-  "added": "2026-11-22T23:41:28Z",
-  "src": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/economy/policy/articles/amazon-expand-fuel-logistics-surcharge-143617300.html",
-  "srcs": [
-   {
-    "src": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/economy/policy/articles/amazon-expand-fuel-logistics-surcharge-143617300.html"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-05",
-  "syn": "Amazon is widening its 3.5% fuel and logistics surcharge for third-party sellers. From Feb. 1, 2027, it will also cover U.S. transportation fees for Multi-Channel Distribution and Warehousing and Distribution, which are used for bulk inventory replenishment and storage. Amazon told sellers on Nov. 5 that fuel and line-haul trucking costs have stayed elevated since the April 2026 launch and that it will keep reviewing the surcharge. CFO Brian Olsavsky said on an October earnings call that the surcharge recovers some, but not all, of Amazon's fuel costs. Amazon is also changing FBA fulfillment and storage fees in early 2027.",
-  "aff": [
-   {
-    "who": "Multi-Channel Distribution and Warehousing and Distribution ",
-    "what": "3.5% surcharge applies to U.S. transportation fees from Feb. 1, 2027."
-   },
-   {
-    "who": "FBA sellers",
-    "what": "Average fulfillment fee rises $0.19 per unit sold from Jan. 15, 2027, up from $0.08 in 2026; impact varies by product."
-   },
-   {
-    "who": "Sellers holding aged inventory",
-    "what": "Aged inventory surcharge (181 days or more) is folded into monthly storage fees as an age-based rate; Amazon says fees for aged stock rise."
-   },
-   {
-    "who": "Sellers stocking for high-demand events",
-    "what": "Amazon is eliminating the storage utilization surcharge."
-   }
-  ],
-  "exclusive": true,
-  "unconf": true
- },
- {
-  "id": "ad7d0b7072901",
-  "date": "2026-11-05",
-  "c": [
-   "DHL"
-  ],
-  "cat": "Earnings & markets",
-  "kind": "News",
-  "title": "DHL Group reports Q3 revenue and earnings growth; sees 2026 profit above EUR 7.0B",
-  "sum": "DHL Group said on Nov. 5, 2026 that it grew revenue and earnings in the third quarter. It expects 2026 operating profit of more than EUR 7.0 billion and free cash flow (excluding M&A) of more than EUR 3.2 billion.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "No change to rates or service. The release covers DHL Group's financial results and outlook.",
-  "why": "The group-wide 2026 outlook covers a company whose divisions include Express, eCommerce and Post & Parcel Germany.",
-  "score": 5,
-  "tie": null,
-  "act": null,
-  "dates": [],
-  "added": "2026-11-05T17:31:31Z",
-  "src": "DHL Group",
-  "url": "https://group.dhl.com/en/media-relations/press-releases/2026/dhl-group-financial-figures-q3-2026.html",
-  "srcs": [
-   {
-    "src": "DHL Group",
-    "url": "https://group.dhl.com/en/media-relations/press-releases/2026/dhl-group-financial-figures-q3-2026.html"
-   },
-   {
-    "src": "Post & Parcel",
-    "url": "https://postandparcel.info/163240/news/e-commerce/tobias-meyer-we-successfully-continued-our-growth-trajectory-in-the-third-quarter/"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-05",
-  "img": "data/img/ad7d0b7072901-w.webp",
-  "thumb": "data/img/ad7d0b7072901-s.webp",
-  "imgc": "Image: DHL Group",
-  "syn": "DHL Group published its third-quarter 2026 results on Nov. 5, 2026. The company said it continued its growth trajectory and significantly increased revenue and earnings. For the full year 2026 it expects operating profit of more than EUR 7.0 billion and free cash flow (excluding M&A) of more than EUR 3.2 billion. The available text of the release does not include the quarterly figures or a breakdown by division.",
-  "aff": [
-   {
-    "who": "Shippers",
-    "what": "No change to rates or service."
-   }
-  ],
-  "edge": true,
-  "exclusive": true
- },
- {
-  "id": "ad851d9e2eb69",
-  "date": "2026-11-05",
-  "c": [
-   "Industry"
-  ],
-  "cat": "Drones & robots",
-  "kind": "News",
-  "title": "Serve Robotics reports Q3 revenue of $2.8M, raises 2026 guidance to $12M",
-  "sum": "Serve Robotics reported third-quarter 2026 revenue of $2.8 million on Nov. 5, up 313% year over year, and raised its full-year revenue guidance to $12 million. The company said daily average deliveries tripled in the quarter and that it launched its first international city, in Australia, in October.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "No change to rates or service for parcel shippers. The release covers the company's financial results and its expansion into Australia.",
-  "why": "The results show scale and growth at a sidewalk delivery robot operator, a segment of last-mile delivery, from $2.8 million in quarterly revenue.",
-  "score": 4,
-  "tie": null,
-  "act": null,
-  "dates": [],
-  "added": "2026-11-05T21:19:53Z",
-  "src": "GlobeNewswire",
-  "url": "https://www.globenewswire.com/news-release/2026/11/05/3397043/0/en/serve-robotics-announces-third-quarter-2026-results.html",
-  "srcs": [
-   {
-    "src": "GlobeNewswire",
-    "url": "https://www.globenewswire.com/news-release/2026/11/05/3397043/0/en/serve-robotics-announces-third-quarter-2026-results.html"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-05",
-  "syn": "Serve Robotics, a Nasdaq-listed autonomy and robotics company, announced third-quarter results for the period ended Sept. 30, 2026. Revenue was $2.8 million, up 313% year over year, and the company raised its 2026 revenue guidance to $12 million. It said daily average deliveries tripled with new delivery partners, recurring revenue was 69% of the total, and cash and marketable securities were over $198 million. It also announced Serve Physical AI Services, which makes its fleet technology available to other robot makers, according to CEO Ali Kashani.",
-  "aff": [
-   {
-    "who": "Serve Robotics",
-    "what": "Q3 revenue of $2.8 million, up 313%; 2026 revenue guidance raised to $12 million."
-   },
-   {
-    "who": "Delivery volumes",
-    "what": "Daily average deliveries tripled in Q3 with new delivery partners, the company said."
-   },
-   {
-    "who": "Australia",
-    "what": "Serve said it launched its first international city there in October."
-   },
-   {
-    "who": "Other robot makers",
-    "what": "Serve Physical AI Services makes Serve's fleet technology available to them, the company said."
-   }
-  ],
-  "edge": true,
-  "exclusive": true
- },
- {
-  "id": "ae889f02f359e",
-  "date": "2026-11-05",
-  "c": [
-   "Amazon"
-  ],
-  "cat": "Labor",
-  "kind": "News",
-  "title": "Teamsters say they organized Amazon drivers in Indiana; Amazon disputes it",
-  "sum": "The Teamsters said they have unionized Transportation Operations Management (TOM) drivers at Amazon's OIL9 facility in Merrillville, Indiana. Amazon said no such unionization occurred and called the claim part of a \"false narrative.\" The union said it earlier organized TOM workers at facilities in Shepherdsville, KY, and Liberty, Mo.",
-  "imp": "watch",
-  "lvl": 1,
-  "plain": "No change to rates or service. The dispute concerns whether Amazon in-facility truck drivers in Indiana are represented by the Teamsters.",
-  "why": "Amazon says no facility has a certified Teamsters unit, while the union claims TOM drivers at three Amazon sites; neither claim changes parcel rates or service.",
-  "score": 6,
-  "tie": null,
-  "act": null,
-  "dates": [],
-  "added": "2026-11-06T13:31:22Z",
-  "src": "FreightWaves",
-  "url": "https://www.freightwaves.com/news/teamsters-say-theyve-organized-amazon-employees-in-indiana-company-demurs",
-  "srcs": [
-   {
-    "src": "FreightWaves",
-    "url": "https://www.freightwaves.com/news/teamsters-say-theyve-organized-amazon-employees-in-indiana-company-demurs"
-   }
-  ],
-  "auto": true,
-  "thread": "amazon-teamsters-organizing",
-  "syn": "The Teamsters said TOM drivers at Amazon's OIL9 facility in Merrillville, Indiana, have unionized and \"marched\" on the company to demand it bargain a contract. TOM drivers move trucks within a facility and are Amazon W-2 employees, unlike delivery service partner drivers. Amazon said no unionization occurred and that the Teamsters are not a certified bargaining representative at any Amazon facility. According to FreightWaves, no NLRB-run election appears on the agency's webpage for the site, which points to a card check route; the NLRB's Cemex precedent, which backs that route, was rejected by the Sixth Circuit in March.",
-  "aff": [
-   {
-    "who": "Amazon TOM drivers",
-    "what": "Teamsters say OIL9 drivers in Merrillville, Indiana, want Amazon to recognize the union and bargain a contract; Amazon disputes this."
-   },
-   {
-    "who": "Amazon facilities in KY and MO",
-    "what": "The Teamsters said they earlier organized TOM workers at SDF9 in Shepherdsville and MCI9 in Liberty."
-   },
-   {
-    "who": "Shippers",
-    "what": "No change to rates or service."
-   }
-  ]
- },
- {
-  "id": "a2f60a03dddd7",
-  "date": "2026-11-04",
-  "c": [
-   "Industry"
-  ],
-  "cat": "Partnerships",
-  "kind": "News",
-  "title": "ShipStation and Acumatica expand partnership for ERP shipping",
-  "sum": "ShipStation and Acumatica announced on Nov. 4, 2026 an expanded partnership and enhanced integration. ShipStation becomes a preferred fulfillment solution across Acumatica's 10,000 mid-market cloud ERP customers, according to the Business Wire release.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "Acumatica customers can use ShipStation's AI-powered shipping features within their order workflows. The release gives no price changes and no effective date.",
-  "why": "Acumatica's 10,000 mid-market customers gain ShipStation's shipping tools inside their ERP order workflows, per the companies.",
-  "score": 4,
-  "tie": null,
-  "act": null,
-  "dates": [],
-  "added": "2026-11-04T14:20:12Z",
-  "src": "Business Wire",
-  "url": "https://www.businesswire.com/news/home/20261104124607/en/ShipStation-and-Acumatica-Expand-Strategic-Partnership-to-Deliver-AI-Powered-Fulfillment-to-Mid-Market-Merchants",
-  "srcs": [
-   {
-    "src": "Business Wire",
-    "url": "https://www.businesswire.com/news/home/20261104124607/en/ShipStation-and-Acumatica-Expand-Strategic-Partnership-to-Deliver-AI-Powered-Fulfillment-to-Mid-Market-Merchants"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-04",
-  "syn": "ShipStation and Acumatica announced an expanded strategic partnership and enhanced product integration on Nov. 4, 2026. ShipStation is now a preferred fulfillment solution across Acumatica's 10,000 mid-market customers. The companies said the integration adds predictive packaging, conversational analytics, address cleansing and tools for identifying unused labels and submitting refund claims. Saddleback Leather was named as a shared customer.",
-  "aff": [
-   {
-    "who": "Acumatica customers",
-    "what": "ShipStation is a preferred fulfillment solution across Acumatica's 10,000 mid-market cloud ERP customers."
-   },
-   {
-    "who": "Warehouse and packing teams",
-    "what": "ShipStation said machine learning predicts box types, dimensions and weights when an order is imported to Acumatica."
-   },
-   {
-    "who": "Operations managers",
-    "what": "Fulfillment metrics can be queried in natural language in the ShipStation dashboard, the companies said."
-   },
-   {
-    "who": "Merchants shipping via carriers",
-    "what": "Address cleansing runs before label creation; unused or voided labels can be identified for carrier refund claims."
-   }
-  ],
-  "edge": true,
-  "exclusive": true
- },
- {
-  "id": "a35aaaeeaf830",
-  "date": "2026-11-04",
-  "c": [
-   "Amazon"
-  ],
-  "cat": "Amazon",
-  "kind": "Opinion",
-  "title": "Amazon plans 20,000+ smart glasses for drivers by end of 2027",
-  "sum": "A Loadstar comment piece says Amazon plans to deploy more than 20,000 camera-equipped glasses to delivery drivers by the end of 2027. The author argues that the data collected, more than the efficiency gains, is the competitive advantage. The full text is behind a paywall.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "No change to rates or service is described. The piece covers Amazon's driver equipment plans and one commentator's view of their competitive effect.",
-  "why": "The piece gives one commentator's view that Amazon's driver-glasses data could matter to rival delivery networks; the plan covers more than 20,000 devices.",
-  "score": 5,
-  "tie": null,
-  "act": null,
-  "dates": [],
-  "added": "2026-11-17T04:40:25Z",
-  "src": "The Loadstar",
-  "url": "https://theloadstar.com/fast-delivery-amazons-smart-glasses-a-data-moat-in-disguise/",
-  "srcs": [
-   {
-    "src": "The Loadstar",
-    "url": "https://theloadstar.com/fast-delivery-amazons-smart-glasses-a-data-moat-in-disguise/"
-   },
-   {
-    "src": "Supply Chain Dive",
-    "url": "https://www.supplychaindive.com/news/amazon-deploys-thousands-of-smart-glasses-to-delivery-drivers/873620/"
-   },
-   {
-    "src": "SupplyChainBrain",
-    "url": "https://www.supplychainbrain.com/logistics/last-mile-delivery/article/16424315/amazon-to-equip-5k-delivery-drivers-with-smart-glasses"
-   },
-   {
-    "src": "Fast Company",
-    "url": "https://www.fastcompany.com/91639418/amazon-delivery-drivers-are-getting-smart-glasses-what-they-can-see-might-surprise-you"
-   },
-   {
-    "src": "WWD",
-    "url": "https://wwd.com/sourcing-journal/logistics/amazon-smart-glasses-delivery-riders-privacy-1239404883/"
-   }
-  ],
-  "auto": true,
-  "syn": "The Loadstar published a premium comment piece on Amazon's AI-powered smart delivery glasses. According to the piece, Amazon plans to deploy more than 20,000 camera-equipped glasses to delivery drivers by the end of 2027. The glasses carry a heads-up display that shows drivers which package to grab and overlays walking directions. The author's view is that the efficiency gains are real but the dataset being built is the competitive weapon, and that rivals should watch it closely. Only the opening of the piece is publicly available.",
-  "aff": [
-   {
-    "who": "Amazon delivery drivers",
-    "what": "More than 20,000 camera-equipped glasses are planned for deployment by the end of 2027, per the piece."
-   },
-   {
-    "who": "Rival delivery networks",
-    "what": "The author says they should pay closer attention to the data Amazon is building; this is the author's view."
-   }
-  ]
- },
- {
-  "id": "a4f6ca9e3591e",
-  "date": "2026-11-04",
-  "c": [
-   "Regional"
-  ],
-  "cat": "Technology & tools",
-  "kind": "News",
-  "title": "Veho launches Pulse AI for post-purchase delivery data analysis",
-  "sum": "Veho announced Pulse AI on Nov. 4, 2026, a platform that lets e-commerce brands analyze delivery data. Its conversational tool, Pulse Agent, answers questions in plain English and currently covers service performance. It will be available in beta to select Veho clients.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "No change to rates or service. Select Veho clients can request beta access to the analytics tool through their Client Success Manager.",
-  "why": "Veho says the tool turns data from deliveries on its platform into analysis for brands including Macy's, Sephora, Lululemon, Stitch Fix and HelloFresh.",
-  "score": 4,
-  "tie": null,
-  "act": null,
-  "dates": [],
-  "added": "2026-11-04T15:11:35Z",
-  "src": "PR Newswire",
-  "url": "https://www.prnewswire.com/news-releases/veho-launches-pulse-ai-to-unlock-post-purchase-intelligence-from-every-delivery-302929363.html",
-  "srcs": [
-   {
-    "src": "PR Newswire",
-    "url": "https://www.prnewswire.com/news-releases/veho-launches-pulse-ai-to-unlock-post-purchase-intelligence-from-every-delivery-302929363.html"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-04",
-  "syn": "Veho announced Pulse AI on Nov. 4, 2026, a platform that lets e-commerce brands turn delivery data into post-purchase analysis. Its conversational tool, Pulse Agent, answers plain-English questions with analysis and visualizations, and currently covers service performance. Veho said it plans to add signals such as customer sentiment, support interactions and commercial outcomes over time. The tool will be offered in beta to select clients.",
-  "aff": [
-   {
-    "who": "Select Veho clients",
-    "what": "Can request beta access to Pulse AI and Pulse Agent through their Client Success Manager."
-   },
-   {
-    "who": "E-commerce brand teams",
-    "what": "Can query delivery data in plain English, starting with service performance questions."
-   }
-  ],
-  "exclusive": true
- },
- {
-  "id": "a6b6e2758bc4e",
-  "date": "2026-11-04",
-  "c": [
-   "UPS"
-  ],
-  "cat": "Earnings & markets",
-  "kind": "News",
-  "title": "UPS third-quarter revenue rises 6.7% to $22.85B as volume falls 4.2%",
-  "sum": "UPS reported third-quarter 2026 revenue of $22.85B, up 6.7% from $21.42B a year earlier, according to a summary of its 10-Q filed Nov. 4, 2026. Net income fell 11.3% to $1.16B and diluted EPS fell 11.6% to $1.37, while global daily package volume declined 4.2%.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "No direct change to rates or service is stated. UPS said revenue rose on fuel surcharges and a higher-yielding mix while package volume fell.",
-  "why": "UPS cut major-customer volume and shifted toward higher-yield mix, with daily package volume down 4.2% in the quarter.",
-  "score": 5,
-  "tie": null,
-  "act": null,
-  "dates": [],
-  "added": "2026-11-04T23:03:33Z",
-  "src": "TradingView",
-  "url": "https://www.tradingview.com/news/tradingview:c0d00ac303167:0-ups-3q-2026-revenue-22-85b-eps-1-37-10-q-summary/",
-  "srcs": [
-   {
-    "src": "TradingView",
-    "url": "https://www.tradingview.com/news/tradingview:c0d00ac303167:0-ups-3q-2026-revenue-22-85b-eps-1-37-10-q-summary/"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-04",
-  "syn": "UPS reported third-quarter 2026 revenue of $22.85B, up 6.7% from $21.42B a year earlier, according to a summary of its 10-Q dated Nov. 4, 2026. Net income fell 11.3% to $1.16B and diluted EPS fell 11.6% to $1.37. Global daily package volume declined 4.2% as UPS reduced major-customer volume and focused on revenue quality, with small and midsize business growth partly offsetting the decrease. Revenue gains reflected higher fuel surcharges and improved revenue quality.",
-  "aff": [
-   {
-    "who": "UPS package volume",
-    "what": "Global daily package volume declined 4.2% as UPS reduced major-customer volume."
-   },
-   {
-    "who": "UPS revenue",
-    "what": "Revenue rose 6.7% to $22.85B on fuel surcharges and a higher-yielding mix."
-   },
-   {
-    "who": "UPS network",
-    "what": "UPS closed 47 buildings and expects nearly $3 billion in program benefits in 2026."
-   },
-   {
-    "who": "International network",
-    "what": "Investments include an expanded Incheon hub, a new Philippines air hub and a Taiwan logistics center."
-   }
-  ],
-  "exclusive": true,
-  "tried": "2026-11-14",
-  "unconf": true
- },
- {
-  "id": "a6f2352872a5f",
-  "date": "2026-11-04",
-  "c": [
-   "Industry"
-  ],
-  "cat": "Carrier strategy",
-  "kind": "News",
-  "title": "Tractor Supply splits parcel volume across carriers as surcharges rise",
-  "sum": "Tractor Supply Co. executive Kyle Langley said at FarEye's Last Mile Leaders America 2026 conference in August that the retailer spreads volume across carriers by package type. He cited surcharges as a reason. FarEye's survey found 45.8% of U.S. delivery operators said delivery costs are rising faster than revenue.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "No carrier rates or rules change with this item. A Tractor Supply executive described splitting volume among carriers by package type and region, with some volume going to a private fleet.",
-  "why": "Surcharges now move parcel costs alongside the annual GRI, and a retailer with almost 2,500 stores says it uses several carriers to limit the effect.",
-  "score": 5,
-  "tie": null,
-  "act": null,
-  "dates": [],
-  "added": "2026-11-07T13:15:39Z",
-  "src": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/small-business/articles/shippers-spread-parcel-volume-carrier-120000904.html",
-  "srcs": [
-   {
-    "src": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/small-business/articles/shippers-spread-parcel-volume-carrier-120000904.html"
-   }
-  ],
-  "auto": true,
-  "syn": "At FarEye's Last Mile Leaders America 2026 conference in August, panelists described why shippers are moving from single-carrier agreements to several carriers. Tractor Supply Co.'s Kyle Langley said surcharges and package-type definitions make carrier costs less predictable than the annual general rate increase alone. He said the retailer can redirect packages to another carrier when one carrier applies surcharges to bigger packages. FarEye's Eye on the Last Mile America 2026 report found 45.8% of U.S. delivery operators said delivery costs are rising faster than revenue, and median last-mile costs rose 12% for a second year.",
-  "aff": [
-   {
-    "who": "Shippers using one carrier",
-    "what": "Langley said one carrier blends a shipper's whole package mix into a single cost, which can leave the largest and smallest packages at unfavorable rates."
-   },
-   {
-    "who": "Shippers using several carriers",
-    "what": "Langley said rate shopping can shift volume enough to drop a shipper into a lower discount tier with another carrier."
-   },
-   {
-    "who": "U.S. delivery operators",
-    "what": "FarEye's survey: 45.8% said costs rise faster than revenue; 88% said costs grow as fast as revenue or faster."
-   },
-   {
-    "who": "Tractor Supply deliveries",
-    "what": "The retailer ships through parcel carriers, gig networks and a private fleet started about two years ago, handling loads up to 10,000 pounds."
-   }
-  ]
- },
- {
-  "id": "a72dc67ee31dc",
-  "date": "2026-11-04",
-  "c": [
-   "USPS"
-  ],
-  "cat": "Postal",
-  "kind": "News",
-  "title": "Postal caucus presses USPS on $19.5 billion borrowing request",
-  "sum": "Rep. Nikki Budzinski (IL-13) led 13 members of the Congressional Postal Service Caucus in a bipartisan letter dated Nov. 4, 2026 to Postmaster General David Steiner. The letter asks how USPS would spend a requested $19.5 billion increase in borrowing authority, which would raise the limit from $15 billion to $34.5 billion. The lawmakers ask for briefings during the Nov. 9-20 House session and written replies by Nov. 13.",
-  "imp": "watch",
-  "lvl": 1,
-  "plain": "No change to rates or service. The letter requests information and briefings, and Congress has not changed the borrowing limit.",
-  "why": "Congress has not acted on the request, and lawmakers link it to network changes they say slowed mail service, including in rural areas.",
-  "score": 6,
-  "tie": "The letter cites the 2024 Regional Transportation Optimization plan, which USPS projected would save about $650 million per year, and the Nov. 29, 2024 filing that loosened Market Dominant service targets by roughly 10%.",
-  "act": null,
-  "dates": [],
-  "added": "2026-11-12T00:52:55Z",
-  "src": "RiverBender.com",
-  "url": "https://www.riverbender.com/news/details/budzinski-leads-bipartisan-postal-caucus-in-pressing-usps-for-answers-on-195-billion-borrowing-request-98150.cfm",
-  "srcs": [
-   {
-    "src": "RiverBender.com",
-    "url": "https://www.riverbender.com/news/details/budzinski-leads-bipartisan-postal-caucus-in-pressing-usps-for-answers-on-195-billion-borrowing-request-98150.cfm"
-   },
-   {
-    "src": "The Troy Times Tribune",
-    "url": "https://www.timestribunenews.com/2026/11/11/budzinski-leads-bipartisan-postal-caucus-in-pressing-usps-for-answers-on-19-5-billion-borrowing-request/"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-04",
-  "thread": "usps-finances",
-  "upd": 6,
-  "new": "The full text of the Nov. 4 letter adds specific questions on the $19.5 billion, the $650 million projected annual RTO savings and the 2024 service-target changes. The letter does not change shipper rates or service.",
-  "syn": "Thirteen members of the Congressional Postal Service Caucus, led by Rep. Nikki Budzinski, wrote to Postmaster General David Steiner on Nov. 4, 2026 about USPS's request to raise its statutory borrowing authority by $19.5 billion, from $15 billion to $34.5 billion. They ask whether the money would go toward better on-time delivery or toward more network changes, citing the Mail Processing Facility Review and Regional Transportation Optimization. They request briefings during the Nov. 9-20 House session and replies by Nov. 13. The letter says USPS continues to lose upwards of $9 billion annually.",
-  "aff": [
-   {
-    "who": "USPS",
-    "what": "Asked to detail how it would spend a $19.5 billion borrowing increase, with replies due Nov. 13."
-   },
-   {
-    "who": "Mail delivery in rural areas",
-    "what": "Lawmakers say network changes since 2023 have hurt service and ask how new funds would improve on-time delivery."
-   },
-   {
-    "who": "Service performance targets",
-    "what": "The letter asks whether USPS would reverse the 2024 targets change, which loosened Market Dominant targets by roughly 10%."
-   }
-  ],
-  "exclusive": true
- },
- {
-  "id": "a78e9b5aa95e2",
-  "date": "2026-11-04",
-  "c": [
-   "UPS"
-  ],
-  "cat": "Carrier strategy",
-  "kind": "News",
-  "title": "UPS appoints Reckitt CFO Shannon Eisenhardt to its board",
-  "sum": "UPS appointed Reckitt Chief Financial Officer Shannon Eisenhardt to its board of directors, including its audit committee, effective immediately, the company said Wednesday, according to MT Newswires via MarketScreener.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "No change to rates or service.",
-  "why": "A board and audit committee appointment at UPS, the largest U.S. parcel carrier by volume, changes governance only, not shipper rates or service.",
-  "score": 4,
-  "tie": null,
-  "act": null,
-  "dates": [],
-  "added": "2026-11-11T11:58:39Z",
-  "src": "marketscreener.com",
-  "url": "https://www.marketscreener.com/news/united-parcel-service-appoints-reckitt-cfo-shannon-eisenhardt-to-board-ce785fdfd08cf52c",
-  "srcs": [
-   {
-    "src": "marketscreener.com",
-    "url": "https://www.marketscreener.com/news/united-parcel-service-appoints-reckitt-cfo-shannon-eisenhardt-to-board-ce785fdfd08cf52c"
-   },
-   {
-    "src": "Financial Times",
-    "url": "https://markets.ft.com/data/announce/detail?dockey=600-202611041830BIZWIRE_USPRX____20261104_BW062610-1"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-04",
-  "syn": "UPS appointed Reckitt Chief Financial Officer Shannon Eisenhardt to its board of directors. She also joins the board's audit committee. The appointment was effective immediately, the company said Wednesday, according to MT Newswires via MarketScreener. The report does not describe any change to UPS rates or service.",
-  "aff": [
-   {
-    "who": "Shippers",
-    "what": "No change to rates or service."
-   }
-  ],
-  "exclusive": true
- },
- {
-  "id": "a947eb28a3ca3",
-  "date": "2026-11-04",
-  "c": [
-   "Regional"
-  ],
-  "cat": "Technology & tools",
-  "kind": "News",
-  "title": "GOFO adds Shopify tracking integration, including in the Shop app",
-  "sum": "GOFO, a last-mile delivery carrier, announced on Nov. 4, 2026 an integration with Shopify in which it works as a tracking partner. GOFO delivery updates will appear in Shopify order information for merchants and natively in the Shop app for consumers.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "Shopify merchants who use GOFO can see shipment progress and delivery updates alongside order information, and shoppers can view progress in the Shop app. The release gives no rate changes or start date.",
-  "why": "Shopify merchants shipping with GOFO, which says it covers over 75% of the U.S. population, get delivery tracking inside Shopify and the Shop app.",
-  "score": 4,
-  "tie": null,
-  "act": null,
-  "dates": [],
-  "added": "2026-11-04T21:11:19Z",
-  "src": "PR Newswire",
-  "url": "https://www.prnewswire.com/news-releases/gofo-announces-real-time-delivery-tracking-integration-with-shopify-302929780.html",
-  "srcs": [
-   {
-    "src": "PR Newswire",
-    "url": "https://www.prnewswire.com/news-releases/gofo-announces-real-time-delivery-tracking-integration-with-shopify-302929780.html"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-04",
-  "syn": "GOFO, a technology-driven last-mile delivery carrier, announced on Nov. 4, 2026 an integration with Shopify under which it works as a tracking partner. Delivery information will appear within Shopify's order experience for merchants and natively in the consumer Shop app. GOFO said the integration is designed to create a more consistent post-purchase experience. The company said it operates across 47 states through 300+ hubs and stations.",
-  "aff": [
-   {
-    "who": "Shopify merchants using GOFO",
-    "what": "Shipment progress and delivery updates will be available within Shopify alongside order information."
-   },
-   {
-    "who": "Shoppers with GOFO-delivered orders",
-    "what": "Delivery progress will be viewable within the Shop app."
-   },
-   {
-    "who": "Merchant operations and customer service teams",
-    "what": "GOFO said easier access to delivery information can support faster responses to order-status inquiries."
    }
   ],
   "exclusive": true

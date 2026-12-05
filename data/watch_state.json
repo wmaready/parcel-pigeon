@@ -1,6 +1,6 @@
 {
  "https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-05",
   "pdfs": [
    "https://assets.ups.com/adobe/assets/urn:aaid:aem:2840054d-e7bd-47d5-925d-a940bcd4efe5/original/as/surge-fee-us-en.pdf",
    "https://assets.ups.com/adobe/assets/urn:aaid:aem:2c542692-de10-4fa3-b507-3b4f181e0953/original/as/demand-surcharges-us-en.pdf",
@@ -82,14 +82,13 @@
    "147ebf2d216d",
    "46c3dd143fa3",
    "ec5b3d52457c",
-   "ee1df5c8e970"
+   "ee1df5c8e970",
+   "713716b841ae"
   ],
-  "told_until": "2026-11-29",
-  "pend": "0ed6a561008c",
-  "fail_runs": 8
+  "told_until": "2026-11-29"
  },
  "https://ups.com/rateupdates": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-05",
   "pdfs": [
    "https://assets.ups.com/adobe/assets/urn:aaid:aem:2840054d-e7bd-47d5-925d-a940bcd4efe5/original/as/surge-fee-us-en.pdf",
    "https://assets.ups.com/adobe/assets/urn:aaid:aem:2c542692-de10-4fa3-b507-3b4f181e0953/original/as/demand-surcharges-us-en.pdf",
@@ -178,14 +177,14 @@
    "321e85264fa6",
    "e15e87810cee",
    "43da25973dac",
-   "015cd36ef6c6"
+   "015cd36ef6c6",
+   "f0325fc8eb20",
+   "01a4d530f8fe"
   ],
-  "told_until": "2026-11-29",
-  "pend": "0ed6a561008c",
-  "fail_runs": 8
+  "told_until": "2026-11-29"
  },
  "https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates/fuel-surcharges": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "pdfs": [
    "https://assets.ups.com/adobe/assets/urn:aaid:aem:8ea98d87-766b-4135-8267-b9c4d3a6daad/original/as/fuelsurcharge-us-en.pdf",
    "https://delivery-p55671-e392469.adobeaemcloud.com/adobe/assets/urn:aaid:aem:7ddafaf6-0ce6-4428-b169-4b27311a1797/original/as/fsc-applicable-charges-us-en.pdf"
@@ -214,7 +213,7 @@
   "told_until": "2026-12-03"
  },
  "https://www.ups.com/us/en/service-alerts": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "pdfs": [],
   "lines": 9,
   "told": [],
@@ -226,7 +225,7 @@
   "told_until": "2026-12-14"
  },
  "https://assets.ups.com/adobe/assets/urn:aaid:aem:bbf2553c-15e5-4b2d-abcd-b7445b13daa0/original/as/small-business-rate-guide-us-en.pdf": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "pdfs": [],
   "lines": 2680,
   "told": []
@@ -247,10 +246,10 @@
   "pend": "4d341f89308d"
  },
  "https://www.fedex.com/en-us/shipping/rate-changes/demand-surcharges.html": {
-  "checked": "2026-11-30",
+  "checked": "2026-12-05",
   "pdfs": [
-   "https://www.fedex.com/content/dam/fedex/us-united-states/services/11-2-26_US-Import-Demand-Surcharges.pdf",
    "https://www.fedex.com/content/dam/fedex/us-united-states/services/11-6-26_US-Export-Demand-Surcharges.pdf",
+   "https://www.fedex.com/content/dam/fedex/us-united-states/services/12-1-26_US-Import-Demand-Surcharges.pdf",
    "https://www.fedex.com/content/dam/fedex/us-united-states/services/9-21-26_Intl_NSS_Demand-Surcharges.pdf"
   ],
   "lines": 53,
@@ -261,18 +260,19 @@
    "635a86987c63",
    "10481b5f92cf",
    "3abae64e06d1",
-   "d809153b711b"
+   "d809153b711b",
+   "89c3b06ca093",
+   "be877eb7dabf",
+   "7ee11485cce5"
   ],
-  "told_until": "2026-12-03",
-  "pend": "ec44fb70361f",
-  "fail_runs": 7
+  "told_until": "2026-12-03"
  },
  "https://www.fedex.com/en-us/shipping/fuel-surcharge.html": {
-  "checked": "2026-11-23",
+  "checked": "2026-12-05",
   "pdfs": [
    "https://www.fedex.com/content/dam/fedex/us-united-states/services/IPIXF_TermsCond.pdf"
   ],
-  "lines": 67,
+  "lines": 69,
   "told": [],
   "told2": [
    "5b616f672a25",
@@ -287,9 +287,7 @@
    "7f093eb4a814",
    "72368a6e5f29"
   ],
-  "told_until": "2026-12-03",
-  "pend": "1fb1e7db4fbf",
-  "fail_runs": 34
+  "told_until": "2026-12-03"
  },
  "https://www.fedex.com/en-us/service-alerts.html": {
   "checked": "2026-11-30",
@@ -298,7 +296,7 @@
   "told": []
  },
  "https://www.fedex.com/en-us/shipping/rate-changes.html": {
-  "checked": "2026-11-24",
+  "checked": "2026-12-05",
   "pdfs": [
    "https://www.fedex.com/content/dam/fedex/us-united-states/services/DAS_Contiguous_Extended_Remote_Alaska_Hawaii_2026.pdf",
    "https://www.fedex.com/content/dam/fedex/us-united-states/services/DAS_Contiguous_Extended_Remote_Alaska_Hawaii_2027.pdf",
@@ -308,9 +306,10 @@
    "https://www.fedex.com/content/dam/fedex/us-united-states/services/OneRate-Pricing_2026.pdf",
    "https://www.fedex.com/content/dam/fedex/us-united-states/services/PAS_Contiguous_Extended_Remote_2026.pdf",
    "https://www.fedex.com/content/dam/fedex/us-united-states/services/PAS_Contiguous_Extended_Remote_2027.pdf",
+   "https://www.fedex.com/content/dam/fedex/us-united-states/services/fuel_surcharge_effective_11-9-26.pdf",
    "https://www.fedex.com/content/dam/fedex/us-united-states/services/surcharge_and_fee_changes_2027.pdf"
   ],
-  "lines": 53,
+  "lines": 55,
   "told": [],
   "told2": [
    "27993cfb3870",
@@ -327,29 +326,35 @@
    "078275bc557c",
    "f3fa69c7e12e",
    "3374d0ffaca7",
-   "2a3ab4c20141"
+   "2a3ab4c20141",
+   "a7f9d423f67f",
+   "aa93b16c8e70",
+   "7e6f26f5aeb4",
+   "e1bd1faea0b8",
+   "d5a687e7fc40",
+   "2ed82333628a",
+   "cd0f90767d5d"
   ],
-  "told_until": "2026-12-18",
-  "pend": "d1dfe6539994",
-  "fail_runs": 31
+  "told_until": "2026-12-18"
  },
  "https://developer.fedex.com/": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "pdfs": [],
   "lines": 17,
   "told": []
  },
  "https://pe.usps.com/PriceChange/Index": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "pdfs": [
    "https://about.usps.com/handbooks/dm204.pdf",
    "https://about.usps.com/publications/pub25.pdf",
    "https://pe.usps.com/resources/Misc/USPS SKU User Guide.pdf",
    "https://pe.usps.com/resources/PriceChange/July 2026 Price Change - Notice123 PDF - 7.10.26.pdf",
    "https://pe.usps.com/resources/PriceChange/Time-Limited OCT 2026 Price Change - Notice123 PDF - Final.pdf",
+   "https://pe.usps.com/resources/PriceChange/USPS SKU User Guide - January 2027.pdf",
    "https://pe.usps.com/resources/PriceChange/USPS SKU User Guide_July2026.pdf"
   ],
-  "lines": 29,
+  "lines": 31,
   "told": [],
   "told2": [
    "9d5d8e1414b3",
@@ -359,36 +364,55 @@
    "badeed3867b4",
    "215491d09069",
    "9d017864232b",
-   "b30edb4a9e28"
+   "b30edb4a9e28",
+   "9f9c37b811ca",
+   "fc517dfc8cdf",
+   "23a517398939",
+   "21e943f151db",
+   "bc3949aa0113",
+   "7444592a9b92"
   ],
-  "told_until": "2026-12-06",
-  "pend": "997d0e7d5ddd",
-  "fail_runs": 1
+  "told_until": "2026-12-06"
  },
  "https://about.usps.com/newsroom/national-releases/": {
-  "checked": "2026-11-24",
+  "checked": "2026-12-05",
   "pdfs": [],
-  "lines": 477,
-  "told": [],
-  "pend": "735187f6668f",
-  "fail_runs": 33
+  "lines": 475,
+  "told": []
  },
  "https://www.ontrac.com/surchargesandrates/": {
-  "checked": "2026-11-23",
+  "checked": "2026-12-05",
   "pdfs": [
-   "https://ontrac.sirv.com/pdf/2026-OnTrac-AHS%2BLPSRates.pdf",
    "https://ontrac.sirv.com/pdf/2026-OnTrac-Rates.pdf",
+   "https://ontrac.sirv.com/pdf/ontrac-2027-List-Rates.pdf",
    "https://ontrac.sirv.com/pdf/ontrac-area-surcharge-zip-codes.pdf",
    "https://www.ontrac.com/wp-content/uploads/pdf/ontrac-2024-rates.pdf",
    "https://www.ontrac.com/wp-content/uploads/pdf/ontrac-area-surcharge-zip-codes.pdf"
   ],
-  "lines": 109,
+  "lines": 111,
   "told": [],
-  "pend": "aaa367f8b503",
-  "fail_runs": 36
+  "told2": [
+   "ecbe247c5a67",
+   "3ff8d3c5a8c8",
+   "1bf454198057",
+   "52dfdbbfa076",
+   "84789d94b791",
+   "ed81dbbee429",
+   "d125aa737c54",
+   "758c2c632bf8",
+   "bed3d77be074",
+   "37259aa8d0f3",
+   "2e8d7ceafff8",
+   "880d8d5860eb",
+   "6eb2e4c57cf1",
+   "c1682dcfec70",
+   "2b53b8e7f823",
+   "dba3ea60b074"
+  ],
+  "told_until": "2027-01-04"
  },
  "https://www.ontrac.com/service-alerts/": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "pdfs": [
    "https://ontrac.sirv.com/Service%20Alerts/ImpactedZIPS_08242026.pdf"
   ],
@@ -396,19 +420,19 @@
   "told": []
  },
  "https://ontrac.sirv.com/pdf/2026-OnTrac-Rates.pdf": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "pdfs": [],
   "lines": 1245,
   "told": []
  },
  "https://ontrac.sirv.com/pdf/ontrac-area-surcharge-zip-codes.pdf": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "pdfs": [],
   "lines": 3527,
   "told": []
  },
  "https://speedeedelivery.com/service-updates/": {
-  "checked": "2026-11-23",
+  "checked": "2026-12-05",
   "pdfs": [
    "http://www.speedeedelivery.com/files/2024/2024_ON-CALL_RATES_MULTI.pdf",
    "http://www.speedeedelivery.com/files/2024/2024_RATES_LETTER.pdf",
@@ -416,6 +440,11 @@
    "http://www.speedeedelivery.com/files/2024/2024_WALK-IN_COUNTER_RATES_MULTI.pdf",
    "http://www.speedeedelivery.com/files/Effective_November_14_Fuel_Increase_Explaination.pdf",
    "http://www.speedeedelivery.com/files/LETTER%20-%20UNBOXED%20AND%20ANIMAL%20SHIPPING.pdf",
+   "https://speedeedelivery.com/files/2027/Rates/2027-ONCALL-RATE-CHART-11X17.pdf",
+   "https://speedeedelivery.com/files/2027/Rates/2027-SHIPMENT-WEIGHT-RATES.pdf",
+   "https://speedeedelivery.com/files/2027/Rates/2027-STANDARD-RATE-CHART-11X17.pdf",
+   "https://speedeedelivery.com/files/2027/Rates/2027-WALK-IN-COUNTER-RATE-CHART-11X17.pdf",
+   "https://speedeedelivery.com/files/2027/Rates/LTL-RATES-2027-VERSION-31.pdf",
    "https://speedeedelivery.com/wp-content/uploads/2024/11/2025-RATES-LETTER.pdf",
    "https://speedeedelivery.com/wp-content/uploads/2024/11/2025-STANDARD-RATE-CHART.pdf",
    "https://speedeedelivery.com/wp-content/uploads/2024/11/2025_ON-CALL_RATES_MULTI.pdf",
@@ -428,27 +457,102 @@
    "https://speedeedelivery.com/wp-content/uploads/2025/11/2026-STANDARD-RATE-CHART.pdf",
    "https://speedeedelivery.com/wp-content/uploads/2025/11/2026-Walkin-Counter-Chart.pdf",
    "https://speedeedelivery.com/wp-content/uploads/2025/11/LTL-Rates-2026-version-30.pdf",
+   "https://speedeedelivery.com/wp-content/uploads/2026/11/2027-RATES-LETTER.pdf",
    "https://www.speedeedelivery.com/files/2024/2024_KC_EXPANSION_LETTER.pdf",
    "https://www.speedeedelivery.com/files/2024/2024_KC_LETTER.pdf",
    "https://www.speedeedelivery.com/files/2024/LTL_Rates_2024_Version_28.pdf",
    "https://www.speedeedelivery.com/files/2025/2025_EXPANSION_LETTER.pdf",
    "https://www.speedeedelivery.com/files/2025/2025_EXPANSION_LETTER_UPDATE.pdf"
   ],
-  "lines": 27,
+  "lines": 33,
   "told": [],
-  "pend": "d6fef3f323bc",
-  "fail_runs": 39
+  "told2": [
+   "ae6b3fcf95d1",
+   "3466979b6bd1",
+   "f24b76936021",
+   "f64a1a39967a",
+   "027a07b1e3f6",
+   "3aefadaec01a",
+   "90813e1e2b68",
+   "b12cb23784c3",
+   "3101057dea1c",
+   "5cf9eb8c958d",
+   "d71df7bc945b",
+   "65f89416af09",
+   "d2703d69d29f",
+   "a2bda0622d93",
+   "d5eb83a6599e",
+   "0412ddb694b7",
+   "46256e37ceed",
+   "ea31fc2320fd",
+   "342b15f291c8",
+   "2ef463b370dc",
+   "15f4260351b2",
+   "72ff08bd24ca",
+   "aee5e8495d46",
+   "971490c9d79d",
+   "28d7892b3eb6",
+   "80e3b372c4af",
+   "627565821406",
+   "5b7fd4669649",
+   "e7eff706e19e",
+   "c9aef0e22304",
+   "0eb1ac753836",
+   "f15f25d5eaa9",
+   "f8de2aef4428",
+   "80b75dcc9e18",
+   "9c469d7dc9ec",
+   "1173e9def701",
+   "c3d212f3fbac",
+   "538f3168f1f0",
+   "8265f014c12f",
+   "3768d28c9519",
+   "706e6211a177",
+   "a4e1c030d04f",
+   "1e0042944ed0",
+   "88aa3c5153ae",
+   "36561485516b",
+   "e7b46052889f",
+   "2b2c078c16f5",
+   "3256a3a1d32d",
+   "0dede140fd7f",
+   "f193268be7e6",
+   "bac868846127",
+   "ae946e3378e8",
+   "8482ede9b855",
+   "34daac4ace0b",
+   "98977eb48693",
+   "ba8a96d90b38",
+   "ab8c03389d27",
+   "d3c8da220b2b",
+   "f35260f4c506",
+   "e26bf7baff66",
+   "bed85027c019",
+   "8bd3663e22e1",
+   "cbceef8cb46e",
+   "6d460822025a",
+   "3c573a58343f",
+   "d7774adad220",
+   "e327b5f59d0b",
+   "305e3e806185",
+   "ae0132176260",
+   "b9cf5d9fbb2e",
+   "d7f0812e86b3",
+   "76ae55ccacea",
+   "e8fe8ca885af",
+   "7f9db318315d",
+   "72044e15bc05"
+  ],
+  "told_until": "2027-01-04"
  },
  "https://www.uniuni.com/news/": {
-  "checked": "2026-11-25",
+  "checked": "2026-12-05",
   "pdfs": [],
-  "lines": 178,
-  "told": [],
-  "pend": "3fde2ddb0511",
-  "fail_runs": 31
+  "lines": 176,
+  "told": []
  },
  "https://shipping.amazon.com/insights-and-news/peak-surcharge-2026": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "pdfs": [
    "https://m.media-amazon.com/images/G/01/amazonshipping/Guides/US_Service_Guide.pdf"
   ],
@@ -473,7 +577,7 @@
   "told": []
  },
  "https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates/daily-rates.page": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "pdfs": [
    "https://assets.ups.com/adobe/assets/urn:aaid:aem:356d938a-4f0a-4c71-b50e-bdd890f50b47/original/as/daily-rates-us-en.pdf"
   ],
@@ -481,15 +585,13 @@
   "told": []
  },
  "https://assets.ups.com/adobe/assets/urn:aaid:aem:356d938a-4f0a-4c71-b50e-bdd890f50b47/original/as/daily-rates-us-en.pdf": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-05",
   "pdfs": [],
   "lines": 17770,
-  "told": [],
-  "pend": "c510ff4e4cba",
-  "fail_runs": 26
+  "told": []
  },
  "https://developer.ups.com/": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "pdfs": [
    "https://developer.ups.com/assets/resources/pdf/UPS_Ship_API_EU_PID_Requirements_v1.1.pdf"
   ],
@@ -504,41 +606,37 @@
   "told_until": "2026-11-26"
  },
  "https://www.fedex.com/content/dam/fedex/us-united-states/services/surcharge_and_fee_changes_2027.pdf": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "pdfs": [],
   "lines": 592,
   "told": []
  },
  "https://www.fedex.com/content/dam/fedex/us-united-states/services/FedEx_Standard_List_Rates_2027.pdf": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-05",
   "pdfs": [],
   "lines": 42172,
-  "told": [],
-  "pend": "1537045473cf",
-  "fail_runs": 26
+  "told": []
  },
  "https://www.fedex.com/content/dam/fedex/us-united-states/services/DAS_Contiguous_Extended_Remote_Alaska_Hawaii_2027.pdf": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "pdfs": [],
   "lines": 26243,
   "told": []
  },
  "https://www.fedex.com/content/dam/fedex/us-united-states/services/PAS_Contiguous_Extended_Remote_2027.pdf": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "pdfs": [],
   "lines": 25907,
   "told": []
  },
  "https://www.fedex.com/content/dam/fedex/us-united-states/services/FedEx_Standard_List_Rates_2026.pdf": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-05",
   "pdfs": [],
   "lines": 41844,
-  "told": [],
-  "pend": "a216705e4b8b",
-  "fail_runs": 26
+  "told": []
  },
  "https://www.ups.com/us/en/shipping/zones-and-rates/small-business-rates": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "pdfs": [
    "https://delivery-p55671-e392469.adobeaemcloud.com/adobe/assets/urn:aaid:aem:036e009d-3781-4a60-bf89-314268d5ac8b/original/as/small-busines-cwt-rate-guide-us-en.pdf",
    "https://delivery-p55671-e392469.adobeaemcloud.com/adobe/assets/urn:aaid:aem:bbf2553c-15e5-4b2d-abcd-b7445b13daa0/original/as/small-business-rate-guide-us-en.pdf",
@@ -566,7 +664,7 @@
   "told_until": "2026-11-29"
  },
  "https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates/ups-ground-saver": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "pdfs": [
    "https://assets.ups.com/adobe/assets/urn:aaid:aem:af1b19f8-dce2-426a-bd91-7eed3f899a2d/original/as/ups-ground-saver-gtl-us-en.pdf",
    "https://assets.ups.com/adobe/assets/urn:aaid:aem:b78c0dfe-6ee2-48e8-be76-5f7e472dfab8/original/as/preview-ground-saver-over-1lb-us-en.pdf",
@@ -594,13 +692,13 @@
   "told_until": "2026-12-19"
  },
  "https://www.ups.com/us/en/services/shipping/simple-rate": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "pdfs": [],
   "lines": 51,
   "told": []
  },
  "https://investors.fedex.com/news-and-events/earnings-releases/default.aspx": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "pdfs": [
    "https://s21.q4cdn.com/665674268/files/doc_downloads/2026/03/10/Policy-on-Political-Contributions.pdf",
    "https://s21.q4cdn.com/665674268/files/doc_downloads/2026/09/CodeConduct-English.pdf",
@@ -610,13 +708,13 @@
   "told": []
  },
  "https://investors.ups.com/news-events/press-releases": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "pdfs": [],
   "lines": 0,
   "told": []
  },
  "https://about.usps.com/what/financials/": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "pdfs": [],
   "lines": 8,
   "told": []

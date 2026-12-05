@@ -423,17 +423,16 @@
   ],
   "rv": "e44198965772",
   "cx": {
-   "sig": "afdb5c477168",
+   "sig": "2979fd872526",
    "v": 3,
    "beats": {
-    "h429": "Fiscal 2024 ended with a $9.5 billion loss, even as package pieces rose to 7.25 billion from 7.06 billion and revenue grew 2%.",
-    "r14": "A regulator's review of fiscal 2025 found package volume down 6.0% to about 6.5 billion pieces, yet revenue edged up 0.1%.",
-    "a72dc67ee31dc": "A bipartisan letter asks how USPS would use $19.5 billion more borrowing, lifting its limit from $15 billion to $34.5 billion.",
-    "a2b7282f9b8a5": "Fiscal 2026 loss narrowed to $6.5 billion from $9.0 billion, with package revenue up 5.1% on a 5.3% volume drop.",
-    "ab5dd015b24cb": "Steiner warned on Nov. 10 of service cuts without congressional action; two days later USPS filed an 11% permanent fuel surcharge."
+    "h429": "Packages looked healthy: volume rose to 7.25 billion pieces from 7.06 billion, yet USPS still lost $9.5 billion.",
+    "r14": "Fiscal 2025: package volume fell 6.0% to about 6.5 billion pieces, yet packages added $10.3 billion to institutional costs.",
+    "a2b7282f9b8a5": "Fiscal 2026 loss narrowed to $6.5 billion from $9.0 billion; package revenue rose 5.1% even as volume fell 5.3%.",
+    "ab5dd015b24cb": "Steiner warned of service cuts unless Congress acts; USPS also filed to make its fuel surcharge a permanent 11%."
    },
-   "intro": "USPS keeps losing money while package volume slips, and it wants more borrowing power. Shippers see it in prices and surcharges.",
-   "now": "Service-cut plans are due in Q1 2027; the 11% surcharge, pending review, would replace the 8% charge on Jan. 17."
+   "intro": "USPS's losses are narrowing, but package volume keeps sliding and prices keep rising, which shippers feel.",
+   "now": "Service-cut plans are due in Q1 2027; USPS proposes a 5.9% average domestic price increase from Jan. 17, 2027."
   },
   "apart": [
    "usps-big-shipper-deals"
@@ -808,6 +807,9 @@
    "afb6fa67940a7",
    "ups-origin-zip-surcharge",
    "a9077d9364cd5",
+   "a089340bc097e",
+   "a4f6ca9e3591e",
+   "a947eb28a3ca3",
    "h404",
    "h417",
    "h501",
@@ -826,9 +828,6 @@
    "nrf79508",
    "54",
    "52",
-   "a089340bc097e",
-   "a4f6ca9e3591e",
-   "a947eb28a3ca3",
    "a069325035b44",
    "ad4e67498312c",
    "ab17dd3c5758e",
@@ -837,10 +836,14 @@
    "a8a156a22dc4f",
    "a55ff8e77e661",
    "w213989b643cf",
-   "ad1c6f9269df3"
+   "ad1c6f9269df3",
+   "a73c6fd8f43be",
+   "a626f55d7e64a",
+   "a3bef44f80d95",
+   "w06eafffd070f"
   ],
   "first": "2024-02-21",
-  "last": "2026-11-23",
+  "last": "2026-12-05",
   "c": [
    "Amazon",
    "DHL",
@@ -853,7 +856,7 @@
   "theme": true,
   "rv": "97810dfadc30",
   "cx": {
-   "sig": "8e4ba97cd144",
+   "sig": "d2906c16fea4",
    "v": 3,
    "beats": {
     "h404": "Shein and Temu together sent almost 600,000 U.S. packages a day, a marketplace flow big enough to tighten air cargo out of China.",
@@ -889,10 +892,12 @@
     "aa024cc171706": "Capitol Forum's GOFO report calls it \"Chinese Controlled\" and alleges labor exploitation behind its growth; we lack the details.",
     "a8a156a22dc4f": "UniUni says it will hand select peak packages to carriers like Gofo; no rate or service changes for shippers were given.",
     "w213989b643cf": "UPS posted a 2027 Ground Saver 1 lb+ card, effective Dec. 21, 2026, raising every weight and zone: 1 lb zone 2 goes from $13.00 to $13.65.",
-    "ad1c6f9269df3": "OnTrac, part of American Securities, now shows tracking events in Shopify and the Shop app. Merchants need not change anything."
+    "ad1c6f9269df3": "OnTrac, part of American Securities, now shows tracking events in Shopify and the Shop app. Merchants need not change anything.",
+    "a3bef44f80d95": "Veho named Tal Huss VP of AI Products and New Ventures, aiming to make Veho an AI-native company within 12 months.",
+    "w06eafffd070f": "OnTrac added a 2027 List Shipping Rates download to its rates page. Its weekly fuel surcharge is 25.00% now and 24.50% for Dec. 7-13."
    },
    "intro": "E-commerce parcel is splitting from B2B and premium parcel: alternative carriers gain share while UPS and FedEx pull back from e-commerce.",
-   "now": "GOFO keeps expanding, and a Nov. 12 Capitol Forum report alleges that growth relies on labor exploitation. No rate changes are stated."
+   "now": "GOFO's 5.2% increase starts Jan. 4, 2027. Peak surcharges end at major carriers on Jan. 15, and OnTrac's 2027 list rates are posted."
   }
  },
  "theme-ups-teamsters": {
@@ -929,7 +934,7 @@
   ],
   "theme": true,
   "cx": {
-   "sig": "8e4fae5f1326",
+   "sig": "106a8c6c8163",
    "v": 3,
    "beats": {
     "h406": "UPS's Network of the Future plan: close or consolidate about 200 U.S. facilities and reach 400 automated buildings by the end of 2028.",
@@ -1274,22 +1279,24 @@
   "n": "GOFO US expansion",
   "ids": [
    "aa024cc171706",
-   "a55ff8e77e661"
+   "a55ff8e77e661",
+   "a626f55d7e64a",
+   "a73c6fd8f43be"
   ],
   "first": "2026-11-12",
   "co": "GOFO",
-  "s": "GOFO has signed a full-building Charlotte lease, while a Nov. 12 Capitol Forum report alleges labor exploitation behind its expansion.",
-  "last": "2026-11-16",
+  "s": "GOFO announced completed hub automation and a 300-site network ahead of peak, following a Charlotte lease and a Capitol Forum report in November 2026.",
+  "last": "2026-12-01",
   "c": [
    "Regional"
   ],
-  "rv": "f56e7e93a1a9",
+  "rv": "bb9b9377acaa",
   "cx": {
-   "sig": "f56e7e93a1a9",
+   "sig": "bb9b9377acaa",
    "v": 3,
    "beats": {},
-   "intro": "GOFO, a fast-growing last-mile carrier, is adding US space while a report questions its labor practices.",
-   "now": "GOFO has the Charlotte lease signed, and the labor allegations are out there. The sources state no change to shipper rates or service."
+   "intro": "GOFO is growing fast in the US, drawing a labor-practices report and announcing a 2027 rate increase. Shippers should know both.",
+   "now": "The 5.2% average increase takes effect Jan. 4, 2027; GOFO says customers will get updated rates from account representatives."
   }
  },
  "gls-dpd-jv": {

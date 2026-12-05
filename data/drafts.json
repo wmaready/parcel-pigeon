@@ -1,6 +1,1926 @@
 [
  {
   "status": "not material",
+  "date": "2026-12-05",
+  "page": "https://www.uniuni.com/news/",
+  "verdicts": "cosmetic"
+ },
+ {
+  "status": "same as published",
+  "story": {
+   "id": "w9e7c7e26ef38",
+   "date": "2026-12-05",
+   "c": [
+    "Spee-Dee"
+   ],
+   "title": "Spee-Dee posts 2027 rates announcement and rate files, effective Jan 4, 2027",
+   "sum": "Spee-Dee added a 2027 Rates Announcement to its service updates page, dated November 23, 2026, with new rates taking effect January 4, 2027. It links four downloads: shipment weight rates, walk-in counter rates, a DAS/EDAS ZIP code list and a complete rate package. The 2026 announcement remains listed below it.",
+   "plain": "Shippers using Spee-Dee will need the new 2027 rate files to see their rates and delivery area surcharge coverage from January 4, 2027. The size of any price change cannot be told from the page alone.",
+   "imp": "watch",
+   "lvl": 2,
+   "cat": "Pricing & GRI",
+   "act": "2027-01-04",
+   "inferred": null,
+   "detected": "2026-12-05",
+   "changes": [
+    {
+     "what": "2027 Rates Announcement posted",
+     "before": null,
+     "after": "Spee-Dee has released its 2027 Rates Announcement; new rates take effect January 4, 2027",
+     "effective": "2027-01-04",
+     "who": "All Spee-Dee shippers",
+     "impact": null
+    },
+    {
+     "what": "New 2027 shipment weight rate file",
+     "before": null,
+     "after": "2027 Shipment Weight Rates (PDF) available for download",
+     "effective": "2027-01-04",
+     "who": "Shippers sending weight-based parcels",
+     "impact": null
+    },
+    {
+     "what": "New 2027 walk-in counter rate file",
+     "before": null,
+     "after": "2027 Walk-In Counter Rates (PDF) available for download",
+     "effective": "2027-01-04",
+     "who": "Customers using walk-in counter service",
+     "impact": null
+    },
+    {
+     "what": "New 2027 DAS / EDAS ZIP code list",
+     "before": null,
+     "after": "2027 DAS / EDAS Zip Code List (XLSX) available for download",
+     "effective": "2027-01-04",
+     "who": "Shippers delivering to delivery area surcharge ZIP codes",
+     "impact": null
+    },
+    {
+     "what": "New 2027 complete rate package",
+     "before": "2026 Rates / Zone Charts (ZIP)",
+     "after": "2027 Complete Rate Package (ZIP)",
+     "effective": "2027-01-04",
+     "who": "All Spee-Dee shippers",
+     "impact": null
+    }
+   ],
+   "verdict": "new document",
+   "unknowns": [
+    "Actual 2027 rate levels and any percentage increase are in the linked files, not on the page",
+    "Whether DAS/EDAS ZIP coverage or surcharge amounts differ from 2026 cannot be confirmed"
+   ],
+   "dates": [
+    {
+     "d": "2027-01-04",
+     "w": "Spee-Dee: 2027 Rates Announcement posted",
+     "imp": "info",
+     "fees": [
+      [
+       "Spee-Dee",
+       "New 2027 shipment weight rate file",
+       "2027 Shipment Weight Rates (PDF) available for download"
+      ],
+      [
+       "Spee-Dee",
+       "New 2027 walk-in counter rate file",
+       "2027 Walk-In Counter Rates (PDF) available for download"
+      ],
+      [
+       "Spee-Dee",
+       "New 2027 DAS / EDAS ZIP code list",
+       "2027 DAS / EDAS Zip Code List (XLSX) available for download"
+      ],
+      [
+       "Spee-Dee",
+       "New 2027 complete rate package",
+       "2027 Complete Rate Package (ZIP)"
+      ]
+     ]
+    }
+   ],
+   "kind": "Alert",
+   "src": "Spee-Dee Service updates (spotted by Parcel Pigeon)",
+   "url": "https://speedeedelivery.com/service-updates/",
+   "srcs": [
+    {
+     "src": "Spee-Dee Service updates",
+     "url": "https://speedeedelivery.com/service-updates/"
+    }
+   ],
+   "auto": true,
+   "audit": {
+    "verdicts": "price change (2027-ONCALL-RATE-CHART-11X17.pdf), new document (2027-SHIPMENT-WEIGHT-RATES.pdf), price change (2027-STANDARD-RATE-CHART-11X17.pdf), price change (2027-WALK-IN-COUNTER-RATE-CHART-11X17.pdf), price change (LTL-RATES-2027-VERSION-31.pdf), price change (2027-RATES-LETTER.pdf), new document",
+    "dropped": 0,
+    "compared": []
+   },
+   "exclusive": true,
+   "primary": true
+  },
+  "twin": "w4bd2059c0444"
+ },
+ {
+  "status": "same as published",
+  "story": {
+   "id": "w5660351540c7",
+   "date": "2026-12-05",
+   "c": [
+    "Spee-Dee"
+   ],
+   "title": "Spee-Dee 2027 On-Call rate chart raises base rates about 11% vs. 2023 chart",
+   "sum": "Spee-Dee posted an On-Call rate chart effective January 4, 2027, replacing the chart effective January 2, 2023. Rates for the same weight and zone are about 11% higher in the sampled rows, for example 1 lb Zone 2 goes from $8.05 to $8.98. The new chart adds a Zone 1 column, an oversize rate row, and billed-weight rates for 100 lb and heavier.",
+   "plain": "On-Call shippers in Zones 2-6 pay roughly 11% more per package at the weights compared, from about $0.93 on a 1 lb Zone 2 package to over $10 on a 101 lb Zone 6 package. Shippers sending oversize or very heavy freight-type parcels are subject to new rate lines.",
+   "imp": "up",
+   "lvl": 2,
+   "cat": "Pricing & GRI",
+   "act": "2027-01-04",
+   "inferred": null,
+   "detected": "2026-12-05",
+   "changes": [
+    {
+     "what": "Effective date of the On-Call rate chart",
+     "before": "Effective January 2, 2023",
+     "after": "Effective January 4, 2027",
+     "effective": "2027-01-04",
+     "who": "All On-Call shippers",
+     "impact": null
+    },
+    {
+     "what": "1 lb package rate, Zones 2-6",
+     "before": "Z2 $8.05, Z3 $8.74, Z4 $10.01, Z5 $10.46, Z6 $10.83",
+     "after": "Z2 $8.98, Z3 $9.73, Z4 $11.16, Z5 $11.65, Z6 $12.06",
+     "effective": "2027-01-04",
+     "who": "Packages up to 1 lb (the same rate applies through 5 lb) in Zones 2-6",
+     "impact": "+$0.93 (Z2) to +$1.23 (Z6) per package, about +11.5%"
+    },
+    {
+     "what": "51 lb package rate, Zones 2-6",
+     "before": "Z2 $22.39, Z3 $28.08, Z4 $32.91, Z5 $41.28, Z6 $50.56",
+     "after": "Z2 $24.95, Z3 $31.29, Z4 $36.66, Z5 $45.98, Z6 $56.33",
+     "effective": "2027-01-04",
+     "who": "Packages up to 51 lb in Zones 2-6",
+     "impact": "+$2.56 (Z2) to +$5.77 (Z6) per package, about +11.4%"
+    },
+    {
+     "what": "101 lb package rate, Zones 2-6",
+     "before": "Z2 $54.43, Z3 $66.50, Z4 $73.64, Z5 $79.56, Z6 $89.84",
+     "after": "Z2 $60.62, Z3 $74.07, Z4 $82.04, Z5 $88.64, Z6 $100.09",
+     "effective": "2027-01-04",
+     "who": "Heavy packages up to 101 lb in Zones 2-6",
+     "impact": "+$6.19 (Z2) to +$10.25 (Z6) per package, about +11.4%"
+    },
+    {
+     "what": "Zone 1 column added to the weight-rate table",
+     "before": null,
+     "after": "Zone 1 rate of $8.63 for 1 lb, $23.99 for 51 lb, $58.29 for 101 lb",
+     "effective": "2027-01-04",
+     "who": "Shipments in Zone 1",
+     "impact": null
+    },
+    {
+     "what": "Oversize rate by zone",
+     "before": null,
+     "after": "Oversize: Z1 $113.81, Z2 $118.36, Z3 $125.33, Z4 $132.29, Z5 $139.26, Z6 $146.22",
+     "effective": "2027-01-04",
+     "who": "Oversize packages",
+     "impact": null
+    },
+    {
+     "what": "Billed-weight rate tiers for 100 lb and heavier",
+     "before": null,
+     "after": "100-199: Z1 $41.58, other zones n/a; 200-499: Z1 $36.59 to Z6 $75.02; 500+: Z1 $31.60 to Z6 $65.09",
+     "effective": "2027-01-04",
+     "who": "Very heavy shipments billed by total weight",
+     "impact": null
+    }
+   ],
+   "verdict": "price change",
+   "unknowns": [
+    "Accessorial fees (pickup charges, corrections, declared value, hazardous, delivery area surcharge) were not visible in the new chart's text, so any change to them cannot be confirmed",
+    "The new chart's rows above 146 lb and its maximum weight and size limits were not visible",
+    "The unit basis of the billed-weight tier rates is not stated",
+    "Older version not on file"
+   ],
+   "dates": [
+    {
+     "d": "2027-01-04",
+     "w": "Spee-Dee: Effective date of the On-Call rate chart",
+     "imp": "up",
+     "fees": [
+      [
+       "Spee-Dee",
+       "1 lb package rate, Zones 2-6",
+       "+$0.93 (Z2) to +$1.23 (Z6) per package, about +11.5%"
+      ],
+      [
+       "Spee-Dee",
+       "51 lb package rate, Zones 2-6",
+       "+$2.56 (Z2) to +$5.77 (Z6) per package, about +11.4%"
+      ],
+      [
+       "Spee-Dee",
+       "101 lb package rate, Zones 2-6",
+       "+$6.19 (Z2) to +$10.25 (Z6) per package, about +11.4%"
+      ],
+      [
+       "Spee-Dee",
+       "Zone 1 column added to the weight-rate table",
+       "Zone 1 rate of $8.63 for 1 lb, $23.99 for 51 lb, $58.29 for 101 lb"
+      ],
+      [
+       "Spee-Dee",
+       "Oversize rate by zone",
+       "Oversize: Z1 $113.81, Z2 $118.36, Z3 $125.33, Z4 $132.29, Z5 $139.26, Z6 $146.22"
+      ],
+      [
+       "Spee-Dee",
+       "Billed-weight rate tiers for 100 lb and heavier",
+       "100-199: Z1 $41.58, other zones n/a; 200-499: Z1 $36.59 to Z6 $75.02; 500+: Z1 $31.60 to Z6 $65.09"
+      ]
+     ]
+    }
+   ],
+   "kind": "Alert",
+   "src": "Spee-Dee Service updates (spotted by Parcel Pigeon)",
+   "url": "https://speedeedelivery.com/files/2027/Rates/2027-ONCALL-RATE-CHART-11X17.pdf",
+   "srcs": [
+    {
+     "src": "Spee-Dee Service updates",
+     "url": "https://speedeedelivery.com/service-updates/"
+    },
+    {
+     "src": "Spee-Dee: 2027-ONCALL-RATE-CHART-11X17.pdf",
+     "url": "https://speedeedelivery.com/files/2027/Rates/2027-ONCALL-RATE-CHART-11X17.pdf"
+    }
+   ],
+   "auto": true,
+   "audit": {
+    "verdicts": "price change (2027-ONCALL-RATE-CHART-11X17.pdf), new document (2027-SHIPMENT-WEIGHT-RATES.pdf), price change (2027-STANDARD-RATE-CHART-11X17.pdf), price change (2027-WALK-IN-COUNTER-RATE-CHART-11X17.pdf), price change (LTL-RATES-2027-VERSION-31.pdf), price change (2027-RATES-LETTER.pdf), new document",
+    "dropped": 0,
+    "compared": [
+     {
+      "new": "https://speedeedelivery.com/files/2027/Rates/2027-ONCALL-RATE-CHART-11X17.pdf",
+      "old": "https://speedeedelivery.com/wp-content/uploads/2022/11/2023_On-Call_Rate_Chart.pdf"
+     }
+    ]
+   },
+   "exclusive": true,
+   "primary": true
+  },
+  "twin": "w4bd2059c0444"
+ },
+ {
+  "status": "same as published",
+  "story": {
+   "id": "w0678253b0b90",
+   "date": "2026-12-05",
+   "c": [
+    "Spee-Dee"
+   ],
+   "title": "Spee-Dee posts 2027 Shipment Weight Service rates effective Jan 4, 2027",
+   "sum": "Spee-Dee posted a Shipment Weight Service rate sheet for heavy multi-package shipments, effective January 4, 2027. Rates are per 100 lbs by zone and weight tier, ranging from $25.28 to $60.01, with a $33.26 Zone 1-only tier for 100-199 lbs. The sheet also sets eligibility rules, exclusions and an insurance limit.",
+   "plain": "Shippers sending heavy multi-package shipments (200+ lbs, or 100+ lbs in Zone 1) can price them per hundredweight rather than per package. Shipments that fail the requirements revert to per-package charges.",
+   "imp": "info",
+   "lvl": 2,
+   "cat": "Pricing & GRI",
+   "act": "2027-01-04",
+   "inferred": null,
+   "detected": "2026-12-05",
+   "changes": [
+    {
+     "what": "Effective date of Shipment Weight Service rates",
+     "before": null,
+     "after": "Rates effective January 4, 2027",
+     "effective": "2027-01-04",
+     "who": "All customers using Shipment Weight Service",
+     "impact": null
+    },
+    {
+     "what": "Service scope: minimum weight to qualify",
+     "before": null,
+     "after": "Designed for shipments of 200 lbs and greater (100 lbs and greater for Zone 1)",
+     "effective": "2027-01-04",
+     "who": "Heavy multi-package shipments",
+     "impact": null
+    },
+    {
+     "what": "Qualification requirements: package count and billing weight",
+     "before": null,
+     "after": "Two or more packages and a 200 lb minimum billing weight (100 lb for Zone 1); no minimum dollar amount",
+     "effective": "2027-01-04",
+     "who": "Shipments seeking Shipment Weight pricing",
+     "impact": null
+    },
+    {
+     "what": "Average package weight requirement",
+     "before": null,
+     "after": "Packages must average 15 lbs or more, otherwise the shipment defaults to per-package charges",
+     "effective": "2027-01-04",
+     "who": "Shipments with many light packages",
+     "impact": null
+    },
+    {
+     "what": "Single package weight limit and COD rule",
+     "before": null,
+     "after": "No single package over 100 lbs; only one COD per shipment",
+     "effective": "2027-01-04",
+     "who": "Shipments with heavy packages or COD",
+     "impact": null
+    },
+    {
+     "what": "Rate per 100 lbs, 100-199 lbs tier (Zone 1 only)",
+     "before": null,
+     "after": "$33.26 per 100 lbs in Zone 1; not available in Zones 2-6",
+     "effective": "2027-01-04",
+     "who": "Zone 1 shipments of 100-199 lbs",
+     "impact": null
+    },
+    {
+     "what": "Rates per 100 lbs, 200-499 lbs tier",
+     "before": null,
+     "after": "Zone 1 $29.27, Zone 2 $30.44, Zone 3 $37.65, Zone 4 $39.62, Zone 5 $47.77, Zone 6 $60.01",
+     "effective": "2027-01-04",
+     "who": "Shipments of 200-499 lbs",
+     "impact": null
+    },
+    {
+     "what": "Rates per 100 lbs, 500 lbs or more tier",
+     "before": null,
+     "after": "Zone 1 $25.28, Zone 2 $26.29, Zone 3 $32.74, Zone 4 $34.42, Zone 5 $41.60, Zone 6 $52.07",
+     "effective": "2027-01-04",
+     "who": "Shipments of 500 lbs or more",
+     "impact": null
+    },
+    {
+     "what": "Excluded items",
+     "before": null,
+     "after": "Packages 101-150 lbs, oversize, pickup tag service, AOD and hazardous materials packages are excluded",
+     "effective": "2027-01-04",
+     "who": "Shippers with these package types or services",
+     "impact": null
+    },
+    {
+     "what": "Insurance limit",
+     "before": null,
+     "after": "No additional insurance over the first $100 per package",
+     "effective": "2027-01-04",
+     "who": "Shipments with high declared value",
+     "impact": null
+    }
+   ],
+   "verdict": "new document",
+   "unknowns": [
+    "Whether fuel or other surcharges apply on top of these rates is not stated",
+    "Older version not on file"
+   ],
+   "dates": [
+    {
+     "d": "2027-01-04",
+     "w": "Spee-Dee: Effective date of Shipment Weight Service rates",
+     "imp": "info",
+     "fees": [
+      [
+       "Spee-Dee",
+       "Service scope: minimum weight to qualify",
+       "Designed for shipments of 200 lbs and greater (100 lbs and greater for Zone 1)"
+      ],
+      [
+       "Spee-Dee",
+       "Qualification requirements: package count and billing weight",
+       "Two or more packages and a 200 lb minimum billing weight (100 lb for Zone 1); no minimum dollar amount"
+      ],
+      [
+       "Spee-Dee",
+       "Average package weight requirement",
+       "Packages must average 15 lbs or more, otherwise the shipment defaults to per-package charges"
+      ],
+      [
+       "Spee-Dee",
+       "Single package weight limit and COD rule",
+       "No single package over 100 lbs; only one COD per shipment"
+      ],
+      [
+       "Spee-Dee",
+       "Rate per 100 lbs, 100-199 lbs tier (Zone 1 only)",
+       "$33.26 per 100 lbs in Zone 1; not available in Zones 2-6"
+      ],
+      [
+       "Spee-Dee",
+       "Rates per 100 lbs, 200-499 lbs tier",
+       "Zone 1 $29.27, Zone 2 $30.44, Zone 3 $37.65, Zone 4 $39.62, Zone 5 $47.77, Zone 6 $60.01"
+      ],
+      [
+       "Spee-Dee",
+       "Rates per 100 lbs, 500 lbs or more tier",
+       "Zone 1 $25.28, Zone 2 $26.29, Zone 3 $32.74, Zone 4 $34.42, Zone 5 $41.60, Zone 6 $52.07"
+      ],
+      [
+       "Spee-Dee",
+       "Excluded items",
+       "Packages 101-150 lbs, oversize, pickup tag service, AOD and hazardous materials packages are excluded"
+      ],
+      [
+       "Spee-Dee",
+       "Insurance limit",
+       "No additional insurance over the first $100 per package"
+      ]
+     ]
+    }
+   ],
+   "kind": "Alert",
+   "src": "Spee-Dee Service updates (spotted by Parcel Pigeon)",
+   "url": "https://speedeedelivery.com/files/2027/Rates/2027-SHIPMENT-WEIGHT-RATES.pdf",
+   "srcs": [
+    {
+     "src": "Spee-Dee Service updates",
+     "url": "https://speedeedelivery.com/service-updates/"
+    },
+    {
+     "src": "Spee-Dee: 2027-SHIPMENT-WEIGHT-RATES.pdf",
+     "url": "https://speedeedelivery.com/files/2027/Rates/2027-SHIPMENT-WEIGHT-RATES.pdf"
+    }
+   ],
+   "auto": true,
+   "audit": {
+    "verdicts": "price change (2027-ONCALL-RATE-CHART-11X17.pdf), new document (2027-SHIPMENT-WEIGHT-RATES.pdf), price change (2027-STANDARD-RATE-CHART-11X17.pdf), price change (2027-WALK-IN-COUNTER-RATE-CHART-11X17.pdf), price change (LTL-RATES-2027-VERSION-31.pdf), price change (2027-RATES-LETTER.pdf), new document",
+    "dropped": 0,
+    "compared": [
+     {
+      "new": "https://speedeedelivery.com/files/2027/Rates/2027-SHIPMENT-WEIGHT-RATES.pdf",
+      "old": null
+     }
+    ]
+   },
+   "exclusive": true,
+   "primary": true
+  },
+  "twin": "w4bd2059c0444"
+ },
+ {
+  "status": "same as published",
+  "story": {
+   "id": "w8c421645bb3a",
+   "date": "2026-12-05",
+   "c": [
+    "Spee-Dee"
+   ],
+   "title": "Spee-Dee announces 4% parcel and 5% LTL rate increases for 2027, new EDAS tier",
+   "sum": "Spee-Dee's 2027 rates letter, dated November 23, 2026, sets a 4% increase in base parcel rates and a 5% increase in base LTL rates effective January 4, 2027. It also adds a new EDAS surcharge tier, a new Zone 1, and a 25% billing premium for shipments processed through the older Spee-Dee Ship software from February 1, 2027. The prior letter had announced a zero percent increase on base rates and accessorial fees for 2025.",
+   "plain": "All parcel and LTL shippers face higher base rates, and shippers to rural and remote ZIPs may pay a new surcharge. Shippers still on Spee-Dee Ship software pay 25% more than shipit/shipit+ users from February 1, 2027. Local shippers in Zone 1 may see lower rates.",
+   "imp": "up",
+   "lvl": 3,
+   "cat": "Pricing & GRI",
+   "act": "2027-01-04",
+   "inferred": null,
+   "detected": "2026-12-05",
+   "changes": [
+    {
+     "what": "Base LTL rate increase",
+     "before": null,
+     "after": "5% increase in base LTL rates",
+     "effective": "2027-01-04",
+     "who": "LTL / pallet shippers",
+     "impact": "+5% on base LTL rates"
+    },
+    {
+     "what": "New Extended Delivery Area Surcharge (EDAS) tier",
+     "before": null,
+     "after": "A new surcharge tier applies to certain rural and remote delivery locations; the existing service area is unchanged",
+     "effective": "2027-01-04",
+     "who": "Shipments to rural and remote ZIPs on the EDAS list",
+     "impact": "New surcharge; amount not stated in the letter"
+    },
+    {
+     "what": "New Zone 1 with shipment-weight pricing",
+     "before": null,
+     "after": "Zone 1 offers lower per-piece rates for local shipments; shipments of at least two packages with combined weight over 100 lbs. are priced on total weight rather than per piece",
+     "effective": null,
+     "who": "Shippers sending within local and metropolitan markets",
+     "impact": "Lower rates for qualifying local shipments; amounts not stated"
+    },
+    {
+     "what": "25% higher billing for shipments from Spee-Dee Ship or non-compliant software",
+     "before": "Spee-Dee Ship software to sunset; shippers to migrate to the new TMS",
+     "after": "Shipments processed through Spee-Dee Ship or non-compliant software are billed 25% higher than shipit and shipit+ rates",
+     "effective": "2027-02-01",
+     "who": "Shippers still using Spee-Dee Ship or non-compliant software",
+     "impact": "+25% versus shipit/shipit+ rates"
+    },
+    {
+     "what": "Spee-Dee Ship loses updates and support",
+     "before": null,
+     "after": "Spee-Dee Ship continues to function in 2027 but receives no updates or support, including updated rates and service area",
+     "effective": "2027-01-01",
+     "who": "Spee-Dee Ship software users",
+     "impact": null
+    },
+    {
+     "what": "Southern Missouri expansion",
+     "before": "Kansas City market newly serviced; further Missouri and Kansas expansion plans for 2025 to come",
+     "after": "Three new branches in Springfield, West Plains, and Sikeston, giving statewide Missouri coverage",
+     "effective": null,
+     "who": "Shippers to or from southern Missouri",
+     "impact": null
+    }
+   ],
+   "verdict": "price change",
+   "unknowns": [
+    "EDAS surcharge amount and affected ZIPs are not stated; rate charts, zone charts and DAS/EDAS ZIP lists are posted after December 1, 2026.",
+    "Which accessorials are changing and by how much is not stated.",
+    "Exact Zone 1 rates and coverage are not stated.",
+    "Older version not on file"
+   ],
+   "dates": [
+    {
+     "d": "2027-01-01",
+     "w": "Spee-Dee: Spee-Dee Ship loses updates and support",
+     "imp": "up"
+    },
+    {
+     "d": "2027-01-04",
+     "w": "Spee-Dee rate increase: 5%",
+     "imp": "up",
+     "fees": [
+      [
+       "Spee-Dee",
+       "New Extended Delivery Area Surcharge (EDAS) tier",
+       "New surcharge; amount not stated in the letter"
+      ]
+     ]
+    },
+    {
+     "d": "2027-02-01",
+     "w": "Spee-Dee: 25% higher billing for shipments from Spee-Dee Ship or non-compliant software",
+     "imp": "up"
+    }
+   ],
+   "kind": "Alert",
+   "src": "Spee-Dee Service updates (spotted by Parcel Pigeon)",
+   "url": "https://speedeedelivery.com/wp-content/uploads/2026/11/2027-RATES-LETTER.pdf",
+   "srcs": [
+    {
+     "src": "Spee-Dee Service updates",
+     "url": "https://speedeedelivery.com/service-updates/"
+    },
+    {
+     "src": "Spee-Dee: 2027-RATES-LETTER.pdf",
+     "url": "https://speedeedelivery.com/wp-content/uploads/2026/11/2027-RATES-LETTER.pdf"
+    }
+   ],
+   "auto": true,
+   "audit": {
+    "verdicts": "price change (2027-ONCALL-RATE-CHART-11X17.pdf), new document (2027-SHIPMENT-WEIGHT-RATES.pdf), price change (2027-STANDARD-RATE-CHART-11X17.pdf), price change (2027-WALK-IN-COUNTER-RATE-CHART-11X17.pdf), price change (LTL-RATES-2027-VERSION-31.pdf), price change (2027-RATES-LETTER.pdf), new document",
+    "dropped": 2,
+    "compared": [
+     {
+      "new": "https://speedeedelivery.com/wp-content/uploads/2026/11/2027-RATES-LETTER.pdf",
+      "old": "https://speedeedelivery.com/wp-content/uploads/2024/11/2025-RATES-LETTER.pdf"
+     }
+    ]
+   },
+   "exclusive": true,
+   "primary": true
+  },
+  "twin": "w4bd2059c0444"
+ },
+ {
+  "status": "same as published",
+  "story": {
+   "id": "w6f4bf35c7962",
+   "date": "2026-12-05",
+   "c": [
+    "Spee-Dee"
+   ],
+   "title": "Spee-Dee 2027 walk-in counter rates raise most zone 2-6 prices from Jan 4, 2027",
+   "sum": "Spee-Dee's walk-in counter chart effective January 4, 2027 replaces the chart effective January 6, 2025. Most per-package rates for zones 2-6 rise, by $1 to $8 in the rows checked. Zone 2-6 oversize and shipment-weight rates also rise, and a zone 1 column and a 100-199 lb shipment-weight band now appear.",
+   "plain": "Walk-in counter shippers in zones 2-6 pay more on most weights, and the increases are larger on heavier packages and farther zones. A few light-weight cells are flat or $1 lower (zone 2 at 6-10 lb).",
+   "imp": "up",
+   "lvl": 3,
+   "cat": "Pricing & GRI",
+   "act": "2027-01-04",
+   "inferred": null,
+   "detected": "2026-12-05",
+   "changes": [
+    {
+     "what": "Per-package rate, 51 lb",
+     "before": "Zones 2-6: $24 / $30 / $35 / $44 / $53",
+     "after": "Zones 2-6: $25 / $31 / $37 / $46 / $56",
+     "effective": "2027-01-04",
+     "who": "Walk-in counter packages weighing 51 lb, zones 2-6",
+     "impact": "+$1 (zone 2), +$1 (zone 3), +$2 (zone 4), +$2 (zone 5), +$3 (zone 6) per package"
+    },
+    {
+     "what": "Per-package rate, 101 lb (heavy package band)",
+     "before": "Zones 2-6: $57 / $69 / $77 / $83 / $94",
+     "after": "Zones 2-6: $61 / $74 / $82 / $89 / $100",
+     "effective": "2027-01-04",
+     "who": "Walk-in counter packages weighing 101 lb, zones 2-6",
+     "impact": "+$4 (zone 2), +$5 (zone 3), +$5 (zone 4), +$6 (zone 5), +$6 (zone 6) per package"
+    },
+    {
+     "what": "Per-package rate, 130 lb",
+     "before": "Zones 2-6: $99 / $100 / $104 / $108 / $119",
+     "after": "Zones 2-6: $106 / $107 / $112 / $116 / $127",
+     "effective": "2027-01-04",
+     "who": "Walk-in counter packages weighing 130 lb, zones 2-6",
+     "impact": "+$7 (zones 2-3), +$8 (zones 4-6) per package"
+    },
+    {
+     "what": "Per-package rate, 6 lb (zone 2 decrease)",
+     "before": "Zones 2-6: $10 / $10 / $11 / $12 / $12",
+     "after": "Zones 2-6: $9 / $10 / $11 / $12 / $12",
+     "effective": "2027-01-04",
+     "who": "Walk-in counter packages weighing 6 lb to zone 2",
+     "impact": "-$1 per package in zone 2 only; zones 3-6 unchanged"
+    },
+    {
+     "what": "Oversize rate (packages measuring 130 to 170 inches)",
+     "before": "Zones 2-6: $110 / $117 / $123 / $130 / $136",
+     "after": "Zones 2-6: $118 / $125 / $132 / $139 / $146",
+     "effective": "2027-01-04",
+     "who": "Oversize walk-in packages, zones 2-6",
+     "impact": "+$8 (zones 2-3), +$9 (zones 4-5), +$10 (zone 6) per package"
+    },
+    {
+     "what": "Shipment weight rate, 200-499 lb billed weight",
+     "before": "Zones 2-6: $36 / $45 / $47 / $56 / $70",
+     "after": "Zones 2-6: $38 / $47 / $50 / $60 / $75",
+     "effective": "2027-01-04",
+     "who": "Multi-package shipments billed at 200-499 lb",
+     "impact": "+$2 (zones 2-3), +$3 (zone 4), +$4 (zone 5), +$5 (zone 6) per rate unit"
+    },
+    {
+     "what": "Shipment weight rate, 500+ lb billed weight",
+     "before": "Zones 2-6: $31 / $39 / $41 / $49 / $61",
+     "after": "Zones 2-6: $33 / $41 / $43 / $52 / $65",
+     "effective": "2027-01-04",
+     "who": "Multi-package shipments billed at 500 lb or more",
+     "impact": "+$2 (zones 2-4), +$3 (zone 5), +$4 (zone 6) per rate unit"
+    },
+    {
+     "what": "New 100-199 lb shipment-weight band, zone 1 only",
+     "before": null,
+     "after": "100-199 lb billed weight: $42 in zone 1; n/a in zones 2-6",
+     "effective": "2027-01-04",
+     "who": "Zone 1 multi-package shipments billed at 100-199 lb",
+     "impact": null
+    },
+    {
+     "what": "Chart effective date and zone 1 column",
+     "before": "Effective January 6, 2025 (zone 2-6 columns)",
+     "after": "Effective January 4, 2027 (zone 1-6 columns)",
+     "effective": "2027-01-04",
+     "who": "All walk-in counter shippers",
+     "impact": null
+    }
+   ],
+   "verdict": "price change",
+   "unknowns": [
+    "Only some weight rows were compared; other weights likely move by similar amounts but were not individually verified.",
+    "The 2027 chart as provided does not show the accessorial fees (COD, address correction, hazardous, unboxed, declared value, ferry fee, A.O.D.), maximum weight/size limits, or shipment-weight program rules, so any changes there cannot be confirmed.",
+    "The 2026 chart is not on file, so some increases may have taken effect in 2026 rather than on January 4, 2027.",
+    "Older version not on file"
+   ],
+   "dates": [
+    {
+     "d": "2027-01-04",
+     "w": "Spee-Dee: Per-package rate, 51 lb",
+     "imp": "up",
+     "fees": [
+      [
+       "Spee-Dee",
+       "Per-package rate, 101 lb (heavy package band)",
+       "+$4 (zone 2), +$5 (zone 3), +$5 (zone 4), +$6 (zone 5), +$6 (zone 6) per package"
+      ],
+      [
+       "Spee-Dee",
+       "Per-package rate, 130 lb",
+       "+$7 (zones 2-3), +$8 (zones 4-6) per package"
+      ],
+      [
+       "Spee-Dee",
+       "Per-package rate, 6 lb (zone 2 decrease)",
+       "-$1 per package in zone 2 only; zones 3-6 unchanged"
+      ],
+      [
+       "Spee-Dee",
+       "Oversize rate (packages measuring 130 to 170 inches)",
+       "+$8 (zones 2-3), +$9 (zones 4-5), +$10 (zone 6) per package"
+      ],
+      [
+       "Spee-Dee",
+       "Shipment weight rate, 200-499 lb billed weight",
+       "+$2 (zones 2-3), +$3 (zone 4), +$4 (zone 5), +$5 (zone 6) per rate unit"
+      ],
+      [
+       "Spee-Dee",
+       "Shipment weight rate, 500+ lb billed weight",
+       "+$2 (zones 2-4), +$3 (zone 5), +$4 (zone 6) per rate unit"
+      ],
+      [
+       "Spee-Dee",
+       "New 100-199 lb shipment-weight band, zone 1 only",
+       "100-199 lb billed weight: $42 in zone 1; n/a in zones 2-6"
+      ],
+      [
+       "Spee-Dee",
+       "Chart effective date and zone 1 column",
+       "Effective January 4, 2027 (zone 1-6 columns)"
+      ]
+     ]
+    }
+   ],
+   "kind": "Alert",
+   "src": "Spee-Dee Service updates (spotted by Parcel Pigeon)",
+   "url": "https://speedeedelivery.com/files/2027/Rates/2027-WALK-IN-COUNTER-RATE-CHART-11X17.pdf",
+   "srcs": [
+    {
+     "src": "Spee-Dee Service updates",
+     "url": "https://speedeedelivery.com/service-updates/"
+    },
+    {
+     "src": "Spee-Dee: 2027-WALK-IN-COUNTER-RATE-CHART-11X17.pdf",
+     "url": "https://speedeedelivery.com/files/2027/Rates/2027-WALK-IN-COUNTER-RATE-CHART-11X17.pdf"
+    }
+   ],
+   "auto": true,
+   "audit": {
+    "verdicts": "price change (2027-ONCALL-RATE-CHART-11X17.pdf), new document (2027-SHIPMENT-WEIGHT-RATES.pdf), price change (2027-STANDARD-RATE-CHART-11X17.pdf), price change (2027-WALK-IN-COUNTER-RATE-CHART-11X17.pdf), price change (LTL-RATES-2027-VERSION-31.pdf), price change (2027-RATES-LETTER.pdf), new document",
+    "dropped": 0,
+    "compared": [
+     {
+      "new": "https://speedeedelivery.com/files/2027/Rates/2027-WALK-IN-COUNTER-RATE-CHART-11X17.pdf",
+      "old": "https://speedeedelivery.com/wp-content/uploads/2024/11/2025_WALK-IN_COUNTER_RATES_CHART.pdf"
+     }
+    ]
+   },
+   "exclusive": true,
+   "primary": true
+  },
+  "twin": "w4bd2059c0444"
+ },
+ {
+  "status": "same as published",
+  "story": {
+   "id": "wa38b0934bd75",
+   "date": "2026-12-05",
+   "c": [
+    "Spee-Dee"
+   ],
+   "title": "Spee-Dee raises LTL pallet, non-pallet rates and accessorial fees in version 31",
+   "sum": "Spee-Dee's LTL Rates and Service Guidelines version 31, effective January 4, 2027, replaces version 29 (effective January 6, 2025). Palletized and non-palletized rates are higher in every zone shown, and most accessorial fees rise. Examples: Pallet Correction Fee $10.00 -> $23.00, COD $25.00 -> $40.00, DAS $13.00 -> $16.00 per position. An Extended DAS charge of $20.00 per position now appears.",
+   "plain": "Every shipper using Spee-Dee LTL pays more. A 1-pallet Zone 2 shipment goes from $65.50 to $71.50, and a 10-pallet Zone 6 shipment from $1,762.50 to $1,924.50. Shippers who use lift gates, hand load/unload, scheduled appointments, COD or declared value pay noticeably higher fees.",
+   "imp": "up",
+   "lvl": 3,
+   "cat": "Pricing & GRI",
+   "act": "2027-01-04",
+   "inferred": null,
+   "detected": "2026-12-05",
+   "changes": [
+    {
+     "what": "Palletized rate, 1 pallet per stop, Zone 2",
+     "before": "$65.50",
+     "after": "$71.50",
+     "effective": "2027-01-04",
+     "who": "Palletized LTL shipments, 1 pallet, Zone 2",
+     "impact": "$65.50 -> $71.50, +$6.00 per shipment"
+    },
+    {
+     "what": "Palletized rate, 1 pallet per stop, Zone 6",
+     "before": "$206.00",
+     "after": "$224.50",
+     "effective": "2027-01-04",
+     "who": "Palletized LTL shipments, 1 pallet, Zone 6",
+     "impact": "$206.00 -> $224.50, +$18.50 per shipment"
+    },
+    {
+     "what": "Palletized rate, 10 pallets per stop, Zone 2 and Zone 6",
+     "before": "Zone 2 $401.50; Zone 6 $1,762.50",
+     "after": "Zone 2 $438.50; Zone 6 $1,924.50",
+     "effective": "2027-01-04",
+     "who": "Palletized LTL shipments of 10 pallets",
+     "impact": "Zone 2 +$37.00; Zone 6 +$162.00 per shipment"
+    },
+    {
+     "what": "Non-palletized piece rate, length + girth up to 210\"",
+     "before": "Zone 2 $99.50 to Zone 6 $143.00",
+     "after": "Zone 2 $108.50 to Zone 6 $156.00",
+     "effective": "2027-01-04",
+     "who": "Non-palletized pieces up to 210\" length + girth",
+     "impact": "Zone 2 +$9.00; Zone 6 +$13.00 per piece"
+    },
+    {
+     "what": "Non-palletized piece rate, length + girth 211+\"",
+     "before": "Zone 2 $110.50 to Zone 6 $165.00",
+     "after": "Zone 2 $121.00 to Zone 6 $180.00",
+     "effective": "2027-01-04",
+     "who": "Non-palletized pieces over 210\" length + girth",
+     "impact": "Zone 2 +$10.50; Zone 6 +$15.00 per piece"
+    },
+    {
+     "what": "Per-foot charge, 2-foot minimum",
+     "before": "Zone 2 $90.00 to Zone 6 $218.00",
+     "after": "Zone 2 $98.00 to Zone 6 $238.00",
+     "effective": "2027-01-04",
+     "who": "Light/large pieces charged per foot",
+     "impact": "Zone 2 +$8.00; Zone 6 +$20.00"
+    },
+    {
+     "what": "Per-foot charge, each additional foot",
+     "before": "Zone 2 $45.50 to Zone 6 $115.00",
+     "after": "Zone 2 $50.00 to Zone 6 $125.50",
+     "effective": "2027-01-04",
+     "who": "Light/large pieces charged per foot",
+     "impact": "Zone 2 +$4.50; Zone 6 +$10.50 per additional foot"
+    },
+    {
+     "what": "Pallet Correction Fee",
+     "before": "$10.00",
+     "after": "$23.00 per pallet, plus actual shipment charges",
+     "effective": "2027-01-04",
+     "who": "Pallets or shipments inaccurately documented",
+     "impact": "$10.00 -> $23.00, +$13.00"
+    },
+    {
+     "what": "Address Correction and Reconsignment fees",
+     "before": "$30.00 each (flat per shipment)",
+     "after": "$37.00 each (flat per shipment)",
+     "effective": "2027-01-04",
+     "who": "Shipments needing an address correction or change of delivery place",
+     "impact": "+$7.00 each"
+    },
+    {
+     "what": "Scheduled Delivery and Scheduled Pick-Up fees",
+     "before": "$38.00 each (flat per shipment)",
+     "after": "$47.00 each (flat per shipment)",
+     "effective": "2027-01-04",
+     "who": "Shipments needing an appointment or window of 2 hours or less",
+     "impact": "+$9.00 each"
+    }
+   ],
+   "verdict": "price change",
+   "unknowns": [
+    "Older rate tables had a Metro column; no Metro column appears in the new tables, so whether Metro pricing was dropped or merged is not confirmed.",
+    "Residential Delivery, Forwarding Fee, Special Equipment and Hazardous Materials fees are cut off in the new document, so any change to them could not be confirmed (old: $30.00, $30.00, $30.00, $35.00).",
+    "Older version not on file"
+   ],
+   "dates": [
+    {
+     "d": "2027-01-04",
+     "w": "Spee-Dee: Palletized rate, 1 pallet per stop, Zone 2",
+     "imp": "up",
+     "fees": [
+      [
+       "Spee-Dee",
+       "Palletized rate, 1 pallet per stop, Zone 6",
+       "$206.00 -> $224.50, +$18.50 per shipment"
+      ],
+      [
+       "Spee-Dee",
+       "Palletized rate, 10 pallets per stop, Zone 2 and Zone 6",
+       "Zone 2 +$37.00; Zone 6 +$162.00 per shipment"
+      ],
+      [
+       "Spee-Dee",
+       "Non-palletized piece rate, length + girth up to 210\"",
+       "Zone 2 +$9.00; Zone 6 +$13.00 per piece"
+      ],
+      [
+       "Spee-Dee",
+       "Non-palletized piece rate, length + girth 211+\"",
+       "Zone 2 +$10.50; Zone 6 +$15.00 per piece"
+      ],
+      [
+       "Spee-Dee",
+       "Per-foot charge, 2-foot minimum",
+       "Zone 2 +$8.00; Zone 6 +$20.00"
+      ],
+      [
+       "Spee-Dee",
+       "Per-foot charge, each additional foot",
+       "Zone 2 +$4.50; Zone 6 +$10.50 per additional foot"
+      ],
+      [
+       "Spee-Dee",
+       "Pallet Correction Fee",
+       "$10.00 -> $23.00, +$13.00"
+      ],
+      [
+       "Spee-Dee",
+       "Address Correction and Reconsignment fees",
+       "+$7.00 each"
+      ],
+      [
+       "Spee-Dee",
+       "Scheduled Delivery and Scheduled Pick-Up fees",
+       "+$9.00 each"
+      ]
+     ]
+    }
+   ],
+   "kind": "Alert",
+   "src": "Spee-Dee Service updates (spotted by Parcel Pigeon)",
+   "url": "https://speedeedelivery.com/files/2027/Rates/LTL-RATES-2027-VERSION-31.pdf",
+   "srcs": [
+    {
+     "src": "Spee-Dee Service updates",
+     "url": "https://speedeedelivery.com/service-updates/"
+    },
+    {
+     "src": "Spee-Dee: LTL-RATES-2027-VERSION-31.pdf",
+     "url": "https://speedeedelivery.com/files/2027/Rates/LTL-RATES-2027-VERSION-31.pdf"
+    }
+   ],
+   "auto": true,
+   "audit": {
+    "verdicts": "price change (2027-ONCALL-RATE-CHART-11X17.pdf), new document (2027-SHIPMENT-WEIGHT-RATES.pdf), price change (2027-STANDARD-RATE-CHART-11X17.pdf), price change (2027-WALK-IN-COUNTER-RATE-CHART-11X17.pdf), price change (LTL-RATES-2027-VERSION-31.pdf), price change (2027-RATES-LETTER.pdf), new document",
+    "dropped": 0,
+    "compared": [
+     {
+      "new": "https://speedeedelivery.com/files/2027/Rates/LTL-RATES-2027-VERSION-31.pdf",
+      "old": "https://speedeedelivery.com/wp-content/uploads/2024/11/LTL-Rates-2025-version-29-.pdf"
+     }
+    ]
+   },
+   "exclusive": true,
+   "primary": true
+  },
+  "twin": "w4bd2059c0444"
+ },
+ {
+  "status": "published",
+  "story": {
+   "id": "w4bd2059c0444",
+   "date": "2026-12-05",
+   "c": [
+    "Spee-Dee"
+   ],
+   "title": "Spee-Dee 2027 rate chart: base rates up about 4%, accessorial fees raised, Zone 1 added",
+   "sum": "Spee-Dee's standard rate chart effective January 4, 2027 replaces the January 5, 2026 chart. Zone 2-6 weight rates rise about 4% at the weights checked (1 lb Zone 2 $6.90 -> $7.18). Most accessorial fees, scheduled-pickup charges and the oversize rates also go up, and a new Zone 1 column and an Extended delivery area surcharge appear.",
+   "plain": "Shippers using Spee-Dee standard service pay roughly 4% more on base rates in Zones 2-6, plus higher fees on COD, corrections, signatures, declared value, unboxed parcels and delivery area surcharges. Only the new Zone 1 column holds at the old Zone 2 prices.",
+   "imp": "up",
+   "lvl": 3,
+   "cat": "Pricing & GRI",
+   "act": "2027-01-04",
+   "inferred": null,
+   "detected": "2026-12-05",
+   "changes": [
+    {
+     "what": "Chart effective date",
+     "before": "January 5, 2026",
+     "after": "January 4, 2027",
+     "effective": "2027-01-04",
+     "who": "All Spee-Dee standard-rate shipments",
+     "impact": "New annual rate chart"
+    },
+    {
+     "what": "1 lb weight rate, Zones 2-6",
+     "before": "Zone 2 $6.90, Zone 3 $7.49, Zone 4 $8.58, Zone 5 $8.96, Zone 6 $9.28",
+     "after": "Zone 2 $7.18, Zone 3 $7.79, Zone 4 $8.92, Zone 5 $9.32, Zone 6 $9.65",
+     "effective": "2027-01-04",
+     "who": "Packages up to 1 lb in Zones 2-6",
+     "impact": "+$0.28 (Zone 2) to +$0.37 (Zone 6) per package, about +4%"
+    },
+    {
+     "what": "51 lb weight rate, Zones 2-6",
+     "before": "Zone 2 $19.19, Zone 3 $24.07, Zone 4 $28.20, Zone 5 $35.37, Zone 6 $43.33",
+     "after": "Zone 2 $19.96, Zone 3 $25.03, Zone 4 $29.33, Zone 5 $36.78, Zone 6 $45.06",
+     "effective": "2027-01-04",
+     "who": "Packages up to 51 lb in Zones 2-6",
+     "impact": "+$0.77 (Zone 2) to +$1.73 (Zone 6) per package, about +4%"
+    },
+    {
+     "what": "101 lb weight rate, Zones 2-6",
+     "before": "Zone 2 $46.63, Zone 3 $56.98, Zone 4 $63.10, Zone 5 $68.18, Zone 6 $76.99",
+     "after": "Zone 2 $48.50, Zone 3 $59.26, Zone 4 $65.62, Zone 5 $70.91, Zone 6 $80.07",
+     "effective": "2027-01-04",
+     "who": "Heavy packages (101 lb class) in Zones 2-6",
+     "impact": "+$1.87 (Zone 2) to +$3.08 (Zone 6) per package, about +4%"
+    },
+    {
+     "what": "Oversize rate (130-170 inches)",
+     "before": "Zone 2 $91.05, Zone 3 $96.41, Zone 4 $101.76, Zone 5 $107.12, Zone 6 $112.48",
+     "after": "Zone 1 $91.05, Zone 2 $94.69, Zone 3 $100.27, Zone 4 $105.83, Zone 5 $111.40, Zone 6 $116.98",
+     "effective": "2027-01-04",
+     "who": "Packages measuring 130-170 inches length plus girth",
+     "impact": "+$3.64 (Zone 2) to +$4.50 (Zone 6) per package"
+    },
+    {
+     "what": "Weekly service charge for scheduled pickups (billing $50.00 and over)",
+     "before": "1-2 days $10.00, 3-4 days $11.00, 5 days $13.00",
+     "after": "1-2 days $10.50, 3-4 days $11.50, 5 days $13.50",
+     "effective": "2027-01-04",
+     "who": "Shippers with scheduled pickups and weekly billing of $50.00 or more",
+     "impact": "+$0.50 per week at each pickup frequency"
+    },
+    {
+     "what": "Weekly service charge for scheduled pickups (billing $0.01-$49.99)",
+     "before": "1-2 days $11.00, 3-4 days $13.00, 5 days $17.00",
+     "after": "1-2 days $11.50, 3-4 days $13.50, 5 days $17.50",
+     "effective": "2027-01-04",
+     "who": "Shippers with scheduled pickups and weekly billing under $50.00",
+     "impact": "+$0.50 per week at each pickup frequency"
+    },
+    {
+     "what": "Weekly service charge for scheduled pickups (no billing, $0.00)",
+     "before": "$35.00 at each frequency",
+     "after": "$36.50 at each frequency",
+     "effective": "2027-01-04",
+     "who": "Shippers with scheduled pickups and no weekly billing",
+     "impact": "+$1.50 per week"
+    },
+    {
+     "what": "COD collection fee (2 delivery attempts)",
+     "before": "$17.00",
+     "after": "$20.00",
+     "effective": "2027-01-04",
+     "who": "COD shipments",
+     "impact": "+$3.00 per COD"
+    },
+    {
+     "what": "Address correction and package correction fees",
+     "before": "Address correction $14.00; package correction $7.00",
+     "after": "Address correction $14.50; package correction $7.50",
+     "effective": "2027-01-04",
+     "who": "Packages needing address or package corrections",
+     "impact": "+$0.50 each"
+    }
+   ],
+   "verdict": "price change",
+   "unknowns": [
+    "Which ZIP codes or destinations fall in the new Zone 1 and Zone 2 is not shown on the chart",
+    "The 2027 weight rates above 101 lb are only partly shown, and the 2027 rate-per-hundred-pounds table for 200+ lb shipments is not visible, so those changes could not be compared",
+    "Weight and size limits (150 lb, 170 in, 10 ft) appear unchanged but fuel surcharge terms are not stated",
+    "Older version not on file"
+   ],
+   "dates": [
+    {
+     "d": "2027-01-04",
+     "w": "Spee-Dee: Chart effective date",
+     "imp": "up",
+     "fees": [
+      [
+       "Spee-Dee",
+       "1 lb weight rate, Zones 2-6",
+       "+$0.28 (Zone 2) to +$0.37 (Zone 6) per package, about +4%"
+      ],
+      [
+       "Spee-Dee",
+       "51 lb weight rate, Zones 2-6",
+       "+$0.77 (Zone 2) to +$1.73 (Zone 6) per package, about +4%"
+      ],
+      [
+       "Spee-Dee",
+       "101 lb weight rate, Zones 2-6",
+       "+$1.87 (Zone 2) to +$3.08 (Zone 6) per package, about +4%"
+      ],
+      [
+       "Spee-Dee",
+       "Oversize rate (130-170 inches)",
+       "+$3.64 (Zone 2) to +$4.50 (Zone 6) per package"
+      ],
+      [
+       "Spee-Dee",
+       "Weekly service charge for scheduled pickups (billing $50.00 and over)",
+       "+$0.50 per week at each pickup frequency"
+      ],
+      [
+       "Spee-Dee",
+       "Weekly service charge for scheduled pickups (billing $0.01-$49.99)",
+       "+$0.50 per week at each pickup frequency"
+      ],
+      [
+       "Spee-Dee",
+       "Weekly service charge for scheduled pickups (no billing, $0.00)",
+       "+$1.50 per week"
+      ],
+      [
+       "Spee-Dee",
+       "COD collection fee (2 delivery attempts)",
+       "+$3.00 per COD"
+      ],
+      [
+       "Spee-Dee",
+       "Address correction and package correction fees",
+       "+$0.50 each"
+      ]
+     ]
+    }
+   ],
+   "kind": "Alert",
+   "src": "Spee-Dee Service updates (spotted by Parcel Pigeon)",
+   "url": "https://speedeedelivery.com/files/2027/Rates/2027-STANDARD-RATE-CHART-11X17.pdf",
+   "srcs": [
+    {
+     "src": "Spee-Dee Service updates",
+     "url": "https://speedeedelivery.com/service-updates/"
+    },
+    {
+     "src": "Spee-Dee: 2027-STANDARD-RATE-CHART-11X17.pdf",
+     "url": "https://speedeedelivery.com/files/2027/Rates/2027-STANDARD-RATE-CHART-11X17.pdf"
+    }
+   ],
+   "auto": true,
+   "audit": {
+    "verdicts": "price change (2027-ONCALL-RATE-CHART-11X17.pdf), new document (2027-SHIPMENT-WEIGHT-RATES.pdf), price change (2027-STANDARD-RATE-CHART-11X17.pdf), price change (2027-WALK-IN-COUNTER-RATE-CHART-11X17.pdf), price change (LTL-RATES-2027-VERSION-31.pdf), price change (2027-RATES-LETTER.pdf), new document",
+    "dropped": 1,
+    "compared": [
+     {
+      "new": "https://speedeedelivery.com/files/2027/Rates/2027-STANDARD-RATE-CHART-11X17.pdf",
+      "old": "https://speedeedelivery.com/wp-content/uploads/2025/11/2026-STANDARD-RATE-CHART.pdf"
+     }
+    ]
+   },
+   "exclusive": true,
+   "primary": true
+  }
+ },
+ {
+  "status": "published",
+  "story": {
+   "id": "w06eafffd070f",
+   "date": "2026-12-05",
+   "c": [
+    "OnTrac"
+   ],
+   "title": "OnTrac posts a 2027 List Shipping Rates download on its rates page",
+   "sum": "OnTrac's Rates & Surcharges page now offers a \"2027 List Shipping Rates\" download next to the existing List Shipping Rates button. The weekly fuel surcharge was also updated to 25.00% for Nov 30-Dec 6, 2026 and 24.50% for Dec 7-13, 2026. The surcharge tables listed on the page, including the $595.00 Over Max Limits charge, are unchanged.",
+   "plain": "Shippers on OnTrac list rates will have a 2027 rate file to review, but its prices cannot be seen from the page text. The fuel update is routine and lowers the weekly percentage by 0.75 points.",
+   "imp": "watch",
+   "lvl": 2,
+   "cat": "Pricing & GRI",
+   "act": null,
+   "inferred": null,
+   "detected": "2026-12-05",
+   "changes": [
+    {
+     "what": "New 2027 list rate file posted alongside the existing list rates download",
+     "before": "A single \"List Shipping Rates\" download",
+     "after": "\"List Shipping Rates\" plus a \"2027 List Shipping Rates\" download",
+     "effective": null,
+     "who": "Shippers paying OnTrac list rates or negotiating discounts off list rates",
+     "impact": null
+    },
+    {
+     "what": "Routine weekly fuel surcharge update (fuel index table not changed)",
+     "before": "25.75% (Nov 23, 2026 week)",
+     "after": "25.00% (Nov 30-Dec 6, 2026), then 24.50% (Dec 7-13, 2026)",
+     "effective": "2026-11-30",
+     "who": "All OnTrac shipments subject to the fuel surcharge",
+     "impact": "25.75% -> 25.00%, -0.75 points week over week"
+    }
+   ],
+   "verdict": "new document",
+   "unknowns": [
+    "Contents, prices and effective date of the 2027 List Shipping Rates file cannot be confirmed from the page text",
+    "Whether the 2027 rates replace the current list rates or sit alongside them is not stated"
+   ],
+   "dates": [
+    {
+     "d": "2026-11-30",
+     "w": "OnTrac: Routine weekly fuel surcharge update (fuel index table not changed)",
+     "imp": "info"
+    }
+   ],
+   "kind": "Alert",
+   "src": "OnTrac Surcharges and rates (spotted by Parcel Pigeon)",
+   "url": "https://www.ontrac.com/surchargesandrates/",
+   "srcs": [
+    {
+     "src": "OnTrac Surcharges and rates",
+     "url": "https://www.ontrac.com/surchargesandrates/"
+    }
+   ],
+   "auto": true,
+   "audit": {
+    "verdicts": "price change (ontrac-2027-List-Rates.pdf), new document",
+    "dropped": 0,
+    "compared": []
+   },
+   "exclusive": true,
+   "primary": true
+  }
+ },
+ {
+  "status": "asked",
+  "issue": "https://github.com/wmaready/parcel-pigeon/issues/355",
+  "story": {
+   "id": "w638dfe047b47",
+   "date": "2026-12-05",
+   "c": [
+    "OnTrac"
+   ],
+   "title": "OnTrac 2027 list rates: base rates up about $0.70 to $4.70, effective Jan 2, 2027",
+   "sum": "OnTrac posted its 2027 list rates, effective January 2, 2027, replacing the 2026 base rates that took effect January 3, 2026. Per-package base rates rise in every zone and weight compared: 1 lb Zone 2 goes from $11.99 to $12.70, and 50 lb Zone 8 from $90.26 to $94.95. The sheet also adds 0.25, 0.50 and 0.75 lb weight tiers and a surcharge and fee schedule.",
+   "plain": "Shippers on list rates (no written agreement with fixed rates) pay roughly 5-6% more on the base rate for the cells compared, about $0.70 to $4.70 more per package depending on zone and weight. Shippers whose agreements fix rates above 50 lbs keep those agreement rates.",
+   "imp": "up",
+   "lvl": 2,
+   "cat": "Pricing & GRI",
+   "act": "2027-01-02",
+   "inferred": null,
+   "detected": "2026-12-05",
+   "changes": [
+    {
+     "what": "Effective date of list rates",
+     "before": "January 3, 2026",
+     "after": "January 2, 2027",
+     "effective": "2027-01-02",
+     "who": "All shippers on OnTrac list rates",
+     "impact": "New rate sheet takes effect one year after the prior one"
+    },
+    {
+     "what": "Base rate, 1 lb, Zone 2",
+     "before": "$11.99",
+     "after": "$12.70",
+     "effective": "2027-01-02",
+     "who": "1 lb packages to Zone 2",
+     "impact": "+$0.71 per package (about +5.9%)"
+    },
+    {
+     "what": "Base rate, 1 lb, Zone 8",
+     "before": "$15.01",
+     "after": "$16.02",
+     "effective": "2027-01-02",
+     "who": "1 lb packages to Zone 8",
+     "impact": "+$1.01 per package (about +6.7%)"
+    },
+    {
+     "what": "Base rate, 50 lb, Zone 2",
+     "before": "$29.14",
+     "after": "$30.68",
+     "effective": "2027-01-02",
+     "who": "50 lb packages to Zone 2",
+     "impact": "+$1.54 per package (about +5.3%)"
+    },
+    {
+     "what": "Base rate, 50 lb, Zone 8",
+     "before": "$90.26",
+     "after": "$94.95",
+     "effective": "2027-01-02",
+     "who": "50 lb packages to Zone 8",
+     "impact": "+$4.69 per package (about +5.2%)"
+    },
+    {
+     "what": "Base rate, 51 lb, Zone 2",
+     "before": "$29.34",
+     "after": "$31.16",
+     "effective": "2027-01-02",
+     "who": "Heavy packages (51-100 lb) to Zone 2",
+     "impact": "+$1.82 per package (about +6.2%)"
+    },
+    {
+     "what": "Base rate, 51 lb, Zone 6",
+     "before": "$67.94",
+     "after": "$72.15",
+     "effective": "2027-01-02",
+     "who": "Heavy packages (51-100 lb) to Zone 6",
+     "impact": "+$4.21 per package (about +6.2%)"
+    },
+    {
+     "what": "New weight tiers below 1 lb",
+     "before": null,
+     "after": "Rate sheet starts at 0.25 lb, with 0.25, 0.50, 0.75 and 1 lb all at $12.70 in Zone 2",
+     "effective": "2027-01-02",
+     "who": "Packages under 1 lb",
+     "impact": "Sub-1-lb packages are priced the same as 1 lb in each zone shown"
+    },
+    {
+     "what": "Residential Delivery surcharge",
+     "before": null,
+     "after": "$6.95 (Residential Signature Required $8.00)",
+     "effective": "2027-01-02",
+     "who": "Residential deliveries",
+     "impact": null
+    },
+    {
+     "what": "Delivery Area and Extended Delivery Area surcharges",
+     "before": null,
+     "after": "$7.00 and $9.60",
+     "effective": "2027-01-02",
+     "who": "Deliveries to delivery-area and extended-area ZIPs",
+     "impact": null
+    }
+   ],
+   "verdict": "price change",
+   "unknowns": [
+    "Surcharge amounts are listed in a separate column from their names, so the matching of each fee to its amount is inferred from order.",
+    "Percentage increases are calculated from the rate cells compared; not every weight and zone cell was compared.",
+    "Whether the 51-100 lb rates for Zones 3, 5, 7 and 8 and the rest of page 3 changed is not confirmed.",
+    "Older version not on file"
+   ],
+   "dates": [
+    {
+     "d": "2027-01-02",
+     "w": "OnTrac: Effective date of list rates",
+     "imp": "up",
+     "fees": [
+      [
+       "OnTrac",
+       "Base rate, 1 lb, Zone 2",
+       "+$0.71 per package (about +5.9%)"
+      ],
+      [
+       "OnTrac",
+       "Base rate, 1 lb, Zone 8",
+       "+$1.01 per package (about +6.7%)"
+      ],
+      [
+       "OnTrac",
+       "Base rate, 50 lb, Zone 2",
+       "+$1.54 per package (about +5.3%)"
+      ],
+      [
+       "OnTrac",
+       "Base rate, 50 lb, Zone 8",
+       "+$4.69 per package (about +5.2%)"
+      ],
+      [
+       "OnTrac",
+       "Base rate, 51 lb, Zone 2",
+       "+$1.82 per package (about +6.2%)"
+      ],
+      [
+       "OnTrac",
+       "Base rate, 51 lb, Zone 6",
+       "+$4.21 per package (about +6.2%)"
+      ],
+      [
+       "OnTrac",
+       "New weight tiers below 1 lb",
+       "Sub-1-lb packages are priced the same as 1 lb in each zone shown"
+      ],
+      [
+       "OnTrac",
+       "Residential Delivery surcharge",
+       "$6.95 (Residential Signature Required $8.00)"
+      ],
+      [
+       "OnTrac",
+       "Delivery Area and Extended Delivery Area surcharges",
+       "$7.00 and $9.60"
+      ]
+     ]
+    }
+   ],
+   "kind": "Alert",
+   "src": "OnTrac Surcharges and rates (spotted by Parcel Pigeon)",
+   "url": "https://ontrac.sirv.com/pdf/ontrac-2027-List-Rates.pdf",
+   "srcs": [
+    {
+     "src": "OnTrac Surcharges and rates",
+     "url": "https://www.ontrac.com/surchargesandrates/"
+    },
+    {
+     "src": "OnTrac: ontrac-2027-List-Rates.pdf",
+     "url": "https://ontrac.sirv.com/pdf/ontrac-2027-List-Rates.pdf"
+    }
+   ],
+   "auto": true,
+   "audit": {
+    "verdicts": "price change (ontrac-2027-List-Rates.pdf), new document",
+    "dropped": 0,
+    "compared": [
+     {
+      "new": "https://ontrac.sirv.com/pdf/ontrac-2027-List-Rates.pdf",
+      "old": "https://ontrac.sirv.com/pdf/2026-OnTrac-Rates.pdf"
+     }
+    ]
+   },
+   "exclusive": true,
+   "primary": true
+  }
+ },
+ {
+  "status": "not material",
+  "date": "2026-12-05",
+  "page": "https://about.usps.com/newsroom/national-releases/",
+  "verdicts": "cosmetic"
+ },
+ {
+  "status": "asked",
+  "issue": "https://github.com/wmaready/parcel-pigeon/issues/354",
+  "story": {
+   "id": "w62b2cdee65ae",
+   "date": "2026-12-05",
+   "c": [
+    "USPS"
+   ],
+   "title": "USPS posts revised January 2027 SKU price files and a new SKU User Guide",
+   "sum": "On the Price Change Center, the proposed January 2027 SKU price files (Excel and pipe-delimited), the SKU Delta Report and the Postage Statements redlines and change log moved from 11/12/2026 and 11/06/2026 to 12/04/2026. USPS also added a new 'January 2027 USPS SKU User Guide' dated 12/04/2026. The CSV price files and their change log still show 11/12/2026, and the files are still marked Proposed.",
+   "plain": "Shippers and software vendors that load USPS SKU price files or use the postage statements will need the 12/04/2026 versions. The page does not show whether any individual prices changed.",
+   "imp": "watch",
+   "lvl": 2,
+   "cat": "Pricing & GRI",
+   "act": "2027-01-17",
+   "inferred": null,
+   "detected": "2026-12-05",
+   "changes": [
+    {
+     "what": "SKU price file (Excel) for the proposed January 2027 price change re-posted with a newer revision date",
+     "before": "Revised 11/12/2026",
+     "after": "Revised 12/04/2026",
+     "effective": null,
+     "who": "Shippers and vendors using USPS SKU price files",
+     "impact": "Revision date moved 22 days later; content differences not shown"
+    },
+    {
+     "what": "SKU price file (pipe-delimited) for the proposed January 2027 price change re-posted with a newer revision date",
+     "before": "Revised 11/12/2026",
+     "after": "Revised 12/04/2026",
+     "effective": null,
+     "who": "Shippers and vendors using USPS SKU price files",
+     "impact": "Revision date moved 22 days later; content differences not shown"
+    },
+    {
+     "what": "January 2027 SKU Delta Report re-posted with a newer revision date",
+     "before": "Revised 11/12/2026",
+     "after": "Revised 12/04/2026",
+     "effective": null,
+     "who": "Shippers comparing SKU-level price changes",
+     "impact": "Revision date moved 22 days later"
+    },
+    {
+     "what": "January 2027 Postage Statements Redlines re-posted with a newer revision date",
+     "before": "Revised 11/06/2026",
+     "after": "Revised 12/04/2026",
+     "effective": null,
+     "who": "Mailers and shippers who prepare postage statements",
+     "impact": "Revision date moved 28 days later"
+    },
+    {
+     "what": "January 2027 Postage Statements Change Log re-posted with a newer revision date",
+     "before": "Dated 11/06/2026",
+     "after": "Dated 12/04/2026",
+     "effective": null,
+     "who": "Mailers and shippers who prepare postage statements",
+     "impact": "Date moved 28 days later"
+    },
+    {
+     "what": "New 'USPS SKU User Guide' document added to the January 2027 price change materials",
+     "before": null,
+     "after": "January 2027 USPS SKU User Guide, dated 12/04/2026",
+     "effective": null,
+     "who": "Shippers and vendors using USPS SKU price files",
+     "impact": null
+    }
+   ],
+   "verdict": "new document",
+   "unknowns": [
+    "Which prices or SKUs differ between the 11/12/2026 and 12/04/2026 files",
+    "What the Postage Statements redlines and change log actually changed",
+    "Contents of the new SKU User Guide",
+    "Whether the January 2027 prices are still subject to final approval, since the files remain marked Proposed"
+   ],
+   "dates": [],
+   "kind": "Alert",
+   "src": "USPS Price change center (spotted by Parcel Pigeon)",
+   "url": "https://pe.usps.com/PriceChange/Index",
+   "srcs": [
+    {
+     "src": "USPS Price change center",
+     "url": "https://pe.usps.com/PriceChange/Index"
+    }
+   ],
+   "auto": true,
+   "audit": {
+    "verdicts": "cosmetic (USPS SKU User Guide - January 2027.pdf), new document",
+    "dropped": 0,
+    "compared": []
+   },
+   "exclusive": true,
+   "primary": true
+  }
+ },
+ {
+  "status": "not material",
+  "date": "2026-12-05",
+  "page": "https://www.fedex.com/content/dam/fedex/us-united-states/services/FedEx_Standard_List_Rates_2026.pdf",
+  "verdicts": "cosmetic"
+ },
+ {
+  "status": "not material",
+  "date": "2026-12-05",
+  "page": "https://www.fedex.com/content/dam/fedex/us-united-states/services/FedEx_Standard_List_Rates_2027.pdf",
+  "verdicts": "cosmetic"
+ },
+ {
+  "status": "same as published",
+  "story": {
+   "id": "wdef4a2630e2c",
+   "date": "2026-12-05",
+   "c": [
+    "FedEx"
+   ],
+   "title": "FedEx adds Nov. 9, 2026 fuel surcharge adjustment and new domestic tables",
+   "sum": "FedEx's rate changes page now lists a fuel surcharge adjustment for FedEx domestic services, with updated fuel surcharge tables, effective Nov. 9, 2026. The earlier version of the page had no Nov. 9 entry. The page's update date also moved from Oct. 23, 2026 to Nov. 24, 2026.",
+   "plain": "Shippers using FedEx domestic services will see different fuel surcharges from Nov. 9, 2026. The page gives no percentages, so the size and direction of the change can't be confirmed.",
+   "imp": "watch",
+   "lvl": 2,
+   "cat": "Fuel",
+   "act": "2026-11-09",
+   "inferred": null,
+   "detected": "2026-12-05",
+   "changes": [
+    {
+     "what": "Page update date",
+     "before": "Updated Oct. 23, 2026",
+     "after": "Updated Nov. 24, 2026",
+     "effective": null,
+     "who": "All readers of the page (informational only)",
+     "impact": null
+    }
+   ],
+   "verdict": "price change",
+   "unknowns": [
+    "The new fuel surcharge percentages and table values are not shown, so the direction and size of the change are unknown",
+    "Older version not on file"
+   ],
+   "dates": [],
+   "kind": "Alert",
+   "src": "FedEx Rate changes hub (spotted by Parcel Pigeon)",
+   "url": "https://www.fedex.com/en-us/shipping/rate-changes.html",
+   "srcs": [
+    {
+     "src": "FedEx Rate changes hub",
+     "url": "https://www.fedex.com/en-us/shipping/rate-changes.html"
+    }
+   ],
+   "auto": true,
+   "audit": {
+    "verdicts": "new document (fuel_surcharge_effective_11-9-26.pdf), price change",
+    "dropped": 0,
+    "compared": []
+   },
+   "exclusive": true,
+   "primary": true
+  },
+  "twin": "w6ddda5705aa4"
+ },
+ {
+  "status": "published",
+  "story": {
+   "id": "w6ddda5705aa4",
+   "date": "2026-12-05",
+   "c": [
+    "FedEx"
+   ],
+   "title": "FedEx posts domestic fuel surcharge tables effective Nov. 9, 2026",
+   "sum": "FedEx posted domestic fuel surcharge tables effective Nov. 9, 2026. Package services run 34.00% to 35.50% across a jet fuel band of $4.46 to $4.81. Ground, Home Delivery and International Ground services run 30.00% to 31.50% across a diesel band of $6.07 to $6.70.",
+   "plain": "This affects shippers using FedEx domestic package, Express Freight, Ground, Home Delivery and International Ground services, since the surcharge is applied to their shipments. No earlier table is on file, so the size of any change from the prior percentages can't be stated.",
+   "imp": "info",
+   "lvl": 2,
+   "cat": "Fuel",
+   "act": "2026-11-09",
+   "inferred": null,
+   "detected": "2026-12-05",
+   "changes": [
+    {
+     "what": "Domestic and U.S. to Puerto Rico package services fuel surcharge table (jet fuel)",
+     "before": null,
+     "after": "34.00% at jet fuel $4.46 to under $4.51, rising 0.25% per $0.05 band to 35.50% at $4.76 to under $4.81",
+     "effective": "2026-11-09",
+     "who": "FedEx domestic and U.S. to Puerto Rico package shipments",
+     "impact": null
+    },
+    {
+     "what": "Package services table step size and extension rule",
+     "before": null,
+     "after": "Below $3.51 jet fuel, 0.25% per $0.21 change; at and above $3.51, 0.25% per $0.05 change. The table is extended if the index falls below $4.46 or rises above $4.81.",
+     "effective": "2026-11-09",
+     "who": "FedEx domestic package services",
+     "impact": null
+    },
+    {
+     "what": "Domestic Express Freight fuel surcharge table (per rated pound)",
+     "before": null,
+     "after": "$0.740 per lb. at jet fuel $4.46 to under $4.51, rising to $0.764 per lb. at $4.76 to under $4.81",
+     "effective": "2026-11-09",
+     "who": "FedEx domestic and U.S. to Puerto Rico Express Freight shipments",
+     "impact": null
+    },
+    {
+     "what": "Express Freight table step size",
+     "before": null,
+     "after": "Below $3.51 jet fuel, $0.004 per lb. per $0.21 change; at and above $3.51, $0.004 per lb. per $0.05 change",
+     "effective": "2026-11-09",
+     "who": "FedEx domestic Express Freight",
+     "impact": null
+    },
+    {
+     "what": "Ground, Home Delivery, International Ground and pickup services fuel surcharge table (diesel)",
+     "before": null,
+     "after": "30.00% at diesel $6.07 to under $6.16, rising 0.25% per $0.09 band to 31.50% at $6.61 to under $6.70",
+     "effective": "2026-11-09",
+     "who": "FedEx Ground, FedEx Home Delivery, FedEx International Ground and pickup services shipments",
+     "impact": null
+    },
+    {
+     "what": "Ground table step size and extension rule",
+     "before": null,
+     "after": "Below $5.71 diesel, 0.25% per $0.27 change; at and above $5.71, 0.25% per $0.09 change. The table is extended if the index falls below $6.07 or rises above $6.70.",
+     "effective": "2026-11-09",
+     "who": "FedEx Ground, Home Delivery and International Ground services",
+     "impact": null
+    }
+   ],
+   "verdict": "new document",
+   "unknowns": [
+    "Prior fuel surcharge percentages and index bands are not available, so any increase or decrease versus the previous table can't be calculated",
+    "Which row of the table applies to current fuel prices is not stated",
+    "Older version not on file"
+   ],
+   "dates": [
+    {
+     "d": "2026-11-09",
+     "w": "FedEx: Domestic and U.S. to Puerto Rico package services fuel surcharge table (jet fuel)",
+     "imp": "info",
+     "fees": [
+      [
+       "FedEx",
+       "Package services table step size and extension rule",
+       "Below $3.51 jet fuel, 0.25% per $0.21 change; at and above $3.51, 0.25% per $0.05 change. The table is extended if the index falls below $4.46 or rises above $4.81."
+      ],
+      [
+       "FedEx",
+       "Domestic Express Freight fuel surcharge table (per rated pound)",
+       "$0.740 per lb. at jet fuel $4.46 to under $4.51, rising to $0.764 per lb. at $4.76 to under $4.81"
+      ],
+      [
+       "FedEx",
+       "Express Freight table step size",
+       "Below $3.51 jet fuel, $0.004 per lb. per $0.21 change; at and above $3.51, $0.004 per lb. per $0.05 change"
+      ],
+      [
+       "FedEx",
+       "Ground, Home Delivery, International Ground and pickup services fuel surcharge table (diesel)",
+       "30.00% at diesel $6.07 to under $6.16, rising 0.25% per $0.09 band to 31.50% at $6.61 to under $6.70"
+      ],
+      [
+       "FedEx",
+       "Ground table step size and extension rule",
+       "Below $5.71 diesel, 0.25% per $0.27 change; at and above $5.71, 0.25% per $0.09 change. The table is extended if the index falls below $6.07 or rises above $6.70."
+      ]
+     ]
+    }
+   ],
+   "kind": "Alert",
+   "src": "FedEx Rate changes hub (spotted by Parcel Pigeon)",
+   "url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/fuel_surcharge_effective_11-9-26.pdf",
+   "srcs": [
+    {
+     "src": "FedEx Rate changes hub",
+     "url": "https://www.fedex.com/en-us/shipping/rate-changes.html"
+    },
+    {
+     "src": "FedEx: fuel_surcharge_effective_11-9-26.pdf",
+     "url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/fuel_surcharge_effective_11-9-26.pdf"
+    }
+   ],
+   "auto": true,
+   "audit": {
+    "verdicts": "new document (fuel_surcharge_effective_11-9-26.pdf), price change",
+    "dropped": 0,
+    "compared": [
+     {
+      "new": "https://www.fedex.com/content/dam/fedex/us-united-states/services/fuel_surcharge_effective_11-9-26.pdf",
+      "old": "https://www.fedex.com/en-us/shipping/fuel-surcharge.html"
+     }
+    ]
+   },
+   "exclusive": true,
+   "primary": true
+  }
+ },
+ {
+  "status": "not material",
+  "date": "2026-12-05",
+  "page": "https://www.fedex.com/en-us/shipping/fuel-surcharge.html",
+  "verdicts": "cosmetic"
+ },
+ {
+  "status": "published",
+  "story": {
+   "id": "wcebd7b607366",
+   "date": "2026-12-05",
+   "c": [
+    "FedEx"
+   ],
+   "title": "FedEx raises Vietnam-to-U.S. import Demand Surcharge to $0.73/$0.54 per lb. from Dec. 1",
+   "sum": "FedEx's updated U.S. import Demand Surcharge sheet (Nov. 24, 2026) raises the Vietnam-to-U.S. rates from Dec. 1, 2026 until further notice. The earlier version kept Vietnam at $0.36 (express/priority/freight) and $0.27 (economy/deferred) from Nov. 2 until further notice. Those rates now run only Nov. 2–Nov. 30, 2026. All other origins, rates and minimum charges are unchanged.",
+   "plain": "Importers shipping from Vietnam to the U.S. pay about double the per-lb. surcharge from Dec. 1. It rises $0.37/lb. on express, priority and priority freight, and $0.27/lb. on economy and deferred freight. The $1 parcel and $50 freight minimums are unchanged.",
+   "imp": "up",
+   "lvl": 2,
+   "cat": "Pricing & GRI",
+   "act": "2026-12-01",
+   "inferred": null,
+   "detected": "2026-12-05",
+   "changes": [
+    {
+     "what": "Vietnam to U.S. Demand Surcharge, International First, Priority Express, Priority, Connect Plus and Priority Freight",
+     "before": "$0.36 per lb., effective Nov. 2, 2026 until further notice",
+     "after": "$0.73 per lb., effective Dec. 1, 2026 until further notice",
+     "effective": "2026-12-01",
+     "who": "Shipments from Vietnam to the U.S. on FedEx International First, Priority Express, Priority, Connect Plus and Priority Freight",
+     "impact": "$0.36 -> $0.73 per lb., +$0.37 per lb."
+    },
+    {
+     "what": "Vietnam to U.S. Demand Surcharge, International Economy, Economy Freight and Deferred Freight",
+     "before": "$0.27 per lb., effective Nov. 2, 2026 until further notice",
+     "after": "$0.54 per lb., effective Dec. 1, 2026 until further notice",
+     "effective": "2026-12-01",
+     "who": "Shipments from Vietnam to the U.S. on FedEx International Economy, Economy Freight and Deferred Freight",
+     "impact": "$0.27 -> $0.54 per lb., +$0.27 per lb."
+    },
+    {
+     "what": "End date of the interim Vietnam rates ($0.36 and $0.27 per lb.)",
+     "before": "Open-ended: effective Nov. 2, 2026 until further notice",
+     "after": "Effective Nov. 2, 2026–Nov. 30, 2026",
+     "effective": "2026-11-30",
+     "who": "Shipments from Vietnam to the U.S.",
+     "impact": "Lower rates now last only through Nov. 30, 2026"
+    }
+   ],
+   "verdict": "price change",
+   "unknowns": [],
+   "dates": [
+    {
+     "d": "2026-11-30",
+     "w": "FedEx: End date of the interim Vietnam rates ($0.36 and $0.27 per lb.)",
+     "imp": "up"
+    },
+    {
+     "d": "2026-12-01",
+     "w": "FedEx: Vietnam to U.S. Demand Surcharge, International First, Priority Express, Priority, Connect Plus and Priority Freight",
+     "imp": "up",
+     "fees": [
+      [
+       "FedEx",
+       "Vietnam to U.S. Demand Surcharge, International Economy, Economy Freight and Deferred Freight",
+       "$0.27 -> $0.54 per lb., +$0.27 per lb."
+      ]
+     ]
+    }
+   ],
+   "kind": "Alert",
+   "src": "FedEx Demand surcharges (spotted by Parcel Pigeon)",
+   "url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/12-1-26_US-Import-Demand-Surcharges.pdf",
+   "srcs": [
+    {
+     "src": "FedEx Demand surcharges",
+     "url": "https://www.fedex.com/en-us/shipping/rate-changes/demand-surcharges.html"
+    },
+    {
+     "src": "FedEx: 12-1-26_US-Import-Demand-Surcharges.pdf",
+     "url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/12-1-26_US-Import-Demand-Surcharges.pdf"
+    }
+   ],
+   "auto": true,
+   "audit": {
+    "verdicts": "price change (12-1-26_US-Import-Demand-Surcharges.pdf), cosmetic",
+    "dropped": 0,
+    "compared": [
+     {
+      "new": "https://www.fedex.com/content/dam/fedex/us-united-states/services/12-1-26_US-Import-Demand-Surcharges.pdf",
+      "old": "https://www.fedex.com/content/dam/fedex/us-united-states/services/11-2-26_US-Import-Demand-Surcharges.pdf"
+     }
+    ]
+   },
+   "exclusive": true,
+   "primary": true
+  }
+ },
+ {
+  "status": "not material",
+  "date": "2026-12-05",
+  "page": "https://assets.ups.com/adobe/assets/urn:aaid:aem:356d938a-4f0a-4c71-b50e-bdd890f50b47/original/as/daily-rates-us-en.pdf",
+  "verdicts": "cosmetic"
+ },
+ {
+  "status": "same as published",
+  "story": {
+   "id": "w9562286494a1",
+   "date": "2026-12-05",
+   "c": [
+    "UPS"
+   ],
+   "title": "UPS moves revised Surge Emergency Fees start date from Nov 12 to Nov 30, 2026",
+   "sum": "UPS's rate updates page now says revised Surge Emergency Fees on selected services and lanes take effect November 30, 2026, instead of November 12, 2026. The notice also moved to the top of the Important Updates list. The Demand Surcharge, Ground Saver 5.9% increase and fuel surcharge notices are unchanged.",
+   "plain": "Shippers using the affected services and lanes have the revised Surge Emergency Fees apply 18 days later than previously posted. The fee amounts are not shown in the page text.",
+   "imp": "down",
+   "lvl": 1,
+   "cat": "Fees & rules",
+   "act": "2026-11-30",
+   "inferred": null,
+   "detected": "2026-12-05",
+   "changes": [
+    {
+     "what": "Effective date of revised Surge Emergency Fees",
+     "before": "Effective November 12, 2026",
+     "after": "Effective November 30, 2026",
+     "effective": "2026-11-30",
+     "who": "Shipments on the selected services and lanes subject to Surge Emergency Fees",
+     "impact": "Start date delayed 18 days (Nov 12 -> Nov 30, 2026)"
+    },
+    {
+     "what": "Placement of the Surge Emergency Fees notice on the page",
+     "before": "Listed after the Ground Saver rate increase notice, before the fuel surcharge notice",
+     "after": "Listed first under Important Updates, ahead of the Demand Surcharge notice",
+     "effective": null,
+     "who": "All readers of the page",
+     "impact": null
+    }
+   ],
+   "verdict": "rule change",
+   "unknowns": [
+    "The revised Surge Emergency Fee amounts and the specific services and lanes are not stated in the page text",
+    "Whether the Nov 30 date replaces the Nov 12 date for all affected lanes is not stated beyond the single notice"
+   ],
+   "dates": [
+    {
+     "d": "2026-11-30",
+     "w": "UPS: Effective date of revised Surge Emergency Fees",
+     "imp": "down"
+    }
+   ],
+   "kind": "Alert",
+   "src": "UPS Rate updates and notices (spotted by Parcel Pigeon)",
+   "url": "https://ups.com/rateupdates",
+   "srcs": [
+    {
+     "src": "UPS Rate updates and notices",
+     "url": "https://ups.com/rateupdates"
+    }
+   ],
+   "auto": true,
+   "audit": {
+    "verdicts": "rule change",
+    "dropped": 0,
+    "compared": []
+   },
+   "exclusive": true,
+   "primary": true
+  },
+  "twin": "w63ccf805303f"
+ },
+ {
+  "status": "published",
+  "story": {
+   "id": "w63ccf805303f",
+   "date": "2026-12-05",
+   "c": [
+    "UPS"
+   ],
+   "title": "UPS pushes back start of revised Surge Emergency Fees from Nov 12 to Nov 30, 2026",
+   "sum": "UPS's Rate and Service Guides page now says revised Surge Emergency Fees on selected services and lanes take effect November 30, 2026. The earlier listing said November 12, 2026. The fee amounts, the Demand Surcharge date (November 22, 2026), the fuel surcharge date (November 16, 2026) and the Ground Saver increase (average net 5.9% on December 21, 2026) are unchanged.",
+   "plain": "Shippers on the affected services and lanes have 18 more days before the revised Surge Emergency Fees apply. The size of the fees is not shown on the page.",
+   "imp": "down",
+   "lvl": 1,
+   "cat": "Fees & rules",
+   "act": "2026-11-30",
+   "inferred": null,
+   "detected": "2026-12-05",
+   "changes": [
+    {
+     "what": "Effective date of revised Surge Emergency Fees on selected services and lanes",
+     "before": "November 12, 2026",
+     "after": "November 30, 2026",
+     "effective": "2026-11-30",
+     "who": "Shipments on the selected services and lanes covered by the revised Surge Emergency Fees",
+     "impact": "Start date moved 18 days later (Nov 12 -> Nov 30, 2026)"
+    }
+   ],
+   "verdict": "price change",
+   "unknowns": [
+    "The amounts of the revised Surge Emergency Fees and which services and lanes are covered are not shown in the page text",
+    "Whether the fee amounts themselves changed along with the date"
+   ],
+   "dates": [
+    {
+     "d": "2026-11-30",
+     "w": "UPS: Effective date of revised Surge Emergency Fees on selected services and lanes",
+     "imp": "down"
+    }
+   ],
+   "kind": "Alert",
+   "src": "UPS Rate and Service Guides (spotted by Parcel Pigeon)",
+   "url": "https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates",
+   "srcs": [
+    {
+     "src": "UPS Rate and Service Guides",
+     "url": "https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates"
+    }
+   ],
+   "auto": true,
+   "audit": {
+    "verdicts": "price change",
+    "dropped": 0,
+    "compared": []
+   },
+   "exclusive": true,
+   "primary": true
+  }
+ },
+ {
+  "status": "not material",
   "date": "2026-11-24",
   "page": "https://www.fedex.com/en-us/shipping/rate-changes/demand-surcharges.html",
   "verdicts": "cosmetic"
