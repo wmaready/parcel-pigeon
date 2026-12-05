@@ -170,9 +170,69 @@ def entries():
         y = next((y for y in clock if y["id"] == l.get("clock")), None)
         if y:
             y["news"] = [s for s in y.get("news") or [] if s not in (l.get("stories") or [])]
+    clock = one_per_change(clock)
     for x in clock:
         x["_stories"] = [stories[i] for i in x.get("news") or [] if i in stories]
     return sorted(clock, key=lambda x: x["d"])
+
+
+# ---------------------------------------------------------------- one entry per change (mirrors clockSame() in index.html)
+_STOP = {"the", "and", "for", "its", "with", "now", "new", "posts", "page", "files", "on", "list", "lists"}
+_TERMS = [("min", r"\bminimum"), ("fuel", r"\bfuel"), ("zone", r"\bzone"), ("wt", r"\bweight|\blbs?\b"), ("hand", r"handling"),
+          ("peak", r"\bpeak|holiday|demand"), ("ship", r"last day to ship")]
+
+
+def _stem(t):
+    return {re.sub(r"(?<=...)s$", "", w) for w in re.findall(r"[a-z0-9$%]+", str(t or "").lower()) if len(w) > 2 and w not in _STOP}
+
+
+def _terms(t):
+    t = str(t or "").lower()
+    return ",".join(sorted(k for k, rx in _TERMS if re.search(rx, t)))
+
+
+def clock_same(a, b):
+    """Two rate clock lines for one change: same day and end, same direction, a company in common, and either mostly the
+    same words or the same headline figure ("USPS 11% fuel surcharge" twice). Different figures of one kind (5.9% vs 7.9%)
+    or a different subject with no shared figure ("rates rise 5.9%" vs "minimums rise to $12.70") stay apart."""
+    if a.get("d") != b.get("d") or (a.get("end") or a.get("d")) != (b.get("end") or b.get("d")) or (a.get("imp") or "up") != (b.get("imp") or "up"):
+        return False
+    co = lambda x: {c.strip().lower() for c in str(x.get("c") or "").split("·") if c.strip() and c.strip().lower() not in ("industry", "regional")}
+    ca, cb = co(a), co(b)
+    if ca and cb and not ca & cb:
+        return False
+    sa, sb = common._service_set(a.get("w")), common._service_set(b.get("w"))     # the same service names the app uses
+    if sa and sb and sa != sb:
+        return False                                  # Ground vs Air: two changes (B10)
+    A, B = _stem(a.get("w")), _stem(b.get("w"))
+    sim = len(A & B) / max(1, min(len(A), len(B)))
+    fa, fb = common._figures(a.get("w")), common._figures(b.get("w"))
+    shared = bool(fa & fb)
+    for kind in ("%", "$"):
+        x = {v for v in fa if (v.endswith("%") if kind == "%" else v.startswith("$"))}
+        y = {v for v in fb if (v.endswith("%") if kind == "%" else v.startswith("$"))}
+        if x and y and not x & y:
+            return False
+    if not shared and sim < 0.7 and _terms(a.get("w")) != _terms(b.get("w")):
+        return False
+    return sim >= 0.5 or (shared and sim >= 0.2)
+
+
+def one_per_change(clock):
+    out = []
+    for x in clock:
+        t = next((y for y in out if clock_same(y, x)), None)
+        if not t:
+            out.append(x)
+            continue
+        t["news"] = list(dict.fromkeys((t.get("news") or []) + (x.get("news") or [])))
+        for k in ("fees", "fx", "note"):
+            if not t.get(k) and x.get(k):
+                t[k] = x[k]
+        if str(t.get("id", "")).startswith("x") and len(str(x.get("w") or "")) > len(str(t.get("w") or "")) and \
+                not re.search(r"\bproposed\b", str(x.get("w")), re.I):
+            t["w"] = x["w"]
+    return out
 
 
 def announced(x):

@@ -4359,7 +4359,7 @@ const PSITE={ups:'ups.com',fedex:'fedex.com',usps:'usps.com',amzship:'shipping.a
   if(fsc.who)fsc.who=fsc.who.map(w=>w[1]==='FedEx Supply Chain'?[w[0],w[1],w[2].replace(' at nearly 150 facilities','')]:w);
   const uu=G('UniUni');if(uu.why)uu.why=uu.why.replace("saying UniUni's losses had exceeded agreed limits","saying UniUni's financial performance had breached operating limits in the agreement");
   if(uu.why)uu.why=uu.why.replace('within 15 business days','within 15 days');
-  Object.assign(G('InPost'),{story:'dl-inpost-fedex',title:'FedEx-led group buys control of InPost',sum:'A consortium of FedEx, private equity firm Advent, founder Rafał Brzoska\'s A&R and PPF offered €15.60 a share for European parcel-locker company InPost, about €7.8 billion. The offer settled Sept. 30, 2026, with about 89.8% of shares tendered.'});
+  Object.assign(G('InPost'),{story:'a318dc3f022f7',title:'FedEx-led group buys control of InPost',sum:'A consortium of FedEx, private equity firm Advent, founder Rafał Brzoska\'s A&R and PPF offered €15.60 a share for European parcel-locker company InPost, about €7.8 billion. The offer settled Sept. 30, 2026, with about 89.8% of shares tendered.'});
 
   /* consultancies and audit firms (TransImpact and peers): their analysis can back a story, but the app labels it
      generically and never names the firm; the link stays so anyone can check it */
@@ -9975,6 +9975,7 @@ function sameEvent(a,b){
 function clockSame(a,b){if(a.d!==b.d||(a.end||a.d)!==(b.end||b.d)||(a.imp||'up')!==(b.imp||'up'))return false;
   const co=x=>new Set(String(x.c||'').split(/\s*·\s*/).map(s=>s.trim().toLowerCase()).filter(s=>s&&!/^(industry|regional)$/.test(s)));
   const A0=co(a),B0=co(b);if(A0.size&&B0.size&&![...A0].some(x=>B0.has(x)))return false;
+  const sa=ooSvc(a.w),sb=ooSvc(b.w);if(sa.size&&sb.size&&!ooSet(sa,sb))return false;   // Ground vs Air: two changes
   const stem=t=>new Set([...ooWords(t)].map(w=>w.replace(/(?<=...)s$/,'')));
   const A=stem(a.w),B=stem(b.w);let k=0;A.forEach(w=>{if(B.has(w))k++});const sim=k/Math.max(1,Math.min(A.size,B.size));
   const fa=ooFigs(a.w),fb=ooFigs(b.w),shared=[...fa].some(x=>fb.has(x));

@@ -49,7 +49,7 @@ def test_unrelated_destination_is_not_verified():
 
 
 @pytest.fixture
-def run(data_dir, monkeypatch):
+def run(data_dir, monkeypatch, frozen_news_day):
     """One news run over three headlines: the 2018 article, the Larsen story linked to the Germany page, and a good one."""
     pages = {"https://mashable.com/2018/02/09/amazon-shipping": MASHABLE,
              "https://www.aboutamazon.eu/news/germany-invest": GERMANY,

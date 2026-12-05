@@ -16,7 +16,7 @@ import filings
 
 MONTH = {m: i for i, m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split(), 1)}
 FEDEX_URLS = ["https://www.fedex.com/en-us/shipping/fuel-surcharge.html", "https://www.fedex.com/en-us/shipping/historical-fuel-surcharge.html"]
-UPS_URL = "https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates/fuel-surcharges.page"
+UPS_URL = "https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates/fuel-surcharges"      # the public address; the ".page" form makes a browser start a file download
 UPS_COLS = ["Domestic Ground Surcharge", "Domestic Air Surcharge", "International Air Export Surcharge", "International Air Import Surcharge",
             "International Ground Export Import Surcharge"]
 DATE = r"([A-Za-z]{3,9})\.?\s+(\d{1,2}),\s+(\d{4})"

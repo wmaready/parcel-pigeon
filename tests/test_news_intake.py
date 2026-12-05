@@ -10,7 +10,7 @@ WORDS = ["alpha", "bravo", "charlie", "delta", "echo", "foxtrot", "golf", "hotel
 
 
 @pytest.fixture
-def news(data_dir, monkeypatch):
+def news(data_dir, monkeypatch, frozen_news_day):
     import news as N
     items = []
     for e in range(23):

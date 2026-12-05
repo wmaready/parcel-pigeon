@@ -101,7 +101,7 @@ def test_rate_clock_add_to_calendar(site, width):
         today = pg.evaluate("() => TODAY")
         app_ids = pg.evaluate("() => DATES.filter(x => (x.imp === 'up' || x.imp === 'down') && !x.verify && (x.end || x.d) >= TODAY).map(x => x.id)")
     text, _ = ratecal.build(today=today)
-    feed = [u.split("@")[0] for u in re.findall(r"^UID:(.*)$", text.replace("\r\n ", ""), re.M) if not u.endswith("-ann@parcel-pigeon")]
+    feed = [u.split("@")[0] for u in re.findall(r"^UID:(.*)$", text.replace("\r\n ", ""), re.M) if "-ann@" not in u]
     assert sorted(feed) == sorted(app_ids)
 
 

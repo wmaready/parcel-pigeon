@@ -203,7 +203,9 @@ def audit(carrier, name, url, old, new, note=""):
 # did not contain this item", "not in the supplied text"). This pass removes them, moves "older version not on file" into
 # unknowns, and reports anything it can't clean so the story is held for a person instead of published.
 ROBOT = re.compile(r"supplied (text|excerpt|document)|\b(new|old) (text|excerpt)s?\b|\bexcerpts?\b|\bthe (NEW|OLD) version\b"
-                   r"|\b(NEW|OLD) TEXT\b|not (found |stated |given |shown )?in the (texts?|source text|document text)\b", re.I)
+                   r"|\b(NEW|OLD) TEXT\b|not (found |stated |given |shown )?in the (texts?|source text|document text)\b"
+                   r"|\bportion of the (release|article|page|filing|post)\b|\b(release|article|text|page|post|filing) (provided|supplied)\b"
+                   r"|\bprovided (text|release|article|page)\b", re.I)
 NO_OLD = re.compile(r"\b(older|earlier|previous|prior) (version|copy)( of [^.;,]{1,40})? (is |was )?(not on file|not available|"
                     r"unavailable|missing|not provided)|\bno (older|earlier|previous|prior) version\b|\bold (text|excerpt|version) "
                     r"(did|does)(n'?t| not) (contain|include|cover|show)|\bnot in the old (text|excerpt|version)\b", re.I)

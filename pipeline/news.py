@@ -16,6 +16,36 @@ MAX_SCREEN = 160              # headlines screened per run (fast model, 20 per c
 PER_FEED = 100                # entries read from each feed or search (Google News returns up to 100)
 KEEP_LIVE = 250
 
+
+def restore_pinned(live):
+    """Stories put back by hand in data/restore.json (M&A card stories that had aged out) join the live feed once, unless
+    the editor has dropped them since; the file is then emptied."""
+    back = load("restore.json", [])
+    if not back:
+        return 0
+    have = {s.get("id") for s in live}
+    dropped = {d if isinstance(d, str) else d.get("id") for d in load("drop.json", [])}
+    add = [s for s in back if isinstance(s, dict) and s.get("id") and s["id"] not in have and s["id"] not in dropped]
+    live.extend(add)
+    live.sort(key=lambda s: s.get("date") or "", reverse=True)
+    save("restore.json", [])
+    if add:
+        print(f"restored {len(add)} M&A card stories: " + "; ".join(s["title"][:50] for s in add))
+    return len(add)
+
+
+def keep_window(live):
+    """The newest KEEP_LIVE stories, plus every older story an M&A card points to (its main story or a timeline step).
+    Those used to age out, leaving cards in M&A whose story was gone from News (Venipak, Stord, ReturnPro, Dec 2026)."""
+    pinned = set()
+    for d in load("deals.json", []):
+        if isinstance(d, dict):
+            pinned.add(d.get("story"))
+            pinned.update(u.get("story") for u in d.get("updates") or [] if isinstance(u, dict))
+    pinned.discard(None)
+    head = live[:KEEP_LIVE]
+    return head + [s for s in live[KEEP_LIVE:] if s.get("id") in pinned]
+
 CATEGORIES = ["Peak season", "Pricing & GRI", "Fees & rules", "Fuel", "Technology & tools", "Carrier strategy", "Postal",
               "Amazon", "Regional & alternative", "Network & operations", "Deals & partnerships", "Labor",
               "Regulation & trade", "International", "Earnings & markets", "Documents", "M&A",
@@ -263,6 +293,10 @@ def subject_tags(story):
     keep = [c for c in tags if c not in BIG_TAGS or (_cos(c) & own)]
     return keep or ["Industry"]
 
+
+# Storylines were switched off in the app (Dec 2026). The steps that spend Claude calls on them (backfill, saga merges,
+# storyline review, Coop's storyline narration) don't run; the code stays in case they come back.
+STORYLINES = False
 
 # ---------------------------------------------------------------- storylines: one subject, one storyline
 def _co(x):
@@ -1201,7 +1235,7 @@ def main():
     cfg = yaml.safe_load((ROOT / "pipeline" / "sources.yaml").read_text())
     live, review, seen = load("news.json", []), load("review.json", []), set(load("seen.json", []))
     threads = load("threads.json", {})
-    if not threads:
+    if not threads and STORYLINES:
         threads = backfill_threads(live)
     primary_only = "--primary" in sys.argv        # the hourly run: company and regulator sources only
     allitems = collect(cfg, primary_only)
@@ -1563,7 +1597,8 @@ def _screen_and_write(cfg, live, review, seen, threads, batch, primary_only, lan
             st["offc"] = True
         else:
             st.pop("offc", None)
-    save("news.json", live[:KEEP_LIVE]); save("review.json", review[:200]); save("seen.json", list(seen)[-6000:])
+    restore_pinned(live)
+    save("news.json", keep_window(live)); save("review.json", review[:200]); save("seen.json", list(seen)[-6000:])
     from common import API_DOWN
     if API_DOWN:
         # the account itself is refusing calls (credit, spend limit, key): tell a person once a day, not just the log
@@ -1882,12 +1917,13 @@ if __name__ == "__main__":
         from scoop import crash_alert
         crash_alert("news.py --primary" if "--primary" in sys.argv else "news.py")
         raise
-    for step in (curate, merge_sagas, review_threads):     # editor passes first, so Coop narrates the cleaned-up storylines
+    for step in (curate,) + ((merge_sagas, review_threads) if STORYLINES else ()):
         try:
             step()
         except Exception as e:
             print(f"{step.__name__} skipped:", e, file=sys.stderr)
-    try:
-        write_beats()
-    except Exception as e:
-        print("storyline narration skipped:", e, file=sys.stderr)
+    if STORYLINES:
+        try:
+            write_beats()
+        except Exception as e:
+            print("storyline narration skipped:", e, file=sys.stderr)

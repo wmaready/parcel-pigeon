@@ -92,9 +92,10 @@ def test_company_page(site):
     assert not wide, wide
 
 
-def test_story_ties_and_storylines(site):
-    """A story sits on the profiles of the companies it is about, not every company it mentions; its map pin goes to the
-    place it names; and UniUni's saga is one storyline on the main list."""
+def test_story_ties(site):
+    """A story sits on the profiles of the companies it is about, not every company it mentions, and its map pin goes to
+    the company it is about. Built-in stories only: live stories age out of news.json, so their ids can't be pinned here.
+    (The UniUni storyline checks left with storylines, Dec 2026.)"""
     pw = pytest.importorskip("playwright.sync_api")
     with pw.sync_playwright() as p:
         b = p.chromium.launch(executable_path=os.environ.get("PP_CHROMIUM") or None)
@@ -103,33 +104,19 @@ def test_story_ties_and_storylines(site):
         pg.on("pageerror", lambda e: errors.append(str(e)))
         pg.route(re.compile(r"^https?://(?!127\.0\.0\.1)"), lambda r: r.abort())
         pg.goto(site, wait_until="load", timeout=60000)
-        pg.wait_for_function("() => typeof PL !== 'undefined' && Object.keys(PL).length > 100 && NEWS.some(n => n.id === 'afb6fa67940a7')"
-                             " && THREADS.uniuni && typeof window.storyHome === 'function'", timeout=60000)
+        pg.wait_for_function("() => typeof PL !== 'undefined' && Object.keys(PL).length > 100 && typeof window.storyHome === 'function'",
+                             timeout=60000)
         ids = lambda co: set(pg.evaluate(f"() => pStories('{co}').map(n => n.id)"))
         amazon, usps = ids("amazon"), ids("usps")
         assert "g09" not in amazon             # DHL eCommerce and USPS deal: a USPS story, Amazon only mentioned
-        # the Feb 2018 "Shipping With Amazon" article (review v5, B16) is off the site through data/drop.json
-        assert pg.evaluate("() => !NEWS.some(n => n.id === 'a418fdd3e6f05')")
         assert "05" not in usps                # Amazon's backup plan, tagged USPS in the built-in data
         assert "h512" not in usps              # Amazon's rural network, which names USPS in passing
         assert {"17", "05"} <= amazon and "g09" in usps
-        # a big-carrier tag stays when the headline names that carrier's family (Blue Dart is DHL's)
-        assert pg.evaluate("() => storyCos(NEWS.find(n => n.id === 'a5e5d0db945cf'), true).includes('dhlexpress')")
-        # pins: the place a story names first, then the company it is about; never a company it only mentions
         home = lambda sid: pg.evaluate(f"() => {{const h = storyHome(NEWS.find(n => n.id === '{sid}')); return h && [h.id, h.city]}}")
-        assert home("accf814d7d663") == ["uniuni", "Tacoma, WA"]
-        # the Tallahassee drone story (its id changes when a newer report of it replaces the older one)
-        talla = pg.evaluate("() => (NEWS.find(n => /Tallahassee/.test(n.title) && /drone/i.test(n.title)) || {}).id")
-        assert talla and home(talla)[1] == "Tallahassee, FL"
         assert home("17")[0] in ("amazon", "amzship")
-        # one UniUni storyline, on the main list, and on UniUni's company page
-        assert pg.evaluate("() => Object.keys(THREADS).filter(k => /uniuni/i.test(k + ' ' + THREADS[k].n))") == ["uniuni"]
-        assert pg.evaluate("() => thrStories('uniuni').length") >= 4
-        assert pg.evaluate("() => coThreads(PL.uniuni).map(x => x.k)") == ["uniuni"]
+        # storylines are off: no storyline chips anywhere in the feed
         pg.click('nav.tabs [data-tab="news"]')
-        pg.evaluate("() => renderStorylines()")
-        main = pg.evaluate("() => [...document.querySelectorAll('#nStory > .stl h3')].map(h => h.textContent)")
-        assert any("UniUni" in t for t in main), main
+        assert pg.evaluate("() => document.querySelectorAll('.stchip, .stmini').length") == 0
         b.close()
     assert not errors, errors[:5]
 
@@ -259,8 +246,10 @@ def test_earnings_chart_and_stock_watch(site, width):
         fdx_due = pg.evaluate("() => EARN_NEXT.some(x => x.c === 'FedEx' && x.d <= TODAY && !x.est && !earnDone(x))")
         fq = pg.evaluate("() => EARN.filter(e => e.company === 'FedEx' && e.d <= TODAY).sort((a, b) => b.d.localeCompare(a.d))[0].q")      # FedEx's newest reported quarter
         fdx_goto = "docs:earnings:FedEx" if fdx_due else f"docs:earnings:FedEx:{fq}"
-        assert [c[0] for c in cards] == [f"docs:earnings:UPS:{uq}", fdx_goto, "docs:earnings:USPS:FY26 Q3", None], cards
-        assert "Next report expected mid-Nov" in cards[2][1], cards
+        usq = pg.evaluate("() => EARN.filter(e => e.company === 'USPS' && e.d <= TODAY).sort((a, b) => b.d.localeCompare(a.d))[0].q")      # USPS's newest quarter on file
+        assert [c[0] for c in cards] == [f"docs:earnings:UPS:{uq}", fdx_goto, f"docs:earnings:USPS:{usq}", None], cards
+        if pg.evaluate("() => TODAY < '2026-11-10'"):
+            assert "Next report expected mid-Nov" in cards[2][1], cards
         assert "Next report Oct 27" not in cards[0][1], cards                     # a call that has happened is never shown as next
         assert pg.evaluate("() => !!document.querySelector('#earnToday .etc:last-child.etshare')")
         assert pg.evaluate("() => document.querySelector('#earnToday h2').textContent === 'Earnings and market'")
@@ -269,7 +258,7 @@ def test_earnings_chart_and_stock_watch(site, width):
         assert links[0] == ["Market report ›", "r03"] and links[1][0].startswith("Pitney Bowes") and "pitneybowes.com" in links[1][1], links
         want = {0: (uq, "Revenue", "Packages a day", "Revenue per package"),
                 1: ("Being added", fq) if fdx_due else (fq, "Revenue", "Packages a day", "Revenue per package"),
-                2: ("FY26 Q3", "$19.9B", "+6.1%", "≈17.1M", "−3.4%", "≈$5.31"),      # USPS: pieces over calendar days, marked ≈; revenue per package = segment revenue over pieces, marked ≈
+                2: ("FY26 Q3", "$19.9B", "+6.1%", "≈17.1M", "−3.4%", "≈$5.31") if usq == "FY26 Q3" else (usq, "Revenue"),      # USPS: pieces over calendar days, marked ≈; revenue per package = segment revenue over pieces, marked ≈
                 3: ("U.S. parcel volume", "2025", "23.1 billion parcels (+3.3%)", "Amazon", "6.9B", "30%", "+9%", "USPS", "6.2B", "27%", "−8.8%",
                     "UPS", "4.3B", "19%", "−8.7%", "FedEx", "3.9B", "17%", "+5.1%", "Others", "1.8B", "8%", "+127%", "Pitney Bowes")}
         for i, ws in want.items():
