@@ -1,5 +1,5 @@
 {
- "cursor": 84,
+ "cursor": 99,
  "docs": {
   "https://m.media-amazon.com/images/G/01/amazonshipping/Guides/US_Service_Guide.pdf": {
    "hash": "2b6d3ac0bc55",
@@ -380,14 +380,14 @@
   },
   "https://www.dhl.com/content/dam/dhl/global/dhl-express/documents/pdf/service-and-rate-guide-us-en.pdf": {
    "n": "2026 DHL Express Service and Rate Guide, U.S.",
-   "fails": 609,
+   "fails": 610,
    "err": "cryptography>=3.1 is required for AES algorithm",
    "blocked": false,
    "last_try": "2026-12-05"
   },
   "https://www.dhl.com/content/dam/dhl/global/dhl-express/documents/pdf/retail-rate-guide-us-en.pdf": {
    "n": "2026 DHL Express U.S. domestic retail rate and service guide",
-   "fails": 609,
+   "fails": 610,
    "err": "cryptography>=3.1 is required for AES algorithm",
    "blocked": false,
    "last_try": "2026-12-05"
@@ -803,7 +803,7 @@
    "first": "2026-10-23",
    "n": "fuelsurcharge-us-en.pdf",
    "hash": "26c3346a9315",
-   "checked": "2026-12-02",
+   "checked": "2026-12-05",
    "snap": {
     "d": "2026-11-12",
     "pdf": "https://delivery-p55671-e392469.adobeaemcloud.com/adobe/assets/urn:aaid:aem:8ea98d87-766b-4135-8267-b9c4d3a6daad/original/as/fuelsurcharge-us-en.pdf",
@@ -1417,7 +1417,7 @@
   "https://assets.ups.com/adobe/assets/urn:aaid:aem:13ea22a9-bd18-49ee-a87c-c3b6f761a002/original/as/us-domestic-fuel-flyer.pdf": {
    "hash": "8ccf18fc37c2",
    "first": "2026-10-26",
-   "checked": "2026-12-02",
+   "checked": "2026-12-05",
    "n": "UPS domestic fuel surcharge tables",
    "snap": {
     "d": "2026-10-26",
@@ -1428,7 +1428,7 @@
   "https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates/fuel-surcharges": {
    "hash": "26c3346a9315",
    "first": "2026-10-26",
-   "checked": "2026-12-02",
+   "checked": "2026-12-05",
    "n": "UPS fuel surcharges page",
    "snap": {
     "d": "2026-11-12",
@@ -1441,7 +1441,7 @@
   "https://www.federalregister.gov/documents/2026/10/20/2026-21421/new-postal-products": {
    "hash": "a3deb984fc43",
    "first": "2026-10-26",
-   "checked": "2026-12-02",
+   "checked": "2026-12-05",
    "n": "Federal Register notice 2026-21421: New Postal Products (91 FR 66370)",
    "snap": {
     "d": "2026-10-26",
@@ -1453,7 +1453,7 @@
   "https://www.federalregister.gov/documents/2026/10/19/2026-21317/new-mailing-standards-for-live-animals": {
    "hash": "5a9c72bb7ccb",
    "first": "2026-10-26",
-   "checked": "2026-12-02",
+   "checked": "2026-12-05",
    "n": "Final rule: Publication 52, Hazardous, Restricted, and Perishable Mail (91 FR 66002) 2026",
    "snap": {
     "d": "2026-11-18",
@@ -1467,7 +1467,7 @@
   "https://public-inspection.federalregister.gov/2026-06162.pdf": {
    "hash": "97f2d2e31dd1",
    "first": "2026-10-26",
-   "checked": "2026-12-02",
+   "checked": "2026-12-05",
    "n": "PRC Order 9490, Docket CP2026-4 (8% temporary increase)",
    "snap": {
     "d": "2026-10-26",
@@ -1478,7 +1478,7 @@
   "https://public-inspection.federalregister.gov/2026-17656.pdf": {
    "hash": "d032e4e6bd31",
    "first": "2026-10-26",
-   "checked": "2026-12-02",
+   "checked": "2026-12-05",
    "n": "PRC Order 9703, Docket CP2026-10 (2026 holiday prices)",
    "snap": {
     "d": "2026-10-26",
@@ -2298,7 +2298,7 @@
   "https://www.federalregister.gov/documents/2026/11/04/2026-22505/international-mail-manual-incorporation-by-reference": {
    "hash": "00356ade2f6e",
    "first": "2026-11-04",
-   "checked": "2026-12-02",
+   "checked": "2026-12-05",
    "n": "International Mail Manual; Incorporation by Reference (Federal Register, 2026)",
    "snap": {
     "d": "2026-11-04",
@@ -2316,10 +2316,10 @@
   },
   "https://about.usps.com/resources/publications.htm?cat=notices": {
    "n": "Notices",
-   "fails": 23,
+   "fails": 24,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
-   "last_try": "2026-12-02"
+   "last_try": "2026-12-05"
   },
   "https://group.dhl.com/content/dam/deutschepostdhl/en/media-relations/events/2026/q3/dhl-group-financial-highlights-q3-2026.pdf": {
    "hash": "d0b4faa9654d",
@@ -2365,14 +2365,14 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 110626 - Postage Statement Draft Redlines.zip": {
    "n": "January 2027 Postage Statements Redlines",
-   "fails": 171,
+   "fails": 172,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-05"
   },
   "https://pe.usps.com/resources/PriceChange/July 2026 - 062626 - Final Postage Statements.zip": {
    "n": "July 2026 Postage Statements",
-   "fails": 171,
+   "fails": 172,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-05"
@@ -2404,7 +2404,7 @@
   "https://pe.usps.com/FederalRegisterNotice/Index": {
    "hash": "e6babc6a9b6c",
    "first": "2026-11-06",
-   "checked": "2026-12-02",
+   "checked": "2026-12-05",
    "n": "Federal Register Notices",
    "snap": {
     "d": "2026-11-06",
@@ -2415,7 +2415,7 @@
   "https://www.federalregister.gov/documents/2026/11/12/2026-23064/authorization-to-manufacture-and-distribute-postage-evidencing-systems": {
    "hash": "12792dfa8fab",
    "first": "2026-11-11",
-   "checked": "2026-12-02",
+   "checked": "2026-12-05",
    "n": "Authorization To Manufacture and Distribute Postage Evidencing Systems (Proposed Rule, 91 FR 72838)",
    "snap": {
     "d": "2026-11-18",
@@ -2466,7 +2466,7 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 11122026 - SKU Price Files - Piped.zip": {
    "n": "January 2027 Price Change - SKU Price Files - Pipe-Delimited",
-   "fails": 89,
+   "fails": 90,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-05"
@@ -2478,7 +2478,7 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 11122026 - Notice 123.zip": {
    "n": "January 2027 Price Files - CSV",
-   "fails": 89,
+   "fails": 90,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-05"
@@ -2553,7 +2553,7 @@
   "https://www.federalregister.gov/documents/2026/11/17/2026-23363/periodic-reporting": {
    "hash": "dc4bfd81a01f",
    "first": "2026-11-20",
-   "checked": "2026-12-02",
+   "checked": "2026-12-05",
    "n": "Periodic Reporting, Notice of proposed rulemaking (Docket No. RM2027-3), 91 FR 73729",
    "snap": {
     "d": "2026-11-20",
@@ -2562,27 +2562,31 @@
    }
   },
   "https://www.federalregister.gov/documents/2026/11/19/2026-23595/domestic-competitive-products-pricing-and-mailing-standards-changes": {
-   "hash": "1fa92b9b6c35",
+   "hash": "8d83601fd89f",
    "first": "2026-11-19",
-   "checked": "2026-12-02",
+   "checked": "2026-12-05",
    "n": "Domestic Competitive Products Pricing and Mailing Standards Changes (2026)",
    "snap": {
-    "d": "2026-11-19",
+    "d": "2026-12-05",
     "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/pdf/2026-23595.pdf",
-    "txt": "data/snapshots/a516eddc83e2/2026-11-19.txt"
+    "txt": "data/snapshots/a516eddc83e2/2026-12-05.txt",
+    "prev_d": "2026-11-19"
    },
-   "last_try": "2026-11-28"
+   "last_try": "2026-11-28",
+   "changed": "2026-12-05"
   },
   "https://www.federalregister.gov/documents/2026/11/23/2026-23783/new-postal-products": {
-   "hash": "5487ea119fb6",
+   "hash": "0e79d9e442a0",
    "first": "2026-11-21",
-   "checked": "2026-12-02",
+   "checked": "2026-12-05",
    "n": "New Postal Products (2026)",
    "snap": {
-    "d": "2026-11-21",
+    "d": "2026-12-05",
     "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-11-23/pdf/2026-23783.pdf",
-    "txt": "data/snapshots/5e131fedee00/2026-11-21.txt"
-   }
+    "txt": "data/snapshots/5e131fedee00/2026-12-05.txt",
+    "prev_d": "2026-11-21"
+   },
+   "changed": "2026-12-05"
   },
   "https://www.federalregister.gov/documents/2026/11/23/2026-23737/product-change-priority-mail-and-usps-ground-advantage-negotiated-service-agreements-priority-mail": {
    "hash": "27c014e59dce",
@@ -2610,19 +2614,34 @@
    "first": "2026-11-24",
    "n": "2027-SHIPMENT-WEIGHT-RATES.pdf",
    "hash": "b3b29bab4248",
-   "checked": "2026-12-05"
+   "checked": "2026-12-05",
+   "snap": {
+    "d": "2026-12-05",
+    "pdf": "https://speedeedelivery.com/files/2027/Rates/2027-SHIPMENT-WEIGHT-RATES.pdf",
+    "txt": "data/snapshots/19e3ef9fe86b/2026-12-05.txt"
+   }
   },
   "https://speedeedelivery.com/files/2027/Rates/2027-STANDARD-RATE-CHART-11X17.pdf": {
    "first": "2026-11-24",
    "n": "2027-STANDARD-RATE-CHART-11X17.pdf",
    "hash": "a6189d9b5dfc",
-   "checked": "2026-12-05"
+   "checked": "2026-12-05",
+   "snap": {
+    "d": "2026-12-05",
+    "pdf": "https://speedeedelivery.com/files/2027/Rates/2027-STANDARD-RATE-CHART-11X17.pdf",
+    "txt": "data/snapshots/59dee7431dab/2026-12-05.txt"
+   }
   },
   "https://speedeedelivery.com/files/2027/Rates/2027-WALK-IN-COUNTER-RATE-CHART-11X17.pdf": {
    "first": "2026-11-24",
    "n": "2027-WALK-IN-COUNTER-RATE-CHART-11X17.pdf",
    "hash": "c08341aa3abb",
-   "checked": "2026-12-05"
+   "checked": "2026-12-05",
+   "snap": {
+    "d": "2026-12-05",
+    "pdf": "https://speedeedelivery.com/files/2027/Rates/2027-WALK-IN-COUNTER-RATE-CHART-11X17.pdf",
+    "txt": "data/snapshots/86ec7e5120ee/2026-12-05.txt"
+   }
   },
   "https://assets.ups.com/adobe/assets/urn:aaid:aem:e8548535-8096-4fa9-9cef-2b81aef7c26c/original/as/year-end-holiday-schedule-us-en.pdf": {
    "hash": "243c233f4aad",
@@ -2662,7 +2681,12 @@
    "first": "2026-12-05",
    "n": "LTL-RATES-2027-VERSION-31.pdf",
    "hash": "798aa4461b65",
-   "checked": "2026-12-05"
+   "checked": "2026-12-05",
+   "snap": {
+    "d": "2026-12-05",
+    "pdf": "https://speedeedelivery.com/files/2027/Rates/LTL-RATES-2027-VERSION-31.pdf",
+    "txt": "data/snapshots/fa83a54163a9/2026-12-05.txt"
+   }
   },
   "https://speedeedelivery.com/wp-content/uploads/2026/11/2027-RATES-LETTER.pdf": {
    "first": "2026-12-05",
@@ -2679,11 +2703,16 @@
    "hash": "291a340b19f4",
    "first": "2026-12-05",
    "checked": "2026-12-05",
-   "n": "International Competitive Services Product and Price Changes (91 FR 76976)"
+   "n": "International Competitive Services Product and Price Changes (91 FR 76976)",
+   "snap": {
+    "d": "2026-12-05",
+    "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24269.pdf",
+    "txt": "data/snapshots/ce4695bdf13d/2026-12-05.txt"
+   }
   },
   "https://speedeedelivery.com/files/2027/Rates/SPDY2027.zip": {
    "n": "2027 Complete Rate Package",
-   "fails": 1,
+   "fails": 2,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-05"

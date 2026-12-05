@@ -304,138 +304,6 @@
   "offc": true
  },
  {
-  "id": "w6ddda5705aa4",
-  "date": "2026-12-05",
-  "c": [
-   "FedEx"
-  ],
-  "title": "FedEx posts domestic fuel surcharge tables effective Nov. 9, 2026",
-  "sum": "FedEx posted domestic fuel surcharge tables effective Nov. 9, 2026. Package services run 34.00% to 35.50% across a jet fuel band of $4.46 to $4.81. Ground, Home Delivery and International Ground services run 30.00% to 31.50% across a diesel band of $6.07 to $6.70.",
-  "plain": "This affects shippers using FedEx domestic package, Express Freight, Ground, Home Delivery and International Ground services, since the surcharge is applied to their shipments. No earlier table is on file, so the size of any change from the prior percentages can't be stated.",
-  "imp": "info",
-  "lvl": 2,
-  "cat": "Fuel",
-  "act": "2026-11-09",
-  "inferred": null,
-  "detected": "2026-12-05",
-  "changes": [
-   {
-    "what": "Domestic and U.S. to Puerto Rico package services fuel surcharge table (jet fuel)",
-    "before": null,
-    "after": "34.00% at jet fuel $4.46 to under $4.51, rising 0.25% per $0.05 band to 35.50% at $4.76 to under $4.81",
-    "effective": "2026-11-09",
-    "who": "FedEx domestic and U.S. to Puerto Rico package shipments",
-    "impact": null
-   },
-   {
-    "what": "Package services table step size and extension rule",
-    "before": null,
-    "after": "Below $3.51 jet fuel, 0.25% per $0.21 change; at and above $3.51, 0.25% per $0.05 change. The table is extended if the index falls below $4.46 or rises above $4.81.",
-    "effective": "2026-11-09",
-    "who": "FedEx domestic package services",
-    "impact": null
-   },
-   {
-    "what": "Domestic Express Freight fuel surcharge table (per rated pound)",
-    "before": null,
-    "after": "$0.740 per lb. at jet fuel $4.46 to under $4.51, rising to $0.764 per lb. at $4.76 to under $4.81",
-    "effective": "2026-11-09",
-    "who": "FedEx domestic and U.S. to Puerto Rico Express Freight shipments",
-    "impact": null
-   },
-   {
-    "what": "Express Freight table step size",
-    "before": null,
-    "after": "Below $3.51 jet fuel, $0.004 per lb. per $0.21 change; at and above $3.51, $0.004 per lb. per $0.05 change",
-    "effective": "2026-11-09",
-    "who": "FedEx domestic Express Freight",
-    "impact": null
-   },
-   {
-    "what": "Ground, Home Delivery, International Ground and pickup services fuel surcharge table (diesel)",
-    "before": null,
-    "after": "30.00% at diesel $6.07 to under $6.16, rising 0.25% per $0.09 band to 31.50% at $6.61 to under $6.70",
-    "effective": "2026-11-09",
-    "who": "FedEx Ground, FedEx Home Delivery, FedEx International Ground and pickup services shipments",
-    "impact": null
-   },
-   {
-    "what": "Ground table step size and extension rule",
-    "before": null,
-    "after": "Below $5.71 diesel, 0.25% per $0.27 change; at and above $5.71, 0.25% per $0.09 change. The table is extended if the index falls below $6.07 or rises above $6.70.",
-    "effective": "2026-11-09",
-    "who": "FedEx Ground, Home Delivery and International Ground services",
-    "impact": null
-   }
-  ],
-  "verdict": "new document",
-  "unknowns": [
-   "Prior fuel surcharge percentages and index bands are not available, so any increase or decrease versus the previous table can't be calculated",
-   "Which row of the table applies to current fuel prices is not stated",
-   "Older version not on file"
-  ],
-  "dates": [
-   {
-    "d": "2026-11-09",
-    "w": "FedEx: Domestic and U.S. to Puerto Rico package services fuel surcharge table (jet fuel)",
-    "imp": "info",
-    "fees": [
-     [
-      "FedEx",
-      "Package services table step size and extension rule",
-      "Below $3.51 jet fuel, 0.25% per $0.21 change; at and above $3.51, 0.25% per $0.05 change. The table is extended if the index falls below $4.46 or rises above $4.81."
-     ],
-     [
-      "FedEx",
-      "Domestic Express Freight fuel surcharge table (per rated pound)",
-      "$0.740 per lb. at jet fuel $4.46 to under $4.51, rising to $0.764 per lb. at $4.76 to under $4.81"
-     ],
-     [
-      "FedEx",
-      "Express Freight table step size",
-      "Below $3.51 jet fuel, $0.004 per lb. per $0.21 change; at and above $3.51, $0.004 per lb. per $0.05 change"
-     ],
-     [
-      "FedEx",
-      "Ground, Home Delivery, International Ground and pickup services fuel surcharge table (diesel)",
-      "30.00% at diesel $6.07 to under $6.16, rising 0.25% per $0.09 band to 31.50% at $6.61 to under $6.70"
-     ],
-     [
-      "FedEx",
-      "Ground table step size and extension rule",
-      "Below $5.71 diesel, 0.25% per $0.27 change; at and above $5.71, 0.25% per $0.09 change. The table is extended if the index falls below $6.07 or rises above $6.70."
-     ]
-    ]
-   }
-  ],
-  "kind": "Alert",
-  "src": "FedEx Rate changes hub (spotted by Parcel Pigeon)",
-  "url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/fuel_surcharge_effective_11-9-26.pdf",
-  "srcs": [
-   {
-    "src": "FedEx Rate changes hub",
-    "url": "https://www.fedex.com/en-us/shipping/rate-changes.html"
-   },
-   {
-    "src": "FedEx: fuel_surcharge_effective_11-9-26.pdf",
-    "url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/fuel_surcharge_effective_11-9-26.pdf"
-   }
-  ],
-  "auto": true,
-  "audit": {
-   "verdicts": "new document (fuel_surcharge_effective_11-9-26.pdf), price change",
-   "dropped": 0,
-   "compared": [
-    {
-     "new": "https://www.fedex.com/content/dam/fedex/us-united-states/services/fuel_surcharge_effective_11-9-26.pdf",
-     "old": "https://www.fedex.com/en-us/shipping/fuel-surcharge.html"
-    }
-   ]
-  },
-  "exclusive": true,
-  "primary": true
- },
- {
   "id": "wcebd7b607366",
   "date": "2026-12-05",
   "c": [
@@ -1881,75 +1749,6 @@
   "unconf": true
  },
  {
-  "id": "a9fbb927a026c",
-  "date": "2026-11-22",
-  "c": [
-   "USPS"
-  ],
-  "cat": "Pricing & GRI",
-  "kind": "News",
-  "title": "Retailers raise free-shipping minimums ahead of USPS 11% fuel surcharge",
-  "sum": "The Cool Down, citing Modern Retail, CNBC and FreightWaves, reported that small retailers are changing free-shipping thresholds and shipping charges as carrier costs rise. Joe & Bella said its conversion rate fell by more than half after it moved its threshold from $75 to $100. USPS has proposed a permanent 11% fuel surcharge and a 5.9% average rate increase, both for Jan. 17.",
-  "imp": "up",
-  "lvl": 2,
-  "plain": "USPS plans an 11% permanent fuel surcharge, replacing the current 8%, and a 5.9% average rate increase on Jan. 17. The surcharge needs Postal Regulatory Commission review before it takes effect.",
-  "why": "A ShipStation poll found 52% of 1,600 small-business decision-makers rate carrier fee and fuel surcharge rises a major challenge.",
-  "score": 4,
-  "tie": "USPS told the Postal Regulatory Commission on Nov. 12 of the permanent 11% fuel surcharge, which replaces the temporary 8% charge imposed in April, and published a final rule on Nov. 19 for the 5.9% increase.",
-  "act": "2027-01-17",
-  "dates": [
-   {
-    "d": "2027-01-17",
-    "w": "USPS permanent fuel surcharge rises to 11% from 8%, pending review",
-    "imp": "up",
-    "fx": null
-   },
-   {
-    "d": "2027-01-17",
-    "w": "USPS average 5.9% increase for competitive shipping services",
-    "imp": "up",
-    "fx": {
-     "t": "gri",
-     "car": "USPS",
-     "pct": 5.9
-    }
-   }
-  ],
-  "added": "2026-11-22T23:42:26Z",
-  "src": "The Cool Down",
-  "url": "https://www.thecooldown.com/green-business/joe-bella-free-shipping-threshold-conversion/",
-  "srcs": [
-   {
-    "src": "The Cool Down",
-    "url": "https://www.thecooldown.com/green-business/joe-bella-free-shipping-threshold-conversion/"
-   }
-  ],
-  "auto": true,
-  "new": "The article adds how small sellers are responding, including higher free-shipping thresholds and a poll of 1,600 small-company decision-makers, with no change to USPS's proposed figures or dates.",
-  "syn": "Small retailers are changing their free-shipping minimums and shipping charges as carrier costs rise, according to reports from Modern Retail, CNBC and FreightWaves summarized by The Cool Down. Joe & Bella said its conversion rate fell by more than half after it raised its free-shipping threshold from $75 to $100. USPS filed notice on Nov. 12 of a permanent 11% fuel surcharge to replace its 8% charge on Jan. 17, along with a 5.9% average increase for Ground Advantage, Parcel Select, Priority Mail and Priority Mail Express. An industry analysis cited in the report lists an average 5.9% UPS increase on Dec. 21 and a FedEx increase on Jan. 4.",
-  "aff": [
-   {
-    "who": "USPS shippers",
-    "what": "Permanent 11% fuel surcharge proposed for Jan. 17, replacing 8%, pending Postal Regulatory Commission review."
-   },
-   {
-    "who": "Ground Advantage, Parcel Select, Priority Mail and Priority ",
-    "what": "Average 5.9% rate increase scheduled for Jan. 17."
-   },
-   {
-    "who": "Small online sellers",
-    "what": "Some raised free-shipping minimums, began calculating shipping on orders under $150, or deducted return shipping from refunds."
-   },
-   {
-    "who": "Small businesses (ShipStation poll)",
-    "what": "52% of 1,600 decision-makers called carrier fee increases and fuel surcharges a major challenge."
-   }
-  ],
-  "exclusive": true,
-  "tried": "2026-12-02",
-  "unconf": true
- },
- {
   "id": "w4d42b194c9f2",
   "date": "2026-11-22",
   "c": [
@@ -2880,60 +2679,6 @@
   ]
  },
  {
-  "id": "ad70e5d1d5b7e",
-  "date": "2026-11-20",
-  "c": [
-   "Amazon"
-  ],
-  "cat": "Regulation & trade",
-  "kind": "News",
-  "title": "Amazon says NYC delivery bill could add up to $5 per order",
-  "sum": "Amazon has shown New York City shoppers a pop-up saying a bill backed by Mayor Zohran Mamdani, the Delivery Protection Act, could raise delivery prices by up to $5 per order, according to Yahoo Finance. The outlet reported the cost could reach up to $664 extra per household per year. Amazon told Moneywise the fee would cover regulatory compliance.",
-  "imp": "watch",
-  "lvl": 1,
-  "plain": "No fee has taken effect, because the bill has not passed. Amazon says New York City customers could face up to $5 more per order if it becomes law.",
-  "why": "The bill would license last-mile delivery firms and require direct hiring, which Amazon says would end its work with more than 40 small delivery businesses in the city.",
-  "score": 5,
-  "tie": "Amazon first sent New York City customers a message on the bill, Intro 518, on Nov. 19, 2026, saying it could add up to $5 per order.",
-  "act": null,
-  "dates": [],
-  "added": "2026-11-21T23:32:30Z",
-  "src": "WSJ",
-  "url": "https://www.wsj.com/business/logistics/amazon-urges-nyc-customers-to-oppose-mamdani-backed-delivery-bill-0461ea54",
-  "srcs": [
-   {
-    "src": "WSJ",
-    "url": "https://www.wsj.com/business/logistics/amazon-urges-nyc-customers-to-oppose-mamdani-backed-delivery-bill-0461ea54"
-   },
-   {
-    "src": "Forbes",
-    "url": "https://www.forbes.com/sites/nathangoldman/2026/11/20/mamdani-amazon-fight-comes-with-a-5-per-order-surcharge-warning/"
-   },
-   {
-    "src": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/economy/policy/articles/amazon-tells-nyc-shoppers-mamdani-193000343.html"
-   }
-  ],
-  "auto": true,
-  "new": "The report adds an up-to-$664 annual household cost figure, the $500 license fee and Amazon's description of the $5 as a compliance cost. It also cites Amazon's count of more than 40 affected delivery businesses and reported opposition spending of over $8 million in 2026; no fee is in effect.",
-  "syn": "Amazon has told New York City shoppers, through a pop-up, that the Delivery Protection Act backed by Mayor Zohran Mamdani could raise delivery prices by up to $5 per order, Yahoo Finance reported. Amazon told Moneywise the charge would be a per-order cost to cover regulatory compliance, and the outlet reported it could cost households up to $664 extra per year. The bill would require last-mile delivery businesses to hold a city license costing $500 per year and to directly employ their delivery workers rather than use contractors. Amazon says it could not keep working with its delivery partners under those terms and would consider moving operations outside the city.",
-  "aff": [
-   {
-    "who": "New York City Amazon customers",
-    "what": "Amazon says the bill could add up to $5 per order; the report cites up to $664 per household per year."
-   },
-   {
-    "who": "Last-mile delivery businesses",
-    "what": "The bill would require a $500 annual city license and direct employment of delivery workers instead of contractors."
-   },
-   {
-    "who": "Amazon's small delivery partners",
-    "what": "Amazon spokesperson Kelly Nantel said the bill would threaten the livelihoods of more than 40 small delivery businesses."
-   }
-  ],
-  "edge": true
- },
- {
   "id": "ae6bb259f8581",
   "date": "2026-11-20",
   "c": [
@@ -3215,55 +2960,6 @@
   "exclusive": true
  },
  {
-  "id": "a3cf9f1f7ed58",
-  "date": "2026-11-19",
-  "c": [
-   "Industry"
-  ],
-  "cat": "Drones & robots",
-  "kind": "News",
-  "title": "Zipline raises $1.5B at $21.5B valuation, passes 2.5M deliveries",
-  "sum": "Inc. reported that Zipline announced in November a $1.5 billion fundraise at a $21.5 billion post-money valuation, bringing total capital raised to $3 billion. The South San Francisco drone company has completed 2.5 million deliveries and operates in 31 U.S. municipalities across Texas, Ohio and Arkansas. Uber and Zipline say they aim for one million deliveries per day by 2029.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "No change to parcel rates or service. Zipline's drone delivery is available in 31 U.S. municipalities across Texas, Ohio and Arkansas, according to Inc.",
-  "why": "Zipline's 31 U.S. municipalities and Uber tie-up show drone delivery moving toward routine use for food, pharmacy and retail orders.",
-  "score": 5,
-  "tie": "Zipline and Uber announced their delivery partnership in August 2026, and Uber Eats began Zipline drone deliveries in Spring, Texas, in November 2026, according to earlier coverage.",
-  "act": null,
-  "dates": [],
-  "added": "2026-11-23T14:46:08Z",
-  "src": "1 Smart Business Story",
-  "url": "https://inc-1-smart-business-story.beehiiv.com/p/amazon-made-drone-delivery-famous-zipline-is-making-it-a-21-billion-business",
-  "srcs": [
-   {
-    "src": "1 Smart Business Story",
-    "url": "https://inc-1-smart-business-story.beehiiv.com/p/amazon-made-drone-delivery-famous-zipline-is-making-it-a-21-billion-business"
-   }
-  ],
-  "auto": true,
-  "thread": "uber-zipline-drones",
-  "upd": 4,
-  "new": "Inc. adds the November $1.5 billion raise at a $21.5 billion valuation, 2.5 million total deliveries and a per-delivery cost below $10; no change to shipper rates or service is stated.",
-  "syn": "Zipline announced in November a $1.5 billion fundraise at a $21.5 billion post-money valuation, bringing total capital raised to $3 billion from investors including Andreessen Horowitz and Sequoia Capital, Inc. reported. The company has completed 2.5 million deliveries and operates in 31 U.S. municipalities across Texas, Ohio and Arkansas, with partners including Walmart, Chipotle, Little Caesars, Cleveland Clinic and Uber. Inc. said per-delivery cost has fallen from $300 in Rwanda in 2016 to below $10, and that Uber and Zipline aim for one million deliveries per day by 2029. Inc. cited PwC estimates that U.S. drone deliveries could grow from about 13 million this year to more than 800 million in 2034.",
-  "aff": [
-   {
-    "who": "Drone delivery customers",
-    "what": "Zipline serves 31 U.S. municipalities in Texas, Ohio and Arkansas; Wonder is to begin Zipline deliveries in Texas next year."
-   },
-   {
-    "who": "Retail and food partners",
-    "what": "Walmart, Chipotle, Little Caesars and Uber work with Zipline in Texas; Cleveland Clinic uses it for prescription deliveries in Ohio."
-   },
-   {
-    "who": "Competing drone operators",
-    "what": "Amazon targets one million drone deliveries by end of 2026; Wing says it passed one million and plans 150 Walmart locations by end of 2027."
-   }
-  ],
-  "edge": true,
-  "exclusive": true
- },
- {
   "id": "a65867ee1ae2e",
   "date": "2026-11-19",
   "c": [
@@ -3288,6 +2984,18 @@
    {
     "src": "About Amazon",
     "url": "https://www.aboutamazon.com/news/policy-news-views/amazon-new-york-city-delivery-protection-act-costs"
+   },
+   {
+    "src": "WSJ",
+    "url": "https://www.wsj.com/business/logistics/amazon-urges-nyc-customers-to-oppose-mamdani-backed-delivery-bill-0461ea54"
+   },
+   {
+    "src": "Forbes",
+    "url": "https://www.forbes.com/sites/nathangoldman/2026/11/20/mamdani-amazon-fight-comes-with-a-5-per-order-surcharge-warning/"
+   },
+   {
+    "src": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/economy/policy/articles/amazon-tells-nyc-shoppers-mamdani-193000343.html"
    }
   ],
   "auto": true,
@@ -3836,52 +3544,6 @@
    }
   ],
   "edge": true
- },
- {
-  "id": "af98e1e81204a",
-  "date": "2026-11-19",
-  "c": [
-   "Regional"
-  ],
-  "cat": "Same-day & gig delivery",
-  "kind": "News",
-  "title": "Tractor Supply adds Uber on-demand delivery at nearly 2,500 stores",
-  "sum": "Tractor Supply and Uber Technologies announced that shoppers can now order from nearly 2,500 Tractor Supply stores for on-demand delivery through Uber, Uber Eats and Postmates, according to Retail Dive. The retailer added its store fleet to Instacart's platform over the summer.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "Consumers can order pet food, garden and lawn supplies, tools and animal care products from nearly 2,500 Tractor Supply stores for on-demand delivery through Uber, Uber Eats and Postmates. The announcement did not state delivery fees.",
-  "why": "Nearly 2,500 stores gain on-demand delivery, extending the retailer's same-day reach into rural, exurban and suburban communities.",
-  "score": 4,
-  "tie": null,
-  "act": null,
-  "dates": [],
-  "added": "2026-11-20T13:03:02Z",
-  "src": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/small-business/articles/tractor-supply-boosts-same-day-155500128.html",
-  "srcs": [
-   {
-    "src": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/small-business/articles/tractor-supply-boosts-same-day-155500128.html"
-   }
-  ],
-  "auto": true,
-  "syn": "Tractor Supply and Uber Technologies announced that nearly 2,500 Tractor Supply stores are now available for on-demand delivery through Uber, Uber Eats and Postmates, according to Retail Dive. The offering covers pet food, garden and lawn supplies, tools and animal care products, and extends on-demand delivery into rural, exurban and suburban communities. Over the summer, the retailer added its store fleet to Instacart's platform. CEO Hal Lawton said digital sales rose approximately 16% in the quarter.",
-  "aff": [
-   {
-    "who": "Tractor Supply shoppers",
-    "what": "Can order from nearly 2,500 stores for on-demand delivery via Uber, Uber Eats and Postmates."
-   },
-   {
-    "who": "Rural, exurban and suburban communities",
-    "what": "Gain on-demand delivery of Tractor Supply products through the Uber partnership."
-   },
-   {
-    "who": "Uber users",
-    "what": "Get access to Tractor Supply's product assortment on the Uber platforms."
-   }
-  ],
-  "edge": true,
-  "exclusive": true
  },
  {
   "id": "w213989b643cf",
@@ -5112,6 +4774,10 @@
    {
     "src": "FedEx Rate changes hub",
     "url": "https://www.fedex.com/en-us/shipping/rate-changes.html"
+   },
+   {
+    "src": "FedEx: fuel_surcharge_effective_11-9-26.pdf",
+    "url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/fuel_surcharge_effective_11-9-26.pdf"
    }
   ],
   "auto": true,
@@ -5656,52 +5322,6 @@
   "exclusive": true,
   "tried": "2026-11-27",
   "unconf": true
- },
- {
-  "id": "abf82fcdf8fa5",
-  "date": "2026-11-17",
-  "c": [
-   "Regional"
-  ],
-  "cat": "Drones & robots",
-  "kind": "News",
-  "title": "Wing starts Walmart drone delivery in Ponchatoula, Louisiana",
-  "sum": "Wing, Alphabet's drone delivery business, is running Walmart deliveries from the Ponchatoula, Louisiana store, the first Walmart location in the state to offer drone delivery, WBRZ reported. Drones deliver within a six-mile radius, Mayor Wesley Daniels said, and Wing's website says it plans to expand to New Orleans in the future.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "Walmart customers near the Ponchatoula, Louisiana store can receive drone deliveries within a six-mile radius. No change to parcel carrier rates or service.",
-  "why": "It is the first Walmart drone delivery site in Louisiana, adding to Amazon's Prime Air service in Baton Rouge and widening drone delivery options in the state.",
-  "score": 4,
-  "tie": "The launch follows Wing's November 2026 announcement of a $125 million Fort Worth plant investment and its Memphis Walmart launch on Nov. 10, 2026.",
-  "act": null,
-  "dates": [],
-  "added": "2026-11-17T13:34:02Z",
-  "src": "WBRZ",
-  "url": "https://www.wbrz.com/news/wing-plans-to-expand-drone-delivery-from-ponchatoula-to-new-orleans-in-the-future/",
-  "srcs": [
-   {
-    "src": "WBRZ",
-    "url": "https://www.wbrz.com/news/wing-plans-to-expand-drone-delivery-from-ponchatoula-to-new-orleans-in-the-future/"
-   },
-   {
-    "src": "WBRZ",
-    "url": "https://www.wbrz.com/news/wing-plans-to-expand-drone-delivery-from-ponchatoula-to-new-orleans-in-the-future"
-   }
-  ],
-  "auto": true,
-  "new": "Wing's Walmart drone delivery reached Ponchatoula, Louisiana, the state's first Walmart drone site, with New Orleans planned; no change to shipper rates, and WBRZ notes FAA drone rules are still in motion.",
-  "syn": "Wing is operating drone deliveries for Walmart from the Ponchatoula, Louisiana store, the first Walmart location in the state to offer the service, according to WBRZ. Drones deliver within a six-mile radius of the store, Mayor Wesley Daniels said. Amazon's Prime Air began service from a Baton Rouge fulfillment center months earlier. Wing's website says it plans to expand to New Orleans in the future.",
-  "aff": [
-   {
-    "who": "Ponchatoula-area Walmart customers",
-    "what": "Drone delivery from the Ponchatoula Walmart within a six-mile radius, run by Wing."
-   },
-   {
-    "who": "New Orleans",
-    "what": "Wing's website says it plans to expand there in the future; no date given."
-   }
-  ],
-  "exclusive": true
  },
  {
   "id": "ad7a220fc1a51",
@@ -6986,54 +6606,6 @@
   "exclusive": true
  },
  {
-  "id": "a764f3ad9ff47",
-  "date": "2026-11-14",
-  "c": [
-   "Regional"
-  ],
-  "cat": "Drones & robots",
-  "kind": "News",
-  "title": "Wing plans Walmart drone delivery at Eastgate store in Ohio's Union Township",
-  "sum": "Wing Aviation is preparing drone delivery of groceries and household items from the Eastgate Walmart in Union Township, Ohio, WKRC reported. The service could begin as soon as the new year, pending township approval of the takeoff-and-landing \"nest\" near the store.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "Customers near the Eastgate Walmart may be able to get small orders of up to about 2.5 pounds by drone, possibly from the new year. This depends on township approval of Wing's nest.",
-  "why": "Wing's Walmart service in the Cincinnati area covers small orders up to about 2.5 pounds, adding to Walmart's drone delivery footprint.",
-  "score": 4,
-  "tie": null,
-  "act": null,
-  "dates": [],
-  "added": "2026-11-14T11:34:52Z",
-  "src": "WKRC",
-  "url": "https://local12.com/news/local/drone-grocery-delivery-could-soon-takeoff-drones-groceries-walmart-shop-shopping-eastgate-union-township-air-flight-flying-tech-technology-development-cincinnati-ohio",
-  "srcs": [
-   {
-    "src": "WKRC",
-    "url": "https://local12.com/news/local/drone-grocery-delivery-could-soon-takeoff-drones-groceries-walmart-shop-shopping-eastgate-union-township-air-flight-flying-tech-technology-development-cincinnati-ohio"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-14",
-  "new": "Wing is expected to start drone delivery from the Eastgate Walmart in Ohio, possibly by the new year, adding a local launch to the scale-up for small orders of up to about 2.5 pounds.",
-  "syn": "Wing Aviation is preparing drone delivery from the Eastgate Walmart in Union Township, Ohio, WKRC reported. The service could start as soon as the new year and may be among the first of its kind in the Tri-State area. The drones fly within a six-mile radius at up to 55 mph and carry items weighing up to about 2.5 pounds, so the service suits smaller orders. Township approval of the nest is expected to be a formality, and only the FAA can regulate the drones once they are airborne.",
-  "aff": [
-   {
-    "who": "Eastgate Walmart customers",
-    "what": "Drone delivery of groceries and household items could begin as soon as the new year, within a six-mile radius."
-   },
-   {
-    "who": "Order size",
-    "what": "Drones carry items weighing up to about 2.5 pounds, so the service is for smaller orders rather than full grocery lists."
-   },
-   {
-    "who": "Union Township residents",
-    "what": "Wing says its drones fly around 150 feet up and stay under 70 decibels at their lowest point, only briefly."
-   }
-  ],
-  "edge": true,
-  "exclusive": true
- },
- {
   "id": "aabf6888dc29f",
   "date": "2026-11-14",
   "c": [
@@ -7508,110 +7080,6 @@
     }
    ]
   }
- },
- {
-  "id": "wfd6617806a78",
-  "date": "2026-11-13",
-  "c": [
-   "USPS"
-  ],
-  "title": "USPS posts proposed January 2027 price files and SKU price files",
-  "sum": "The USPS Price Change Center for the price change effective January 17, 2027 now lists proposed price files (Excel and CSV), a price files change log, SKU price files (Excel and pipe-delimited) and a July 2026 SKU Delta Report, all revised 11/12/2026. Previously only the January 2027 Postage Statements redlines and change log were listed. The postage statements redlines now carry a \"Proposed\" status.",
-  "plain": "Shippers and software vendors that rate small parcels with USPS price files can now access the proposed January 2027 prices and SKU-level data. The page does not state price amounts, so the size of any increase cannot be determined from it.",
-  "imp": "watch",
-  "lvl": 2,
-  "cat": "Pricing & GRI",
-  "act": "2027-01-17",
-  "inferred": null,
-  "detected": "2026-11-13",
-  "changes": [
-   {
-    "what": "January 2027 Price File posted (Excel and CSV formats)",
-    "before": null,
-    "after": "Listed as Proposed, revised 11/12/2026",
-    "effective": "2027-01-17",
-    "who": "All shippers using USPS prices, and rating software vendors",
-    "impact": null
-   },
-   {
-    "what": "January 2027 Price Files Change Log posted",
-    "before": null,
-    "after": "Listed, revised 11/12/2026",
-    "effective": "2027-01-17",
-    "who": "Shippers comparing the new prices with current ones",
-    "impact": null
-   },
-   {
-    "what": "USPS SKU Price Files posted (Excel and pipe-delimited)",
-    "before": null,
-    "after": "Listed as Proposed, revised 11/12/2026",
-    "effective": "2027-01-17",
-    "who": "Shippers and systems that load SKU-level USPS prices",
-    "impact": null
-   },
-   {
-    "what": "July 2026 SKU Delta Report posted",
-    "before": null,
-    "after": "Listed as Proposed, revised 11/12/2026",
-    "effective": null,
-    "who": "Shippers and systems tracking SKU changes",
-    "impact": null
-   },
-   {
-    "what": "Status of the January 2027 Postage Statements Redlines",
-    "before": "No status shown",
-    "after": "Proposed (revised date unchanged, 11/06/2026)",
-    "effective": "2027-01-17",
-    "who": "Mailers using postage statements",
-    "impact": null
-   }
-  ],
-  "verdict": "new document",
-  "unknowns": [
-   "Actual proposed price amounts are not shown on the page; they are in the linked files",
-   "Older version not on file"
-  ],
-  "dates": [
-   {
-    "d": "2027-01-17",
-    "w": "USPS: January 2027 Price File posted (Excel and CSV formats)",
-    "imp": "info",
-    "fees": [
-     [
-      "USPS",
-      "January 2027 Price Files Change Log posted",
-      "Listed, revised 11/12/2026"
-     ],
-     [
-      "USPS",
-      "USPS SKU Price Files posted (Excel and pipe-delimited)",
-      "Listed as Proposed, revised 11/12/2026"
-     ],
-     [
-      "USPS",
-      "Status of the January 2027 Postage Statements Redlines",
-      "Proposed (revised date unchanged, 11/06/2026)"
-     ]
-    ]
-   }
-  ],
-  "kind": "Alert",
-  "src": "USPS Price change center (spotted by Parcel Pigeon)",
-  "url": "https://pe.usps.com/PriceChange/Index",
-  "srcs": [
-   {
-    "src": "USPS Price change center",
-    "url": "https://pe.usps.com/PriceChange/Index"
-   }
-  ],
-  "auto": true,
-  "audit": {
-   "verdicts": "new document",
-   "dropped": 0,
-   "compared": []
-  },
-  "exclusive": true,
-  "primary": true
  },
  {
   "id": "a0740b56c6649",
@@ -8246,6 +7714,10 @@
    {
     "src": "Yahoo Finance",
     "url": "https://finance.yahoo.com/small-business/articles/retailer-raises-free-shipping-minimum-120700085.html"
+   },
+   {
+    "src": "The Cool Down",
+    "url": "https://www.thecooldown.com/green-business/joe-bella-free-shipping-threshold-conversion/"
    }
   ],
   "auto": true,
@@ -8271,8 +7743,7 @@
    }
   ],
   "edge": true,
-  "exclusive": true,
-  "unconf": true
+  "exclusive": true
  },
  {
   "id": "a9fbb927a026c",
@@ -8804,107 +8275,14 @@
    {
     "src": "Chain Store Age",
     "url": "https://chainstoreage.com/tractor-supply-company-adds-new-third-party-delivery-partner"
+   },
+   {
+    "src": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/small-business/articles/tractor-supply-boosts-same-day-155500128.html"
    }
   ],
   "auto": true,
   "ann": "2026-11-12"
- },
- {
-  "id": "af027f4014177",
-  "date": "2026-11-12",
-  "c": [
-   "USPS"
-  ],
-  "cat": "Pricing & GRI",
-  "kind": "News",
-  "title": "USPS files permanent 11% fuel surcharge, 5.9% rate rise for Jan. 17",
-  "sum": "The U.S. Postal Service told the Postal Regulatory Commission on Nov. 12 it plans a permanent 11% fuel surcharge and a 5.9% average increase for domestic shipping services, scheduled for Jan. 17, 2027. The surcharge replaces the temporary 8% charge imposed in April, and the Postal Regulatory Commission must review the changes before they take effect.",
-  "imp": "up",
-  "lvl": 3,
-  "plain": "If the Postal Regulatory Commission allows it, domestic USPS package prices rise 5.9% on average and an 11% fuel surcharge on base postage starts Jan. 17, 2027. International prices rise 7.9% on average, without the surcharge.",
-  "why": "Applies to Priority Mail, Priority Mail Express, Ground Advantage and Parcel Select shippers; the surcharge becomes permanent.",
-  "score": 7,
-  "tie": "The temporary 8% transportation surcharge took effect in April 2026, and USPS disclosed plans for an 8% fuel surcharge in October 2026, according to the sources.",
-  "act": "2027-01-17",
-  "dates": [
-   {
-    "d": "2027-01-17",
-    "w": "USPS domestic shipping prices rise 5.9% on average",
-    "imp": "up",
-    "fx": {
-     "t": "gri",
-     "car": "USPS",
-     "pct": 5.9
-    }
-   },
-   {
-    "d": "2027-01-17",
-    "w": "Permanent 11% USPS fuel surcharge replaces temporary 8% charge",
-    "imp": "up",
-    "fx": null
-   }
-  ],
-  "added": "2026-11-22T17:55:33Z",
-  "src": "CNBC",
-  "url": "https://www.cnbc.com/2026/11/12/usps-fuel-surcharge-package-deliveries.html",
-  "srcs": [
-   {
-    "src": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/12/usps-fuel-surcharge-package-deliveries.html"
-   },
-   {
-    "src": "FreightWaves",
-    "url": "https://www.freightwaves.com/news/usps-to-add-11-permanent-fuel-surcharge-along-with-parcel-rate-hike"
-   },
-   {
-    "src": "Quartz",
-    "url": "https://qz.com/usps-permanent-fuel-surcharge-shipping-rates-111326"
-   },
-   {
-    "src": "Wisevoter",
-    "url": "https://wisevoter.com/world/us/2026/11/22/usps-proposes-11-percent-fuel-surcharge"
-   },
-   {
-    "src": "Supply Chain Dive",
-    "url": "https://www.supplychaindive.com/news/usps-readies-2027-rate-increase-permanent-fuel-surcharge/874524/"
-   },
-   {
-    "src": "Logistics Management",
-    "url": "https://www.logisticsmgmt.com/article/usps_is_set_to_make_fuel_surcharge_permanent_raise_parcel_prices_5.9_in_2027"
-   },
-   {
-    "src": "The Hill",
-    "url": "https://thehill.com/business/6219224-usps-fuel-surcharge-2027/"
-   },
-   {
-    "src": "NewsNation",
-    "url": "https://www.newsnationnow.com/business/your-money/usps-fuel-surcharge-price-increase-2027/"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-12",
-  "thread": "usps-fuel-surcharge",
-  "upd": 3,
-  "new": "Coverage adds that the 11% surcharge applies to base postage only, excludes international products and will be reevaluated in July 2027, with new fees and a 7.9% international average increase also proposed.",
-  "syn": "USPS filed a proposal with the Postal Regulatory Commission on Nov. 12 to make its fuel surcharge permanent at 11%, up from the temporary 8% charge in place since April. Domestic prices for Priority Mail, Priority Mail Express, USPS Ground Advantage and Parcel Select would rise 5.9% on average, and international prices 7.9% on average. The Board of Governors approved the changes, which are scheduled for Jan. 17, 2027 pending commission review. USPS cited higher diesel costs and declining mail volume.",
-  "aff": [
-   {
-    "who": "Domestic package shippers",
-    "what": "Prices rise 5.9% on average for four services from Jan. 17, 2027, if approved."
-   },
-   {
-    "who": "Shippers paying the fuel surcharge",
-    "what": "11% of base postage, up from the temporary 8%; to be reevaluated in July 2027, FreightWaves reported."
-   },
-   {
-    "who": "International shippers",
-    "what": "Prices rise 7.9% on average; the fuel surcharge does not apply to international products at this time."
-   },
-   {
-    "who": "Shippers using special services",
-    "what": "Some competitive special service prices rise and new fees are introduced, USPS said."
-   }
-  ]
  },
  {
   "id": "w08701235bf24",
@@ -8996,113 +8374,18 @@
    {
     "src": "UPS: fuelsurcharge-us-en.pdf",
     "url": "https://assets.ups.com/adobe/assets/urn:aaid:aem:8ea98d87-766b-4135-8267-b9c4d3a6daad/original/as/fuelsurcharge-us-en.pdf"
-   }
-  ],
-  "auto": true,
-  "audit": {
-   "verdicts": "price change (fuelsurcharge-us-en.pdf), price change",
-   "dropped": 0,
-   "compared": [
-    {
-     "new": "https://assets.ups.com/adobe/assets/urn:aaid:aem:8ea98d87-766b-4135-8267-b9c4d3a6daad/original/as/fuelsurcharge-us-en.pdf",
-     "old": "https://delivery-p55671-e392469.adobeaemcloud.com/adobe/assets/urn:aaid:aem:8ea98d87-766b-4135-8267-b9c4d3a6daad/original/as/fuelsurcharge-us-en.pdf"
-    }
-   ]
-  },
-  "offc": true
- },
- {
-  "id": "w4657840c16ef",
-  "date": "2026-11-12",
-  "c": [
-   "UPS"
-  ],
-  "title": "UPS raises fuel surcharge table percentages for Nov 16, 2026 (Ground and Domestic Air)",
-  "sum": "UPS posted new fuel surcharge tables effective November 16, 2026, replacing the November 2, 2026 tables. At the same fuel price, the Ground Domestic/Ground Saver and Domestic Air percentages are each 0.50 points higher than before. The new tables also start at lower fuel prices. The same file now includes an International Ground Export/Import table.",
-  "plain": "Ground, Ground Saver and domestic air shippers pay a surcharge 0.50 percentage points higher at any given index price. The surcharge each week still depends on the EIA price. International ground shippers get a new table to apply.",
-  "imp": "up",
-  "lvl": 2,
-  "cat": "Fuel",
-  "act": "2026-11-16",
-  "inferred": null,
-  "detected": "2026-11-12",
-  "changes": [
-   {
-    "what": "UPS Ground Domestic / Ground Saver fuel surcharge table: same diesel price band now carries a higher percentage",
-    "before": "$5.53 to $5.80 diesel band = 28.50% (table effective Nov 2, 2026); the $5.80-$5.89 band was 28.75%",
-    "after": "$5.53 to $5.80 diesel band = 29.00% (table effective Nov 16, 2026); the $5.80-$5.89 band is 29.25%",
-    "effective": "2026-11-16",
-    "who": "UPS Ground, Ground Saver and other services using the Ground Domestic fuel surcharge",
-    "impact": "+0.50 percentage points at the same diesel price (e.g. 28.50% -> 29.00%)"
    },
-   {
-    "what": "UPS Domestic Air fuel surcharge table: same jet fuel price band now carries a higher percentage",
-    "before": "$4.06 to $4.11 jet fuel band = 31.50% (table effective Nov 2, 2026)",
-    "after": "$4.06 to $4.11 jet fuel band = 32.00% (table effective Nov 16, 2026)",
-    "effective": "2026-11-16",
-    "who": "UPS Next Day Air, 2nd Day Air, 3 Day Select and other services using the Domestic Air fuel surcharge",
-    "impact": "+0.50 percentage points at the same jet fuel price (e.g. 31.50% -> 32.00%)"
-   },
-   {
-    "what": "Table ranges shifted down: the Ground table now starts at $4.99 (28.50%) and the Domestic Air table at $3.76 (30.50%)",
-    "before": "Ground table started at $5.53 (28.50%); Domestic Air table started at $4.06 (31.50%)",
-    "after": "Ground table starts at $4.99 (28.50%); Domestic Air table starts at $3.76 (30.50%)",
-    "effective": "2026-11-16",
-    "who": "Ground and Domestic Air shippers",
-    "impact": "Each table now covers lower fuel prices; the 28.50% Ground band is now $4.99-$5.26"
-   },
-   {
-    "what": "UPS International Ground Export/Import fuel surcharge table published, effective Nov 16, 2026",
-    "before": null,
-    "after": "Table runs from $5.30-$5.42 at 28.75% up to $6.74-$6.86 at 31.75%, in $0.12 diesel price steps",
-    "effective": "2026-11-16",
-    "who": "UPS International Ground Export and Import shipments",
-    "impact": null
-   }
-  ],
-  "verdict": "price change",
-  "unknowns": [
-   "Older version not on file"
-  ],
-  "dates": [
-   {
-    "d": "2026-11-16",
-    "w": "UPS: UPS Ground Domestic / Ground Saver fuel surcharge table: same diesel price band now carries a higher percentage",
-    "imp": "up",
-    "fees": [
-     [
-      "UPS",
-      "UPS Domestic Air fuel surcharge table: same jet fuel price band now carries a higher percentage",
-      "+0.50 percentage points at the same jet fuel price (e.g. 31.50% -> 32.00%)"
-     ],
-     [
-      "UPS",
-      "Table ranges shifted down: the Ground table now starts at $4.99 (28.50%) and the Domestic Air table at $3.76 (30.50%)",
-      "Each table now covers lower fuel prices; the 28.50% Ground band is now $4.99-$5.26"
-     ],
-     [
-      "UPS",
-      "UPS International Ground Export/Import fuel surcharge table published, effective Nov 16, 2026",
-      "Table runs from $5.30-$5.42 at 28.75% up to $6.74-$6.86 at 31.75%, in $0.12 diesel price steps"
-     ]
-    ]
-   }
-  ],
-  "kind": "Alert",
-  "src": "UPS Rate and Service Guides (spotted by Parcel Pigeon)",
-  "url": "https://assets.ups.com/adobe/assets/urn:aaid:aem:8ea98d87-766b-4135-8267-b9c4d3a6daad/original/as/fuelsurcharge-us-en.pdf",
-  "srcs": [
    {
     "src": "UPS Rate and Service Guides",
     "url": "https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates"
    },
    {
-    "src": "UPS: fuelsurcharge-us-en.pdf",
-    "url": "https://assets.ups.com/adobe/assets/urn:aaid:aem:8ea98d87-766b-4135-8267-b9c4d3a6daad/original/as/fuelsurcharge-us-en.pdf"
-   },
-   {
     "src": "UPS: UPS fuel surcharges page",
     "url": "https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates/fuel-surcharges"
+   },
+   {
+    "src": "UPS: UPS fuel surcharge rate-change flyer (PDF)",
+    "url": "https://delivery-p55671-e392469.adobeaemcloud.com/adobe/assets/urn:aaid:aem:8ea98d87-766b-4135-8267-b9c4d3a6daad/original/as/fuelsurcharge-us-en.pdf"
    }
   ],
   "auto": true,
@@ -9116,8 +8399,6 @@
     }
    ]
   },
-  "exclusive": true,
-  "primary": true,
   "offc": true
  },
  {
@@ -9177,149 +8458,6 @@
   "primary": true
  },
  {
-  "id": "wa61ef102d1b2",
-  "date": "2026-11-12",
-  "c": [
-   "UPS"
-  ],
-  "title": "UPS raises fuel surcharge tables for Nov 16, 2026 and adds international tables",
-  "sum": "UPS's fuel surcharge flyer now shows tables effective November 16, 2026, replacing the November 2, 2026 tables. At the same diesel or jet fuel price, the Ground/Ground Saver and Domestic Air percentages are 0.50 points higher (for example, diesel $5.80-$5.89: 28.75% -> 29.25%). The flyer also lists International Ground Export/Import and International Air-Export fuel tables.",
-  "plain": "Shippers using UPS Ground, Ground Saver or domestic Air services pay a surcharge 0.50 points higher at any given fuel price. International Ground and Air export/import shippers can now see the surcharge tables UPS is publishing for the same date.",
-  "imp": "up",
-  "lvl": 2,
-  "cat": "Guide changes",
-  "act": "2026-11-16",
-  "inferred": null,
-  "detected": "2026-11-12",
-  "changes": [
-   {
-    "what": "UPS Ground Domestic and Ground Saver fuel surcharge table, same diesel price band",
-    "before": "28.75% for diesel at least $5.80 but less than $5.89",
-    "after": "29.25% for diesel at least $5.80 but less than $5.89",
-    "effective": "2026-11-16",
-    "who": "UPS Ground and UPS Ground Saver shipments",
-    "impact": "+0.50 percentage points at the same diesel price band (28.75% -> 29.25%)"
-   },
-   {
-    "what": "UPS Ground Domestic and Ground Saver table start point shifted lower",
-    "before": "Table starts at $5.53 diesel, 28.50% surcharge",
-    "after": "Table starts at $4.99 diesel, 28.50% surcharge",
-    "effective": "2026-11-16",
-    "who": "UPS Ground and UPS Ground Saver shipments",
-    "impact": "The 28.50% rate now applies at a diesel price $0.54 lower; bands run 0.50 points higher at equal prices"
-   },
-   {
-    "what": "UPS Domestic Air fuel surcharge table, same jet fuel price band",
-    "before": "31.50% for jet fuel at least $4.06 but less than $4.11",
-    "after": "32.00% for jet fuel at least $4.06 but less than $4.11",
-    "effective": "2026-11-16",
-    "who": "UPS Next Day Air, 2nd Day Air and 3 Day Select services and Hundredweight Air",
-    "impact": "+0.50 percentage points at the same jet fuel price band (31.50% -> 32.00%)"
-   },
-   {
-    "what": "UPS Domestic Air table start point shifted lower",
-    "before": "Table starts at $4.06 jet fuel, 31.50% surcharge",
-    "after": "Table starts at $3.76 jet fuel, 30.50% surcharge",
-    "effective": "2026-11-16",
-    "who": "UPS domestic air shipments",
-    "impact": "Table now begins $0.30 lower in jet fuel price"
-   },
-   {
-    "what": "Effective date of the fuel surcharge tables",
-    "before": "Tables effective November 2, 2026",
-    "after": "Tables effective November 16, 2026",
-    "effective": "2026-11-16",
-    "who": "All shippers subject to the listed UPS fuel surcharges",
-    "impact": "Two weeks later than the prior flyer"
-   },
-   {
-    "what": "UPS International Ground Export Import fuel surcharge table listed",
-    "before": null,
-    "after": "Table starts at $5.30 diesel with a 28.75% surcharge, rising 0.25 points per $0.12 band",
-    "effective": "2026-11-16",
-    "who": "UPS International Ground export and import shipments",
-    "impact": null
-   },
-   {
-    "what": "UPS International Air-Export fuel surcharge table listed",
-    "before": null,
-    "after": "Table starts at $3.83 jet fuel with a 42.00% surcharge, rising 0.25 points per $0.04 band",
-    "effective": "2026-11-16",
-    "who": "UPS International Air export shipments",
-    "impact": null
-   }
-  ],
-  "verdict": "price change",
-  "unknowns": [
-   "The weekly surcharge in force on any date depends on the EIA fuel price published that week, which the flyer does not state",
-   "Older version not on file"
-  ],
-  "dates": [
-   {
-    "d": "2026-11-16",
-    "w": "UPS: UPS Ground Domestic and Ground Saver fuel surcharge table, same diesel price band",
-    "imp": "up",
-    "fees": [
-     [
-      "UPS",
-      "UPS Ground Domestic and Ground Saver table start point shifted lower",
-      "The 28.50% rate now applies at a diesel price $0.54 lower; bands run 0.50 points higher at equal prices"
-     ],
-     [
-      "UPS",
-      "UPS Domestic Air fuel surcharge table, same jet fuel price band",
-      "+0.50 percentage points at the same jet fuel price band (31.50% -> 32.00%)"
-     ],
-     [
-      "UPS",
-      "UPS Domestic Air table start point shifted lower",
-      "Table now begins $0.30 lower in jet fuel price"
-     ],
-     [
-      "UPS",
-      "Effective date of the fuel surcharge tables",
-      "Two weeks later than the prior flyer"
-     ],
-     [
-      "UPS",
-      "UPS International Ground Export Import fuel surcharge table listed",
-      "Table starts at $5.30 diesel with a 28.75% surcharge, rising 0.25 points per $0.12 band"
-     ],
-     [
-      "UPS",
-      "UPS International Air-Export fuel surcharge table listed",
-      "Table starts at $3.83 jet fuel with a 42.00% surcharge, rising 0.25 points per $0.04 band"
-     ]
-    ]
-   }
-  ],
-  "kind": "Alert",
-  "exclusive": false,
-  "src": "UPS",
-  "url": "https://delivery-p55671-e392469.adobeaemcloud.com/adobe/assets/urn:aaid:aem:8ea98d87-766b-4135-8267-b9c4d3a6daad/original/as/fuelsurcharge-us-en.pdf",
-  "srcs": [
-   {
-    "src": "UPS: UPS fuel surcharge rate-change flyer (PDF)",
-    "url": "https://delivery-p55671-e392469.adobeaemcloud.com/adobe/assets/urn:aaid:aem:8ea98d87-766b-4135-8267-b9c4d3a6daad/original/as/fuelsurcharge-us-en.pdf"
-   },
-   {
-    "src": "UPS Rate and Service Guides",
-    "url": "https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates"
-   }
-  ],
-  "auto": true,
-  "audit": {
-   "verdicts": "price change",
-   "dropped": 0,
-   "compared": [
-    {
-     "new": "https://delivery-p55671-e392469.adobeaemcloud.com/adobe/assets/urn:aaid:aem:8ea98d87-766b-4135-8267-b9c4d3a6daad/original/as/fuelsurcharge-us-en.pdf",
-     "old": "https://delivery-p55671-e392469.adobeaemcloud.com/adobe/assets/urn:aaid:aem:8ea98d87-766b-4135-8267-b9c4d3a6daad/original/as/fuelsurcharge-us-en.pdf (previous version)"
-    }
-   ]
-  }
- },
- {
   "id": "a0e59bd224142",
   "date": "2026-11-11",
   "c": [
@@ -9356,6 +8494,10 @@
    {
     "src": "The National Law Review",
     "url": "https://natlawreview.com/press-releases/serve-robotics-opens-its-robot-delivery-network-anyone-build"
+   },
+   {
+    "src": "Robotics & Automation News",
+    "url": "https://roboticsandautomationnews.com/2026/11/15/serve-robotics-opens-autonomous-delivery-network-to-developers-and-businesses/107169/"
    }
   ],
   "auto": true,
@@ -9740,99 +8882,6 @@
   ]
  },
  {
-  "id": "a8369bb04fbee",
-  "date": "2026-11-11",
-  "c": [
-   "Amazon"
-  ],
-  "cat": "Drones & robots",
-  "kind": "News",
-  "title": "Nampa asks Amazon for Prime Air drone flight data",
-  "sum": "The City of Nampa, Idaho, has asked Amazon for flight data on Prime Air drones that began flying over the city on October 30, BoiseDev reported on November 11. Communications director Amy Bowman said the city has received about 20 to 25 emails and calls from residents. Nampa holds the conditional use permit for Amazon's launch pad, which its Planning and Zoning Commission approved 6-1 on May 26.",
-  "imp": "watch",
-  "lvl": 1,
-  "plain": "No change to delivery prices or fees. Amazon's drone flights around Nampa continue while the city reviews compliance with the hub's permit.",
-  "why": "Shows how a city that issued a drone hub's permit can seek flight data and review compliance, while other cities say they are preempted.",
-  "score": 4,
-  "tie": "Amazon opened its Prime Air site in Markham, Illinois, in November 2026 with a 7.5-mile eligibility radius, the same radius cited for the Nampa delivery area.",
-  "act": null,
-  "dates": [],
-  "added": "2026-11-12T00:54:23Z",
-  "src": "DroneXL",
-  "url": "https://dronexl.co/2026/11/11/amazon-drones-nampa-complaints-flight-data-permit/",
-  "srcs": [
-   {
-    "src": "DroneXL",
-    "url": "https://dronexl.co/2026/11/11/amazon-drones-nampa-complaints-flight-data-permit/"
-   }
-  ],
-  "auto": true,
-  "new": "Nampa, which holds the hub's conditional use permit, has asked Amazon for flight data after resident noise complaints; no rates or fees change for shippers.",
-  "syn": "The City of Nampa, Idaho, has asked Amazon for flight data on Prime Air drones that began flying over the city on October 30, and city staff visited the area last week, BoiseDev reported on November 11. Communications director Amy Bowman said Nampa has received about 20 to 25 emails and calls, and the city is in communication with Amazon about complying with the conditional use permit it holds for the launch pad. The commission approved that permit 6-1 on May 26, and the city's planning director said then that it can be revoked. BoiseDev quotes no city finding that Amazon has broken the permit's terms. The case shows how drone noise complaints are handled where a city holds the hub permit.",
-  "aff": [
-   {
-    "who": "Nampa-area residents",
-    "what": "Residents have complained about drone noise; the city has passed concerns to Amazon and requested flight data."
-   },
-   {
-    "who": "Amazon Prime Air",
-    "what": "The city is in communication with Amazon on permit compliance; the permit can be revoked, per planning director Rodney Ashby."
-   },
-   {
-    "who": "Meridian residents",
-    "what": "Parts of Meridian sit inside the 7.5-mile delivery radius; the city says it has had a handful of complaints and holds no permit."
-   }
-  ],
-  "edge": true,
-  "exclusive": true
- },
- {
-  "id": "a8e7ea871bfc7",
-  "date": "2026-11-11",
-  "c": [
-   "Amazon"
-  ],
-  "cat": "Drones & robots",
-  "kind": "News",
-  "title": "Amazon opens Markham drone delivery center, flights due this fall",
-  "sum": "Amazon cut the ribbon on a drone delivery center at 2201 W. 159th St. in Markham, WBEZ reported. The company said deliveries will begin \"this fall\". Drones carry packages up to five pounds.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "No change to rates or service for shippers. Amazon said drone deliveries from the Markham center will begin this fall, for packages up to five pounds.",
-  "why": "Amazon plans drone delivery in nearly 500 U.S. cities, and each drone site serves multiple cities, with a five-pound package limit.",
-  "score": 5,
-  "tie": "In November 2026, Amazon said its Prime Air drone made its first deliveries in metro Atlanta, from a Gwinnett County facility.",
-  "act": null,
-  "dates": [],
-  "added": "2026-11-18T02:32:19Z",
-  "src": "WBEZ",
-  "url": "https://www.wbez.org/business/2026/11/10/amazon-drone-delivery-center-in-markham-set-for-takeoff",
-  "srcs": [
-   {
-    "src": "WBEZ",
-    "url": "https://www.wbez.org/business/2026/11/10/amazon-drone-delivery-center-in-markham-set-for-takeoff"
-   }
-  ],
-  "auto": true,
-  "new": "Amazon opened a drone delivery center in Markham with deliveries due this fall, adding to its Atlanta launch; the sources state no change to shipper rates or service.",
-  "syn": "Amazon opened a drone delivery center at 2201 W. 159th St. in Markham, with a ribbon-cutting on Tuesday afternoon, according to WBEZ. The company said deliveries from the site will begin \"this fall\". In August, Amazon announced drone delivery expansion to suburban areas in nearly 500 U.S. cities, including the Chicago, Atlanta, Cleveland and Boise, Idaho, metro areas. The drones carry packages of up to five pounds. The report listed noise, tree cover and pools as challenges.",
-  "aff": [
-   {
-    "who": "Markham-area drone customers",
-    "what": "Amazon said drone deliveries from the new center at 2201 W. 159th St. will begin this fall."
-   },
-   {
-    "who": "Packages over five pounds",
-    "what": "Amazon's drones carry only packages weighing up to five pounds."
-   },
-   {
-    "who": "Chicago, Atlanta, Cleveland and Boise metro areas",
-    "what": "Amazon announced in August it would expand drone shipping to suburban areas in nearly 500 U.S. cities."
-   }
-  ],
-  "exclusive": true
- },
- {
   "id": "aa9caf27524b4",
   "date": "2026-11-11",
   "c": [
@@ -9876,61 +8925,6 @@
    }
   ],
   "edge": true,
-  "exclusive": true
- },
- {
-  "id": "ac65ae6b550d7",
-  "date": "2026-11-11",
-  "c": [
-   "Regional"
-  ],
-  "cat": "Drones & robots",
-  "kind": "News",
-  "title": "Serve Robotics opens sidewalk robot fleet to developers via API",
-  "sum": "Serve Robotics launched the AV Delivery Developer Portal, which includes a public API and a sandbox, so developers, businesses and AI assistants can request its sidewalk delivery robots. Until now the robots were available only through third-party delivery partners. Access to live robots is subject to Serve's approval, according to Robotics & Automation News.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "Developers and businesses can use Serve's documentation and sandbox now and apply for live robot access through the portal. Serve said access to live robots is subject to its approval.",
-  "why": "Serve's robots were previously available only through third-party delivery partners; the fleet of 2,000 is now open to direct dispatch.",
-  "score": 5,
-  "tie": "The launch follows Serve Physical AI Services on Nov. 5, 2026, which opened its technology to companies building other robots, and its acquisition of Diligent Robotics earlier this year.",
-  "act": null,
-  "dates": [],
-  "added": "2026-11-20T18:44:57Z",
-  "src": "The Robot Report",
-  "url": "https://www.therobotreport.com/serve-robotics-opens-robot-delivery-network-for-others-to-build-on/",
-  "srcs": [
-   {
-    "src": "The Robot Report",
-    "url": "https://www.therobotreport.com/serve-robotics-opens-robot-delivery-network-for-others-to-build-on/"
-   },
-   {
-    "src": "The Verge",
-    "url": "https://www.theverge.com/transportation/1030902/serve-robotics-open-developer-api-sidewalk-delivery"
-   },
-   {
-    "src": "Robotics & Automation News",
-    "url": "https://roboticsandautomationnews.com/2026/11/15/serve-robotics-opens-autonomous-delivery-network-to-developers-and-businesses/107169/"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-11",
-  "new": "The articles detail the Nov. 11 developer portal: a public API, a sandbox, a 2,000-robot fleet and approval-gated live access, giving shippers a direct route to Serve robots beyond delivery apps.",
-  "syn": "Serve Robotics launched the AV Delivery Developer Portal, giving developers, businesses, hobbyists and AI assistants a public API and a sandbox to request its sidewalk delivery robots. Serve said its systems have completed hundreds of thousands of deliveries across more than 150 neighborhoods in 20 U.S. cities, but only through third-party delivery partners until now. CEO Ali Kashani told The Verge that pay-per-delivery or hourly reservation options would be a fraction of the cost of human-powered delivery, and that the opening reduces reliance on large delivery apps. Live robot access requires Serve's approval.",
-  "aff": [
-   {
-    "who": "Developers and AI assistants",
-    "what": "Can build and test in a sandbox with simulated robots; live robot access is subject to Serve's approval."
-   },
-   {
-    "who": "Local businesses and merchants",
-    "what": "Can dispatch robots directly rather than through large delivery platforms, with pay-per-delivery or hourly reservation options, per Serve's CEO."
-   },
-   {
-    "who": "Large delivery platforms",
-    "what": "Serve said its robots, previously available only through them, can now power any local delivery."
-   }
-  ],
   "exclusive": true
  },
  {
@@ -10496,6 +9490,10 @@
    {
     "src": "WVXU",
     "url": "https://www.wvxu.org/local-news/2026-11-11/wing-aviation-delivery-drones-might-be-flying-over-union-township-soon"
+   },
+   {
+    "src": "WKRC",
+    "url": "https://local12.com/news/local/drone-grocery-delivery-could-soon-takeoff-drones-groceries-walmart-shop-shopping-eastgate-union-township-air-flight-flying-tech-technology-development-cincinnati-ohio"
    }
   ],
   "auto": true,
@@ -10548,6 +9546,10 @@
    {
     "src": "Idaho News 6",
     "url": "https://www.kivitv.com/nampa/nampa-neighbors-say-amazon-delivery-drones-are-disrupting-their-daily-lives-forcing-one-to-consider-moving"
+   },
+   {
+    "src": "DroneXL",
+    "url": "https://dronexl.co/2026/11/11/amazon-drones-nampa-complaints-flight-data-permit/"
    }
   ],
   "auto": true,
@@ -10641,6 +9643,14 @@
    {
     "src": "Chicago Sun-Times",
     "url": "https://chicago.suntimes.com/business/2026/11/10/amazon-takes-flight-on-drone-delivery-center-in-markham"
+   },
+   {
+    "src": "ABC7 Chicago",
+    "url": "https://abc7chicago.com/post/amazon-officially-launches-prime-air-drone-delivery-service-markham-tinley-park-midlothian-homewood-flossmoor-dolton/20031207/"
+   },
+   {
+    "src": "WBEZ",
+    "url": "https://www.wbez.org/business/2026/11/10/amazon-drone-delivery-center-in-markham-set-for-takeoff"
    }
   ],
   "auto": true,
@@ -11091,6 +10101,34 @@
    {
     "src": "FreightWaves",
     "url": "https://www.freightwaves.com/news/usps-to-add-11-permanent-fuel-surcharge-along-with-parcel-rate-hike"
+   },
+   {
+    "src": "CNBC",
+    "url": "https://www.cnbc.com/2026/11/12/usps-fuel-surcharge-package-deliveries.html"
+   },
+   {
+    "src": "Quartz",
+    "url": "https://qz.com/usps-permanent-fuel-surcharge-shipping-rates-111326"
+   },
+   {
+    "src": "Wisevoter",
+    "url": "https://wisevoter.com/world/us/2026/11/22/usps-proposes-11-percent-fuel-surcharge"
+   },
+   {
+    "src": "Supply Chain Dive",
+    "url": "https://www.supplychaindive.com/news/usps-readies-2027-rate-increase-permanent-fuel-surcharge/874524/"
+   },
+   {
+    "src": "Logistics Management",
+    "url": "https://www.logisticsmgmt.com/article/usps_is_set_to_make_fuel_surcharge_permanent_raise_parcel_prices_5.9_in_2027"
+   },
+   {
+    "src": "The Hill",
+    "url": "https://thehill.com/business/6219224-usps-fuel-surcharge-2027/"
+   },
+   {
+    "src": "NewsNation",
+    "url": "https://www.newsnationnow.com/business/your-money/usps-fuel-surcharge-price-increase-2027/"
    }
   ],
   "auto": true,
@@ -11262,57 +10300,6 @@
     "what": "No change to rates or service."
    }
   ]
- },
- {
-  "id": "afc24e3e3a5e6",
-  "date": "2026-11-10",
-  "c": [
-   "Amazon"
-  ],
-  "cat": "Drones & robots",
-  "kind": "News",
-  "title": "Amazon launches Prime Air drone delivery from Markham, Illinois",
-  "sum": "Amazon held a ribbon-cutting on Tuesday for its Prime Air drone delivery service at its Markham, Ill., fulfillment center, which Amazon said has operated since Oct. 12. Customers within 7.5 miles are eligible, and Amazon said more than 20 drones fly from the site during the day. A second Chicago-area center in Matteson is planned in the coming days, according to Amazon.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "Prime members within 7.5 miles of the Markham center can get drone delivery, free on orders of $50 or more and $2.99 on smaller ones. Non-Prime customers pay $4.99.",
-  "why": "It is Amazon's first Prime Air drone center in Illinois and an early site in its plan to reach almost 500 cities and towns and 30 million people.",
-  "score": 6,
-  "tie": "The launch follows Amazon's August 2026 plan to start drone deliveries by the end of 2026 from sites near Chicago, Atlanta, Cleveland and Syracuse, N.Y.",
-  "act": null,
-  "dates": [],
-  "added": "2026-11-11T11:57:23Z",
-  "src": "ABC7 Chicago",
-  "url": "https://abc7chicago.com/post/amazon-officially-launches-prime-air-drone-delivery-service-markham-tinley-park-midlothian-homewood-flossmoor-dolton/20031207/",
-  "srcs": [
-   {
-    "src": "ABC7 Chicago",
-    "url": "https://abc7chicago.com/post/amazon-officially-launches-prime-air-drone-delivery-service-markham-tinley-park-midlothian-homewood-flossmoor-dolton/20031207/"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-10",
-  "new": "Amazon's Chicago-area drone service is operating, and the source says it began Oct. 12, with 7.5-mile eligibility and fees of $2.99 for Prime members on orders under $50 and $4.99 for non-members.",
-  "syn": "Amazon held a ribbon-cutting on Tuesday for its Prime Air drone delivery service at its Markham, Ill., fulfillment center, which it said has operated since Oct. 12. Drones deliver eligible items, some in as little as 30 minutes, to customers within a 7.5-mile radius, and more than 20 drones operate from the site in daytime. Amazon said Prime Air flies under an FAA Part 135 air carrier certificate and plans a second Chicago-area center in Matteson in the coming days.",
-  "aff": [
-   {
-    "who": "Prime members near Markham",
-    "what": "Free drone delivery on orders of $50 or more; $2.99 on smaller orders."
-   },
-   {
-    "who": "Non-Prime customers",
-    "what": "Pay $4.99 for drone delivery."
-   },
-   {
-    "who": "Residents within 7.5 miles of Markham",
-    "what": "Eligible areas include Tinley Park, Midlothian, Homewood, Flossmoor, Dolton and Blue Island."
-   },
-   {
-    "who": "Delivery times",
-    "what": "Some orders arrive in as little as 30 minutes."
-   }
-  ],
-  "exclusive": true
  },
  {
   "id": "afdc261933474",
@@ -11581,6 +10568,14 @@
    {
     "src": "WBRZ",
     "url": "https://www.wbrz.com/news/ponchatoula-is-first-city-in-louisiana-to-have-drone-delivery-from-walmart/"
+   },
+   {
+    "src": "WBRZ",
+    "url": "https://www.wbrz.com/news/wing-plans-to-expand-drone-delivery-from-ponchatoula-to-new-orleans-in-the-future/"
+   },
+   {
+    "src": "WBRZ",
+    "url": "https://www.wbrz.com/news/wing-plans-to-expand-drone-delivery-from-ponchatoula-to-new-orleans-in-the-future"
    }
   ],
   "auto": true,
@@ -13038,6 +12033,10 @@
    {
     "src": "The Shelby Report",
     "url": "https://theshelbyreport.com/2026/11/05/walmart-to-add-300-zipline-drone-delivery-sites-nationwide/"
+   },
+   {
+    "src": "Supply Chain 24/7",
+    "url": "https://www.supplychain247.com/article/walmart-zipline-300-drone-delivery-sites-funding"
    }
   ],
   "auto": true,
@@ -13092,6 +12091,26 @@
    {
     "src": "StreetInsider",
     "url": "https://www.streetinsider.com/Reuters/Drone+delivery+startup+Zipline+valued+at+%2421.5+billion+in+latest+funding+round/27295547.html"
+   },
+   {
+    "src": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/05/zipline-hits-21-5b-valuation-as-walmart-expands-bet-on-drone-delivery/"
+   },
+   {
+    "src": "WSJ",
+    "url": "https://www.wsj.com/business/drone-startup-zipline-raises-1-5-billion-at-21-5-billion-valuation-1d166eec"
+   },
+   {
+    "src": "Robotics & Automation News",
+    "url": "https://roboticsandautomationnews.com/2026/11/14/zipline-raises-an-unbelievable-1-5-billion-to-build-nationwide-drone-delivery-network/107104/"
+   },
+   {
+    "src": "DroneXL",
+    "url": "https://dronexl.co/2026/11/05/zipline-founder-thread-cow-farm-near-death-21-5-billion/"
+   },
+   {
+    "src": "1 Smart Business Story",
+    "url": "https://inc-1-smart-business-story.beehiiv.com/p/amazon-made-drone-delivery-famous-zipline-is-making-it-a-21-billion-business"
    }
   ],
   "auto": true,
@@ -13164,53 +12183,6 @@
   "edge": true
  },
  {
-  "id": "a644b0ea66268",
-  "date": "2026-11-05",
-  "c": [
-   "Regional"
-  ],
-  "cat": "Same-day & gig delivery",
-  "kind": "News",
-  "title": "Walmart adds 300 Zipline drone delivery sites; Zipline raises $1.5B",
-  "sum": "Walmart said it is adding 300 Zipline drone delivery sites under a new multi-year agreement, with room for more sites beyond that commitment. Zipline separately announced $1.5 billion in funding that values the company at $21.5 billion after the investment.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "Customers with eligible addresses can choose drone delivery in the Walmart app, on Walmart.com or in the Zipline app. The sources give no locations or dates for the 300 new sites.",
-  "why": "Walmart says 90% of Americans live within 10 miles of one of its stores, the base for a drone network now set to grow by 300 sites.",
-  "score": 6,
-  "tie": null,
-  "act": null,
-  "dates": [],
-  "added": "2026-11-12T12:48:49Z",
-  "src": "Supply Chain 24/7",
-  "url": "https://www.supplychain247.com/article/walmart-zipline-300-drone-delivery-sites-funding",
-  "srcs": [
-   {
-    "src": "Supply Chain 24/7",
-    "url": "https://www.supplychain247.com/article/walmart-zipline-300-drone-delivery-sites-funding"
-   }
-  ],
-  "auto": true,
-  "thread": "drone-delivery",
-  "upd": 13,
-  "new": "Walmart's 300-site Zipline agreement and Zipline's $1.5 billion round add detail on the scale and funding behind the expansion, but site locations and timing were not disclosed, so the effect on shippers' options is not yet dated.",
-  "syn": "Walmart is adding 300 Zipline drone delivery sites under a new multi-year agreement that leaves room for more. The service delivers items to homes in as little as 30 minutes. Walmart has worked with Zipline since 2021, and its drone program has completed more than 2 million deliveries. Zipline also announced $1.5 billion in funding at a $21.5 billion valuation to expand U.S. manufacturing, hire staff and build a nationwide network.",
-  "aff": [
-   {
-    "who": "Walmart drone delivery customers",
-    "what": "300 more Zipline sites to be added; eligible addresses can order via the Walmart or Zipline apps."
-   },
-   {
-    "who": "Delivery times",
-    "what": "Zipline said its median October order arrived 19 minutes after checkout, versus 30-plus minutes for traditional delivery."
-   },
-   {
-    "who": "Zipline funding",
-    "what": "$1.5 billion round at a $21.5 billion valuation for U.S. manufacturing, hiring and network build-out."
-   }
-  ]
- },
- {
   "id": "a74df5c94691e",
   "date": "2026-11-05",
   "c": [
@@ -13253,67 +12225,6 @@
     "what": "AI is used to enable fast-but-reliable delivery promises, Iannone said."
    }
   ]
- },
- {
-  "id": "a7c57b6597efb",
-  "date": "2026-11-05",
-  "c": [
-   "Industry"
-  ],
-  "cat": "M&A",
-  "kind": "News",
-  "title": "Zipline raises $1.5B at $21.5B valuation for drone network",
-  "sum": "Zipline said it raised $1.5 billion at a $21.5 billion post-money valuation, led by Paradigm, WCM Investment Management and Layer Global. The company said it will use the money to expand US manufacturing and hiring for a nationwide drone delivery network. It also said Walmart will launch 300 additional sites and Uber is targeting one million deliveries a day with Zipline by 2029.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "No change to rates or service for shippers. Zipline said the funds will go to US manufacturing and hiring for its drone delivery network.",
-  "why": "Funds US drone manufacturing and hiring as Walmart adds 300 sites and Uber targets one million daily deliveries by 2029.",
-  "score": 7,
-  "tie": "Zipline's $1.5 billion round was first reported in November 2026 alongside Walmart's agreement to add 300 Zipline drone delivery sites.",
-  "act": null,
-  "dates": [],
-  "added": "2026-11-14T11:33:13Z",
-  "src": "TechCrunch",
-  "url": "https://techcrunch.com/2026/11/05/zipline-hits-21-5b-valuation-as-walmart-expands-bet-on-drone-delivery/",
-  "srcs": [
-   {
-    "src": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/05/zipline-hits-21-5b-valuation-as-walmart-expands-bet-on-drone-delivery/"
-   },
-   {
-    "src": "WSJ",
-    "url": "https://www.wsj.com/business/drone-startup-zipline-raises-1-5-billion-at-21-5-billion-valuation-1d166eec"
-   },
-   {
-    "src": "Robotics & Automation News",
-    "url": "https://roboticsandautomationnews.com/2026/11/14/zipline-raises-an-unbelievable-1-5-billion-to-build-nationwide-drone-delivery-network/107104/"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-05",
-  "new": "Zipline named the investors in its $1.5 billion round and reported restaurant revenue and delivery-time figures; the article states no change to shipper rates or service.",
-  "syn": "Zipline announced a $1.5 billion raise at a $21.5 billion post-money valuation, led by Paradigm, WCM Investment Management and Layer Global. Valor Equity Partners, Fidelity Management & Research Company, Uber, Tiger Global, J.P. Morgan, ARK Invest and Salesforce Ventures also took part. Zipline said the capital will expand its US manufacturing facilities and hiring. The company said Walmart will launch 300 additional sites under a new multi-year agreement, and Uber is targeting one million deliveries a day with Zipline by 2029.",
-  "aff": [
-   {
-    "who": "Walmart delivery sites",
-    "what": "300 additional Zipline sites under a new national multi-year agreement, which Zipline said could grow further."
-   },
-   {
-    "who": "Restaurants on Zipline",
-    "what": "Zipline's share of a long-tenured cohort's delivery revenue rose from 10.8% to 34.9% between March and October, Zipline said."
-   },
-   {
-    "who": "Delivery times",
-    "what": "In October the median Zipline order arrived 19 minutes after checkout, against 30+ minutes for traditional delivery, Zipline said."
-   },
-   {
-    "who": "Dallas-Ft. Worth customers",
-    "what": "Zipline said it made more than one million deliveries in the metroplex this year."
-   }
-  ],
-  "exclusive": true,
-  "tried": "2026-11-14",
-  "updated": "2026-11-05"
  },
  {
   "id": "a84ca5863e582",
@@ -13361,53 +12272,6 @@
    {
     "who": "Small businesses and recipients",
     "what": "FedEx said retail One Rate offers flat-rate pricing for overnight and 2Day shipping with no seasonal fees."
-   }
-  ],
-  "exclusive": true
- },
- {
-  "id": "a97e88eebc599",
-  "date": "2026-11-05",
-  "c": [
-   "Industry"
-  ],
-  "cat": "Drones & robots",
-  "kind": "Opinion",
-  "title": "Zipline CEO details path to $21.5 billion valuation after $1.5B raise",
-  "sum": "Zipline CEO Keller Rinaudo Cliffton posted a thread on X after the company's $1.5 billion raise at a $21.5 billion valuation, saying the company \"almost died\" about two years ago. He said Zipline has grown flight volume about 100 times in 18 months, per DroneXL, which also published its own commentary on Amazon's drone program.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "No change to rates or service for parcel shippers. Zipline said it makes more than a million deliveries a year per metro, and Walmart has signed for 300 more supercenters.",
-  "why": "Walmart's 300 additional supercenters and a $1.5 billion raise mark a scale-up in US drone delivery, per Zipline's own figures.",
-  "score": 5,
-  "tie": "Walmart signed a multi-year agreement with Zipline to add 300 drone delivery sites, as reported earlier on Nov. 5, 2026.",
-  "act": null,
-  "dates": [],
-  "added": "2026-11-05T19:18:15Z",
-  "src": "DroneXL",
-  "url": "https://dronexl.co/2026/11/05/zipline-founder-thread-cow-farm-near-death-21-5-billion/",
-  "srcs": [
-   {
-    "src": "DroneXL",
-    "url": "https://dronexl.co/2026/11/05/zipline-founder-thread-cow-farm-near-death-21-5-billion/"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-05",
-  "new": "Zipline's CEO detailed a $1.5 billion raise at a $21.5 billion valuation and said flight volume is up about 100 times in 18 months, while Amazon withdrew its Westborough, Mass., pad application on Oct. 30; no change to shipper rates or service is stated.",
-  "syn": "Zipline CEO Keller Rinaudo Cliffton wrote on X, after Thursday's $1.5 billion raise at a $21.5 billion valuation, that investors long did not see the company as investable and that it almost died about two years ago while building its Platform 2 aircraft. He said flight volume has grown about 100 times in 18 months, that Dallas-Fort Worth deliveries top one million for 2026, and that Walmart has signed for 300 more supercenters. Zipline said it has flown more than 150 million autonomous miles with no safety incidents; DroneXL noted two Zipline aircraft came down under parachute in Texas this summer with nobody hurt. The article closes with the DroneXL editor's opinion on Amazon's MK30 drone.",
-  "aff": [
-   {
-    "who": "Walmart drone delivery",
-    "what": "Walmart has signed for 300 more supercenters, per Zipline's release as cited by DroneXL."
-   },
-   {
-    "who": "Dallas-Fort Worth deliveries",
-    "what": "Zipline's count in the metro is above one million for 2026."
-   },
-   {
-    "who": "Amazon Prime Air in Westborough, Mass.",
-    "what": "Amazon withdrew its pad application on Oct. 30, eleven days after a 510 to 13 town vote; it says it will resubmit."
    }
   ],
   "exclusive": true

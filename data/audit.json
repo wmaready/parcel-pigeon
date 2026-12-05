@@ -1,5 +1,5 @@
 {
- "run": "2026-12-05T03:31Z",
+ "run": "2026-12-05T07:26Z",
  "clock_add": [],
  "clock_link": [
   {
@@ -167,15 +167,6 @@
   {
    "sev": "high",
    "type": "no-primary",
-   "msg": "No carrier source for a price story; figures rest on press reports: \"Retailers raise free-shipping minimums ahead of USPS 11% fuel surcharge\"",
-   "ids": [
-    "a9fbb927a026c"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "high",
-   "type": "no-primary",
    "msg": "No carrier source for a price story; figures rest on press reports: \"ConsumerAffairs says higher rates, surcharges raise 2026 holiday shipping bills\"",
    "ids": [
     "ac3a182b6b020"
@@ -210,29 +201,20 @@
    "fixed": false
   },
   {
-   "sev": "low",
-   "type": "primary-not-first",
-   "msg": "Carrier source USPS moved ahead of press coverage on \"Small sellers rework free shipping as USPS sets 11% fuel fee\"",
-   "ids": [
-    "ab193e6648b0f"
-   ],
-   "fixed": true
-  },
-  {
    "sev": "high",
    "type": "no-primary",
-   "msg": "No carrier source for a price story; figures rest on press reports: \"USPS files permanent 11% fuel surcharge, 5.9% rate rise for Jan. 17\"",
+   "msg": "No carrier source for a price story; figures rest on press reports: \"Joe & Bella conversion falls after free-shipping minimum rises to $100\"",
    "ids": [
-    "af027f4014177"
+    "a9fbb927a026c"
    ],
    "fixed": false
   },
   {
    "sev": "low",
    "type": "primary-not-first",
-   "msg": "Carrier source UPS Rate and Service Guides moved ahead of press coverage on \"UPS raises fuel surcharge tables for Nov 16, 2026 and adds international tables\"",
+   "msg": "Carrier source USPS moved ahead of press coverage on \"Small sellers rework free shipping as USPS sets 11% fuel fee\"",
    "ids": [
-    "wa61ef102d1b2"
+    "ab193e6648b0f"
    ],
    "fixed": true
   },
@@ -338,40 +320,10 @@
   {
    "sev": "med",
    "type": "duplicate",
-   "msg": "Possible duplicate stories: \"Amazon opens Prime Air drone delivery center in Markham, Ill.\" and \"Amazon launches Prime Air drone delivery from Markham, Illinois\"",
-   "ids": [
-    "a73e290a90706",
-    "afc24e3e3a5e6"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"Amazon opens Prime Air drone delivery center in Markham, Ill.\" and \"Amazon opens Markham drone delivery center, flights due this fall\"",
-   "ids": [
-    "a73e290a90706",
-    "a8e7ea871bfc7"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
    "msg": "Possible duplicate stories: \"Amazon opens Prime Air drone delivery center in Markham, Ill.\" and \"Amazon starts Prime Air drone deliveries in Atlanta; no Georgia FAA file\"",
    "ids": [
     "a73e290a90706",
     "a743e307cb77c"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"Amazon launches Prime Air drone delivery from Markham, Illinois\" and \"Amazon Prime Air drones deliver from North Randall, Ohio, site\"",
-   "ids": [
-    "afc24e3e3a5e6",
-    "a3de5c6ac088c"
    ],
    "fixed": false
   },
@@ -388,16 +340,6 @@
   {
    "sev": "med",
    "type": "duplicate",
-   "msg": "Possible duplicate stories: \"USPS plans 11% fuel surcharge, near 6% average rise for 2027\" and \"USPS files permanent 11% fuel surcharge, 5.9% rate rise for Jan. 17\"",
-   "ids": [
-    "a9303a60a74b3",
-    "af027f4014177"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
    "msg": "Possible duplicate stories: \"Retailers adjust free-shipping terms as USPS proposes 11% fuel surcharge\" and \"Small sellers rework free shipping as USPS sets 11% fuel fee\"",
    "ids": [
     "a98dc9ba3a102",
@@ -408,30 +350,10 @@
   {
    "sev": "med",
    "type": "duplicate",
-   "msg": "Possible duplicate stories: \"UPS raises fuel surcharge percentages for each price band, effective Nov 16, 2026\" and \"UPS raises fuel surcharge table percentages for Nov 16, 2026 (Ground and Domestic Air)\"",
-   "ids": [
-    "w08701235bf24",
-    "w4657840c16ef"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
    "msg": "Possible duplicate stories: \"UPS raises fuel surcharge percentages for each price band, effective Nov 16, 2026\" and \"UPS adds revised Surge Emergency Fees notice effective Nov 12, 2026\"",
    "ids": [
     "w08701235bf24",
     "w7c65824b4bde"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"UPS raises fuel surcharge table percentages for Nov 16, 2026 (Ground and Domestic Air)\" and \"UPS raises fuel surcharge tables for Nov 16, 2026 and adds international tables\"",
-   "ids": [
-    "w4657840c16ef",
-    "wa61ef102d1b2"
    ],
    "fixed": false
   },
@@ -478,16 +400,6 @@
   {
    "sev": "med",
    "type": "duplicate",
-   "msg": "Possible duplicate stories: \"Wing starts Walmart drone delivery in Ponchatoula, Louisiana\" and \"Wing targets 2027 Walmart drone delivery launch in Salt Lake City\"",
-   "ids": [
-    "abf82fcdf8fa5",
-    "a0cdd3528f2e6"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
    "msg": "Possible duplicate stories: \"Amazon starts Prime Air drone delivery in eastern Columbus, Ohio\" and \"Amazon Prime Air to launch drone delivery in Suffolk, Virginia\"",
    "ids": [
     "a258cb77ab792",
@@ -516,16 +428,6 @@
    "fixed": false
   },
   {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"Amazon warns NYC customers Intro 518 could add up to $5 per order\" and \"Amazon says NYC delivery bill could add up to $5 per order\"",
-   "ids": [
-    "a65867ee1ae2e",
-    "ad70e5d1d5b7e"
-   ],
-   "fixed": false
-  },
-  {
    "sev": "low",
    "type": "superseded",
    "msg": "\"Zipline plans Phoenix drone delivery launch for early 2027, FAA documents show\" is 15 days old; check whether it has been announced",
@@ -537,10 +439,10 @@
   {
    "sev": "high",
    "type": "superseded",
-   "msg": "\"USPS 11% fuel surcharge to replace 8% charge on Jan. 17, pending review\" may be out of date: newer story \"Retailers raise free-shipping minimums ahead of USPS 11% fuel surcharge\"",
+   "msg": "\"USPS 11% fuel surcharge to replace 8% charge on Jan. 17, pending review\" may be out of date: newer story \"USPS final rule sets 5.9% increase for competitive products\"",
    "ids": [
     "a0ef7c3f1b1ff",
-    "a9fbb927a026c"
+    "aa516eddc83e2"
    ],
    "fixed": false
   },
@@ -603,15 +505,6 @@
   {
    "sev": "high",
    "type": "no-primary",
-   "msg": "No carrier source for a price story; figures rest on press reports: \"Retailers raise free-shipping minimums ahead of USPS 11% fuel surcharge\"",
-   "ids": [
-    "a9fbb927a026c"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "high",
-   "type": "no-primary",
    "msg": "No carrier source for a price story; figures rest on press reports: \"ConsumerAffairs says higher rates, surcharges raise 2026 holiday shipping bills\"",
    "ids": [
     "ac3a182b6b020"
@@ -639,9 +532,9 @@
   {
    "sev": "high",
    "type": "no-primary",
-   "msg": "No carrier source for a price story; figures rest on press reports: \"USPS files permanent 11% fuel surcharge, 5.9% rate rise for Jan. 17\"",
+   "msg": "No carrier source for a price story; figures rest on press reports: \"Joe & Bella conversion falls after free-shipping minimum rises to $100\"",
    "ids": [
-    "af027f4014177"
+    "a9fbb927a026c"
    ],
    "fixed": false
   },
@@ -747,40 +640,10 @@
   {
    "sev": "med",
    "type": "duplicate",
-   "msg": "Possible duplicate stories: \"Amazon opens Prime Air drone delivery center in Markham, Ill.\" and \"Amazon launches Prime Air drone delivery from Markham, Illinois\"",
-   "ids": [
-    "a73e290a90706",
-    "afc24e3e3a5e6"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"Amazon opens Prime Air drone delivery center in Markham, Ill.\" and \"Amazon opens Markham drone delivery center, flights due this fall\"",
-   "ids": [
-    "a73e290a90706",
-    "a8e7ea871bfc7"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
    "msg": "Possible duplicate stories: \"Amazon opens Prime Air drone delivery center in Markham, Ill.\" and \"Amazon starts Prime Air drone deliveries in Atlanta; no Georgia FAA file\"",
    "ids": [
     "a73e290a90706",
     "a743e307cb77c"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"Amazon launches Prime Air drone delivery from Markham, Illinois\" and \"Amazon Prime Air drones deliver from North Randall, Ohio, site\"",
-   "ids": [
-    "afc24e3e3a5e6",
-    "a3de5c6ac088c"
    ],
    "fixed": false
   },
@@ -797,16 +660,6 @@
   {
    "sev": "med",
    "type": "duplicate",
-   "msg": "Possible duplicate stories: \"USPS plans 11% fuel surcharge, near 6% average rise for 2027\" and \"USPS files permanent 11% fuel surcharge, 5.9% rate rise for Jan. 17\"",
-   "ids": [
-    "a9303a60a74b3",
-    "af027f4014177"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
    "msg": "Possible duplicate stories: \"Retailers adjust free-shipping terms as USPS proposes 11% fuel surcharge\" and \"Small sellers rework free shipping as USPS sets 11% fuel fee\"",
    "ids": [
     "a98dc9ba3a102",
@@ -817,30 +670,10 @@
   {
    "sev": "med",
    "type": "duplicate",
-   "msg": "Possible duplicate stories: \"UPS raises fuel surcharge percentages for each price band, effective Nov 16, 2026\" and \"UPS raises fuel surcharge table percentages for Nov 16, 2026 (Ground and Domestic Air)\"",
-   "ids": [
-    "w08701235bf24",
-    "w4657840c16ef"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
    "msg": "Possible duplicate stories: \"UPS raises fuel surcharge percentages for each price band, effective Nov 16, 2026\" and \"UPS adds revised Surge Emergency Fees notice effective Nov 12, 2026\"",
    "ids": [
     "w08701235bf24",
     "w7c65824b4bde"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"UPS raises fuel surcharge table percentages for Nov 16, 2026 (Ground and Domestic Air)\" and \"UPS raises fuel surcharge tables for Nov 16, 2026 and adds international tables\"",
-   "ids": [
-    "w4657840c16ef",
-    "wa61ef102d1b2"
    ],
    "fixed": false
   },
@@ -887,16 +720,6 @@
   {
    "sev": "med",
    "type": "duplicate",
-   "msg": "Possible duplicate stories: \"Wing starts Walmart drone delivery in Ponchatoula, Louisiana\" and \"Wing targets 2027 Walmart drone delivery launch in Salt Lake City\"",
-   "ids": [
-    "abf82fcdf8fa5",
-    "a0cdd3528f2e6"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
    "msg": "Possible duplicate stories: \"Amazon starts Prime Air drone delivery in eastern Columbus, Ohio\" and \"Amazon Prime Air to launch drone delivery in Suffolk, Virginia\"",
    "ids": [
     "a258cb77ab792",
@@ -925,16 +748,6 @@
    "fixed": false
   },
   {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"Amazon warns NYC customers Intro 518 could add up to $5 per order\" and \"Amazon says NYC delivery bill could add up to $5 per order\"",
-   "ids": [
-    "a65867ee1ae2e",
-    "ad70e5d1d5b7e"
-   ],
-   "fixed": false
-  },
-  {
    "sev": "low",
    "type": "superseded",
    "msg": "\"Zipline plans Phoenix drone delivery launch for early 2027, FAA documents show\" is 15 days old; check whether it has been announced",
@@ -946,10 +759,10 @@
   {
    "sev": "high",
    "type": "superseded",
-   "msg": "\"USPS 11% fuel surcharge to replace 8% charge on Jan. 17, pending review\" may be out of date: newer story \"Retailers raise free-shipping minimums ahead of USPS 11% fuel surcharge\"",
+   "msg": "\"USPS 11% fuel surcharge to replace 8% charge on Jan. 17, pending review\" may be out of date: newer story \"USPS final rule sets 5.9% increase for competitive products\"",
    "ids": [
     "a0ef7c3f1b1ff",
-    "a9fbb927a026c"
+    "aa516eddc83e2"
    ],
    "fixed": false
   },

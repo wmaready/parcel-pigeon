@@ -4177,55 +4177,32 @@
    "pending": false
   },
   {
-   "id": "scurri",
-   "n": "Scurri",
-   "realm": "software",
-   "own": null,
-   "tk": null,
-   "parent": null,
-   "hq": null,
-   "yr": null,
-   "s": "Multi-carrier parcel management technology company",
-   "al": [],
-   "src": "https://www.businesswire.com/news/home/20261201181321/en/Scurri-Challenges-the-Economics-of-US-Parcel-Delivery-With-Launch-of-Agentic-AI-Delivery-Orchestration-Technology",
-   "auto": true,
-   "pending": true,
-   "added": "2026-12-01",
-   "story": "a25c7d601bcfe"
-  },
-  {
-   "id": "hellodone",
-   "n": "HelloDone",
-   "realm": "software",
-   "own": null,
-   "tk": null,
-   "parent": null,
-   "hq": null,
-   "yr": null,
-   "s": "Specialist conversational AI platform acquired by Scurri in 2024",
-   "al": [],
-   "src": "https://www.businesswire.com/news/home/20261201181321/en/Scurri-Challenges-the-Economics-of-US-Parcel-Delivery-With-Launch-of-Agentic-AI-Delivery-Orchestration-Technology",
-   "auto": true,
-   "pending": true,
-   "added": "2026-12-01",
-   "story": "a25c7d601bcfe"
-  },
-  {
    "id": "periship",
    "n": "PeriShip",
    "realm": "cold",
-   "own": null,
+   "own": "sub",
    "tk": null,
    "parent": null,
    "hq": null,
-   "yr": null,
-   "s": "Provider of logistics management services for perishable and time-sensitive shipments",
-   "al": [],
-   "src": "https://www.businesswire.com/news/home/20261202821399/en/PeriShip-Expands-Customer-Protection-with-U-PIC-Shipping-Insurance-Partnership",
+   "yr": "2001",
+   "s": "PeriShip provides logistics management for perishable and time-sensitive parcel shipments, including weather monitoring, shipment tracking, carrier intervention and claims support. It is a wholly owned subsidiary of OpenWorld, Inc., formerly VerifyMe.",
+   "al": [
+    "PeriShip Global LLC",
+    "PeriShip, Inc.",
+    "PeriShip, LLC"
+   ],
+   "src": "https://periship.com/about-us/",
    "auto": true,
-   "pending": true,
+   "pending": false,
    "added": "2026-12-02",
-   "story": "a3bd00f52b121"
+   "story": "a3bd00f52b121",
+   "site": "periship.com",
+   "srcs": [
+    "https://periship.com/about-us/",
+    "https://www.prnewswire.com/news-releases/verifyme-acquires-assets-of-logistics-management-company-periship-llc-301531524.html",
+    "https://www.stocktitan.net/news/OPNW/peri-ship-expands-customer-protection-with-u-pic-shipping-insurance-tpo4ojzl3871.html"
+   ],
+   "enriched": "2026-12-05"
   },
   {
    "id": "upicinsurances",
@@ -7224,21 +7201,21 @@
    "story": null
   },
   {
-   "a": "scurri",
-   "b": "hellodone",
-   "k": "acquired",
-   "y": "2026",
-   "t": "Scurri acquired conversational AI platform HelloDone in 2024",
-   "url": "https://www.businesswire.com/news/home/20261201181321/en/Scurri-Challenges-the-Economics-of-US-Parcel-Delivery-With-Launch-of-Agentic-AI-Delivery-Orchestration-Technology",
-   "story": "a25c7d601bcfe"
-  },
-  {
    "a": "periship",
    "b": "upicinsurances",
    "k": "partner",
    "y": "2026",
    "t": "PeriShip and U-PIC partner on shipping insurance for perishable goods",
    "url": "https://www.businesswire.com/news/home/20261202821399/en/PeriShip-Expands-Customer-Protection-with-U-PIC-Shipping-Insurance-Partnership",
+   "story": "a3bd00f52b121"
+  },
+  {
+   "a": "periship",
+   "b": "ups",
+   "k": "partner",
+   "y": "2025",
+   "t": "PeriShip Global signed UPS digital channel program agreements (July 2025)",
+   "url": "https://secwatch.observer/ticker/VRME",
    "story": "a3bd00f52b121"
   }
  ],
@@ -7674,7 +7651,8 @@
   "kalittaair": "2026-11-23",
   "cathaycargocat": "2026-12-05",
   "hellmannworldw": "2026-12-05",
-  "yusenlogistics": "2026-12-05"
+  "yusenlogistics": "2026-12-05",
+  "periship": "2026-12-05"
  },
  "facts": {
   "ups": {
