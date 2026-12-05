@@ -4205,55 +4205,166 @@
    "enriched": "2026-12-05"
   },
   {
-   "id": "upicinsurances",
-   "n": "U-PIC Insurance Services",
-   "realm": "software",
-   "own": null,
-   "tk": null,
-   "parent": null,
-   "hq": null,
-   "yr": null,
-   "s": "Provider of parcel shipping insurance for ecommerce merchants, logistics providers and enterprise shippers",
-   "al": [],
-   "src": "https://www.businesswire.com/news/home/20261202821399/en/PeriShip-Expands-Customer-Protection-with-U-PIC-Shipping-Insurance-Partnership",
-   "auto": true,
-   "pending": true,
-   "added": "2026-12-02",
-   "story": "a3bd00f52b121"
-  },
-  {
    "id": "nuvizz",
    "n": "nuVizz",
    "realm": "software",
-   "own": null,
+   "own": "private",
    "tk": null,
    "parent": null,
-   "hq": null,
-   "yr": null,
-   "s": "Provider of last-mile transportation management (TMS) software, based in Atlanta.",
-   "al": [],
+   "hq": "Atlanta, GA, USA",
+   "yr": "2011",
+   "s": "nuVizz is an Atlanta-based SaaS company that sells a last-mile transportation management system (TMS). Shippers, carriers and 3PLs use it to orchestrate delivery, dispatch, visibility and carrier settlement across internal fleets and third-party carriers.",
+   "al": [
+    "nuDeliverIt by nuVizz",
+    "nuVizz Inc.",
+    "nuVizz, Inc."
+   ],
    "src": "https://www.globenewswire.com/news-release/2026/12/01/3413116/0/en/nuvizz-launches-zero-integration-switch-for-retail-shippers-built-around-the-connections-they-already-run.html",
    "auto": true,
-   "pending": true,
+   "pending": false,
    "added": "2026-12-01",
-   "story": "a49947f85bf13"
+   "story": "a49947f85bf13",
+   "site": "nuvizz.com",
+   "geo": [
+    -84.388,
+    33.749
+   ],
+   "srcs": [
+    "https://www.globenewswire.com/news-release/2026/12/01/3413116/0/en/nuvizz-launches-zero-integration-switch-for-retail-shippers-built-around-the-connections-they-already-run.html",
+    "https://nuvizz.com/solutions/last-mile-tms-for-carriers/",
+    "https://www.linkedin.com/company/nuvizz"
+   ],
+   "enriched": "2026-12-05"
   },
   {
    "id": "inxpress",
    "n": "InXpress",
+   "realm": "3pl",
+   "own": "pe",
+   "tk": null,
+   "parent": null,
+   "hq": null,
+   "yr": "1999",
+   "s": "InXpress is a franchise network of shipping consultants that resells discounted parcel services from carriers such as DHL, UPS and FedEx, and brokers freight, for small and mid-sized businesses in 14 countries.",
+   "al": [
+    "InXpress Global",
+    "InXpress Global Limited",
+    "InXpress, LLC"
+   ],
+   "src": "https://www.globenewswire.com/news-release/2026/12/01/3412975/0/en/inxpress-names-ryan-calhoun-as-chief-revenue-officer-to-lead-next-phase-of-global-growth.html",
+   "auto": true,
+   "pending": false,
+   "added": "2026-12-01",
+   "story": "a4f0361497be8",
+   "site": "inxpress.com",
+   "srcs": [
+    "https://www.globenewswire.com/news-release/2026/12/01/3412975/0/en/inxpress-names-ryan-calhoun-as-chief-revenue-officer-to-lead-next-phase-of-global-growth.html",
+    "https://us.inxpress.com/",
+    "https://www.global-franchise.com/master-franchises/inxpress"
+   ],
+   "enriched": "2026-12-05"
+  },
+  {
+   "id": "ydhexpressinc",
+   "n": "YDH Express Inc.",
    "realm": "software",
    "own": null,
    "tk": null,
    "parent": null,
    "hq": null,
    "yr": null,
-   "s": "Franchise network that sells shipping services to small and mid-sized shippers across fourteen international markets",
+   "s": "Logistics company accused of shipping parcels for Chinese customers via USPS with counterfeit postage labels.",
    "al": [],
-   "src": "https://www.globenewswire.com/news-release/2026/12/01/3412975/0/en/inxpress-names-ryan-calhoun-as-chief-revenue-officer-to-lead-next-phase-of-global-growth.html",
+   "src": "https://www.freightwaves.com/news/us-authorities-crack-down-on-5-8b-fake-postal-label-problem",
+   "auto": true,
+   "pending": true,
+   "added": "2026-11-30",
+   "story": "a1878b4b6800f"
+  },
+  {
+   "id": "ydhintlinc",
+   "n": "YDH Int'l Inc.",
+   "realm": "software",
+   "own": null,
+   "tk": null,
+   "parent": null,
+   "hq": null,
+   "yr": null,
+   "s": "Logistics company accused alongside YDH Express of mailing parcels with counterfeit postage labels.",
+   "al": [],
+   "src": "https://www.freightwaves.com/news/us-authorities-crack-down-on-5-8b-fake-postal-label-problem",
+   "auto": true,
+   "pending": true,
+   "added": "2026-11-30",
+   "story": "a1878b4b6800f"
+  },
+  {
+   "id": "postparcelgerm",
+   "n": "Post & Parcel Germany",
+   "realm": "national",
+   "own": null,
+   "tk": null,
+   "parent": null,
+   "hq": null,
+   "yr": null,
+   "s": "Germany's postal and parcel network within DHL Group",
+   "al": [],
+   "src": "https://www.dcvelocity.com/transportation/trucking/parcel-postal-carriers/dhl-express-says-global-shipment-volumes-jumped-23-during-black-week",
    "auto": true,
    "pending": true,
    "added": "2026-12-01",
-   "story": "a4f0361497be8"
+   "story": "a8f0b3673428c"
+  },
+  {
+   "id": "arinvestments",
+   "n": "A&R Investments",
+   "realm": "capital",
+   "own": null,
+   "tk": null,
+   "parent": null,
+   "hq": null,
+   "yr": null,
+   "s": "Investor in the consortium that completed the deal",
+   "al": [],
+   "src": "https://theloadstar.com/fedexs-inpost-bet-shows-last-mile-delivery-problem-needs-a-solution/",
+   "auto": true,
+   "pending": true,
+   "added": "2026-11-20",
+   "story": "ac4e823ba2952"
+  },
+  {
+   "id": "shipduo",
+   "n": "Shipduo",
+   "realm": "software",
+   "own": null,
+   "tk": null,
+   "parent": null,
+   "hq": null,
+   "yr": null,
+   "s": "Shipping software offering rate comparison, parcel and LTL booking, invoice auditing and a shipping API",
+   "al": [],
+   "src": "https://www.freightwaves.com/news/shipduo-is-building-shipping-into-business-software-and-ai-workflows-to-save-users-time-and-money",
+   "auto": true,
+   "pending": true,
+   "added": "2026-12-04",
+   "story": "a2548991b33f0"
+  },
+  {
+   "id": "priority1",
+   "n": "Priority1",
+   "realm": "software",
+   "own": null,
+   "tk": null,
+   "parent": null,
+   "hq": null,
+   "yr": null,
+   "s": "Shipping provider named as an alternative businesses may evaluate",
+   "al": [],
+   "src": "https://www.freightwaves.com/news/shipduo-is-building-shipping-into-business-software-and-ai-workflows-to-save-users-time-and-money",
+   "auto": true,
+   "pending": true,
+   "added": "2026-12-04",
+   "story": "a2548991b33f0"
   }
  ],
  "edges": [
@@ -7202,21 +7313,138 @@
   },
   {
    "a": "periship",
-   "b": "upicinsurances",
-   "k": "partner",
-   "y": "2026",
-   "t": "PeriShip and U-PIC partner on shipping insurance for perishable goods",
-   "url": "https://www.businesswire.com/news/home/20261202821399/en/PeriShip-Expands-Customer-Protection-with-U-PIC-Shipping-Insurance-Partnership",
-   "story": "a3bd00f52b121"
-  },
-  {
-   "a": "periship",
    "b": "ups",
    "k": "partner",
    "y": "2025",
    "t": "PeriShip Global signed UPS digital channel program agreements (July 2025)",
    "url": "https://secwatch.observer/ticker/VRME",
    "story": "a3bd00f52b121"
+  },
+  {
+   "a": "inxpress",
+   "b": "dhlexpress",
+   "k": "partner",
+   "y": null,
+   "t": "DHL Authorized Reseller",
+   "url": "https://us.inxpress.com/",
+   "story": "a4f0361497be8"
+  },
+  {
+   "a": "inxpress",
+   "b": "ups",
+   "k": "partner",
+   "y": null,
+   "t": "UPS Authorized Reseller",
+   "url": "https://us.inxpress.com/",
+   "story": "a4f0361497be8"
+  },
+  {
+   "a": "inxpress",
+   "b": "fedex",
+   "k": "partner",
+   "y": null,
+   "t": "FedEx shipping partner / reseller",
+   "url": "https://www.global-franchise.com/master-franchises/inxpress",
+   "story": "a4f0361497be8"
+  },
+  {
+   "a": "inxpress",
+   "b": "dpd",
+   "k": "partner",
+   "y": null,
+   "t": "DPD parcel reseller",
+   "url": "https://us.inxpress.com/",
+   "story": "a4f0361497be8"
+  },
+  {
+   "a": "inxpress",
+   "b": "bluedartexpres",
+   "k": "partner",
+   "y": null,
+   "t": "Authorized reseller in India",
+   "url": "https://in.inxpress.com/",
+   "story": "a4f0361497be8"
+  },
+  {
+   "a": "inxpress",
+   "b": "fdxfreight",
+   "k": "partner",
+   "y": null,
+   "t": "LTL freight carrier partner",
+   "url": "https://us.inxpress.com/",
+   "story": "a4f0361497be8"
+  },
+  {
+   "a": "inxpress",
+   "b": "odfl",
+   "k": "partner",
+   "y": null,
+   "t": "LTL freight carrier partner",
+   "url": "https://us.inxpress.com/",
+   "story": "a4f0361497be8"
+  },
+  {
+   "a": "inxpress",
+   "b": "estes",
+   "k": "partner",
+   "y": null,
+   "t": "LTL freight carrier partner",
+   "url": "https://us.inxpress.com/",
+   "story": "a4f0361497be8"
+  },
+  {
+   "a": "inxpress",
+   "b": "xpo",
+   "k": "partner",
+   "y": null,
+   "t": "LTL freight carrier partner",
+   "url": "https://us.inxpress.com/",
+   "story": "a4f0361497be8"
+  },
+  {
+   "a": "inxpress",
+   "b": "saia",
+   "k": "partner",
+   "y": null,
+   "t": "LTL freight carrier partner",
+   "url": "https://us.inxpress.com/",
+   "story": "a4f0361497be8"
+  },
+  {
+   "a": "inxpress",
+   "b": "abf",
+   "k": "partner",
+   "y": null,
+   "t": "LTL freight carrier partner",
+   "url": "https://us.inxpress.com/",
+   "story": "a4f0361497be8"
+  },
+  {
+   "a": "arinvestments",
+   "b": "inpost",
+   "k": "acquired",
+   "y": "2026",
+   "t": "A&R Investments joins FedEx-led consortium in InPost deal",
+   "url": "https://theloadstar.com/fedexs-inpost-bet-shows-last-mile-delivery-problem-needs-a-solution/",
+   "story": "ac4e823ba2952"
+  },
+  {
+   "a": "ppf",
+   "b": "inpost",
+   "k": "acquired",
+   "y": "2026",
+   "t": "PPF joins FedEx-led consortium in InPost deal",
+   "url": "https://theloadstar.com/fedexs-inpost-bet-shows-last-mile-delivery-problem-needs-a-solution/",
+   "story": "ac4e823ba2952"
+  },
+  {
+   "a": "laposte",
+   "b": "geopost",
+   "k": "owns",
+   "y": "2026",
+   "t": "La Poste is the parent of Geopost",
+   "url": "https://www.freightwaves.com/news/european-parcel-delivery-companies-under-pressure-to-consolidate",
+   "story": "a384a457a054b"
   }
  ],
  "moves": [
@@ -7652,7 +7880,9 @@
   "cathaycargocat": "2026-12-05",
   "hellmannworldw": "2026-12-05",
   "yusenlogistics": "2026-12-05",
-  "periship": "2026-12-05"
+  "periship": "2026-12-05",
+  "nuvizz": "2026-12-05",
+  "inxpress": "2026-12-05"
  },
  "facts": {
   "ups": {

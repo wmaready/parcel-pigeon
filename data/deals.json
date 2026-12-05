@@ -1,5 +1,131 @@
 [
  {
+  "title": "GLS and Geopost merge German parcel units",
+  "buyer": "GLS Group",
+  "target": "Geopost's German parcel business (DPD Germany)",
+  "value": "Undisclosed",
+  "status": "Pending",
+  "ann": "2026-11-18",
+  "closed": null,
+  "ended": null,
+  "latest": "Subject to regulatory approval; integration expected to take about three years after approval (Dec. 1, 2026).",
+  "sum": "GLS Group and Geopost agreed to combine their German parcel businesses in a joint venture under the GLS brand, with GLS owning 80%. Financial terms were not stated in the sources.",
+  "who": [
+   [
+    "Buyer",
+    "GLS Group",
+    "Large European parcel services provider and subsidiary of International Distribution Services."
+   ],
+   [
+    "Merged with",
+    "Geopost",
+    "International parcel and e-commerce logistics arm of La Poste, operating in Germany as DPD."
+   ]
+  ],
+  "why": "The combined business would deliver more than 700 million parcels a year in Germany and likely rank third behind DHL Group and Hermes Europe. Geopost would give up control of its German operations for a 20% stake. FreightWaves reports European carriers are consolidating, alongside a consortium deal giving FedEx a 37% share of InPost.",
+  "parties": [
+   {
+    "name": "GLS Group",
+    "role": "Buyer",
+    "realm": "National parcel carrier",
+    "hq": "Amsterdam, Netherlands",
+    "founded": null,
+    "size": "$6.6 billion revenue and 977 million packages in the previous fiscal year",
+    "history": [
+     {
+      "y": "2026",
+      "t": "Launched the inboxx shared parcel locker network with DPD Germany in March"
+     }
+    ]
+   },
+   {
+    "name": "Geopost",
+    "role": "Merged with",
+    "realm": "National parcel carrier",
+    "hq": null,
+    "founded": null,
+    "size": "$17.3 billion revenue and 2.2 billion parcels in 2025",
+    "history": [
+     {
+      "y": "2023",
+      "t": "Stopped using DPD as its corporate identity, after eight years"
+     }
+    ]
+   },
+   {
+    "name": "International Distribution Services",
+    "role": "Parent",
+    "realm": "National parcel carrier",
+    "hq": "United Kingdom",
+    "founded": null,
+    "size": null,
+    "history": [
+     {
+      "y": "2026",
+      "t": "Controlled by EP Group of Prague; parent of GLS and Royal Mail"
+     }
+    ]
+   }
+  ],
+  "tree": {
+   "n": "German joint venture (GLS brand)",
+   "c": [
+    {
+     "n": "GLS Group (80%)",
+     "c": [
+      {
+       "n": "GLS Germany"
+      }
+     ]
+    },
+    {
+     "n": "Geopost (20%)",
+     "c": [
+      {
+       "n": "DPD Germany",
+       "nw": 1
+      }
+     ]
+    }
+   ]
+  },
+  "note": "Closing needs regulatory approval; no financial terms in the sources.",
+  "ties": [
+   {
+    "d": "2026-11-19",
+    "t": "DHL Express EBIT rises 50% in Q3 as Post & Parcel Germany profit falls",
+    "story": "aa06fc0ec1b8c"
+   },
+   {
+    "d": "2026-11-18",
+    "t": "GLS Group and Geopost announce joint venture for German parcel businesses",
+    "story": "a728839b5ef80"
+   },
+   {
+    "d": "2026-11-09",
+    "t": "FedEx opens Alzenau road hub in Germany, upgrades Madrid air facility",
+    "story": "a45c27cbbef93"
+   }
+  ],
+  "d": "2026-11-18",
+  "story": "a384a457a054b",
+  "url": "https://www.freightwaves.com/news/european-parcel-delivery-companies-under-pressure-to-consolidate",
+  "srcs": [
+   {
+    "src": "FreightWaves Parcel",
+    "url": "https://www.freightwaves.com/news/european-parcel-delivery-companies-under-pressure-to-consolidate"
+   }
+  ],
+  "checked": "2026-11-18",
+  "updates": [
+   {
+    "d": "2026-11-18",
+    "t": "GLS to hold 80% of merged German parcel venture with Geopost",
+    "story": "a384a457a054b"
+   }
+  ]
+ },
+ {
   "buyer": "FedEx, Advent, A&R and PPF",
   "target": "InPost",
   "title": "FedEx-led group buys control of InPost",
@@ -16,6 +142,11 @@
     "d": "2026-11-20",
     "t": "Advent, FedEx, A&R and PPF complete InPost acquisition",
     "story": "a318dc3f022f7"
+   },
+   {
+    "d": "2026-11-20",
+    "t": "Loadstar comment ties FedEx-led InPost deal to last-mile labor costs",
+    "story": "ac4e823ba2952"
    }
   ],
   "srcs": [
@@ -42,12 +173,16 @@
    {
     "src": "LIGA.net",
     "url": "https://biz.liga.net/en/transport/news/polish-parcel-locker-operator-inpost-comes-under-control-of-a-consortium-that-includes-fedex"
+   },
+   {
+    "src": "The Loadstar",
+    "url": "https://theloadstar.com/fedexs-inpost-bet-shows-last-mile-delivery-problem-needs-a-solution/"
    }
   ],
   "checked": "2026-11-20",
   "d": "2026-11-20",
   "closed": "2026-09-30",
-  "latest": "Acquisition reported completed on Nov. 20, 2026, after squeeze-out rights were exercised on Nov. 17."
+  "latest": "Consortium completed its transaction a day after the Nov. 19 labor rules, per The Loadstar."
  },
  {
   "title": "GLS Group and Geopost form German parcel joint venture",
@@ -111,7 +246,7 @@
   "note": "Source text was paywalled; only the headline was available.",
   "ties": [],
   "d": "2026-11-18",
-  "story": "a728839b5ef80",
+  "story": "a384a457a054b",
   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN46Z0XL:0-gls-group-and-geopost-announce-joint-venture-for-german-parcel-businesses/",
   "srcs": [
    {
@@ -124,7 +259,7 @@
    {
     "d": "2026-11-18",
     "t": "GLS Group and Geopost announce joint venture for German parcel businesses",
-    "story": "a728839b5ef80"
+    "story": "a384a457a054b"
    }
   ]
  },
@@ -652,7 +787,7 @@
   "ann": null,
   "closed": null,
   "ended": null,
-  "latest": "Closing expected at end of 2027 or first half of 2028, per Startup Fortune on Nov. 28, 2026.",
+  "latest": "Senators urged a Justice Department review, reported Dec. 3, 2026; Reuters said Nov. 16 the department wants one.",
   "sum": "DoorDash is in advanced talks to acquire Instacart, according to the Wall Street Journal as discussed by CNBC. No value or terms were given.",
   "who": [
    [
@@ -747,7 +882,7 @@
     "story": "a57e28d9138b3"
    }
   ],
-  "d": "2026-11-28",
+  "d": "2026-12-03",
   "story": "ae89309b5e834",
   "url": "https://www.theinformation.com/briefings/instacart-shares-rally-10-information-reports-sale-talks",
   "srcs": [
@@ -950,9 +1085,13 @@
    {
     "src": "Startup Fortune",
     "url": "https://startupfortune.com/doordashs-instacart-deal-could-cost-gig-workers-a-rival-bidder-for-their-time/"
+   },
+   {
+    "src": "PYMNTS.com",
+    "url": "https://www.pymnts.com/news/delivery/2026/senators-urge-justice-department-to-review-doordash-acquisition-of-instacart/"
    }
   ],
-  "checked": "2026-11-28",
+  "checked": "2026-12-03",
   "updates": [
    {
     "d": "2026-10-23",
@@ -963,6 +1102,11 @@
     "d": "2026-11-28",
     "t": "DoorDash in talks to buy Instacart",
     "story": "ae89309b5e834"
+   },
+   {
+    "d": "2026-12-03",
+    "t": "Senators urge Justice Department to review DoorDash-Instacart deal",
+    "story": "a0ed991f07a74"
    }
   ]
  },

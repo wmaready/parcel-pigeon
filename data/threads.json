@@ -544,7 +544,7 @@
  },
  "drone-delivery": {
   "n": "Drone delivery scale-up and FAA Part 108",
-  "s": "Amazon is moving drone delivery toward Australia while its US and England operations continue; this article gives no update on the FAA Part 108 rule.",
+  "s": "Jacksonville approved Amazon's drone launch pad on November 19, and DroneXL found no FAA document for the city as of December 3.",
   "ids": [
    "g27",
    "g26",
@@ -563,7 +563,11 @@
    "a743e307cb77c",
    "a41a669613101",
    "ab14195d70f10",
-   "ab4ebde739879"
+   "ab4ebde739879",
+   "a8a86517ff060",
+   "aa8de06312783",
+   "aa132568793fa",
+   "a45446dd02318"
   ],
   "first": "2025-03-31",
   "last": "2026-12-04",
@@ -747,11 +751,12 @@
    "nr4f8ee6",
    "accf814d7d663",
    "afb6fa67940a7",
-   "a8a156a22dc4f"
+   "a8a156a22dc4f",
+   "a9563d6f0168f"
   ],
   "first": "2025-06-26",
-  "s": "As of Nov. 16, 2026, UniUni is handing some peak packages to other carriers while it works to improve its financial outlook; the provided sources do not say how the MAK breach notice was resolved.",
-  "last": "2026-11-16",
+  "s": "An investor lawsuit claims UniUni could shrink U.S. operations via a Gofo deal, which UniUni denies.",
+  "last": "2026-12-04",
   "c": [
    "Regional"
   ],
@@ -1168,12 +1173,13 @@
  "amazon-driver-no-poach-suit": {
   "n": "Amazon DSP driver no-poach suit",
   "ids": [
-   "a44924e18ff35"
+   "a44924e18ff35",
+   "aced3510d3b34"
   ],
   "first": "2026-11-05",
   "co": "Amazon",
-  "s": "A former DSP driver filed a class action in New Jersey federal court in early November 2026; the claims are unproven allegations.",
-  "last": "2026-11-05",
+  "s": "Three related class actions are at the complaint stage in D.N.J., with lead-counsel motions due for a December 7, 2026 return date and no class certified.",
+  "last": "2026-12-05",
   "c": [
    "Amazon"
   ],
@@ -1301,13 +1307,15 @@
  "gls-dpd-jv": {
   "n": "GLS–Geopost German joint venture",
   "ids": [
-   "a728839b5ef80"
+   "a728839b5ef80",
+   "a384a457a054b"
   ],
   "first": "2026-11-18",
   "co": "GLS",
-  "s": "GLS Group and Geopost announced a joint venture for their German parcel businesses on 18 November 2026; terms have not been reported in the available source.",
+  "s": "The joint venture is agreed and awaits regulatory approval; integration is expected to take about three years after approval.",
   "last": "2026-11-18",
   "c": [
+   "Industry",
    "Regional"
   ],
   "rv": "be9d22830ef1"
@@ -1384,15 +1392,42 @@
  "doordash-instacart-deal": {
   "n": "DoorDash–Instacart deal",
   "ids": [
-   "af090eea140b1"
+   "af090eea140b1",
+   "a0ed991f07a74"
   ],
   "first": "2026-11-28",
   "co": "DoorDash",
-  "s": "DoorDash's $17 billion purchase of Instacart, announced Oct. 29, 2026, is pending, with closing expected at the end of 2027 or in the first half of 2028.",
-  "last": "2026-11-28",
+  "s": "The proposed $17 billion deal is pending, with senators urging a Justice Department review that Reuters said the department already wants.",
+  "last": "2026-12-03",
   "c": [
    "Industry"
   ],
   "rv": "a43e49e44728"
+ },
+ "amazon-surcharges-2026": {
+  "n": "Amazon seller surcharges",
+  "ids": [
+   "a2cc2b5ce63dc"
+  ],
+  "first": "2026-12-03",
+  "co": "Amazon",
+  "s": "Amazon's 3.5% fuel and logistics surcharge extends to two more services on 1 February, after an FBA fee change on 15 January.",
+  "last": "2026-12-03",
+  "c": [
+   "Amazon"
+  ]
+ },
+ "fedex-inpost": {
+  "n": "FedEx-led InPost deal",
+  "ids": [
+   "ac4e823ba2952"
+  ],
+  "first": "2026-11-20",
+  "co": "FedEx",
+  "s": "A consortium including FedEx completed its InPost transaction on the day after the Nov. 19 labor rules, per a Dec. 1 Loadstar comment.",
+  "last": "2026-11-20",
+  "c": [
+   "FedEx"
+  ]
  }
 }
