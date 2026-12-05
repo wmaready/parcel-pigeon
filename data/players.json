@@ -4082,51 +4082,99 @@
   },
   {
    "id": "cathaycargocat",
-   "n": "Cathay Cargo (Cathay Pacific)",
+   "n": "Cathay Cargo",
    "realm": "global",
-   "own": null,
-   "tk": null,
+   "own": "public",
+   "tk": "0293",
    "parent": null,
-   "hq": null,
+   "hq": "Hong Kong, China",
    "yr": null,
-   "s": "Hong Kong-based air cargo carrier whose transpacific freighter flights to Miami, Chicago and Los Angeles carry China-origin e-commerce for U.S. networks.",
-   "al": [],
+   "s": "Cathay Cargo is the cargo arm of Hong Kong's Cathay Pacific. It flies scheduled freighters and passenger-aircraft belly capacity through its Hong Kong hub, including transpacific routes to U.S. cities such as Miami, Chicago and Los Angeles.",
+   "al": [
+    "Cathay Cargo (Cathay Pacific)",
+    "Cathay Pacific Airways Limited",
+    "Cathay Pacific Cargo"
+   ],
    "src": "https://www.aircargonews.net/airlines/2026/10/cathay-cargo-boosts-capacity-to-three-us-locations-and-mexico/",
    "auto": true,
    "added": "2026-11-23",
-   "from": "discover"
+   "from": "discover",
+   "geo": [
+    113.918,
+    22.308
+   ],
+   "srcs": [
+    "https://www.aircargonews.net/airlines/2026/10/cathay-cargo-boosts-capacity-to-three-us-locations-and-mexico/",
+    "https://www.cathaypacific.com/content/dam/cx/about-us/investor-relations/interim-annual-reports/en/2025_cx_annual_report_en.pdf",
+    "https://doc.irasia.com/listco/hk/swire/announcement/a332133-ew_2025annualresults.pdf"
+   ],
+   "enriched": "2026-12-05",
+   "pending": false
   },
   {
    "id": "hellmannworldw",
    "n": "Hellmann Worldwide Logistics",
    "realm": "global",
-   "own": null,
+   "own": "private",
    "tk": null,
    "parent": null,
-   "hq": null,
-   "yr": null,
-   "s": "Global freight forwarder and contract logistics provider with a U.S. base in Doral, Florida; it has expanded its HEX courier platform to the U.S. and Canada and runs e-commerce fulfillment and cross-b",
-   "al": [],
-   "src": "https://centreforaviation.com/news/hellmann-worldwide-logistics-opens-three-new-branches-in-the-us-1377867",
+   "hq": "Osnabrück, Germany",
+   "yr": "1871",
+   "s": "Family-owned German freight forwarder and contract logistics provider with 12 U.S. branches. It runs HEX, a digital platform that bundles international door-to-door courier and express shipments through partner courier networks, and launched it in the U.S. and Canada in mid-2025.",
+   "al": [
+    "Hellmann",
+    "Hellmann Express Airfreight (HEX)",
+    "Hellmann Worldwide Logistics GmbH & Co. KG",
+    "Hellmann Worldwide Logistics SE & Co. KG",
+    "Hellmann Worldwide Logistics, Inc."
+   ],
+   "src": "https://www.hellmann.com/en/news/2025/hellmann-launches-its-innovative-express-logistics-product-hex-north-america",
    "auto": true,
    "added": "2026-11-24",
-   "from": "discover"
+   "from": "discover",
+   "site": "hellmann.com",
+   "geo": [
+    8.047,
+    52.28
+   ],
+   "srcs": [
+    "https://www.hellmann.com/en/news/2025/hellmann-launches-its-innovative-express-logistics-product-hex-north-america",
+    "https://container-news.com/hellmann-expands-us-logistics-network-with-three-new-branches/",
+    "https://www.parcelandpostaltechnologyinternational.com/news/logistics/hellmann-opens-three-new-us-facilities.html"
+   ],
+   "enriched": "2026-12-05",
+   "pending": false
   },
   {
    "id": "yusenlogistics",
    "n": "Yusen Logistics (Americas) Inc.",
    "realm": "global",
-   "own": null,
+   "own": "sub",
    "tk": null,
    "parent": null,
-   "hq": null,
+   "hq": "Secaucus, NJ, USA",
    "yr": null,
-   "s": "U.S. arm of NYK Group's forwarder that provides air and ocean freight plus e-commerce fulfillment, and bought the 3PL Taylored Services with 11 distribution centers.",
-   "al": [],
-   "src": "https://www.yusen-logistics.com/us_en/insights-news/press-releases/8351",
+   "s": "Non-asset-based 3PL headquartered in Secaucus, NJ, offering air and ocean freight forwarding, LTL trucking, port drayage and contract logistics. It added omnichannel retail, wholesale and e-commerce fulfillment by acquiring Taylored Services.",
+   "al": [
+    "Yusen Logistics (Americas), Inc.",
+    "Yusen Logistics Americas"
+   ],
+   "src": "https://www.yusen-logistics.com/us_en/about-us/company-data",
    "auto": true,
    "added": "2026-11-24",
-   "from": "discover"
+   "from": "discover",
+   "site": "yusen-logistics.com",
+   "geo": [
+    -74.056,
+    40.789
+   ],
+   "srcs": [
+    "https://www.yusen-logistics.com/us_en/about-us/company-data",
+    "https://hl.com/about-us/transactions/houlihan-lokey-advises-taylored-services/",
+    "https://www.nyk.com/english/news/2023/20230302_01.html"
+   ],
+   "enriched": "2026-12-05",
+   "pending": false
   }
  ],
  "edges": [
@@ -7063,6 +7111,15 @@
    "t": "UPS acquired BPL in 2025",
    "url": "https://www.freightwaves.com/news/ups-to-acquire-australian-healthcare-specialist-smartway-logistics",
    "story": "a0f33fb01d0d5"
+  },
+  {
+   "a": "cathaycargocat",
+   "b": "dhlexpress",
+   "k": "partner",
+   "y": null,
+   "t": "Air Hong Kong (Cathay group subsidiary) operates express cargo flights for DHL Express",
+   "url": "https://doc.irasia.com/listco/hk/swire/announcement/a332133-ew_2025annualresults.pdf",
+   "story": null
   }
  ],
  "moves": [
@@ -7494,7 +7551,10 @@
   "singaporeposts": "2026-11-21",
   "chinasoutherna": "2026-11-23",
   "swisspost": "2026-11-23",
-  "kalittaair": "2026-11-23"
+  "kalittaair": "2026-11-23",
+  "cathaycargocat": "2026-12-05",
+  "hellmannworldw": "2026-12-05",
+  "yusenlogistics": "2026-12-05"
  },
  "facts": {
   "ups": {

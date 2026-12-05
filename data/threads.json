@@ -545,7 +545,7 @@
  },
  "drone-delivery": {
   "n": "Drone delivery scale-up and FAA Part 108",
-  "s": "Amazon is opening Prime Air drone delivery in additional U.S. metro areas in November 2026, while Walmart and Zipline expand their own drone network.",
+  "s": "Amazon is moving drone delivery toward Australia while its US and England operations continue; this article gives no update on the FAA Part 108 rule.",
   "ids": [
    "g27",
    "g26",
@@ -567,7 +567,7 @@
    "ab4ebde739879"
   ],
   "first": "2025-03-31",
-  "last": "2026-11-23",
+  "last": "2026-12-04",
   "c": [
    "Amazon",
    "Industry",
@@ -653,29 +653,31 @@
    "a3a4fa02bef84",
    "aef4d017bab80",
    "ad0e619194837",
-   "a65867ee1ae2e"
+   "a65867ee1ae2e",
+   "a62e5c6338b0f"
   ],
   "first": "2026-10-13",
-  "s": "The City Council bill is nearing passage while lawmakers weigh a rewrite and Amazon and allies threaten a lawsuit.",
-  "last": "2026-11-23",
+  "s": "The City Council is considering changes to the Delivery Protection Act while Amazon prepares contingency plans and Mayor Mamdani and Rep. Ocasio-Cortez back the bill.",
+  "last": "2026-12-03",
   "c": [
    "Amazon",
    "FedEx",
    "Regional",
    "UPS"
   ],
-  "rv": "d101ea91c6fb",
+  "rv": "766a10c9312e",
   "cx": {
-   "sig": "914432241c40",
+   "sig": "0aed6f8132c0",
    "v": 3,
    "beats": {
-    "a3a4fa02bef84": "Reportedly, Phil Wong dropped co-sponsorship over small-business job losses; the bill would license Amazon's 15 city facilities.",
-    "aef4d017bab80": "FreightWaves expects passage by year-end, but amended from February's version; about 100 Amazon DSPs operate in the city.",
-    "ad0e619194837": "Amazon and allies reportedly threaten to sue over the current text; Menin is reportedly open to dropping the subcontracting ban.",
-    "a65867ee1ae2e": "Amazon told NYC customers the bill could add up to $5 per order and said it would consider moving operations out of the city."
+    "a3a4fa02bef84": "Reportedly, Councilman Phil Wong dropped co-sponsorship over small-business jobs; the bill covers Amazon's 15 city facilities.",
+    "aef4d017bab80": "FreightWaves says the Council will likely pass an amended version by year-end; about 100 Amazon DSPs operate in the city.",
+    "ad0e619194837": "Amazon and the National Urban League reportedly threatened to sue, saying the bill conflicts with federal and state law.",
+    "a65867ee1ae2e": "Amazon told NYC customers the bill could add up to $5 per order and it might consider moving operations outside the city.",
+    "a62e5c6338b0f": "Business Insider saw Amazon's 'Project Onyx' plans: at least 11 facilities affected; Amazon calls the scenarios preliminary."
    },
-   "intro": "NYC's Council is moving on a bill aimed at Amazon's local delivery network, and shippers are watching for cost and legal fallout.",
-   "now": "Not law yet and no rates have changed; FreightWaves expects an amended version to pass before the end of 2026."
+   "intro": "NYC's Delivery Protection Act would reshape Amazon's local delivery network, so shippers are watching the fight.",
+   "now": "The Council is weighing changes while Amazon plans contingencies; Mayor Mamdani and Rep. Ocasio-Cortez back the bill. No rates have changed."
   },
   "co": "Amazon",
   "apart": [
@@ -851,7 +853,7 @@
   "theme": true,
   "rv": "97810dfadc30",
   "cx": {
-   "sig": "430c2d151e53",
+   "sig": "8e4ba97cd144",
    "v": 3,
    "beats": {
     "h404": "Shein and Temu together sent almost 600,000 U.S. packages a day, a marketplace flow big enough to tighten air cargo out of China.",
@@ -890,7 +892,7 @@
     "ad1c6f9269df3": "OnTrac, part of American Securities, now shows tracking events in Shopify and the Shop app. Merchants need not change anything."
    },
    "intro": "E-commerce parcel is splitting from B2B and premium parcel: alternative carriers gain share while UPS and FedEx pull back from e-commerce.",
-   "now": "Next on the rate clock: peak surcharges end at every major carrier on Jan. 15, 2027, and USPS holiday prices end too."
+   "now": "GOFO keeps expanding, and a Nov. 12 Capitol Forum report alleges that growth relies on labor exploitation. No rate changes are stated."
   }
  },
  "theme-ups-teamsters": {
@@ -1373,5 +1375,19 @@
    "doordash-instacart-deal"
   ],
   "rv": "da39a3ee5e6b"
+ },
+ "doordash-instacart-deal": {
+  "n": "DoorDash–Instacart deal",
+  "ids": [
+   "af090eea140b1"
+  ],
+  "first": "2026-11-28",
+  "co": "DoorDash",
+  "s": "DoorDash's $17 billion purchase of Instacart, announced Oct. 29, 2026, is pending, with closing expected at the end of 2027 or in the first half of 2028.",
+  "last": "2026-11-28",
+  "c": [
+   "Industry"
+  ],
+  "rv": "a43e49e44728"
  }
 }
