@@ -71,7 +71,14 @@ def grow(alm, st):
             if numbers_supported(" ".join([str(e.get("pct") or "")] + [str(x) for x in e.get("details") or []]), text):
                 continue          # a figure the story doesn't contain: leave the event out rather than guess
             e["year"] = int(e["year"])
-            if key(e) in have:
+            # the rate year, not the calendar year: price changes from mid-December are next year's rates (UPS's 2027
+            # rates start Dec 21, 2026). The model sometimes said 2026 there, which put a second "2026 GRI" in the almanac.
+            eff = str(e.get("effective") or "")
+            if e.get("kind") in RATE_YEAR_KINDS and re.match(r"^\d{4}-12-(1[5-9]|2\d|3[01])$", eff):
+                e["year"] = int(eff[:4]) + 1
+            if key(e) in have or (e.get("kind") == "gri" and any(
+                    x.get("carrier") == e["carrier"] and x.get("kind") == "gri" and x.get("year") == e["year"] for x in alm)):
+                continue                                  # one GRI per carrier and rate year
                 continue
             e.update({"id": eid(e), "sources": [x["url"] for x in (s.get("srcs") or [])[:3] if x.get("url")], "story": s["id"],
                       "conf": "confirmed", "auto": True})
@@ -141,6 +148,9 @@ def nice(d):
         return dt.date.fromisoformat(str(d)[:10]).strftime("%b %-d, %Y")
     except Exception:
         return None
+
+
+RATE_YEAR_KINDS = {"gri", "das", "dim", "surcharge", "price_change"}
 
 
 def rate_year(s):

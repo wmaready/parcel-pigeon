@@ -30,9 +30,19 @@ def ontrac(fuel):
 
 def dhl_express(fuel):
     """DHL Express posts export and import fuel surcharges by week (Monday to Sunday) on its U.S. surcharges page."""
-    html = get("https://www.dhl.com/us-en/home/express/products-and-solutions/products-and-services-overview/surcharges.html").text
-    text = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html))
-    rows = re.findall(r"([A-Z][a-z]+) (\d{1,2})\s*[-\u2013]\s*(?:[A-Z][a-z]+ )?\d{1,2},? (\d{4})\s*\|?\s*([\d.]+)%\s*\|?\s*([\d.]+)%", text)
+    rows = []
+    for url in ("https://www.dhl.com/us-en/home/express/products-and-solutions/products-and-services-overview/surcharges/fuel-surcharge.html",
+                "https://www.dhl.com/us-en/home/express/products-and-solutions/products-and-services-overview/surcharges.html"):
+        try:
+            html = get(url).text
+        except Exception:
+            continue
+        text = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html))
+        rows = re.findall(r"([A-Z][a-z]+) (\d{1,2})\s*[-\u2013]\s*(?:[A-Z][a-z]+ )?\d{1,2},? (\d{4})\s*\|?\s*([\d.]+)%\s*\|?\s*([\d.]+)%", text)
+        if rows:
+            break                                         # the weekly table moved to its own page in Nov 2026
+    if not rows:
+        raise ValueError("DHL Express weekly fuel table not found on dhl.com")
     out = fuel.setdefault("dhl", {})
     for m, d, y, exp, imp in rows:
         if m in MONTHS:
@@ -220,6 +230,44 @@ def eia_spot(fuel):
     return n
 
 
+FRED_SPOT = {"jet": "DJFUELUSGULF", "wti": "DCOILWTICO", "brent": "DCOILBRENTEU"}
+
+
+def fred_spot(fuel, today=None):
+    """Jet fuel (U.S. Gulf Coast), WTI and Brent from FRED's copy of EIA's daily spot prices, as weekly averages for weeks
+    ending Friday, the same way EIA's weekly table reports them. EIA's own weekly page stopped updating after Oct 16, 2026
+    while the daily series kept going. Only finished weeks (Monday to Friday, at least 3 trading days) are stored."""
+    today = today or dt.date.today()
+    start = (today - dt.timedelta(days=70)).isoformat()
+    text = get("https://fred.stlouisfed.org/graph/fredgraph.csv?id=" + ",".join(FRED_SPOT.values()) + "&cosd=" + start).text
+    lines = [l.split(",") for l in text.strip().splitlines()]
+    head, rows = lines[0], lines[1:]
+    n = 0
+    for key, sid in FRED_SPOT.items():
+        if sid not in head:
+            continue
+        col = head.index(sid)
+        weeks = {}
+        for r in rows:
+            try:
+                d, v = dt.date.fromisoformat(r[0]), float(r[col])
+            except (ValueError, IndexError):
+                continue                                  # holidays come through blank or "."
+            fri = d + dt.timedelta(days=(4 - d.weekday()) % 7)
+            weeks.setdefault(fri, []).append(v)
+        done = {f: v for f, v in weeks.items() if f < today and len(v) >= 3}
+        if not done:
+            continue
+        spot = fuel.setdefault("spot", {})
+        old = {d: v for d, v in spot.get(key, [])}
+        old.update({f.isoformat(): round(sum(v) / len(v), 3 if key == "jet" else 2) for f, v in done.items()})
+        spot[key] = sorted([[d, v] for d, v in old.items()])
+        n += 1
+    if not n:
+        raise ValueError("FRED spot prices: no finished weeks read")
+    return n
+
+
 def loud(msg):
     """A failure a person must see: a GitHub Actions error annotation (shown on the run page) plus the log line."""
     print(f"::error title=Fuel surcharges::{msg}", file=sys.stderr)
@@ -250,9 +298,14 @@ def carriers(fuel):
 
 def main():
     fuel = load("fuel.json", {})
-    for name, fn in [("OnTrac", lambda: ontrac(fuel)), ("DHL Express", lambda: dhl_express(fuel)), ("EIA spot (jet, WTI, Brent)", lambda: eia_spot(fuel))]:
+    for name, fn in [("OnTrac", lambda: ontrac(fuel)), ("DHL Express", lambda: dhl_express(fuel)), ("Spot (jet, WTI, Brent)", lambda: fred_spot(fuel) or eia_spot(fuel))]:
         try: print(name, fn())
-        except Exception as e: print(f"{name} failed: {e}", file=sys.stderr)
+        except Exception as e:
+            # a reader that gets nothing is loud on the run page, not a quiet zero in the log (DHL and spot sat stale for weeks)
+            print(f"::warning title={name} fuel not updated::{str(e)[:200]}")
+            if name.startswith("Spot"):
+                try: print(name, "(EIA weekly page)", eia_spot(fuel))
+                except Exception as e2: print(f"{name} EIA page failed: {e2}", file=sys.stderr)
     carriers(fuel)
     # diesel: EIA's API with a key, else EIA's own weekly table (no key), else FRED's copy; a miss is loud, never quiet
     got, why = 0, []

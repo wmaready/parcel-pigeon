@@ -21,8 +21,37 @@ def load(name, default):
     return default
 
 
+READER_FIELDS = ("sum", "plain", "why", "syn", "new")
+_NOTE_CLAUSE = re.compile(r",?\s+(?:but|and|so|though|although)\s+(?:the\s+)?(?:[\w-]+\s+){0,2}(?:text|excerpt|release|article|page|notice)"
+                          r"(?:\s+text)?\s+(?:provided|supplied)\b[^.;]*(?=[.;])", re.I)
+
+
+def scrub_reader_text(stories):
+    """Last guard before news.json is written, whichever robot step wrote it: sentences that talk about the writer's own
+    source material ("The excerpt provided gives no figures", "The portion of the release provided gives no percentage")
+    come out of every field a reader sees. Watch and docwatch already held such stories; the news writer didn't."""
+    from changeaudit import _strip_robot                  # late import: changeaudit imports this module
+    for s in stories if isinstance(stories, list) else []:
+        if not isinstance(s, dict):
+            continue
+        for k in READER_FIELDS:
+            v = s.get(k)
+            if isinstance(v, str) and v:
+                # a note tacked onto a real sentence (", but the text provided does not name the customer") loses only that
+                # clause; a sentence that is nothing but a note goes entirely
+                t = _NOTE_CLAUSE.sub("", v)
+                t = _strip_robot(t)
+                if t != v and t:
+                    s[k] = t
+                elif t != v:
+                    s.pop(k, None)
+    return stories
+
+
 def save(name, obj):
     DATA.mkdir(exist_ok=True)
+    if name == "news.json":
+        scrub_reader_text(obj)
     (DATA / name).write_text(json.dumps(obj, indent=1, ensure_ascii=False))
 
 
@@ -489,7 +518,10 @@ _DATE_YEAR = re.compile(r"(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|De
 
 
 def stated_years(text):
-    return sorted({int(y) for y in re.findall(r"(?<![\d.])(20[1-3]\d)(?![\d.]?\d)", _DATE_YEAR.sub(" ", str(text or "")))})
+    # a Postal Regulatory Commission docket number ("RM2027-3", "CP2026-10", "MC2027-4") names the fiscal year of the
+    # docket, not the year of the document, so it isn't read as one
+    return sorted({int(y) for y in re.findall(r"(?<![\d.])(?<!RM)(?<!CP)(?<!MC)(?<!PI)(?<!ACR)(20[1-3]\d)(?![\d.]?\d)",
+                                               _DATE_YEAR.sub(" ", str(text or "")))})
 
 
 ACRONYMS = {"ups": "UPS", "usps": "USPS", "dhl": "DHL", "gri": "GRI", "us": "U.S.", "fedex": "FedEx", "ontrac": "OnTrac", "ahs": "AHS", "das": "DAS", "zip": "ZIP"}

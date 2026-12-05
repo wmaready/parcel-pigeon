@@ -15,6 +15,7 @@ def data_dir(tmp_path, monkeypatch):
     dst = tmp_path / "data"
     shutil.copytree(ROOT / "data", dst, ignore=shutil.ignore_patterns("logos", "docwatch", "snapshots", "files"))
     monkeypatch.setattr(common, "DATA", dst)
+    (dst / "restore.json").write_text("[]")    # a one-time put-back of aged-out stories; it isn't part of what the tests run
     return dst
 
 
@@ -37,3 +38,20 @@ def fresh_meter(monkeypatch, request):
         monkeypatch.setattr(common, "LEDGERS", ())
     monkeypatch.setattr(common, "USAGE", {"calls": 0, "in": 0, "cached": 0, "written": 0, "out": 0, "usd": 0.0})
     monkeypatch.setattr(common, "PACE", {})
+
+
+@pytest.fixture
+def frozen_news_day(monkeypatch):
+    """news.py sees Oct 18, 2026 as today, so tests built on October 2026 stories don't turn into "old news" as the
+    calendar moves on (they started failing in November for that reason alone)."""
+    import datetime as _dt, types
+    import news as N
+
+    class _Day(_dt.date):
+        @classmethod
+        def today(cls):
+            return cls(2026, 10, 18)
+    shim = types.SimpleNamespace(**{k: getattr(_dt, k) for k in dir(_dt) if not k.startswith("__")})
+    shim.date = _Day
+    monkeypatch.setattr(N, "dt", shim)
+    return _Day.today()

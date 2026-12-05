@@ -4,7 +4,7 @@
   "target": "InPost",
   "title": "FedEx-led group buys control of InPost",
   "ann": "2026-02-09",
-  "story": "dl-inpost-fedex",
+  "story": "a318dc3f022f7",
   "status": "Closed",
   "updates": [
    {
@@ -355,95 +355,6 @@
   ]
  },
  {
-  "title": "Zipline raises $1.5 billion at $21.5 billion valuation",
-  "buyer": "Investors including Uber",
-  "target": "Zipline",
-  "value": "$1.5 billion",
-  "status": "Announced",
-  "ann": "2026-11-05",
-  "closed": null,
-  "ended": null,
-  "latest": "Zipline announced the $1.5 billion raise at a $21.5 billion post-money valuation on Nov. 5, 2026.",
-  "sum": "Zipline raised $1.5 billion at a $21.5 billion post-money valuation, with Uber taking part in the round. The company plans to expand U.S. manufacturing and hire more staff.",
-  "who": [
-   [
-    "Target",
-    "Zipline",
-    "Drone delivery company building out a delivery network in U.S. markets such as Dallas and Houston."
-   ],
-   [
-    "Buyer",
-    "Uber",
-    "Participated in the round and plans to offer Zipline deliveries through Uber Eats."
-   ]
-  ],
-  "why": "The round values Zipline at $21.5 billion. Walmart announced a multiyear agreement the same day to add 300 Zipline delivery sites, and Uber plans to offer Zipline deliveries through Uber Eats.",
-  "parties": [
-   {
-    "name": "Zipline",
-    "role": "Target",
-    "realm": "Drones, robots & autonomous delivery",
-    "hq": null,
-    "founded": null,
-    "size": "$21.5 billion post-money valuation",
-    "history": []
-   },
-   {
-    "name": "Uber",
-    "role": "Backer",
-    "realm": "Gig / on-demand delivery",
-    "hq": null,
-    "founded": null,
-    "size": null,
-    "history": []
-   }
-  ],
-  "tree": {
-   "n": "Zipline",
-   "c": []
-  },
-  "note": "Other investors in the round are not named in the source.",
-  "ties": [
-   {
-    "d": "2026-11-12",
-    "t": "Walmart more than doubles planned Zipline drone delivery sites",
-    "story": "a88e5da2464bb"
-   },
-   {
-    "d": "2026-11-12",
-    "t": "Tractor Supply adds Uber on-demand delivery from nearly 2,500 stores",
-    "story": "ae6abe230efad"
-   },
-   {
-    "d": "2026-11-11",
-    "t": "Zipline cuts drone flight sound exposure 68% with real-time optimization",
-    "story": "a4edacc3d5601"
-   },
-   {
-    "d": "2026-11-09",
-    "t": "McDonald's names Uber preferred app delivery partner in 14 markets",
-    "story": "a4e44a4e3a745"
-   }
-  ],
-  "d": "2026-11-05",
-  "story": "a510885d8fd17",
-  "url": "https://restauranttechnologynews.com/2026/11/zipline-raises-1-5-billion-as-restaurants-test-the-economics-of-drone-delivery/",
-  "srcs": [
-   {
-    "src": "Restaurant Technology News",
-    "url": "https://restauranttechnologynews.com/2026/11/zipline-raises-1-5-billion-as-restaurants-test-the-economics-of-drone-delivery/"
-   }
-  ],
-  "checked": "2026-11-05",
-  "updates": [
-   {
-    "d": "2026-11-05",
-    "t": "Zipline raises $1.5B at $21.5B valuation; Walmart adds 300 sites",
-    "story": "a510885d8fd17"
-   }
-  ]
- },
- {
   "title": "Wonder files confidentially for IPO",
   "buyer": "Public investors (offering not yet priced)",
   "target": "Wonder",
@@ -550,14 +461,14 @@
  },
  {
   "title": "Investors fund Zipline $1.5B round",
-  "buyer": "Paradigm, WCM Investment Management, Layer Global",
+  "buyer": "Paradigm, WCM Investment Management, Layer Global and other investors, including Uber",
   "target": "Zipline",
   "value": "$1.5 billion",
   "status": "Closed",
   "ann": "2026-11-05",
   "closed": "2026-11-05",
   "ended": null,
-  "latest": "Zipline detailed the round and its investors in a Nov. 14, 2026 report.",
+  "latest": "Zipline announced the $1.5 billion raise at a $21.5 billion post-money valuation on Nov. 5, 2026.",
   "sum": "Paradigm, WCM Investment Management and Layer Global led a $1.5 billion funding round in Zipline, valuing it at $21.5 billion.",
   "who": [
    [
@@ -675,6 +586,10 @@
    {
     "src": "Robotics & Automation News",
     "url": "https://roboticsandautomationnews.com/2026/11/14/zipline-raises-an-unbelievable-1-5-billion-to-build-nationwide-drone-delivery-network/107104/"
+   },
+   {
+    "src": "Restaurant Technology News",
+    "url": "https://restauranttechnologynews.com/2026/11/zipline-raises-1-5-billion-as-restaurants-test-the-economics-of-drone-delivery/"
    }
   ],
   "checked": "2026-11-05",
@@ -741,18 +656,55 @@
   "sum": "DoorDash is in advanced talks to acquire Instacart, according to the Wall Street Journal as discussed by CNBC. No value or terms were given.",
   "who": [
    [
-    "Buyer",
-    "DoorDash",
-    "A delivery company that CNBC describes as a rival of Instacart."
-   ],
-   [
     "Target",
     "Instacart",
-    "A delivery company that DoorDash is reportedly in advanced talks to acquire."
+    "Grocery delivery platform that went public in September 2023 and supplies technology to grocery chains."
+   ],
+   [
+    "Buyer",
+    "Uber",
+    "Ride and delivery platform that partnered with Instacart in 2024; held preliminary talks, per the report."
+   ],
+   [
+    "Buyer",
+    "DoorDash",
+    "Delivery platform that discussed buying Instacart in 2021; held preliminary talks, per the report."
    ]
   ],
-  "why": "The report concerns two companies CNBC describes as delivery rivals. The source gives no deal value, terms or timetable, and no earlier related deals are mentioned.",
+  "why": "Instacart's market value of roughly $12 billion is less than a third of the $40 billion to $50 billion DoorDash discussed in 2021, per Startup Fortune. That outlet's analysis says a deal would likely draw significant antitrust scrutiny. Orders rose 15% and gross transaction value rose 11% in 2025.",
   "parties": [
+   {
+    "name": "Instacart",
+    "role": "Target",
+    "realm": "Gig / on-demand delivery",
+    "hq": null,
+    "founded": null,
+    "size": "Market value of roughly $12 billion",
+    "history": [
+     {
+      "y": "2021",
+      "t": "Privately valued at $39 billion; DoorDash discussed buying it at $40 billion to $50 billion."
+     },
+     {
+      "y": "2023",
+      "t": "Went public in September at a valuation below its 2021 peak."
+     }
+    ]
+   },
+   {
+    "name": "Uber",
+    "role": "Buyer",
+    "realm": "Gig / on-demand delivery",
+    "hq": null,
+    "founded": null,
+    "size": null,
+    "history": [
+     {
+      "y": "2024",
+      "t": "Partnered with Instacart to add Uber Eats restaurant delivery to Instacart's app."
+     }
+    ]
+   },
    {
     "name": "DoorDash",
     "role": "Buyer",
@@ -760,40 +712,20 @@
     "hq": null,
     "founded": null,
     "size": null,
-    "history": []
-   },
-   {
-    "name": "Instacart",
-    "role": "Target",
-    "realm": "Gig / on-demand delivery",
-    "hq": null,
-    "founded": null,
-    "size": null,
-    "history": []
+    "history": [
+     {
+      "y": "2021",
+      "t": "Held talks to buy Instacart; they ended partly over antitrust concerns."
+     }
+    ]
    }
   ],
   "tree": {
-   "n": "DoorDash",
-   "c": [
-    {
-     "n": "Instacart",
-     "nw": 1,
-     "c": []
-    }
-   ]
+   "n": "Instacart",
+   "c": []
   },
   "note": "Based on WSJ reporting of talks; no deal has been announced in the source.",
   "ties": [
-   {
-    "d": "2026-10-26",
-    "t": "DoorDash adds $7.99 returns pickup; TikTok Shop links Happy Returns",
-    "story": "a794f973354d4"
-   },
-   {
-    "d": "2026-10-23",
-    "t": "Instacart explores sale after early talks with Uber, DoorDash",
-    "story": "a3bcc80e64163"
-   },
    {
     "d": "2026-10-22",
     "t": "Lowe's starts drone delivery pilot near Charlotte with DoorDash and Wing",
@@ -803,12 +735,38 @@
     "d": "2026-10-21",
     "t": "Kohl's adds Uber Eats, DoorDash and Instacart same-day delivery for holidays",
     "story": "a4d34002e71df"
+   },
+   {
+    "d": "2026-10-19",
+    "t": "DoorDash adds Macy's to retail marketplace, plans November returns rollout",
+    "story": "a26ef27406d47"
+   },
+   {
+    "d": "2026-10-09",
+    "t": "Dollar General expands Instacart same-day delivery at in-store prices",
+    "story": "a57e28d9138b3"
    }
   ],
   "d": "2026-11-28",
   "story": "ae89309b5e834",
-  "url": "https://www.cnbc.com/video/2026/10/26/doordash-is-in-advanced-talks-to-acquire-delivery-rival-instacart-wsj.html",
+  "url": "https://www.theinformation.com/briefings/instacart-shares-rally-10-information-reports-sale-talks",
   "srcs": [
+   {
+    "src": "The Information",
+    "url": "https://www.theinformation.com/briefings/instacart-shares-rally-10-information-reports-sale-talks"
+   },
+   {
+    "src": "Startup Fortune",
+    "url": "https://startupfortune.com/instacart-explores-a-sale-to-uber-or-doordash-at-a-fraction-of-its-old-price/"
+   },
+   {
+    "src": "Reuters",
+    "url": "https://www.reuters.com/business/instacart-talks-sale-information-reports-2026-10-23/"
+   },
+   {
+    "src": "Bloomberg.com",
+    "url": "https://www.bloomberg.com/news/articles/2026-10-23/instacart-rallies-on-report-of-sale-talks-with-uber-doordash"
+   },
    {
     "src": "CNBC",
     "url": "https://www.cnbc.com/video/2026/10/26/doordash-is-in-advanced-talks-to-acquire-delivery-rival-instacart-wsj.html"
@@ -997,168 +955,14 @@
   "checked": "2026-11-28",
   "updates": [
    {
-    "d": "2026-10-26",
-    "t": "DoorDash in advanced talks to acquire Instacart, WSJ reports",
-    "story": "ae89309b5e834"
-   },
-   {
-    "d": "2026-10-28",
-    "t": "Instacart posts Q3 revenue of $1.095 billion, cancels call amid DoorDash deal",
-    "story": "a6789c81882e3"
-   },
-   {
-    "d": "2026-10-29",
-    "t": "DoorDash targets $500M in net synergies from Instacart deal",
-    "story": "a301ee4ea4257"
-   },
-   {
-    "d": "2026-10-29",
-    "t": "DoorDash agrees to buy Instacart for $17 billion",
-    "story": "a0083f4a65c16"
-   },
-   {
-    "d": "2026-11-02",
-    "t": "GlobalData: DoorDash-Instacart profit hinges on efficiency, retailer trust",
-    "story": "acb0ee4be247f"
-   },
-   {
-    "d": "2026-11-28",
-    "t": "About 40% of Instacart workers also work for DoorDash, Gridwise says",
-    "story": "af090eea140b1"
-   }
-  ]
- },
- {
-  "title": "Uber or DoorDash may buy Instacart",
-  "buyer": "Undisclosed (Uber and DoorDash held early talks)",
-  "target": "Instacart",
-  "value": "Undisclosed",
-  "status": "Announced",
-  "ann": null,
-  "closed": null,
-  "ended": null,
-  "latest": "Instacart explores a sale after preliminary talks with Uber and DoorDash, per a report on Oct. 23, 2026.",
-  "sum": "Instacart is exploring a sale and has held early talks with Uber and DoorDash, according to The Information. No price or agreement has been announced.",
-  "who": [
-   [
-    "Target",
-    "Instacart",
-    "Grocery delivery platform that went public in September 2023 and supplies technology to grocery chains."
-   ],
-   [
-    "Buyer",
-    "Uber",
-    "Ride and delivery platform that partnered with Instacart in 2024; held preliminary talks, per the report."
-   ],
-   [
-    "Buyer",
-    "DoorDash",
-    "Delivery platform that discussed buying Instacart in 2021; held preliminary talks, per the report."
-   ]
-  ],
-  "why": "Instacart's market value of roughly $12 billion is less than a third of the $40 billion to $50 billion DoorDash discussed in 2021, per Startup Fortune. That outlet's analysis says a deal would likely draw significant antitrust scrutiny. Orders rose 15% and gross transaction value rose 11% in 2025.",
-  "parties": [
-   {
-    "name": "Instacart",
-    "role": "Target",
-    "realm": "Gig / on-demand delivery",
-    "hq": null,
-    "founded": null,
-    "size": "Market value of roughly $12 billion",
-    "history": [
-     {
-      "y": "2021",
-      "t": "Privately valued at $39 billion; DoorDash discussed buying it at $40 billion to $50 billion."
-     },
-     {
-      "y": "2023",
-      "t": "Went public in September at a valuation below its 2021 peak."
-     }
-    ]
-   },
-   {
-    "name": "Uber",
-    "role": "Buyer",
-    "realm": "Gig / on-demand delivery",
-    "hq": null,
-    "founded": null,
-    "size": null,
-    "history": [
-     {
-      "y": "2024",
-      "t": "Partnered with Instacart to add Uber Eats restaurant delivery to Instacart's app."
-     }
-    ]
-   },
-   {
-    "name": "DoorDash",
-    "role": "Buyer",
-    "realm": "Gig / on-demand delivery",
-    "hq": null,
-    "founded": null,
-    "size": null,
-    "history": [
-     {
-      "y": "2021",
-      "t": "Held talks to buy Instacart; they ended partly over antitrust concerns."
-     }
-    ]
-   }
-  ],
-  "tree": {
-   "n": "Instacart",
-   "c": []
-  },
-  "note": "Talks are preliminary; no buyer, price or agreement has been announced.",
-  "ties": [
-   {
-    "d": "2026-10-22",
-    "t": "Lowe's starts drone delivery pilot near Charlotte with DoorDash and Wing",
-    "story": "a2cde9f1bc84b"
-   },
-   {
-    "d": "2026-10-21",
-    "t": "Kohl's adds Uber Eats, DoorDash and Instacart same-day delivery for holidays",
-    "story": "a4d34002e71df"
-   },
-   {
-    "d": "2026-10-19",
-    "t": "DoorDash adds Macy's to retail marketplace, plans November returns rollout",
-    "story": "a26ef27406d47"
-   },
-   {
-    "d": "2026-10-09",
-    "t": "Dollar General expands Instacart same-day delivery at in-store prices",
-    "story": "a57e28d9138b3"
-   }
-  ],
-  "d": "2026-10-23",
-  "story": "a3bcc80e64163",
-  "url": "https://www.theinformation.com/briefings/instacart-shares-rally-10-information-reports-sale-talks",
-  "srcs": [
-   {
-    "src": "The Information",
-    "url": "https://www.theinformation.com/briefings/instacart-shares-rally-10-information-reports-sale-talks"
-   },
-   {
-    "src": "Startup Fortune",
-    "url": "https://startupfortune.com/instacart-explores-a-sale-to-uber-or-doordash-at-a-fraction-of-its-old-price/"
-   },
-   {
-    "src": "Reuters",
-    "url": "https://www.reuters.com/business/instacart-talks-sale-information-reports-2026-10-23/"
-   },
-   {
-    "src": "Bloomberg.com",
-    "url": "https://www.bloomberg.com/news/articles/2026-10-23/instacart-rallies-on-report-of-sale-talks-with-uber-doordash"
-   }
-  ],
-  "checked": "2026-10-23",
-  "updates": [
-   {
     "d": "2026-10-23",
     "t": "Instacart explores sale after early talks with Uber, DoorDash",
     "story": "a3bcc80e64163"
+   },
+   {
+    "d": "2026-11-28",
+    "t": "DoorDash in talks to buy Instacart",
+    "story": "ae89309b5e834"
    }
   ]
  },

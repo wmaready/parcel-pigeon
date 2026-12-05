@@ -82,7 +82,7 @@ def test_page_parts_cleans_reply():
 
 
 @pytest.fixture
-def written(data_dir, monkeypatch):
+def written(data_dir, monkeypatch, frozen_news_day):
     """One news run where Claude's synopsis is sound for one story and quotes a figure the sources don't have for another."""
     import news as N
     items = [{"title": f"FedEx story {w}", "url": f"https://www.freightwaves.com/{w}", "summary": "FedEx parcel", "date": "2026-10-18",

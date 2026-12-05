@@ -102,6 +102,8 @@
   function almanacHits(q) {
     const cs = carsIn(q), ys = yearsIn(q), off = OFFC_Q.test(q), hist = HIST_Q.test(q), kinds = new Set(), qw = cwords(q);
     KINDQ.forEach(([re, ks]) => { if (re.test(q)) ks.forEach(k => kinds.add(k)); });
+    // "fuel surcharge" is about the fuel tables, not every surcharge change (area surcharges came up for "UPS fuel surcharge")
+    if (/\bfuel\b/i.test(q) && kinds.size) { kinds.clear(); kinds.add('fuel_table'); }
     // only when the question is about a change over time: a pricing kind with a carrier, a year or a history word, or off-cycle
     if (!off && !(kinds.size && (cs.length || ys.length || hist))) return [];
     // a plain "FedEx peak surcharge" question: only the changes from the past year and those coming up
@@ -249,7 +251,9 @@
         .sort((a, b) => String(b.date).localeCompare(a.date)).slice(0, 4);
     } else {
       ns = NEWS.map(n => ({ n, s: qw.filter(w => hasW(n.title + ' ' + n.sum, w)).length }))
-        .filter(x => (qw.length && x.s >= Math.max(1, Math.min(2, qw.length))) || pl.some(p => hasW(x.n.title + ' ' + x.n.sum, p.n))).sort((a, b) => b.s - a.s || b.n.date.localeCompare(a.n.date)).slice(0, 3).map(x => x.n);
+        .filter(x => (qw.length && x.s >= Math.max(1, Math.min(2, qw.length))) || pl.some(p => hasW(x.n.title + ' ' + x.n.sum, p.n)))
+        // a question that names a carrier gets that carrier's stories, not OnTrac's or FedEx's ("UPS fuel surcharge")
+        .filter(x => !cs.length || carOf(x.n).some(c => cs.includes(c))).sort((a, b) => b.s - a.s || b.n.date.localeCompare(a.n.date)).slice(0, 3).map(x => x.n);
     }
     return { pl, th, ns };
   }

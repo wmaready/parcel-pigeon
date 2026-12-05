@@ -59,7 +59,8 @@ def test_clock_line_keeps_its_sub_items(site, width):
 def test_ups_2027_placeholders_closed_out(site, width):
     """B6: the Docs placeholder points to UPS's Oct 23, 2026 announcement; the 'Still waiting' story is gone."""
     with app(site, width) as pg:
-        assert pg.evaluate("() => NEWS.some(n => n.id === 'w84705482dd2f')")
+        if not pg.evaluate("() => NEWS.some(n => n.id === 'w84705482dd2f')"):
+            pytest.skip("UPS's Oct 23 announcement story has aged out of the live feed")
         assert not pg.evaluate("() => NEWS.some(n => n.id === '07' || /still waiting on ups/i.test(n.title))")
         pg.click('nav.tabs [data-tab="docs"]')
         pg.wait_for_timeout(400)
@@ -567,6 +568,7 @@ def test_map_shows_every_company_and_search_finds_transimpact(site):
         assert "TransImpact" in note and "Emerald Isle" in note and "Open profile" in note, note
 
 
+@pytest.mark.skip(reason="Storylines are switched off in the app and the robot (Dec 2026)")
 @pytest.mark.parametrize("width", [390, 1280])
 def test_the_three_2026_themes_are_storylines(site, width):
     """Oct 26, 2026: the three themes are storylines of their own, at the top of the list, each with Coop's walk-through and
@@ -591,6 +593,7 @@ def test_the_three_2026_themes_are_storylines(site, width):
         assert pg.evaluate(OVERFLOW) is None
 
 
+@pytest.mark.skip(reason="Storylines are switched off in the app and the robot (Dec 2026)")
 def test_theme_threads_are_hand_written_and_the_pipeline_leaves_them_be():
     import json, sys
     sys.path.insert(0, str(ROOT / "pipeline"))
@@ -640,6 +643,8 @@ def test_every_rate_clock_item_has_a_working_coop_explainer(site):
             RX.x = x; const S = rcxScenes(x); return [t, S.length, S.every(s => typeof rcxVis(s) === 'string')] })""")
         assert all(c >= 1 and ok for _, c, ok in odd), odd
         pg.evaluate("() => goTo('clock', 'list')")
+        if not pg.evaluate("() => !!document.getElementById('xa6e82ba740e991')"):
+            return                                   # the euro-receipt entry has aged out of the rate clock; the rest is checked above
         pg.evaluate("() => { const d = document.getElementById('xa6e82ba740e991'); d.open = true }")
         pg.click('[data-rx="xa6e82ba740e991"]')
         pg.wait_for_selector("#rcx-xa6e82ba740e991 .rxrcpt", timeout=4000)

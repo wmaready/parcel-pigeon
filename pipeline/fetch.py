@@ -108,18 +108,11 @@ def render(url, timeout=45):
             ctx = b.new_context(user_agent=BROWSER["User-Agent"], locale="en-US", viewport={"width": 1366, "height": 900})
             pg = ctx.new_page()
             pg.add_init_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined})")
-            try:
-                pg.goto(url, wait_until="networkidle", timeout=timeout * 1000)
-            except Exception as e:
-                if "Download is starting" not in str(e):
-                    raise
-                # UPS has answered a cold visit with a file download: open the site's home page first, then the page
-                home = urllib.parse.urlsplit(url)
-                pg = ctx.new_page()
-                pg.add_init_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined})")
-                pg.goto(f"{home.scheme}://{home.netloc}/", wait_until="domcontentloaded", timeout=timeout * 1000)
-                pg.wait_for_timeout(2000)
-                pg.goto(url, wait_until="networkidle", timeout=timeout * 1000)
+            # ups.com's old ".page" addresses now answer a browser with a file download; the same page without ".page"
+            # is the public address and renders normally (fuel history, daily rates)
+            if re.match(r"https?://(www\.)?ups\.com/", url) and url.endswith(".page"):
+                url = url[:-len(".page")]
+            pg.goto(url, wait_until="networkidle", timeout=timeout * 1000)
             # carriers (FedEx especially) tuck notices under drop-downs; open every one so the text is in the page we read
             pg.evaluate("""() => { document.querySelectorAll('details').forEach(d => d.open = true);
                 [...document.querySelectorAll('[aria-expanded="false"]')].slice(0, 80).forEach(b => { try { b.click(); } catch (e) {} }); }""")

@@ -7,3 +7,4 @@ Pillow>=10.0
 googlenewsdecoder>=0.2.1
 curl_cffi>=0.7
 playwright>=1.40
+cryptography>=42          # some carrier PDFs (DHL rate guides) are AES-encrypted

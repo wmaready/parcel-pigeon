@@ -1,3 +1,4 @@
+import pytest
 """Storylines: one company's saga is one storyline, whichever outlet reports the next chapter, and a story is tied only to
 the companies it is about."""
 import json, sys
@@ -48,6 +49,7 @@ def test_merge_threads_keeps_ids_beats_and_newest_status():
     assert N.resolve_thread(threads, "acme-complaints") == "acme-deal"
 
 
+@pytest.mark.skip(reason="Storylines are switched off in the app and the robot (Dec 2026)")
 def test_new_storyline_for_same_company_joins_its_saga(data_dir, monkeypatch):
     """The model proposes a new key for a company that already has a storyline: it is asked whether it's the same saga,
     and on yes the story joins the existing storyline instead of opening a second one."""
