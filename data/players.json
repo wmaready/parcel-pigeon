@@ -4365,6 +4365,23 @@
    "pending": true,
    "added": "2026-12-04",
    "story": "a2548991b33f0"
+  },
+  {
+   "id": "ziplineinterna",
+   "n": "Zipline International",
+   "realm": "auto",
+   "own": null,
+   "tk": null,
+   "parent": null,
+   "hq": null,
+   "yr": null,
+   "s": "Operates electric delivery drones for food, prescriptions and retail products",
+   "al": [],
+   "src": "https://tucson.com/news/local/environment/article_d64bbd9a-476e-437a-931a-02ea9d93c3a1.html",
+   "auto": true,
+   "pending": true,
+   "added": "2026-12-04",
+   "story": "a724fd578fc5a"
   }
  ],
  "edges": [
@@ -7445,6 +7462,33 @@
    "t": "La Poste is the parent of Geopost",
    "url": "https://www.freightwaves.com/news/european-parcel-delivery-companies-under-pressure-to-consolidate",
    "story": "a384a457a054b"
+  },
+  {
+   "a": "canadapost",
+   "b": "purolator",
+   "k": "owns",
+   "y": "2026",
+   "t": "Purolator is part of the Canada Post Group of Companies",
+   "url": "https://discovermoosejaw.com/articles/canada-post-reports-451m-quarterly-loss-as-major-changes-to-mail-delivery-move-forward",
+   "story": "ad8e5bccffb68"
+  },
+  {
+   "a": "dollargeneral",
+   "b": "doordash",
+   "k": "partner",
+   "y": "2026",
+   "t": "Dollar General delivers through DoorDash",
+   "url": "https://wwd.com/sourcing-journal/logistics/dollar-general-delivery-fuel-costs-apparel-sales-instacart-doordash-q3-1239480680/",
+   "story": "a016a97036acb"
+  },
+  {
+   "a": "dollargeneral",
+   "b": "uber",
+   "k": "partner",
+   "y": "2026",
+   "t": "Dollar General delivers through Uber Eats",
+   "url": "https://wwd.com/sourcing-journal/logistics/dollar-general-delivery-fuel-costs-apparel-sales-instacart-doordash-q3-1239480680/",
+   "story": "a016a97036acb"
   }
  ],
  "moves": [

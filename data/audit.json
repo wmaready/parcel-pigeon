@@ -1,5 +1,5 @@
 {
- "run": "2026-12-05T17:18Z",
+ "run": "2026-12-05T18:57Z",
  "clock_add": [],
  "clock_link": [
   {
@@ -242,15 +242,6 @@
    "fixed": false
   },
   {
-   "sev": "high",
-   "type": "no-primary",
-   "msg": "No carrier source for a price story; figures rest on press reports: \"EBay cuts Depop shipping rates, adds delivery features\"",
-   "ids": [
-    "a74df5c94691e"
-   ],
-   "fixed": false
-  },
-  {
    "sev": "med",
    "type": "watch-thin",
    "msg": "Carrier page reads back almost empty (probably hidden behind scripts or drop-downs): UPS Developer portal https://developer.ups.com/. Server said: HTTP 403, text/html, 371 bytes, starts: '<HTML><HEAD>\\n<TITLE>Access Denied</TITLE>\\n</HEAD><BODY>\\n<H1>Access Denied</H1>\\n \\nYou don\\'t have permission to access \"http&#58;&#47;&#47;dev'",
@@ -433,11 +424,12 @@
    "fixed": false
   },
   {
-   "sev": "low",
+   "sev": "high",
    "type": "superseded",
-   "msg": "\"Zipline plans Phoenix drone delivery launch for early 2027, FAA documents show\" is 15 days old; check whether it has been announced",
+   "msg": "\"Zipline plans Phoenix drone delivery launch for early 2027, FAA documents show\" may be out of date: newer story \"Aurora grants permits for Walmart drone pads at two stores\"",
    "ids": [
-    "a6058d4f53b74"
+    "a6058d4f53b74",
+    "a2efffcde93af"
    ],
    "fixed": false
   },
@@ -562,15 +554,6 @@
    "fixed": false
   },
   {
-   "sev": "high",
-   "type": "no-primary",
-   "msg": "No carrier source for a price story; figures rest on press reports: \"EBay cuts Depop shipping rates, adds delivery features\"",
-   "ids": [
-    "a74df5c94691e"
-   ],
-   "fixed": false
-  },
-  {
    "sev": "med",
    "type": "watch-thin",
    "msg": "Carrier page reads back almost empty (probably hidden behind scripts or drop-downs): UPS Developer portal https://developer.ups.com/. Server said: HTTP 403, text/html, 371 bytes, starts: '<HTML><HEAD>\\n<TITLE>Access Denied</TITLE>\\n</HEAD><BODY>\\n<H1>Access Denied</H1>\\n \\nYou don\\'t have permission to access \"http&#58;&#47;&#47;dev'",
@@ -753,11 +736,12 @@
    "fixed": false
   },
   {
-   "sev": "low",
+   "sev": "high",
    "type": "superseded",
-   "msg": "\"Zipline plans Phoenix drone delivery launch for early 2027, FAA documents show\" is 15 days old; check whether it has been announced",
+   "msg": "\"Zipline plans Phoenix drone delivery launch for early 2027, FAA documents show\" may be out of date: newer story \"Aurora grants permits for Walmart drone pads at two stores\"",
    "ids": [
-    "a6058d4f53b74"
+    "a6058d4f53b74",
+    "a2efffcde93af"
    ],
    "fixed": false
   },

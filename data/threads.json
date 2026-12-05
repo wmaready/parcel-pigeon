@@ -59,17 +59,18 @@
  },
  "fedex-network-2": {
   "n": "FedEx Network 2.0 integration",
-  "s": "FedEx has closed more than 260 of 475 targeted stations, plans a holiday pause, and expects the program to run through 2027.",
+  "s": "FedEx continues closing stations under its restructuring, with more than 260 closed and more closures planned through 2027, per TheStreet.",
   "ids": [
    "h411",
    "h413",
    "43",
    "a3623effd6df4",
    "a920867c2e49d",
-   "a551f86e524c2"
+   "a551f86e524c2",
+   "a2a4e26aefa5e"
   ],
   "first": "2024-06-01",
-  "last": "2026-11-11",
+  "last": "2026-12-05",
   "c": [
    "FedEx"
   ],
@@ -406,7 +407,7 @@
  },
  "usps-finances": {
   "n": "USPS losses, package volume and borrowing",
-  "s": "USPS has asked Congress for action on mandates and retirement costs, with service-cut plans due in the first quarter of 2027.",
+  "s": "USPS says detailed restructuring plans are due in the first quarter of 2027, and it has not said which options it will adopt.",
   "ids": [
    "h429",
    "r14",
@@ -414,10 +415,11 @@
    "a72dc67ee31dc",
    "aa62902dd36cc",
    "ae322a3179422",
-   "ab5dd015b24cb"
+   "ab5dd015b24cb",
+   "a1281235de0f2"
   ],
   "first": "2024-11-14",
-  "last": "2026-11-12",
+  "last": "2026-12-04",
   "c": [
    "USPS"
   ],
@@ -544,7 +546,7 @@
  },
  "drone-delivery": {
   "n": "Drone delivery scale-up and FAA Part 108",
-  "s": "Jacksonville approved Amazon's drone launch pad on November 19, and DroneXL found no FAA document for the city as of December 3.",
+  "s": "The FAA's Part 108 rule was unpublished as of October, and drone operators continue to go through FAA environmental reviews and investigations.",
   "ids": [
    "g27",
    "g26",
@@ -566,8 +568,10 @@
    "ab4ebde739879",
    "a8a86517ff060",
    "aa8de06312783",
+   "aefc9a20046ac",
    "aa132568793fa",
-   "a45446dd02318"
+   "a45446dd02318",
+   "a724fd578fc5a"
   ],
   "first": "2025-03-31",
   "last": "2026-12-04",
@@ -656,11 +660,13 @@
    "aef4d017bab80",
    "ad0e619194837",
    "a65867ee1ae2e",
-   "a62e5c6338b0f"
+   "a62e5c6338b0f",
+   "acbcd8ab0a7dd",
+   "ab4a3968db947"
   ],
   "first": "2026-10-13",
-  "s": "The City Council is considering changes to the Delivery Protection Act while Amazon prepares contingency plans and Mayor Mamdani and Rep. Ocasio-Cortez back the bill.",
-  "last": "2026-12-03",
+  "s": "The City Council is reviewing amendments to Intro 518, with a vote expected Dec. 17, 2026, while Amazon holds its NYC expansion.",
+  "last": "2026-12-04",
   "c": [
    "Amazon",
    "FedEx",
@@ -1078,16 +1084,17 @@
   }
  },
  "canada-post-home-delivery-ending": {
-  "n": "Canada Post ends home delivery",
+  "n": "Canada Post modernization",
   "ids": [
    "ad1631e1cb62c",
    "a58a7825e26bf",
-   "ae5575e0e6612"
+   "ae5575e0e6612",
+   "ad8e5bccffb68"
   ],
   "first": "2026-11-03",
   "co": "Canada Post",
-  "s": "Canada Post is converting nearly four million addresses to community mailboxes, with first conversions begun in October 2026 and GTA areas scheduled through 2031.",
-  "last": "2026-11-03",
+  "s": "Canada Post reported a $451M Q3 2026 loss on Nov. 27 and is moving nearly four million addresses toward community mailboxes, with a stamp increase planned for 2027.",
+  "last": "2026-11-27",
   "c": [
    "Industry",
    "Regional"
@@ -1324,12 +1331,14 @@
   "n": "Wing–Walmart drone delivery expansion",
   "ids": [
    "a0cdd3528f2e6",
-   "a7445a06ce8cb"
+   "a7445a06ce8cb",
+   "a72cfabb12002",
+   "a2efffcde93af"
   ],
   "first": "2026-11-18",
   "co": "Wing",
-  "s": "Wing delivers Walmart orders in the Memphis area since Nov. 10, its sixth Walmart metro, while other June-named cities have not started.",
-  "last": "2026-11-18",
+  "s": "Walmart plans a 2027 Denver-area drone launch, with Aurora permits granted for two stores and no launch date or store list announced.",
+  "last": "2026-12-04",
   "c": [
    "Industry",
    "Regional"
@@ -1428,6 +1437,19 @@
   "last": "2026-11-20",
   "c": [
    "FedEx"
+  ]
+ },
+ "fake-postal-labels": {
+  "n": "USPS counterfeit postage labels",
+  "ids": [
+   "a1878b4b6800f"
+  ],
+  "first": "2026-11-30",
+  "co": "USPS",
+  "s": "The Justice Department announced a $300,000 settlement with the YDH owner, while the USPS OIG says gaps in counterfeit label detection remain.",
+  "last": "2026-11-30",
+  "c": [
+   "USPS"
   ]
  }
 }
