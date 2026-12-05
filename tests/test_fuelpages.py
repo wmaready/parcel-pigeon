@@ -26,9 +26,10 @@ def test_a_row_that_doesnt_check_out_refuses_the_whole_read():
         F.fedex_weeks(CUR, bad)
     with pytest.raises(ValueError):
         F.fedex_weeks(CUR, HIS.replace("| 29.25% |", "| 29.30% |"))                                       # not a 0.25 step
+    # a week FedEx leaves off its history page no longer throws the other weeks away: it just stays empty
     gap = "\n".join(l for l in HIS.splitlines() if "Sept. 21, 2026–Sept. 27" not in l)
-    with pytest.raises(ValueError):
-        F.fedex_weeks(CUR, gap)                                                                          # a missing week
+    got = F.fedex_weeks(CUR, gap)
+    assert "2026-09-21" not in got and len(got) >= 4
 
 
 def ups_page(rows, heads=F.UPS_COLS):

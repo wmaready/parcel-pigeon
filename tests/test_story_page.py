@@ -1,4 +1,4 @@
-"""The story page: a headline, one synopsis and one "What it affects" block, with every fact kept and none repeated.
+"""The story page: a headline, one synopsis and one "For shippers" block, with every fact kept and none repeated.
 New stories carry a written synopsis (syn) and "affects" list (aff); both pass the same numbers check as the rest."""
 import json, os, re
 import pytest

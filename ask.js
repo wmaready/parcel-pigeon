@@ -239,7 +239,7 @@
     const seen = new Set();
     const pl = PLAYERS.filter(p => [p.n, ...(p.al || [])].some(n => n && n.length > 2 && new RegExp('\\b' + n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\b', 'i').test(q)))
       .filter(p => !seen.has(p.id) && seen.add(p.id)).slice(0, 2);
-    const th = Object.entries(THREADS).filter(([k, t]) => thrStories && thrStories(k).length >= MIN && qw.filter(w => String(t.n).toLowerCase().includes(w)).length >= 1)
+    const th = G('STORYLINES_ON') === false ? [] : Object.entries(THREADS).filter(([k, t]) => thrStories && thrStories(k).length >= MIN && qw.filter(w => String(t.n).toLowerCase().includes(w)).length >= 1)
       .map(([k, t]) => ({ k, n: t.n, s: t.s })).slice(0, 1);
     const carOf = n => (Array.isArray(n.c) ? n.c : [n.c]).map(String);
     let ns;

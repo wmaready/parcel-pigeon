@@ -576,19 +576,53 @@ def _words(t):
             {"the", "and", "for", "its", "with", "now", "new", "posts", "page", "files", "on", "list", "lists"}}
 
 
+_GENERIC_C = {"Industry", "Regional", ""}
+
+
+def _figures(t):
+    """Money and percentage figures a headline states, normalized: "$1.5B" and "$1.5 billion" are both "$1.5b", "11%" is "11%"."""
+    out = set()
+    for m in re.finditer(r"\$\s?(\d[\d,]*(?:\.\d+)?)(?:\s*(billion|bn|million|mn|b|m|k)\b)?|(\d+(?:\.\d+)?)\s?%", t or "", re.I):
+        num = (m.group(1) or m.group(3)).replace(",", "")
+        if "." in num:
+            num = num.rstrip("0").rstrip(".")
+        out.add(num + "%" if m.group(3) else "$" + num + (m.group(2) or "").lower()[:1])
+    return out
+
+
+def _names(t):
+    """Capitalized names in a headline (places, companies, agencies), cut to 3 letters so "Ill." matches "Illinois"."""
+    t = t or ""
+    for sv in _SERVICE_NAMES:                         # "Ground Advantage", "Priority Mail" are services, not names
+        t = re.sub(r"\b" + re.escape(sv) + r"\b", " ", t, flags=re.I)
+    w = re.findall(r"[A-Za-z][A-Za-z.'-]*", t)
+    return {x.strip(".'").lower()[:3] for x in w if x[0].isupper() and len(x.strip(".")) > 2 and x.lower().strip(".") not in _NAME_SKIP}
+
+
+_NAME_SKIP = {"amazon", "prime", "ups", "fedex", "usps", "dhl", "ontrac", "jan", "feb", "mar", "apr", "may", "jun", "jul", "aug",
+              "sep", "sept", "oct", "nov", "dec", "the", "and", "new", "retailers", "small", "shippers", "sellers", "residents"}
+
+
 def same_event(a, b):
-    """Two stories about the same thing: same carrier, a few days apart, and either the same source page or very
-    similar headlines. Catches a watcher re-describing one page change in new words every hour."""
-    if not set(a.get("c") or []) & set(b.get("c") or []):
+    """Two stories about the same thing. The newer one is a repeat when the carriers match (or either story is only filed
+    under Industry/Regional) and:
+      - the headlines are near-identical (85%+ of the shorter one's key words) within three weeks: a later outlet
+        re-reporting old news ("Tractor Supply adds Uber delivery" a week after it broke), or
+      - very similar (70%+) within 4 days, or within three weeks when both name the same effective date, or
+      - they state the same money or percentage figures with 60%+ shared words within two weeks ("Zipline raises $1.5B"), or
+      - they come from the same source page with 34%+ shared words within 4 days (a watcher re-describing one change).
+    A different effective date or a different service named always keeps two stories apart (B10), and so does each
+    headline naming a place or company the other doesn't, unless the headlines are near-identical."""
+    ca, cb = set(a.get("c") or []), set(b.get("c") or [])
+    if not (ca & cb) and not (ca <= _GENERIC_C or cb <= _GENERIC_C):
         return False
     try:
         import datetime as _dt
-        if abs((_dt.date.fromisoformat(a["date"][:10]) - _dt.date.fromisoformat(b["date"][:10])).days) > 4:
-            return False
+        days = abs((_dt.date.fromisoformat(a["date"][:10]) - _dt.date.fromisoformat(b["date"][:10])).days)
     except Exception:
         return False
-    # B10: similar wording isn't enough. "UPS raises Ground fuel surcharge Nov 2" and "UPS raises Air fuel surcharge
-    # Nov 9" are two events: a different effective date or a different service keeps them apart.
+    if days > 21:
+        return False
     ea, eb = _effective(a), _effective(b)
     if ea and eb and ea != eb:
         return False
@@ -599,7 +633,22 @@ def same_event(a, b):
     ub = canon(((b.get("srcs") or [{}])[0].get("url")) or b.get("url") or "")
     A, B = _words(a.get("title")), _words(b.get("title"))
     sim = len(A & B) / max(1, min(len(A), len(B)))
-    return (ua and ua == ub and sim >= 0.34) or sim >= 0.7
+    fa, fb = _figures(a.get("title")), _figures(b.get("title"))
+    if sim >= 0.85:
+        return True
+    pa, pb = _names(a.get("title")), _names(b.get("title"))
+    if (pa - pb) and (pb - pa):
+        return False                                  # each names someone the other doesn't ("California AG" / "DOJ")
+    if sim >= 0.7 and (days <= 4 or (ea and ea == eb)):
+        return True
+    if fa and fa == fb and sim >= 0.6 and days <= 14:
+        return True
+    real = (ca & cb) - _GENERIC_C
+    if real and ea and ea == eb and sim >= 0.6:
+        return True                                   # one carrier change, same effective date, described twice
+    if days <= 4 and sim >= 0.6 and pa and pb and (pa <= pb or pb <= pa):
+        return True                                   # same place or company named ("Amazon opens Markham drone center" x2)
+    return bool(ua and ua == ub and sim >= 0.34 and days <= 4)
 
 
 _SERVICE_NAMES = ["Ground Saver", "Ground Advantage", "Ground Economy", "Home Delivery", "Priority Mail Express", "Priority Mail",
@@ -689,13 +738,31 @@ def deal_names_match(a, b):
     return bool(A and B) and (A <= B or B <= A)
 
 
+_DEAL_GENERIC = re.compile(r"investor|undisclosed|unnamed|not named|public|consortium|offering", re.I)
+
+
 def deal_same(x, y):
-    """Two deal records describe the same transaction: targets match and buyers match (a merger may be written either way round)."""
+    """Two deal records describe the same transaction: targets match and buyers match (a merger may be written either way
+    round). Also the same target when the buyers are written differently but plainly overlap ("Investors including Uber" /
+    "Paradigm, WCM and Layer Global", or "Undisclosed (Uber and DoorDash held early talks)" / "DoorDash") and the two were
+    announced within 45 days of each other (or a date is missing). Two named rival buyers ("FedEx" / "UPS") stay apart."""
     if not x or not y:
         return False
     m = deal_names_match
-    return (m(x.get("target"), y.get("target")) and m(x.get("buyer"), y.get("buyer"))) or \
-           (m(x.get("target"), y.get("buyer")) and m(x.get("buyer"), y.get("target")))
+    if (m(x.get("target"), y.get("target")) and m(x.get("buyer"), y.get("buyer"))) or \
+       (m(x.get("target"), y.get("buyer")) and m(x.get("buyer"), y.get("target"))):
+        return True
+    if not m(x.get("target"), y.get("target")):
+        return False
+    bx, by = str(x.get("buyer") or ""), str(y.get("buyer") or "")
+    words = lambda s: set(re.findall(r"[a-z0-9]{3,}", s.lower())) - {"and", "the", "including", "other", "others", "held", "early", "talks"}
+    if not (_DEAL_GENERIC.search(bx) or _DEAL_GENERIC.search(by) or words(bx) & words(by)):
+        return False
+    try:
+        a, b = dt.date.fromisoformat(str(x.get("ann"))[:10]), dt.date.fromisoformat(str(y.get("ann"))[:10])
+    except (TypeError, ValueError):
+        return True
+    return abs((a - b).days) <= 45
 
 
 def deal_status(deal, *texts):

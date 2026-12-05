@@ -8,7 +8,7 @@ rendered copy (watch.yml has the browser). Columns: domestic ground, domestic ai
 air import, international ground.
 
 Nothing is stored unless every week passes its checks: a Monday start, a week-long span, percentages in 0.25 steps in a
-plausible range, and no gaps in the weeks read. A page that can't be read is a loud health note, never a quiet skip, and the
+plausible range, and (UPS) no gaps in the weeks read. A page that can't be read is a loud health note, never a quiet skip, and the
 weeks already on file stay as they are."""
 import datetime as dt, re, sys
 from common import load, save
@@ -69,8 +69,11 @@ def fedex_weeks(*texts):
             if out.get(start, row) != row:
                 raise ValueError(f"FedEx shows two different rows for the week of {start}")
             out[start] = row
-    if len(out) < 4 or not contiguous(out):
-        raise ValueError(f"FedEx weeks read: {sorted(out)} (too few, or a gap)")
+    # Each row is checked on its own above. FedEx's history page sometimes leaves a week out; that used to throw away every
+    # week read (air and international then sat a month old). Now the rows that check out are kept as long as there are
+    # enough of them; a missing week simply stays empty.
+    if len(out) < 4:
+        raise ValueError(f"FedEx weeks read: {sorted(out)} (too few)")
     return out
 
 
@@ -107,8 +110,10 @@ def merge(fuel, carrier, weeks, keymap, today, via="page"):
     past = sorted(s for s in weeks if s <= today)
     if past:
         cur = fuel.setdefault("current", {}).setdefault(carrier, {})
+        asof = fuel.setdefault("asof", {}).setdefault(carrier, {})
         for svc, key in keymap.items():
             cur[svc] = weeks[past[-1]][key]
+            asof[svc] = past[-1]
         fuel.setdefault("eff", {})[carrier] = past[-1]
     now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
     fuel.setdefault("health", {})[carrier] = {"ok": True, "via": via, "at": now, "last_ok": now, "latest": max(weeks)}

@@ -206,3 +206,6 @@ section#s-mna .view[data-view="map"] > #mNewP{display:none!important}
 @keyframes mxfound{50%{box-shadow:0 0 0 14px color-mix(in srgb,var(--c) 0%,transparent),var(--mx-marker-shadow)}}
 @media(prefers-reduced-motion:reduce){.mx-marker.mx-found .mx-marker-face{animation:none}}
 .mx-open{font:inherit;color:var(--accent);background:none;border:0;padding:0;cursor:pointer;text-decoration:underline;min-height:32px}
+
+/* Players row reached from a company profile ("See in Players") */
+.plr.plhit{outline:2px solid var(--accent);outline-offset:-2px;background:rgba(94,194,219,.12);transition:background .6s}

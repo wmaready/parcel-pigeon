@@ -48,12 +48,20 @@ def oilprice(fuel, carrier, key):
     r.raise_for_status()                      # a 401/403/500 is a failure, not an empty week
     latest = r.json().get("data", {})
     cur = fuel.setdefault("current", {}).setdefault(carrier, {})
-    for row in latest.get("service_levels", latest if isinstance(latest, list) else []):
+    asof = fuel.setdefault("asof", {}).setdefault(carrier, {})
+    rows = latest.get("service_levels", latest if isinstance(latest, list) else []) if isinstance(latest, dict) else latest
+    for row in rows or []:
         name = (row.get("service_level") or row.get("name") or "").lower()
         val = row.get("surcharge_percent")
+        wk = str(row.get("effective_date") or (latest.get("effective_date") if isinstance(latest, dict) else "") or "")[:10]
         if val is None: continue
-        if "ground" in name and "international" not in name: cur["ground"] = float(val)
-        elif ("air" in name or "express" in name) and "international" not in name: cur.setdefault("air", float(val))
+        svc = "ground" if "ground" in name and "international" not in name else \
+              "air" if ("air" in name or "express" in name) and "international" not in name else None
+        if not svc or (svc == "air" and "air" in cur and asof.get("air") and wk and wk < asof["air"]):
+            continue
+        cur[svc] = float(val)                  # each run replaces the value (it used to keep the first air value forever)
+        if wk:
+            asof[svc] = wk                     # the week this value is for; the app only labels a value with a week it knows
     r = requests.get(base + "/history", params={"service_level": "ground"}, headers=hdr, timeout=20)
     r.raise_for_status()
     hist = r.json().get("data", {}).get("history", [])

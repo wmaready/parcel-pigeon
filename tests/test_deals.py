@@ -149,7 +149,7 @@ def test_app_shows_one_terminated_uniuni_deal(site):
         assert len(cards) == 1, cards
         c = cards[0]
         assert c["st"] == "Terminated" and "Announced May 15, 2026" in c["dates"] and "Terminated Oct 20, 2026" in c["dates"], c
-        assert c["thr"] == ["uniuni"] and c["steps"] == 3
+        assert c["thr"] == [] and c["steps"] == 3          # storylines are switched off (Dec 2026): no storyline link on the card
         # the walkthrough's deal step reads Announced -> Terminated, not "Closed / Not yet"
         steps = pg.evaluate("() => { const i = DEALS.findIndex(x => x.target === 'UniUni'); const s = dealScenes(DEALS[i]).find(z => z.k === 'deal'); return sceneVis(s, DEALS[i]) }")
         assert "Terminated" in steps and "Not yet" not in steps
