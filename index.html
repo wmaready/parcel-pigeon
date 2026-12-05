@@ -2796,6 +2796,34 @@ body.bio-open{overflow:hidden}
 .cyc{margin:10px 0;padding:10px 12px;border-radius:10px;background:rgba(201,162,39,.08);border:1px solid rgba(201,162,39,.3)}
 .cych{display:flex;gap:6px;overflow-x:auto;margin:6px 0}.cych span{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;font-size:11px;opacity:.75;min-width:40px}
 .cych b{font-size:14px}.cych span.hi b{color:#c0392b}.cych span:last-child{opacity:1}
+
+/* simpler cards and story page (Dec 2026) */
+.tag.tag-late{color:var(--ink-2);border-style:dashed;opacity:.85}
+.card.lite.late .cardbody h3{color:var(--ink-2)}
+.card.lite.late .cardhd{opacity:.8}
+.aff .affw p{margin:4px 0 0;font-size:15px;line-height:1.5}
+.aff .affw p b{font-weight:600}
+.aff .facts{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-top:10px;padding-top:10px;border-top:1px solid var(--grid);font-size:13.5px}
+.aff .facts:first-child{margin-top:0;padding-top:0;border-top:0}
+.aff .fct small{color:var(--ink-2);font-size:12px;margin-right:2px}
+details.chg>summary{cursor:pointer;list-style:none;border-bottom:0}
+details.chg>summary::-webkit-details-marker{display:none}
+details.chg>summary::after{content:"›";margin-left:auto;color:var(--ink-2);font-size:18px;line-height:1;transition:transform .2s}
+details.chg[open]>summary::after{transform:rotate(90deg)}
+details.chg[open]>summary{border-bottom:1px solid var(--grid)}
+.chg-h .chg-c{color:var(--ink-2)!important;border-color:var(--grid-strong)!important}
+.chgl{list-style:none;margin:0;padding:0}
+.chgl li{padding:10px 12px;border-bottom:1px solid var(--grid);font-size:13.5px;line-height:1.45}
+.chgl li:last-child{border-bottom:0}
+.chgl li small{display:block;color:var(--ink-2);font-size:11.5px;margin-top:2px}
+.chgv{display:grid;gap:4px;margin-top:6px;overflow-wrap:anywhere}
+.chgv .chg-to{display:none}
+.chgv .chg-b::before,.chgv .chg-a::before{display:block;font:600 9.5px var(--font-mono);text-transform:uppercase;color:var(--ink-2);text-decoration:none}
+.chgv .chg-b::before{content:"Before"}.chgv .chg-a::before{content:"Now"}
+.chg-new{font:600 10px/1 var(--font-mono);text-transform:uppercase;letter-spacing:.05em;color:var(--accent)}
+
+/* Fuel tab: the numbers only (Dec 2026) — the written summary and notice above the rate cards are gone */
+#fuelSum,#fuelNotice{display:none!important}
 </style>
 </head>
 <body>
@@ -6753,7 +6781,7 @@ const carCls=n=>{const m=CAR_CLS.find(([r])=>r.test(String(n).trim()));return m?
 const carSpan=n=>{const k=carCls(n),lg=typeof logoImg==='function'?logoImg(n,'lgm'):'';return lg?`<span class="car lonly">${lg}</span>`:k?`<span class="car ${k}">${esc(n)}</span>`:esc(n)};
 const carList=(s,sep)=>{const L=[...new Set(String(s).split(/\s*(?:·|,)\s*/).filter(Boolean))];return `<span class="lgset">${L.map(c=>{const lg=typeof logoImg==='function'&&logoImg(c,'lgm');return lg?`<span class="car lonly">${lg}</span>`:`<span class="car nlogo ${carCls(c)}">${esc(c)}</span>`}).join('')}</span>`};
 const carChip=c=>{const lg=typeof logoImg==='function'?logoImg(c,'lgx'):'';if(lg)return lg;const k=carCls(c);return k?`<i class="sq ${k}" aria-hidden="true"></i>`:''};
-const kindTag0=n=>n.kind&&n.kind!=='News'?`<span class="tag${/^(Opinion|Analysis)$/.test(n.kind)?' tag-op':''}" title="${/^(Opinion|Analysis)$/.test(n.kind)?'A viewpoint or interpretation, not a confirmed announcement':''}">${/^(Opinion|Analysis)$/.test(n.kind)?'◆ '+esc(n.kind)+' · not news':esc(n.kind)}</span>`:'';
+const kindTag0=n=>/^(Opinion|Analysis)$/.test(n.kind||'')?`<span class="tag tag-op" title="A viewpoint or interpretation, not a confirmed announcement">${esc(n.kind)}</span>`:'';
 /* On-cycle vs off-cycle, by the date a change TAKES EFFECT (same rule as cycle_of() in pipeline/common.py; tests keep them in step).
    On-cycle: the annual increase window (Dec 15 - Jan 20; for USPS its January change) and peak surcharges Sept-Jan. Anything else is off-cycle. */
 const COST_KINDS=new Set(['gri','price_change','peak','surcharge','fee','fuel_table','dim','das']);
@@ -7415,7 +7443,9 @@ function cycRead(k,s){const c=CYC[k];if(!c)return '';const p=pctOf(s);
   return ''}
 const thrAge=S=>{const d=S.length&&String(S.at(-1).updated||S.at(-1).date||'').slice(0,10);return d?Math.round((Date.now()-new Date(d+'T12:00:00'))/864e5):9999};
 function thrIndex(){THR_IDX={};Object.entries(THREADS).forEach(([k,t])=>{if(t.theme)return;(t.ids||[]).forEach((id,i)=>{THR_IDX[id]={k,i}})})}   // a year theme never takes a story from its own storyline
-const thrOf=n=>{const x=n&&(THR_IDX[n.id]||(n.thread&&THREADS[n.thread]?{k:n.thread,i:(THREADS[n.thread].ids||[]).indexOf(n.id)}:null));return x&&THREADS[x.k]?{k:x.k,t:THREADS[x.k],i:x.i}:null};
+// Storylines are switched off (Dec 2026): no storyline chips, pages, filters or "story so far" anywhere in the app.
+const STORYLINES_ON=false;
+const thrOf=n=>{if(!STORYLINES_ON)return null;const x=n&&(THR_IDX[n.id]||(n.thread&&THREADS[n.thread]?{k:n.thread,i:(THREADS[n.thread].ids||[]).indexOf(n.id)}:null));return x&&THREADS[x.k]?{k:x.k,t:THREADS[x.k],i:x.i}:null};
 const thrStories=k=>{const t=THREADS[k]||{},S=(t.ids||[]).map(id=>NEWS.find(n=>n.id===id)).filter(Boolean).sort((a,b)=>String(a.date).localeCompare(b.date));
   if(CYC[k]||S.length<3)return S;const core=new Set((t.c||[]).filter(c=>!/^(Industry|Regional)$/.test(c)));if(!core.size)return S;
   // stricter: a story with named companies, none of them in the storyline, is off-subject and stays in the regular feed
@@ -7464,7 +7494,7 @@ let STORY_OPEN=null;
    POP_SKIP: a Back the app made itself (closing a page with its × button), not the reader's. NAV_PENDING: a page was
    just left for another section, so the jump reuses that page's history entry instead of adding one. */
 let POP_LAYER=false,POP_SKIP=false,NAV_PENDING=false;
-function openStory(id){const n=NEWS.find(x=>x.id===id);if(!n)return;
+function openStory(id){id=(typeof NEWS_ALIAS!=='undefined'&&NEWS_ALIAS[id])||id;const n=NEWS.find(x=>x.id===id);if(!n)return;
   let sh=$('storySheet');if(!sh){sh=document.createElement('div');sh.id='storySheet';sh.className='ssheet';sh.setAttribute('role','dialog');sh.setAttribute('aria-modal','true');document.body.appendChild(sh)}
   sh.innerHTML=`<div class="ssbg" data-ssclose></div><div class="sspanel"><div class="ssbar"><button type="button" class="ssback" data-ssclose aria-label="Back to the feed">‹ Back</button><span class="lbl">${esc(n.cat||'')}</span>
     <button type="button" class="ssshare" data-dshare="${location.origin+location.pathname}#s=${n.id}" data-dtitle="${esc(n.title)}">Share</button><button type="button" class="ssx" data-ssclose aria-label="Close">×</button></div><div class="ssbody">${card(n,true)}</div></div>`;
@@ -7501,7 +7531,7 @@ function coEvents(p,alm){const ev=[],names=coNames(p),seen=new Set(),add=x=>{con
   alm.forEach(e=>{if(names.has(String(e.carrier||'').toLowerCase()))add({d:e.effective||e.date||e.announced||String(e.year),kind:e.kind,t:e.headline,sub:YKIND[e.kind]||e.kind,url:(e.sources||[])[0],pct:e.pct,ann:e.announced,eff:e.effective,offc:cycleOf(e.carrier,e.kind,e.effective,e.announced)==='off'})});
   return ev.sort((a,b)=>String(b.d).localeCompare(String(a.d)))}
 function coUpcoming(p){const names=coNames(p);return DATES.filter(x=>String(x.c||'').split(/\s*(?:·|,|\/)\s*/).some(c=>names.has(c.toLowerCase()))&&daysTo(x.d)>=0).sort((a,b)=>a.d.localeCompare(b.d)).slice(0,6)}
-function coThreads(p){const ids=new Set(pStories(p.id).map(n=>n.id));return Object.entries(THREADS||{}).filter(([k,t])=>!t.theme&&(t.ids||[]).some(i=>ids.has(i))).map(([k,t])=>({k,t,n:(t.ids||[]).filter(i=>ids.has(i)).length})).sort((a,b)=>b.n-a.n).slice(0,8)}
+function coThreads(p){if(!STORYLINES_ON)return [];const ids=new Set(pStories(p.id).map(n=>n.id));return Object.entries(THREADS||{}).filter(([k,t])=>!t.theme&&(t.ids||[]).some(i=>ids.has(i))).map(([k,t])=>({k,t,n:(t.ids||[]).filter(i=>ids.has(i)).length})).sort((a,b)=>b.n-a.n).slice(0,8)}
 function coDay(d){d=String(d);return d.length>=10?fmtD(d.slice(0,10),{month:'short',day:'numeric'}):d.length===7?fmtD(d+'-01',{month:'short'}):''}
 async function openCompany(id,replace){const p=PL[id];if(!p)return;
   let sh=$('coSheet');if(!sh){sh=document.createElement('div');sh.id='coSheet';sh.className='ssheet cosheet';sh.setAttribute('role','dialog');sh.setAttribute('aria-modal','true');document.body.appendChild(sh)}
@@ -7741,7 +7771,9 @@ const arw=n=>n>0?'▲':n<0?'▼':'■';
 const money=n=>(n<0?'−':'')+'$'+Math.abs(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
 const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:v}catch(e){return d}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
 const impTag=l=>`<span class="tag">${['','Low','Medium','High'][l]||'Low'} impact</span>`;
-const statusTag0=n=>(n.exclusive?'<span class="tag">Spotted first</span>':'')+(daysTo(n.date)>=-2?'<span class="tag">New</span>':'');
+// one quiet marker for old news that another outlet only wrote up later; brand-new stories get the orange New tag instead
+const statusTag0=n=>typeof isLate==='function'&&isLate(n)?`<span class="tag tag-late" title="${esc(reportedFound(n)||'')}">Older news</span>`:'';
+const newTag=n=>typeof FRESHSET!=='undefined'&&FRESHSET.has(n.id)&&!MS.read.has(n.id)?'<span class="newtag">New</span>':'';
 const statusTag=n=>kindTag(n)+statusTag0(n);
 const impCls=i=>i==='up'?'up':i==='down'?'down':'flat';
 const tc=v=>`--tc:var(${v})`;
@@ -7757,7 +7789,7 @@ NEWS.forEach(n=>{n.srcs=[...n.srcs].sort((a,b)=>(isPrimary(a.url)?0:1)-(isPrimar
 /* ================= views (shared) ================= */
 const VIEWS={
   today:[['brief','Brief','<rect x="3" y="4" width="18" height="16"/><path d="M7 9h10M7 13h10M7 17h6"/>']],
-  news:[['list','List','<path d="M4 5h16v6H4zM4 15h16v4H4z"/>'],['storylines','Storylines','<path d="M5 4v16M5 6h9l-2 3 2 3H5"/><circle cx="18" cy="18" r="2"/>'],['timeline','By day','<path d="M6 3v18M6 7h12M6 12h9M6 17h11"/>']],
+  news:[['list','List','<path d="M4 5h16v6H4zM4 15h16v4H4z"/>'],['timeline','By day','<path d="M6 3v18M6 7h12M6 12h9M6 17h11"/>']],
   clock:[['list','List','<path d="M4 6h16M4 12h16M4 18h16"/>'],['calendar','Calendar','<rect x="3" y="5" width="18" height="16"/><path d="M3 10h18M8 3v4M16 3v4"/>'],['years','Year over year','<path d="M3 20h18M6 16v-4M10 16V9M14 16v-6M18 16V5"/>']],
   fuel:[['chart','Chart','<path d="M3 20h18M5 16l4-6 4 3 6-8"/>'],['history','Over time','<path d="M3 20h18M4 17l5-3 4 1 7-10"/><path d="M17 5h3v3"/>'],['compare','Compare','<path d="M4 7h14M4 12h9M4 17h16"/>'],['table','Table','<rect x="3" y="4" width="18" height="16"/><path d="M3 10h18M3 15h18M10 4v16"/>'],['ytd','Since Jan','<path d="M4 20V10M10 20V6M16 20V13M22 20H2"/>']],
   mna:[['map','Market map','<circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="8" r="2.5"/><circle cx="9" cy="18" r="2.5"/><path d="M8.3 7.2l7.4.4M7 8.3l1.4 7.3M16.6 10l-5.8 6.3"/>'],['deals','M&A','<path d="M8 7h8l-3-3M16 17H8l3 3"/>'],['players','Players','<path d="M4 6h16M4 12h16M4 18h16"/>']],
@@ -7820,7 +7852,7 @@ function goStory(id){
   goTo('news','list');
   newsEnsure(id);const el=$('n-'+id);if(el)setTimeout(()=>el.scrollIntoView({block:'start'}),40);
 }
-function goClock(cid){goTo('clock','list');const el=$(cid);if(el){const p=el.closest('details.rcpast');if(p)p.open=true;el.open=true;setTimeout(()=>el.scrollIntoView({block:'center'}),40)}}
+function goClock(cid){cid=(typeof CLOCK_ALIAS!=='undefined'&&CLOCK_ALIAS[cid])||cid;goTo('clock','list');const el=$(cid);if(el){const p=el.closest('details.rcpast');if(p)p.open=true;el.open=true;setTimeout(()=>el.scrollIntoView({block:'center'}),40)}}
 
 /* ================= TODAY ================= */
 const series=o=>Object.keys(o).sort().map(k=>o[k]);
@@ -7860,7 +7892,7 @@ function media(n,size){
 function wireItem(n){
   return `<li class="wi" tabindex="0" role="button" aria-expanded="false" data-story="${n.id}">
     <span class="d">${fmtD(n.date)}${media(n,'thumb')}</span>
-    <div><h3>${FRESHSET.has(n.id)&&!MS.read.has(n.id)?'<span class="newtag">New</span> ':''}${esc(n.title)}</h3><div class="meta">${impTag(n.lvl)}${statusTag(n)}<span>${carList((storyCars(n).length?storyCars(n):n.c).join(' · '))}</span><span>${esc(n.cat)}</span>${(x=>x&&thrStories(x.k).length>1?`<button type="button" class="stmini" data-thread="${x.k}">${esc(x.t.n)}${x.i>0?` · update ${x.i+1}`:''}</button>`:'')(typeof thrOf==='function'&&thrOf(n))}</div>
+    <div><h3>${FRESHSET.has(n.id)&&!MS.read.has(n.id)?'<span class="newtag">New</span> ':''}${esc(n.title)}</h3><div class="meta">${statusTag(n)}<span>${carList((storyCars(n).length?storyCars(n):n.c).join(' · '))}</span><span>${esc(n.cat)}</span>${(x=>x&&thrStories(x.k).length>1?`<button type="button" class="stmini" data-thread="${x.k}">${esc(x.t.n)}${x.i>0?` · update ${x.i+1}`:''}</button>`:'')(typeof thrOf==='function'&&thrOf(n))}</div>
       <div class="eff"><div class="lbl">Effect · ${IMPACT[n.imp].w}</div>${esc(n.plain)}
         <div class="row" style="display:flex;gap:var(--sp-3);flex-wrap:wrap;align-items:center"><span class="lbl">${srcLinks(n)}</span><button class="link" data-open="${n.id}">Full story</button></div></div></div></li>`}
 function nextChange(){return DATES.filter(x=>daysTo(x.d)>=0&&x.imp==='up'&&!x.verify)[0]}
@@ -7920,7 +7952,7 @@ function passes(n,skip={}){
 /* news-app ordering: stories you haven't seen yet (new this visit, including older ones a sweep just found) sit on top, newest-found first.
    Seen stories fall back to publication-date order. The set is fixed when the page loads so the feed doesn't reshuffle while you read. */
 const FRESHSET=(()=>{const s=new Set();try{const rd=JSON.parse(store.get('pw-read','[]'));const seen=new Set(rd);
-  NEWS.forEach(n=>{if(seen.has(n.id)||n.kind==='Alert')return;const ok=n.added?(Date.now()-Date.parse(n.added))<3*864e5:daysTo(n.date)>=-2;if(ok)s.add(n.id)})}catch(e){}return s})();
+  NEWS.forEach(n=>{if(seen.has(n.id)||n.kind==='Alert'||isLate(n))return;const ok=n.added?(Date.now()-Date.parse(n.added))<3*864e5:daysTo(n.date)>=-2;if(ok)s.add(n.id)})}catch(e){}return s})();
 const stamp=n=>n.added||n.date;
 /* Late finds. A story keeps the date the news broke, but one we only found a day or two later shouldn't land below news
    that broke after it while it is still new to readers. For two days after we find it, it files under the day we found it
@@ -7928,7 +7960,9 @@ const stamp=n=>n.added||n.date;
    to three days late count: a late report of an older event keeps filing under the event's date (news.py dates it so). */
 const foundOf=n=>{if(n.added){const t=new Date(n.added);if(!isNaN(t))return isoOf(t)}return /^\d{4}-\d{2}-\d{2}$/.test(n.detected||'')?n.detected:null};
 const lateFind=n=>{const f=foundOf(n);return f&&n.date&&f>n.date&&daysTo(f)-daysTo(n.date)<=3?f:null};
-const feedDay=n=>{const f=lateFind(n);return f&&daysTo(f)>=-2?f:n.date};
+// "Older news": we found it two or more days after it broke (usually another outlet writing it up later)
+function isLate(n){const f=foundOf(n);return !!(f&&n.date&&daysTo(f)-daysTo(n.date)>=2)}
+const feedDay=n=>{const f=lateFind(n);return f&&!isLate(n)&&daysTo(f)>=-2?f:n.date};
 const feedCmp=(a,b)=>{const fa=FRESHSET.has(a.id),fb=FRESHSET.has(b.id);if(fa!==fb)return fa?-1:1;if(fa)return stamp(b).localeCompare(stamp(a))||b.date.localeCompare(a.date);return feedDay(b).localeCompare(feedDay(a))||String(stamp(b)).localeCompare(String(stamp(a)))||b.date.localeCompare(a.date)};
 const filtered=(skip)=>NEWS.filter(n=>passes(n,skip)).sort(feedCmp);
 function renderFilters(){
@@ -7958,19 +7992,18 @@ function card(n,full){
   const links=clockFor(n.id).filter(x=>daysTo(x.d)>=0).slice(0,4);
   const eff=n.act?(()=>{const d=daysTo(n.act);return n.inferred?`First seen on the carrier’s site ${fmtD(n.act)}`:(d>0?`Effective ${fmtD(n.act)}, in ${d} days`:d===0?'Effective today':`Effective since ${fmtD(n.act)}`)+((k=>k?` · announced ${fmtD(n.ann)}, ${k} days' notice`:'')(n.ann?noticeDays(n.ann,n.act):null))})():'';
   const cars=storyCars(n);
-  const hd=`<header class="cardhd"><span>${n.dl||reportedFound(n)||fmtD(n.date,{month:'short',day:'numeric',year:'numeric'})}</span><span>${cars.length?carList(cars.join(', '),', '):'Industry'}</span>${kindTag(n)}${FRESHSET.has(n.id)&&!MS.read.has(n.id)?'<span class="newtag">New</span>':''}${statusTag0(n)}${rxPill(n)}</header>`;
-  const tag=`<span class="eff2k"><i></i>${IMPACT[n.imp].w}${n.lvl>1?` · ${['','Low','Medium','High'][n.lvl]}`:''}</span>`;
+  const hd=`<header class="cardhd"><span>${n.dl||fmtD(n.date,{month:'short',day:'numeric',year:'numeric'})}</span><span>${cars.length?carList(cars.join(', '),', '):'Industry'}</span>${kindTag(n)}${FRESHSET.has(n.id)&&!MS.read.has(n.id)?'<span class="newtag">New</span>':''}${statusTag0(n)}${rxPill(n)}</header>`;
+  const tag=n.imp==='info'?'':`<span class="eff2k"><i></i>${IMPACT[n.imp].w}</span>`;
   if(!full){
-    const extra=[n.new?'what’s new':'',(n.changes||[]).length?'what changed':'',relDocs(n).length?'source docs':''].filter(Boolean);
-    return `<article class="card lite" id="n-${n.id}">${hd}
+    return `<article class="card lite${isLate(n)?' late':''}" id="n-${n.id}">${hd}
     <div class="cardbody" data-card="${n.id}">
       ${media(n,'wide')}
       ${storyChip(n)}
       <h3>${esc(n.title)}</h3>
       <p class="sum clamp">${decode(n.sum)}</p>
-      <div class="litel imp-${n.imp}">${tag}${eff?`<span class="lited">${esc(eff)}</span>`:''}</div>
+      ${tag||eff?`<div class="litel imp-${n.imp}">${tag}${eff?`<span class="lited">${esc(eff)}</span>`:''}</div>`:''}
     </div>
-    <footer class="cardft"><button type="button" class="more" data-open="${n.id}">Read more${extra.length?`<small> · ${extra.join(' · ')}</small>`:''} ›</button>${cmtBar(n)}${links.length?`<span class="clk"><button class="datechip" data-clock="${links[0].id}" title="${esc(links[0].w)}">Rate clock ${fmtD(links[0].d)}</button></span>`:''}</footer>
+    <footer class="cardft"><button type="button" class="more" data-open="${n.id}">Read more ›</button>${cmtBar(n)}${links.length?`<span class="clk"><button class="datechip" data-clock="${links[0].id}" title="${esc(links[0].w)}">Rate clock ${fmtD(links[0].d)}</button></span>`:''}</footer>
   </article>`}
   // story page: headline, one synopsis, one "What it affects" block, key dates, sources, storyline and companies
   const S=storyParts(n),hdF=hd.replace(kindTag(n),kindTag0(n));   // Off-cycle / Unconfirmed move into "What it affects"
@@ -8022,14 +8055,14 @@ function storyAffects(n,S){S=S||storyParts(n);
     n.unconf?`<span class="aff1"><span class="tag tag-unconf">Unconfirmed</span> <span class="afs">One smaller outlet so far; not yet confirmed by the company or the major or trade press.</span></span>`:''].filter(Boolean);
   const PRICES={up:'Going up',down:'Going down',watch:'Developing',info:'No price change reported'};
   const lv=['','Low','Medium','High'][+n.lvl||1];
-  return `<section class="aff imp-${n.imp}"><div class="lbl">What it affects</div><dl>
-    ${S.aff.map(a=>row(esc(a.who||'Shippers'),decode(a.what))).join('')}
-    ${S.eff.length?row('For shippers',decode(S.eff.join(' '))):''}
-    ${row('Carriers',cars.length?carList(cars.join(', '),', '):'Industry-wide')}
-    ${row('Prices',`<span class="eff2k"><i></i>${PRICES[n.imp]||IMPACT[n.imp].w}</span>${+n.lvl>1?` <span class="afs">${lv} impact</span>`:''}`)}
-    ${row(n.inferred?'Spotted':'Takes effect',when)}
-    ${row('Announced',ann)}
-    ${flags.length?row('Status',flags.join(''),'afflag'):''}</dl></section>`}
+  const fact=(k,v)=>v?`<span class="fct"><small>${k}</small> ${v}</span>`:'';
+  const who=S.aff.map(a=>`<p>${a.who&&!/^shippers?$/i.test(a.who)?`<b>${esc(a.who)}:</b> `:''}${decode(a.what)}</p>`).join('')+(S.eff.length?`<p>${decode(S.eff.join(' '))}</p>`:'');
+  const facts=[n.imp!=='info'?`<span class="eff2k"><i></i>${PRICES[n.imp]||IMPACT[n.imp].w}</span>`:'',
+    fact(n.inferred?'Spotted':'Takes effect',when),fact('Announced',ann),
+    n.offc?`<span class="fct" title="Takes effect outside the carrier’s usual annual increase and peak season">${OFFC_TAG}</span>`:'',
+    n.unconf?`<span class="fct" title="One smaller outlet so far; not yet confirmed by the company or the major or trade press"><span class="tag tag-unconf">Unconfirmed</span></span>`:''].filter(Boolean);
+  if(!who&&!facts.length)return '';
+  return `<section class="aff imp-${n.imp}">${who?`<div class="lbl">For shippers</div><div class="affw">${who}</div>`:''}${facts.length?`<div class="facts">${facts.join('')}</div>`:''}</section>`}
 /* the companies a story is about, each one tap from its company page */
 function storyCoLinks(n){const L=(typeof storyCos==='function'?storyCos(n,true):[]).filter(id=>PL[id]).slice(0,6);if(!L.length)return '';
   return `<p class="sco"><span class="lbl">Company pages</span>${L.map(id=>`<button type="button" class="pchip" data-sco="${esc(id)}">${esc(PL[id].n)}</button>`).join('')}</p>`}
@@ -8044,9 +8077,9 @@ function keyLinks(n){const D=clockFor(n.id).slice().sort((a,b)=>a.d.localeCompar
 /* Carrier page and guide changes: what changed, before and after, proven from both versions */
 function chgTable(n){const ch=(n.changes||[]).filter(c=>c&&typeof c==='object'&&c.after);if(!ch.length)return '';
   const a=n.audit||{},cmp=(a.compared||[]).filter(x=>x.old&&x.new);
-  return `<div class="chg"><div class="chg-h"><b>What changed</b>${a.verdicts?`<span>${esc(String(a.verdicts).split(',')[0].replace(/\s*\(.*$/,''))}</span>`:''}</div>
-    <table><thead><tr><th>Item</th><th>Before</th><th>After</th><th>Effect</th></tr></thead><tbody>${ch.map(c=>`<tr><td><b>${esc(c.what||'')}</b>${c.who?`<small>${esc(c.who)}</small>`:''}</td><td class="chg-b${c.before?'':' none'}">${c.before?esc(c.before):'<i>new</i>'}</td><td class="chg-a">${esc(c.after)}</td><td>${c.impact?esc(c.impact):''}${c.effective?`<small>from ${fmtD(c.effective,{month:'short',day:'numeric',year:'numeric'})}</small>`:''}</td></tr>`).join('')}</tbody></table>
-    <p class="chg-n">Checked line by line against ${cmp.length?'the previous version'+(cmp.length>1?'s':''):'the carrier’s own text'}; every before and after is quoted from the documents.${a.dropped?` ${a.dropped} claim${a.dropped>1?'s':''} that couldn’t be proven ${a.dropped>1?'were':'was'} left out.`:''}${(n.unknowns||[]).length?` Not confirmed: ${esc(n.unknowns.join('; '))}.`:''}</p></div>`}
+  return `<details class="chg"><summary class="chg-h"><b>What changed</b><span class="chg-c">${ch.length} change${ch.length>1?'s':''}</span></summary>
+    <ul class="chgl">${ch.map(c=>`<li><b>${esc(c.what||'')}</b>${c.who?`<small>${esc(c.who)}</small>`:''}<div class="chgv">${c.before?`<span class="chg-b">${esc(c.before)}</span><span class="chg-to">→</span>`:'<span class="chg-new">New</span>'}<span class="chg-a">${esc(c.after)}</span></div>${c.impact||c.effective?`<small>${c.impact?esc(c.impact):''}${c.impact&&c.effective?' · ':''}${c.effective?`from ${fmtD(c.effective,{month:'short',day:'numeric',year:'numeric'})}`:''}</small>`:''}</li>`).join('')}</ul>
+    <p class="chg-n">Checked line by line against ${cmp.length?'the previous version'+(cmp.length>1?'s':''):'the carrier’s own text'}; every before and after is quoted from the documents.${a.dropped?` ${a.dropped} claim${a.dropped>1?'s':''} that couldn’t be proven ${a.dropped>1?'were':'was'} left out.`:''}${(n.unknowns||[]).length?` Not confirmed: ${esc(n.unknowns.join('; '))}.`:''}</p></details>`}
 const NFEED={list:[],shown:0,page:20,io:null};
 function newsMore(k){const el=$('nList');if(!el)return;el.querySelector('.nmore')?.remove();
   const next=NFEED.list.slice(NFEED.shown,NFEED.shown+k);if(!next.length)return;
@@ -8077,7 +8110,7 @@ function renderNews(){
   $('nList').innerHTML=L.length?'':none;if(L.length)newsMore(NFEED.page);
   if(typeof renderStorylines==='function')renderStorylines();
   const byDay={};L.forEach(n=>(byDay[n.date]=byDay[n.date]||[]).push(n));
-  $('nTl').innerHTML=Object.keys(byDay).length?Object.keys(byDay).sort().reverse().map(d=>`<li><div class="day">${fmtD(d,{weekday:'short'})}<b>${new Date(d+'T12:00:00').getDate()}</b>${fmtD(d,{month:'short',year:'2-digit'})}</div><div class="items">${byDay[d].map(n=>`<button class="it" data-open="${n.id}"><h3>${esc(n.title)}</h3><span class="meta"><span>${esc(n.c.filter(c=>c!=='Industry').join(', ')||'Industry')}</span><span>${esc(n.cat)}</span>${kindTag(n)}${statusTag0(n)}</span></button>`).join('')}</div></li>`).join(''):`<li style="display:block">${none}</li>`;
+  $('nTl').innerHTML=Object.keys(byDay).length?Object.keys(byDay).sort().reverse().map(d=>`<li><div class="day">${fmtD(d,{weekday:'short'})}<b>${new Date(d+'T12:00:00').getDate()}</b>${fmtD(d,{month:'short',year:'2-digit'})}</div><div class="items">${byDay[d].map(n=>`<button class="it" data-open="${n.id}"><h3>${esc(n.title)}</h3><span class="meta"><span>${esc(n.c.filter(c=>c!=='Industry').join(', ')||'Industry')}</span><span>${esc(n.cat)}</span>${kindTag(n)}${newTag(n)}${statusTag0(n)}</span></button>`).join('')}</div></li>`).join(''):`<li style="display:block">${none}</li>`;
 }
 
 /* ===== Deals: one card per transaction, followed to its end. Mirrors pipeline/common.py (deal_tokens, deal_same,
@@ -8088,7 +8121,16 @@ const DEAL_STOP=new Set('corp corporation inc incorporated llc lp llp ltd limite
 const DEAL_FIXED=new Set(['buyer','target','title','ann','story','who','why','ties','parties','tree']);
 const dealTok=s=>String(s||'').toLowerCase().replace(/\([^)]*\)/g,' ').replace(/[.'’&]/g,'').split(/[^a-z0-9]+/).filter(w=>w&&!DEAL_STOP.has(w));
 const dealNm=(a,b)=>{const A=new Set(dealTok(a)),B=new Set(dealTok(b));if(!A.size||!B.size)return false;const sub=(X,Y)=>[...X].every(w=>Y.has(w));return sub(A,B)||sub(B,A)};
-const dealSame=(x,y)=>!!(x&&y)&&((dealNm(x.target,y.target)&&dealNm(x.buyer,y.buyer))||(dealNm(x.target,y.buyer)&&dealNm(x.buyer,y.target)));
+// one card per transaction: the same buyer and target (either way round), or the same target with buyers that plainly
+// overlap (one is "investors" / "undisclosed", or they share a name) announced within 45 days (or undated). Two named rival
+// buyers stay apart. Mirrors deal_same() in common.py.
+const DEAL_GEN=/investor|undisclosed|unnamed|not named|public|consortium|offering/i;
+const dealSame=(x,y)=>{if(!x||!y)return false;if((dealNm(x.target,y.target)&&dealNm(x.buyer,y.buyer))||(dealNm(x.target,y.buyer)&&dealNm(x.buyer,y.target)))return true;
+  if(!dealNm(x.target,y.target))return false;const bx=String(x.buyer||''),by=String(y.buyer||'');
+  const W=s=>new Set((s.toLowerCase().match(/[a-z0-9]{3,}/g)||[]).filter(w=>!['and','the','including','other','others','held','early','talks'].includes(w)));
+  const wx=W(bx),wy=W(by);if(!(DEAL_GEN.test(bx)||DEAL_GEN.test(by)||[...wx].some(w=>wy.has(w))))return false;
+  const t=v=>/^\d{4}-\d{2}-\d{2}/.test(String(v||''))?Date.parse(String(v).slice(0,10)):NaN,a=t(x.ann),b=t(y.ann);
+  return isNaN(a)||isNaN(b)||Math.abs(a-b)/864e5<=45};
 // status only moves forward: a closed or ended deal isn't reopened, Pending doesn't fall back to Announced
 const dealFwd=(p,n)=>DEAL_DONE.has(p)&&!DEAL_DONE.has(n)?p:p==='Pending'&&n==='Announced'?p:(n||p);
 /* lay a newer update from data/deals.json over the card: status, ended, closed, latest, sum and the timeline; the card keeps
@@ -8158,7 +8200,7 @@ function renderGuideChanges(){
   const ws=NEWS.filter(n=>n.cat==='Guide changes').sort((a,b)=>b.date.localeCompare(a.date));
   const watched=DOCS.filter(d=>d.u&&d.t!=='Market report'&&d.cur!==false&&!/\.xlsx?(\?|$)/i.test(d.u)).length;
   $('gcCount').textContent=`Watching ${watched} documents`;
-  $('gcList').innerHTML=ws.length?ws.map(n=>`<div class="gcwrap" id="gc-${n.id}"><button class="drow" data-open="${n.id}" style="width:100%;text-align:left;background:none;border-left:0;border-right:0;border-bottom:0;cursor:pointer;font:inherit"><span class="dn">${esc(n.title)}${n.exclusive?' <span class="tag">First to report</span>':''}</span><span class="dm">${fmtD(n.date,{month:'short',day:'numeric',year:'numeric'})} · ${carList(n.c.join(' · '))}</span><span class="dd">${esc(n.sum)}</span></button></div>`).join('')
+  $('gcList').innerHTML=ws.length?ws.map(n=>`<div class="gcwrap" id="gc-${n.id}"><button class="drow" data-open="${n.id}" style="width:100%;text-align:left;background:none;border-left:0;border-right:0;border-bottom:0;cursor:pointer;font:inherit"><span class="dn">${esc(n.title)}</span><span class="dm">${fmtD(n.date,{month:'short',day:'numeric',year:'numeric'})} · ${carList(n.c.join(' · '))}</span><span class="dd">${esc(n.sum)}</span></button></div>`).join('')
     :`<div class="empty">No wording or trigger changes yet. <details class="about"><summary>What's watched</summary><p>Every current rate guide, service guide, tariff and surcharge notice in the library. New or changed surcharges, thresholds, amounts and contract language (including "EZ", density or cube terms) are flagged. Changes nobody else has reported are marked First to report and sent to you right away.</p></details></div>`;
 }
 
@@ -8562,7 +8604,7 @@ function renderFuel(){
   const G=[['UPS',1],['FedEx',2],['OnTrac',3]].map(([c,i])=>[c,(fuelCur(i)||[])[0]]).filter(x=>x[1]),am=d=>fuelOld(d)?' class="fstale"':'';
   $('fuelEff').innerHTML=!G.length?'':G.every(x=>x[1]===G[0][1])?`<span${am(G[0][1])}>${esc(fuelWkTxt(G[0][1],true))}</span>`
     :'Latest posted week: '+G.map(([c,d])=>`<span${am(d)}>${esc(c)} ${esc(fmtD(d))}${fuelOld(d)?' (last confirmed)':''}</span>`).join(' · ');
-  const h=$('fuelNowH');if(h)h.textContent=G.some(x=>fuelOld(x[1]))?'Latest posted rates':'This week';
+  const h=$('fuelNowH');if(h)h.textContent='Latest rates';
   renderFuelNotice();renderFuelNow();renderFuelChart();
 }
 /* Dated fuel-table notices. A new table is not an increase until the old and new tables are compared at the same fuel price. */
@@ -9135,8 +9177,12 @@ if(PLIVE)pushCfg().then(()=>{renderPrefs();if(PUSH.app&&(!PIOS||PSTAND()))setTim
 function renderTicker(){
   // the same current value the Fuel tab shows; amber, with its week on hover, when that week is more than 8 days old
   const fv=(c,k)=>{const d=FUEL.wk&&FUEL.wk[c]&&FUEL.wk[c][k],v=pct(FUEL.current[c][k]);return d&&fuelOld(d)?`<i class="fstale" title="${esc(fuelWkTxt(d,true))}">${v}</i>`:v};
-  const it=[['UPS ground fuel',fv('UPS','ground'),gDelta('UPS')],['FedEx ground fuel',fv('FedEx','ground'),gDelta('FedEx')],['OnTrac fuel',fv('OnTrac','ground'),ontracDelta()],
+  // only current numbers ride the ticker: a carrier rate whose week is more than 8 days old, or an oil price more than two
+  // weeks old, stays off it (the Fuel tab still shows it, marked with its week)
+  const oldOil=k=>{const r=oilNow(k);return !r||daysTo(r[0])<-14};
+  const it0=[['UPS ground fuel',fv('UPS','ground'),gDelta('UPS')],['FedEx ground fuel',fv('FedEx','ground'),gDelta('FedEx')],['OnTrac fuel',fv('OnTrac','ground'),ontracDelta()],
     ['UPS air fuel',fv('UPS','air'),null],['FedEx air fuel',fv('FedEx','air'),null],['Diesel /gal','$'+DIESEL.at(-1)[1].toFixed(2),DIESEL.at(-1)[1]-DIESEL.at(-2)[1]],['Jet fuel /gal','$'+oilNow('jet')[1].toFixed(2),oilWk('jet')],['WTI crude /bbl','$'+oilNow('wti')[1].toFixed(2),oilWk('wti')],['Brent crude /bbl','$'+oilNow('brent')[1].toFixed(2),oilWk('brent')],...TICKERS.map(t=>[t.s+' stock',(t.cur||'$')+t.px.toFixed(2),t.ch])];
+  const it=it0.filter(([l,v])=>!String(v).includes('fstale')&&!(/^Jet fuel/.test(l)&&oldOil('jet'))&&!(/^WTI/.test(l)&&oldOil('wti'))&&!(/^Brent/.test(l)&&oldOil('brent')));
   // carriers and stock symbols lead with their logo; anything without one keeps its name
   const TK=Object.fromEntries(TICKERS.map(t=>[t.s,MK_LOGO[t.s]||t.n]));
   const lbl=l=>{const m=l.match(/^(UPS|FedEx|OnTrac|FDX)\b(.*)$/)||l.match(/^([A-Z]{2,5})\b(.* stock)$/);if(!m)return l;const k=m[1]==='FDX'?'FedEx':TK[m[1]]||m[1],tn=(TICKERS.find(t=>t.s===m[1])||{}).n,lg=logoImg(k,'lgx',tn||(m[1]==='FDX'?'FedEx':m[1]));return lg?`${lg}<span class="tkr">${m[2].trim()}</span>`:`<span class="car ${carCls(m[1])}">${m[1]}</span>${m[2]}`};
@@ -9244,7 +9290,9 @@ function markRead(ids){let add=[];ids.forEach(id=>{if(!id||MS.read.has(id))retur
 // Small foreign carriers still join the map and the players list, just without a "new" flag.
 const newPlayers=()=>PLAYERS.filter(p=>p.added&&!p.seeded&&daysTo(p.added)>=-14&&(/USA$/.test(p.hq||'')||['national','global'].includes(p.realm))).sort((a,b)=>b.added.localeCompare(a.added));
 const seenNew=()=>{try{return new Set(JSON.parse(store.get('pw-seen-new','[]')))}catch(e){return new Set()}};
-function navBadge(){const n=newPlayers().filter(p=>!seenNew().has(p.id)).length,b=$('mnaNew');
+// New players no longer pile up as a count to clear (Dec 2026): they join the map and the list as they're found, with a
+// small New tag for two weeks. The badge stays hidden.
+function navBadge(){const n=0,b=$('mnaNew');
   const v=document.querySelector('#vs-mna button[data-v="players"]');if(v){let i=v.querySelector('.vnew');if(!i&&n){i=document.createElement('i');i.className='vnew';v.appendChild(i)}if(i){i.hidden=!n;i.textContent=n}}
   if(!b)return;b.hidden=!n;b.textContent=n>99?'99+':n;b.title=`${n} new player${n>1?'s':''} found`}
 const edgeMet=e=>MS.met.has(e.a)&&MS.met.has(e.b)&&(!e.story||MS.read.has(e.story)||e.k!=='partner');
@@ -9401,12 +9449,12 @@ function renderPlayers(){
   const q=mFilter(),L=PLAYERS.filter(p=>!q||q.has(p.id));
   $('plCount').textContent=`${L.length} of ${PLAYERS.length}`;
   // "New players found" sits on top until you open each one; then it lives in its group like any other
-  const S=seenNew(),NEW=newPlayers().filter(p=>!S.has(p.id)&&(!q||q.has(p.id)));
+  const NEWSET=new Set(newPlayers().map(p=>p.id)),NEW=[];
   const newBox=NEW.length?`<div class="plg plnew"><div class="lbl plh"><span class="nfdot"></span>New players found · ${NEW.length}</div>${NEW.map(p=>`<button class="plr" data-pl="${p.id}" data-goto-map><span class="pln">${logoOrMono(p,'lgs')}${esc(p.n)}</span><span class="pls"><span class="rdot r-${p.realm}"></span>${esc(RL[p.realm]||'')}${p.hq?' · '+esc(String(p.hq).replace(/, USA$/,'')):''}</span></button>`).join('')}</div>`:'';
-  const controls=`<div class="pacts"><button class="chip" data-player-browse="all" aria-pressed="${playerBrowse==='all'}">All players</button><button class="chip" data-player-browse="new" aria-pressed="${playerBrowse==='new'}">New players</button>${NEW.length?'<button class="chip" data-player-readall>Mark all read ✓</button>':''}${q?'<button class="chip" data-player-clear>Clear company filter ×</button>':''}</div>`;
-  $('plList').innerHTML=controls+(playerBrowse==='new'?(newBox||'<div class="empty">You’re all caught up. New players from each sweep land here, then move into All players once read.</div>'):newBox+REALMS.map(([k,l])=>{const ps=L.filter(p=>p.realm===k).sort((a,b)=>a.n.localeCompare(b.n));if(!ps.length)return'';
+  const controls=q?`<div class="pacts"><button class="chip" data-player-clear>Clear company filter ×</button></div>`:'';
+  $('plList').innerHTML=controls+(REALMS.map(([k,l])=>{const ps=L.filter(p=>p.realm===k).sort((a,b)=>a.n.localeCompare(b.n));if(!ps.length)return'';
     return `<div class="plg"><div class="lbl plh"><span class="rdot r-${k}"></span>${l} · ${ps.length}</div>${ps.map(p=>{const last=p.ed.filter(e=>e.k!=='owns'&&e.y).sort((a,b)=>b.y.localeCompare(a.y))[0];
-      return `<button class="plr" data-pl="${p.id}" data-goto-map><span class="pln${PCAR[p.id]?' car '+PCAR[p.id]:''}${LOGOS[p.id]?' hasl':''}">${logoOrMono(p,'lgs')}${esc(p.n)}${MS.met.has(p.id)?'':'<i class="unread" title="Not on your map yet"></i>'}</span><span class="plo">${ownPlain(p)}</span><span class="pll">${last?`<span class="mono">${esc(last.y)}</span> ${esc(last.t)}`:''}</span></button>`}).join('')}</div>`}).join('')||'<div class="empty">No companies match.</div>');
+      return `<button class="plr" data-pl="${p.id}" data-goto-map><span class="pln${PCAR[p.id]?' car '+PCAR[p.id]:''}${LOGOS[p.id]?' hasl':''}">${logoOrMono(p,'lgs')}${esc(p.n)}${NEWSET.has(p.id)?' <span class="newtag">New</span>':''}</span><span class="plo">${ownPlain(p)}</span><span class="pll">${last?`<span class="mono">${esc(last.y)}</span> ${esc(last.t)}`:''}</span></button>`}).join('')}</div>`}).join('')||'<div class="empty">No companies match.</div>');
 }
 document.addEventListener('click',e=>{const b=e.target.closest('[data-player-browse]');if(b){playerBrowse=b.dataset.playerBrowse;if(playerBrowse==='all')$('mq').value='';renderPlayers();renderQon()}if(e.target.closest('[data-player-readall]')){const S=seenNew();newPlayers().forEach(p=>S.add(p.id));store.set('pw-seen-new',JSON.stringify([...S].slice(-300)));navBadge();playerBrowse='all';renderPlayers();renderQon()}if(e.target.closest('[data-player-clear]')){$('mq').value='';renderPlayers();renderQon()}});
 function renderQon(){document.querySelectorAll('.qon[data-qfor]').forEach(el=>{const v=($(el.dataset.qfor)||{}).value||'';el.hidden=!v;el.innerHTML=v?`<button class="chip" aria-pressed="true" data-qclear="${el.dataset.qfor}">“${esc(v)}” ×</button>`:''})}
@@ -9889,6 +9937,77 @@ function cleanStory(n){if(!n||n._clean)return n;n._clean=1;const own=ownSet(n);i
   if(n.tie&&foreign(n.tie,own))n.tie=null;n._cos=n._cosT=null;return n}
 function clockWorthy(n,d){const t=(d&&d.w||'')+' '+(n.title||'');if(NOT_CLOCK.test(t))return false;const lvl=+n.lvl||1,imp=d&&d.imp||n.imp;
   if(lvl>=3)return true;if(n.cat&&!CLOCK_CATS.has(n.cat))return false;return imp==='up'||imp==='down'||lvl>=2}
+
+/* ================= one of each: no repeated stories, rate clock entries or M&A cards =================
+   News: the same rules as same_event() in pipeline/common.py, so built-in and live stories are checked against each other
+   too. The first report keeps its place and date; a later repeat (often another outlet writing up older news) folds into it
+   as an extra source. Links to a folded story or clock entry still open the one that's kept. */
+const NEWS_ALIAS={},CLOCK_ALIAS={};
+const OO_SVC=['Ground Saver','Ground Advantage','Ground Economy','Home Delivery','Priority Mail Express','Priority Mail','SurePost','Next Day Air','2nd Day Air','Ground','Air','Express','Freight','International'];
+const OO_SKIP=new Set('amazon prime ups fedex usps dhl ontrac jan feb mar apr may jun jul aug sep sept oct nov dec the and new retailers small shippers sellers residents'.split(' '));
+const OO_STOP=new Set('the and for its with now new posts page files on list lists'.split(' '));
+const ooWords=t=>new Set((String(t||'').toLowerCase().match(/[a-z0-9$%]+/g)||[]).filter(w=>w.length>2&&!OO_STOP.has(w)));
+const ooSvc=t=>{let x=String(t||'');const o=new Set();OO_SVC.forEach(sv=>{const re=new RegExp('\\b'+sv.replace(/ /g,'\\s')+'\\b','i');if(re.test(x)){o.add(sv.toLowerCase());x=x.replace(new RegExp(re.source,'gi'),' ')}});return o};
+const ooNames=t=>{let x=String(t||'');OO_SVC.forEach(sv=>{x=x.replace(new RegExp('\\b'+sv.replace(/ /g,'\\s')+'\\b','gi'),' ')});
+  return new Set((x.match(/[A-Za-z][A-Za-z.'-]*/g)||[]).filter(w=>/^[A-Z]/.test(w)&&w.replace(/\./g,'').length>2&&!OO_SKIP.has(w.toLowerCase().replace(/\./g,''))).map(w=>w.replace(/^[.']+|[.']+$/g,'').toLowerCase().slice(0,3)))};
+const ooFigs=t=>{const o=new Set();String(t||'').replace(/\$\s?(\d[\d,]*(?:\.\d+)?)(?:\s*(billion|bn|million|mn|b|m|k)\b)?|(\d+(?:\.\d+)?)\s?%/gi,(m,a,u,p)=>{let n=(a||p).replace(/,/g,'');if(n.includes('.'))n=n.replace(/0+$/,'').replace(/\.$/,'');o.add(p?n+'%':'$'+n+(u||'').toLowerCase().slice(0,1));return m});return o};
+const MON={jan:1,feb:2,mar:3,apr:4,may:5,jun:6,jul:7,aug:8,sep:9,oct:10,nov:11,dec:12};
+const ooEff=n=>{if(/^\d{4}-\d{2}-\d{2}$/.test(String(n.act||'')))return n.act.slice(5);const m=/\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+(\d{1,2})\b/i.exec(n.title||'');return m?String(MON[m[1].toLowerCase()]).padStart(2,'0')+'-'+m[2].padStart(2,'0'):null};
+const ooUrl=n=>String(((n.srcs||[])[0]||{}).url||n.url||'').replace(/^https?:\/\/(www\.)?/,'').replace(/[?#].*$/,'').replace(/\/$/,'').toLowerCase();
+const ooSet=(A,B)=>A.size===B.size&&[...A].every(x=>B.has(x));
+const GEN_C=new Set(['Industry','Regional','']);
+function sameEvent(a,b){
+  const ca=new Set(a.c||[]),cb=new Set(b.c||[]),both=[...ca].filter(x=>cb.has(x));
+  if(!both.length&&![...ca].every(x=>GEN_C.has(x))&&![...cb].every(x=>GEN_C.has(x)))return false;
+  const days=Math.abs(Date.parse(String(a.date).slice(0,10))-Date.parse(String(b.date).slice(0,10)))/864e5;if(!(days<=21))return false;
+  const ea=ooEff(a),eb=ooEff(b);if(ea&&eb&&ea!==eb)return false;
+  const sa=ooSvc(a.title),sb=ooSvc(b.title);if(sa.size&&sb.size&&!ooSet(sa,sb))return false;
+  const A=ooWords(a.title),B=ooWords(b.title);let k=0;A.forEach(w=>{if(B.has(w))k++});const sim=k/Math.max(1,Math.min(A.size,B.size));
+  if(sim>=.85)return true;
+  const pa=ooNames(a.title),pb=ooNames(b.title);if([...pa].some(x=>!pb.has(x))&&[...pb].some(x=>!pa.has(x)))return false;
+  if(sim>=.7&&(days<=4||(ea&&ea===eb)))return true;
+  const fa=ooFigs(a.title),fb=ooFigs(b.title);if(fa.size&&ooSet(fa,fb)&&sim>=.6&&days<=14)return true;
+  if(both.some(x=>!GEN_C.has(x))&&ea&&ea===eb&&sim>=.6)return true;
+  if(days<=4&&sim>=.6&&pa.size&&pb.size&&([...pa].every(x=>pb.has(x))||[...pb].every(x=>pa.has(x))))return true;
+  const ua=ooUrl(a),ub=ooUrl(b);return !!(ua&&ua===ub&&sim>=.34&&days<=4)}
+// rate clock: one entry per change. Same day, same direction, same company, and either mostly the same words or the
+// same headline figure ("USPS 11% fuel surcharge" twice, "UPS 5.9% average" twice) becomes one entry with every story linked.
+function clockSame(a,b){if(a.d!==b.d||(a.end||a.d)!==(b.end||b.d)||(a.imp||'up')!==(b.imp||'up'))return false;
+  const co=x=>new Set(String(x.c||'').split(/\s*·\s*/).map(s=>s.trim().toLowerCase()).filter(s=>s&&!/^(industry|regional)$/.test(s)));
+  const A0=co(a),B0=co(b);if(A0.size&&B0.size&&![...A0].some(x=>B0.has(x)))return false;
+  const stem=t=>new Set([...ooWords(t)].map(w=>w.replace(/(?<=...)s$/,'')));
+  const A=stem(a.w),B=stem(b.w);let k=0;A.forEach(w=>{if(B.has(w))k++});const sim=k/Math.max(1,Math.min(A.size,B.size));
+  const fa=ooFigs(a.w),fb=ooFigs(b.w),shared=[...fa].some(x=>fb.has(x));
+  const typ=(F,t)=>[...F].filter(x=>t==='%'?x.endsWith('%'):x.startsWith('$'));
+  if(['%','$'].some(t=>{const x=typ(fa,t),y=typ(fb,t);return x.length&&y.length&&!x.some(v=>y.includes(v))}))return false;   // 5.9% vs 7.9%: two changes
+  const terms=w=>{const t=String(w).toLowerCase(),o=[];[['min',/\bminimum/],['fuel',/\bfuel/],['zone',/\bzone/],['wt',/\bweight|\blbs?\b/],['hand',/handling/],['peak',/\bpeak|holiday|demand/],['ship',/last day to ship/]].forEach(([k,re])=>{if(re.test(t))o.push(k)});return o.sort().join()};
+  if(!shared&&sim<.7&&terms(a.w)!==terms(b.w))return false;   // "rates rise 5.9%" vs "minimums rise to $12.70"
+  return sim>=.5||(shared&&sim>=.2)}
+function oneOfEach(){let changed=false;
+  // news
+  const keep=[];[...NEWS].sort((a,b)=>String(a.date).localeCompare(String(b.date))||String(a.id).localeCompare(String(b.id))).forEach(n=>{
+    const t=keep.find(k=>k.id!==n.id&&sameEvent(k,n));if(!t){keep.push(n);return}
+    const have=new Set((t.srcs||[]).map(x=>x&&x.url));(n.srcs||[]).forEach(x=>{if(x&&!have.has(x.url)){(t.srcs=t.srcs||[]).push(x);have.add(x.url)}});
+    NEWS_ALIAS[n.id]=t.id;changed=true});
+  if(changed){Object.keys(NEWS_ALIAS).forEach(a=>{let t=NEWS_ALIAS[a];while(NEWS_ALIAS[t])t=NEWS_ALIAS[t];NEWS_ALIAS[a]=t});
+    for(let i=NEWS.length-1;i>=0;i--)if(NEWS_ALIAS[NEWS[i].id])NEWS.splice(i,1);
+    const fix=id=>NEWS_ALIAS[id]||id;
+    DATES.forEach(x=>{if(x.news)x.news=[...new Set(x.news.map(fix))]});
+    DEALS.forEach(d=>{if(d.story)d.story=fix(d.story);(d.updates||[]).forEach(u=>{if(u&&u.story)u.story=fix(u.story)})});
+    if(typeof BRIEF_IDS!=='undefined')BRIEF_IDS.forEach((id,i)=>{BRIEF_IDS[i]=fix(id)})}
+  // rate clock
+  const ck=[];DATES.forEach(x=>{const t=ck.find(y=>clockSame(y,x));if(!t){ck.push(x);return}
+    t.news=[...new Set([...(t.news||[]),...(x.news||[])])];if(!t.fees&&x.fees)t.fees=x.fees;if(!t.fx&&x.fx)t.fx=x.fx;if(!t.note&&x.note)t.note=x.note;
+    if(/^x/.test(t.id)&&String(x.w).length>String(t.w).length&&!/\bproposed\b/i.test(x.w))t.w=x.w;CLOCK_ALIAS[x.id]=t.id;changed=true});
+  if(ck.length!==DATES.length){DATES.splice(0,DATES.length,...ck)}
+  // M&A
+  for(let i=0;i<DEALS.length;i++)for(let j=DEALS.length-1;j>i;j--)if(dealSame(DEALS[i],DEALS[j])){const x=DEALS[j],y=DEALS[i];
+    const ups=[...(y.updates||[]),...(x.updates||[]),...[y,x].filter(d=>d.story).map(d=>({d:String(d.ann||d.checked||d.d||'').slice(0,10),t:d.title,story:d.story}))].filter(u=>u&&u.d);
+    const seen=new Set();y.updates=ups.filter(u=>{const k=u.story||u.d+u.t;if(seen.has(k))return false;seen.add(k);return true}).sort((a,b)=>a.d.localeCompare(b.d));
+    y.status=dealFwd(y.status,x.status);['closed','ended','latest','value'].forEach(k=>{if(!y[k]&&x[k])y[k]=x[k]});
+    const su=new Set((y.srcs||[]).map(s=>s&&s.url));(x.srcs||[]).forEach(s=>{if(s&&!su.has(s.url))(y.srcs=y.srcs||[]).push(s)});
+    DEALS.splice(j,1);changed=true}
+  return changed}
 (async function(){
   const j=async p=>{const get=async u=>{try{const r=await fetch(u,{cache:'no-store'});return r.ok?await r.json():null}catch(e){return null}};return (/github\.io$/.test(location.hostname)?null:await get('https://wmaready.github.io/parcel-pigeon/'+p))||await get(p)};
   const [news,fuel,brief,deals,audit,mk,docs,earn,pls,enx,evs]=await Promise.all([j('data/news.json'),j('data/fuel.json'),j('data/brief.json'),j('data/deals.json'),j('data/audit.json'),j('data/markets.json'),j('data/docs.json'),j('data/earnings.json'),j('data/players.json'),j('data/earnings_next.json'),j('data/events.json')]);
@@ -9929,8 +10048,11 @@ function clockWorthy(n,d){const t=(d&&d.w||'')+' '+(n.title||'');if(NOT_CLOCK.te
     [['UPS',1],['FedEx',2],['OnTrac',3]].forEach(([c,i])=>Object.entries(fuel.hist[c]||{}).forEach(([d,v])=>{if(v==null)return;let r=FUELDB.find(x=>x[0]===d);if(!r){r=[d,...Array(14).fill(null)];FUELDB.push(r)}if(r[i]==null)r[i]=v}));
     // the pipeline's other UPS/FedEx services (air, international) belong to the week it dates them (fuel.eff), so every
     // reader takes one current value per carrier and service from FUELDB (fuelSync)
-    ['UPS','FedEx'].forEach(c=>{const d=fuel.eff&&fuel.eff[c],cu=fuel.current&&fuel.current[c],r=d&&FUELDB.find(x=>x[0]===d);if(!r||!cu)return;
-      Object.entries(FCOL[c]).forEach(([k,i])=>{if(cu[k]!=null&&r[i]==null)r[i]=cu[k]})});
+    // a value goes on a week's row only when the pipeline says which week it is for (fuel.asof); a value without one is
+    // never passed off as this week's (FedEx air and international once sat a month old under the current week)
+    ['UPS','FedEx'].forEach(c=>{const cu=fuel.current&&fuel.current[c],ao=(fuel.asof&&fuel.asof[c])||{};if(!cu)return;
+      Object.entries(FCOL[c]).forEach(([k,i])=>{const d=ao[k]||(k==='ground'&&fuel.eff&&fuel.eff[c]);if(cu[k]==null||!d)return;let r=FUELDB.find(x=>x[0]===d);
+        if(!r){r=[d,...Array(14).fill(null)];FUELDB.push(r)}if(r[i]==null)r[i]=cu[k]})});
     // every service week the carriers' own pages gave (ground, air, international), one row per Monday: the week-over-week change
     // is then between real consecutive weeks. The carrier's own figure replaces an older stored one.
     if(fuel.hist2)['UPS','FedEx'].forEach(c=>Object.entries(fuel.hist2[c]||{}).forEach(([k,series])=>{const i=(FCOL[c]||{})[k];if(i==null)return;
@@ -9961,6 +10083,7 @@ function clockWorthy(n,d){const t=(d&&d.w||'')+' '+(n.title||'');if(NOT_CLOCK.te
     indexPlayers();ch=true}
   // deals that ended (terminated, blocked, withdrawn) take back the ownership lines they drew on the market map
   if(dealEndOwnership()){indexPlayers();ch=true}
+  if(oneOfEach())ch=true;
   if(ch){renderAll();stampLabels();window.coopBrief&&coopBrief()}
 })();
 

@@ -197,7 +197,7 @@ def test_coop_speaks_up_at_most_once(site, case):
 
 def test_feed_files_late_finds_under_the_day_found(site):
     """A story found a day or two after the news broke files under the day we found it while that find is recent (so it
-    isn't buried below news that broke after it), says both dates on its card, and settles back to its own date later."""
+    isn't buried below news that broke after it), is marked "Older news" when found 2+ days late, and settles back to its own date later."""
     pw = pytest.importorskip("playwright.sync_api")
     with pw.sync_playwright() as p:
         b = p.chromium.launch(executable_path=os.environ.get("PP_CHROMIUM") or None)
@@ -220,14 +220,16 @@ def test_feed_files_late_finds_under_the_day_found(site):
           ];
           const order = S.slice().sort(feedCmp).map(s => s.id);
           return {order, label: reportedFound(S[1]), none: reportedFound(S[0]), veryLate: reportedFound(S[4]),
-                  card: card(S[1], false).includes('Reported ' + fmtD(S[1].date) + ' · found ' + fmtD(TODAY))};
+                  card: card(S[1], false).includes(fmtD(S[1].date, {month:'short', day:'numeric', year:'numeric'})) && !card(S[1], false).includes('Older news'),
+                  older: card(S[4], false).includes('Older news') && isLate(S[4]) && !isLate(S[1]) && !isLate(S[0])};
         }""")
         b.close()
     assert not errors, errors[:5]
     assert got["order"] == ["zz-late", "zz-today-am", "zz-yday", "zz-old-late", "zz-very-late"], got
     assert got["label"].startswith("Reported ") and " · found " in got["label"]
     assert got["none"] == "" and got["veryLate"] == ""
-    assert got["card"], "the card shows both dates"
+    assert got["card"], "a one-day-late find shows the date the news broke, with no extra label"
+    assert got["older"], "news found two or more days after it broke is marked Older news"
 
 
 def _open(p, site, width, hash_=""):
