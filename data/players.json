@@ -4311,6 +4311,22 @@
    "pending": true,
    "added": "2026-12-04",
    "story": "a724fd578fc5a"
+  },
+  {
+   "id": "arinvestments",
+   "n": "A&R Investments",
+   "realm": "capital",
+   "own": null,
+   "tk": null,
+   "parent": null,
+   "hq": null,
+   "yr": null,
+   "s": "Investment firm that joined the acquiring consortium.",
+   "al": [],
+   "src": "https://wisevoter.com/world/2026/11/30/consortium-completes-inpost-acquisition",
+   "auto": true,
+   "added": "2026-11-30",
+   "story": "a12a0959065db"
   }
  ],
  "edges": [
@@ -7409,6 +7425,15 @@
    "t": "Dollar General delivers through Uber Eats",
    "url": "https://wwd.com/sourcing-journal/logistics/dollar-general-delivery-fuel-costs-apparel-sales-instacart-doordash-q3-1239480680/",
    "story": "a016a97036acb"
+  },
+  {
+   "a": "arinvestments",
+   "b": "inpost",
+   "k": "acquired",
+   "y": "2026",
+   "t": "FedEx-led group buys control of InPost",
+   "url": "https://wisevoter.com/world/2026/11/30/consortium-completes-inpost-acquisition",
+   "story": "a12a0959065db"
   }
  ],
  "moves": [
