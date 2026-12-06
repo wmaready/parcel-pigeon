@@ -579,30 +579,16 @@ def test_phone_bottom_bar_is_an_opaque_layer_and_page_changes_jump(site):
         assert s[0] == "fixed" and s[1] in ("none", "") and s[2] == "auto", s
 
 
-def test_every_rate_clock_item_has_a_working_coop_explainer(site):
-    """Oct 26, 2026: the EU per-line fee's "Show me what this does" did nothing: its scene assumed FedEx's paper-document fee and
-    threw. Every dated change now explains itself, a scene that can't be drawn from its figures falls back to a plain walk-through,
-    and the EU fee gets its own."""
+def test_rate_clock_rows_are_plain_and_every_scene_still_builds(site):
+    """The rate clock list shows a date tile, the change, the carriers and a countdown, with no explainer button or tag boxes;
+    the scene builder still never throws on figures the writer left out."""
     with app_with(site, 1280) as pg:
         pg.evaluate("() => goTo('clock', 'list')")
         pg.wait_for_selector("#clockList details.dr", timeout=8000)
-        pg.evaluate("() => document.querySelectorAll('details.rcpast').forEach(d => d.open = true)")
-        n = pg.evaluate("() => DATES.length")
-        assert pg.evaluate("() => document.querySelectorAll('#clockList [data-rx]').length") == n
-        for i in pg.evaluate("() => DATES.map(x => x.id)"):
-            pg.evaluate("(i) => { const d = document.getElementById(i); d.open = true; d.scrollIntoView({block: 'center'}) }", i)
-            pg.click(f'[data-rx="{i}"]')
-            pg.wait_for_function("(i) => { const e = document.getElementById('rcx-' + i); return e && !e.hidden && e.innerText.length > 40 }", arg=i, timeout=4000)
-            pg.evaluate("() => rcxClose()")
+        assert pg.evaluate("() => document.querySelectorAll('#clockList [data-rx], #clockList .rtype, #clockList .rmeta, #clockList .rann').length") == 0
+        assert pg.query_selector('#vs-clock [data-v="years"]') is None
         # figures the writer left out or filled oddly never kill the explainer
         odd = pg.evaluate("""() => ['gri', 'fee', 'perlb', 'zone', 'das', 'fuel', 'peak', 'usps'].map(t => {
             const x = {id: 'zz' + t, d: '2030-01-05', w: 'A test change on ' + t, c: 'UPS', imp: 'up', news: [], fx: {t, car: 'UPS'}};
             RX.x = x; const S = rcxScenes(x); return [t, S.length, S.every(s => typeof rcxVis(s) === 'string')] })""")
         assert all(c >= 1 and ok for _, c, ok in odd), odd
-        pg.evaluate("() => goTo('clock', 'list')")
-        if not pg.evaluate("() => !!document.getElementById('xa6e82ba740e991')"):
-            return                                   # the euro-receipt entry has aged out of the rate clock; the rest is checked above
-        pg.evaluate("() => { const d = document.getElementById('xa6e82ba740e991'); d.open = true }")
-        pg.click('[data-rx="xa6e82ba740e991"]')
-        pg.wait_for_selector("#rcx-xa6e82ba740e991 .rxrcpt", timeout=4000)
-        assert "€2.00" in pg.inner_text("#rcx-xa6e82ba740e991")

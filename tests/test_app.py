@@ -50,13 +50,9 @@ def test_app_loads_every_tab(site, width):
         pg.goto(site, wait_until="load", timeout=60000)
         pg.wait_for_function("() => typeof PL !== 'undefined' && Object.keys(PL).length > 100", timeout=60000)
         wide = {}
-        for tab in ("today", "news", "mna", "clock", "fuel", "docs", "years"):
-            if tab == "years":
-                pg.evaluate("() => setView.clock && setView.clock('years')")
-                pg.wait_for_function("() => document.querySelector('#clockYears .ayt')", timeout=20000)
-            else:
-                pg.click(f'nav.tabs [data-tab="{tab}"]')
-                pg.wait_for_timeout(400)
+        for tab in ("today", "news", "mna", "clock", "fuel", "docs"):
+            pg.click(f'nav.tabs [data-tab="{tab}"]')
+            pg.wait_for_timeout(400)
             over = pg.evaluate(OVERFLOW)
             if over:
                 wide[tab] = over

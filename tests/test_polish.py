@@ -22,20 +22,6 @@ def app(site, width=390):
     assert not errors, errors[:3]
 
 
-@pytest.mark.parametrize("width", [390, 1280])
-def test_year_over_year_tables_come_before_notes(site, width):
-    with app(site, width) as pg:
-        pg.click('nav.tabs [data-tab="clock"]')
-        pg.evaluate("() => setView.clock('years')")
-        pg.wait_for_function("() => document.querySelector('#clockYears .ayt')", timeout=20000)
-        order = pg.evaluate("""() => [...document.querySelectorAll('#clockYears > section')].map(s =>
-            s.querySelector('.ayt') ? 'table' : s.querySelector('.ypats') ? 'notes' : s.querySelector('.yyr') ? 'years' : 'other')""")
-        assert order[:2] == ["table", "table"], order
-        if "notes" in order:
-            assert order.index("notes") > 1
-        assert pg.evaluate(OVERFLOW) is None
-
-
 def _series(name):
     html = (ROOT / "index.html").read_text()
     if name == "jet":

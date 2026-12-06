@@ -2968,7 +2968,6 @@ details.chg[open]>summary{border-bottom:1px solid var(--grid)}
       <div class="grid7" id="calGrid"></div><div class="detail" id="calDetail" aria-live="polite">Tap a day to see what changes.</div></div>
   </div>
   <div class="view" data-view="list"><div class="panel dl" id="clockList"></div></div>
-  <div class="view" data-view="years"><div class="ystack" id="clockYears"></div></div>
 </section>
 
 <!-- ================= FUEL ================= -->
@@ -7810,7 +7809,7 @@ NEWS.forEach(n=>{n.srcs=[...n.srcs].sort((a,b)=>(isPrimary(a.url)?0:1)-(isPrimar
 const VIEWS={
   today:[['brief','Brief','<rect x="3" y="4" width="18" height="16"/><path d="M7 9h10M7 13h10M7 17h6"/>']],
   news:[['list','List','<path d="M4 5h16v6H4zM4 15h16v4H4z"/>'],['timeline','By day','<path d="M6 3v18M6 7h12M6 12h9M6 17h11"/>']],
-  clock:[['list','List','<path d="M4 6h16M4 12h16M4 18h16"/>'],['calendar','Calendar','<rect x="3" y="5" width="18" height="16"/><path d="M3 10h18M8 3v4M16 3v4"/>'],['years','Year over year','<path d="M3 20h18M6 16v-4M10 16V9M14 16v-6M18 16V5"/>']],
+  clock:[['list','List','<path d="M4 6h16M4 12h16M4 18h16"/>'],['calendar','Calendar','<rect x="3" y="5" width="18" height="16"/><path d="M3 10h18M8 3v4M16 3v4"/>']],
   fuel:[['chart','Chart','<path d="M3 20h18M5 16l4-6 4 3 6-8"/>'],['history','Over time','<path d="M3 20h18M4 17l5-3 4 1 7-10"/><path d="M17 5h3v3"/>'],['compare','Compare','<path d="M4 7h14M4 12h9M4 17h16"/>'],['table','Table','<rect x="3" y="4" width="18" height="16"/><path d="M3 10h18M3 15h18M10 4v16"/>'],['ytd','Since Jan','<path d="M4 20V10M10 20V6M16 20V13M22 20H2"/>']],
   mna:[['map','Market map','<circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="8" r="2.5"/><circle cx="9" cy="18" r="2.5"/><path d="M8.3 7.2l7.4.4M7 8.3l1.4 7.3M16.6 10l-5.8 6.3"/>'],['deals','M&A','<path d="M8 7h8l-3-3M16 17H8l3 3"/>'],['players','Players','<path d="M4 6h16M4 12h16M4 18h16"/>']],
   docs:[['library','Library','<path d="M4 4h5v16H4zM10 4h5v16h-5zM16 5l4 1-3 14-4-1z"/>'],['alerts','Alerts','<path d="M6 8a6 6 0 1 1 12 0c0 7 3 8 3 8H3s3-1 3-8M10 20a2 2 0 0 0 4 0"/>']]
@@ -8397,10 +8396,10 @@ function renderClockList(){
     return `<details class="dr i-${impCls(x.imp)} ${on?'soon':n<0?'past':n<=21?'soon':''}" id="${x.id}"><summary>
       <span class="rtile" aria-hidden="true"><i>${MON(x.d)}</i><b>${+x.d.slice(8)}</b><small>${fmtD(x.d,{weekday:'short'})}</small></span>
       <span class="rmain"><span class="w"><span class="${impCls(x.imp)}">${IMPACT[x.imp].s}</span> ${esc(x.w)}</span>
-        <span class="reff">${eff} <b>${fmtD(x.d,{weekday:'long',month:'long',day:'numeric'})}</b>${x.end?` <span class="rrng">· ${span(x)}</span>`:''}${ann||rep1?` <span class="rann">· ${ann?'announced':'first reported'} ${fmtD(ann||rep1,{month:'short',day:'numeric'})}${nd!=null?`, ${nd} days' notice`:''}</span>`:''}</span>
-        <span class="rtags">${String(x.c).split(/\s*(?:·|,)\s*/).filter(Boolean).map(c=>logoImg(c,'lgm')||`<span class="rchip ${carCls(c)}">${esc(c)}</span>`).join('')}${fx?`<span class="rtype">${RCX_T[fx.t]}</span>`:''}${offc?OFFC_TAG:''}${x.fees?`<span class="rmeta">${x.fees.length} fees</span>`:''}${st.length?`<span class="rmeta">${st.length} ${st.length>1?'stories':'story'}</span>`:''}</span></span>
+        <span class="reff">${fmtD(x.d,{weekday:'short',month:'short',day:'numeric'})}${x.end?` <span class="rrng">· ${span(x)}</span>`:''}</span>
+        <span class="rtags">${String(x.c).split(/\s*(?:·|,)\s*/).filter(Boolean).map(c=>logoImg(c,'lgm')||`<span class="rchip ${carCls(c)}">${esc(c)}</span>`).join('')}</span></span>
       <span class="cdn">${cd}</span></summary>
-      <div class="drbody"><button class="rshow" data-rx="${x.id}"><span class="xstamp">${COOP_STAMP}</span><span class="xpt"><b>Show me what this does</b><small>${RCX_T[(fx||{t:'gen'}).t]} · Coop walks you through it</small></span></button><div class="xstage rcx" id="rcx-${x.id}" hidden></div>
+      <div class="drbody">
       ${x.note?`<p class="note">${esc(x.note)}</p>`:''}${x.fees?`<div class="fees">${x.fees.map(feeDiv).join('')}</div>`:''}
       ${st.map(s=>`<button class="storylink" data-open="${s.id}">${esc(s.title)}<small>${IMPACT[s.imp].w} · ${esc(s.plain)}</small></button>`).join('')}</div></details>`};
   const live=DATES.filter(x=>dn(x)<0&&x.end&&daysTo(x.end)>=0);
@@ -8584,7 +8583,7 @@ function renderYears(){const el=$('clockYears');if(!el)return;
     <p class="ynote">Price changes that take effect outside the carrier's annual increase and the holiday peak season: mid-year increases, new surcharges and fees, fuel-table changes. Counted by effective date. Recent years were researched in more depth, so earlier years may be undercounted.</p></section>`;
   // the numbers first (the increase and off-cycle tables), then the written notes on this year, then the full year-by-year list
   el.innerHTML=table+offt+pats+`<section class="panel"><div class="ph"><h2>Year by year</h2><span class="lbl">Rate changes, surcharges and milestones</span></div>${years}</section>`}
-function renderClock(){renderCalendar();renderClockList();renderYears()}
+function renderClock(){renderCalendar();renderClockList()}
 
 /* ================= FUEL ================= */
 const ontracDelta=()=>gDelta('OnTrac');
