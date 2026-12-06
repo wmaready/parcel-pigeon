@@ -2,6 +2,25 @@
  {
   "carrier": "FedEx",
   "year": 2027,
+  "kind": "das",
+  "announced": null,
+  "effective": "2027-01-04",
+  "pct": null,
+  "headline": "FedEx updates remote-area ZIP lists",
+  "details": [
+   "Remote-area ZIP lists updated"
+  ],
+  "id": "fedex-2027-das-2027-01-04",
+  "sources": [
+   "https://distributionstrategy.com/2026/11/ups-and-fedex-raise-key-shipping-fees-faster-than-base-rates-for-2027/"
+  ],
+  "story": "ab26e3872315f",
+  "conf": "confirmed",
+  "auto": true
+ },
+ {
+  "carrier": "FedEx",
+  "year": 2027,
   "kind": "gri",
   "announced": "2026-09-18",
   "effective": "2027-01-04",
@@ -47,6 +66,25 @@
  {
   "carrier": "FedEx",
   "year": 2027,
+  "kind": "program",
+  "announced": null,
+  "effective": "2027-02-01",
+  "pct": null,
+  "headline": "FedEx changes zones for some U.S. ZIP code pairs",
+  "details": [
+   "Zones changed for some U.S. ZIP code pairs"
+  ],
+  "id": "fedex-2027-program-2027-02-01",
+  "sources": [
+   "https://distributionstrategy.com/2026/11/ups-and-fedex-raise-key-shipping-fees-faster-than-base-rates-for-2027/"
+  ],
+  "story": "ab26e3872315f",
+  "conf": "confirmed",
+  "auto": true
+ },
+ {
+  "carrier": "FedEx",
+  "year": 2027,
   "kind": "surcharge",
   "announced": null,
   "effective": "2027-01-18",
@@ -63,6 +101,25 @@
   "conf": "partial",
   "note": "One trade source plus one secondary; announced with 2027 GRI.",
   "id": "fedex-2027-surcharge-2027-01-18"
+ },
+ {
+  "carrier": "FedEx",
+  "year": 2027,
+  "kind": "surcharge",
+  "announced": null,
+  "effective": "2027-01-04",
+  "pct": null,
+  "headline": "FedEx remote-area fee rises to $17.75",
+  "details": [
+   "Remote-area fee rises to $17.75"
+  ],
+  "id": "fedex-2027-surcharge-2027-01-04",
+  "sources": [
+   "https://distributionstrategy.com/2026/11/ups-and-fedex-raise-key-shipping-fees-faster-than-base-rates-for-2027/"
+  ],
+  "story": "ab26e3872315f",
+  "conf": "confirmed",
+  "auto": true
  },
  {
   "carrier": "UPS",
@@ -82,6 +139,27 @@
    "https://delivery-p55671-e392469.adobeaemcloud.com/adobe/assets/urn:aaid:aem:8ea98d87-766b-4135-8267-b9c4d3a6daad/original/as/fuelsurcharge-us-en.pdf"
   ],
   "story": "w84705482dd2f",
+  "conf": "confirmed",
+  "auto": true
+ },
+ {
+  "carrier": "UPS",
+  "year": 2027,
+  "kind": "das",
+  "announced": "2026-11-19",
+  "effective": "2026-12-21",
+  "pct": null,
+  "headline": "UPS revises Area Surcharge and zone ZIP lists",
+  "details": [
+   "Area Surcharge ZIP list revised effective December 21, 2026",
+   "Zone ZIP list revised effective December 21, 2026",
+   "Addresses whose Area Surcharge or zone status changes may see higher charges"
+  ],
+  "id": "ups-2027-das-2026-12-21",
+  "sources": [
+   "https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates"
+  ],
+  "story": "w50cdb890fc1d",
   "conf": "confirmed",
   "auto": true
  },
@@ -898,27 +976,6 @@
    "https://www.ad-hoc-news.de/boerse/news/corporate-news/ups-stock-faces-5-9-prozent-rate-lift-as-2027-pricing-takes-shape/70464311"
   ],
   "story": "af946d108e1e1",
-  "conf": "confirmed",
-  "auto": true
- },
- {
-  "carrier": "UPS",
-  "year": 2027,
-  "kind": "das",
-  "announced": "2026-11-19",
-  "effective": "2026-12-21",
-  "pct": null,
-  "headline": "UPS revises Area Surcharge and zone ZIP lists",
-  "details": [
-   "Area Surcharge ZIP list revised effective December 21, 2026",
-   "Zone ZIP list revised effective December 21, 2026",
-   "Addresses whose Area Surcharge or zone status changes may see higher charges"
-  ],
-  "id": "ups-2027-das-2026-12-21",
-  "sources": [
-   "https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates"
-  ],
-  "story": "w50cdb890fc1d",
   "conf": "confirmed",
   "auto": true
  },

@@ -192,7 +192,7 @@
  },
  "carrier-gri": {
   "n": "Annual carrier rate increases",
-  "s": "FedEx, DHL Express and SpeedX have announced 2027 increases, and USPS has filed notice of price increases for several products.",
+  "s": "UPS, FedEx and DHL Express have set 5.9% average increases, SpeedX 5%, and USPS has filed for 2027 price changes.",
   "ids": [
    "h401",
    "h421",
@@ -204,10 +204,11 @@
    "07",
    "w84705482dd2f",
    "a0740b56c6649",
-   "a50bdae886ef4"
+   "a50bdae886ef4",
+   "ab26e3872315f"
   ],
   "first": "2024-01-01",
-  "last": "2026-11-18",
+  "last": "2026-11-30",
   "c": [
    "DHL",
    "FedEx",
@@ -549,7 +550,7 @@
  },
  "drone-delivery": {
   "n": "Drone delivery scale-up and FAA Part 108",
-  "s": "The FAA is reviewing Zipline's proposed Texas and Arizona operations, and Amazon Prime Air is expanding deliveries while the FAA investigates a November crash.",
+  "s": "Amazon is expanding Prime Air, with Tampa now live and a plan for nearly 500 U.S. cities and towns by year-end, while Zipline's Arizona plan is in FAA review.",
   "ids": [
    "g27",
    "g26",
@@ -576,7 +577,10 @@
    "a45446dd02318",
    "a724fd578fc5a",
    "a841dcfa67672",
-   "a6a62bc872a6e"
+   "a6a62bc872a6e",
+   "a160909864fbc",
+   "a48c2bcb13972",
+   "a8b0d5163a4b0"
   ],
   "first": "2025-03-31",
   "last": "2026-12-04",
@@ -1413,11 +1417,12 @@
   "n": "DoorDash–Instacart deal",
   "ids": [
    "a0ed991f07a74",
-   "af090eea140b1"
+   "af090eea140b1",
+   "a862dc3a42f91"
   ],
   "first": "2026-11-28",
   "co": "DoorDash",
-  "s": "The $17 billion deal announced Oct. 29 is pending, with closing expected at the end of 2027 or in the first half of 2028.",
+  "s": "DoorDash's proposed $17 billion purchase of Instacart faces reported review by the Justice Department and California's attorney general.",
   "last": "2026-12-03",
   "c": [
    "Industry"
@@ -1455,11 +1460,12 @@
  "fake-postal-labels": {
   "n": "USPS counterfeit postage labels",
   "ids": [
-   "a1878b4b6800f"
+   "a1878b4b6800f",
+   "af68c1eaedd1c"
   ],
   "first": "2026-11-30",
   "co": "USPS",
-  "s": "The Justice Department announced a $300,000 settlement with the YDH owner, while the USPS OIG says gaps in counterfeit label detection remain.",
+  "s": "The YDH case is settled for $300,000, while the USPS Office of Inspector General says gaps remain in detecting counterfeit labels.",
   "last": "2026-11-30",
   "c": [
    "USPS"
@@ -1476,6 +1482,19 @@
   "last": "2026-11-23",
   "c": [
    "UPS"
+  ]
+ },
+ "chicago-delivery-protection-act": {
+  "n": "Chicago Delivery Protection Act",
+  "ids": [
+   "ac47ad6bb14d4"
+  ],
+  "first": "2026-11-30",
+  "co": "Amazon",
+  "s": "The Teamsters rallied Nov. 30, 2026 for the ordinance, introduced in July 2025 and heard in September, with no council vote scheduled.",
+  "last": "2026-11-30",
+  "c": [
+   "Amazon"
   ]
  }
 }

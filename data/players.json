@@ -4327,6 +4327,54 @@
    "auto": true,
    "added": "2026-11-30",
    "story": "a12a0959065db"
+  },
+  {
+   "id": "rockcreekgroup",
+   "n": "Rock Creek Group",
+   "realm": "capital",
+   "own": null,
+   "tk": null,
+   "parent": null,
+   "hq": "Washington, D.C., United States",
+   "yr": null,
+   "s": "Washington, D.C.-based investment firm that led the round.",
+   "al": [],
+   "src": "https://ca.finance.yahoo.com/news/ottawa-delivery-startup-trexity-raises-195004716.html",
+   "auto": true,
+   "added": "2026-12-04",
+   "story": "a95ea2f870f9e"
+  },
+  {
+   "id": "trexity",
+   "n": "Trexity",
+   "realm": "regional",
+   "own": null,
+   "tk": null,
+   "parent": "rockcreekgroup",
+   "hq": "Ottawa, Canada",
+   "yr": "2019",
+   "s": "Ottawa-based delivery startup founded in 2019 that uses independent-contractor couriers.",
+   "al": [],
+   "src": "https://ca.finance.yahoo.com/news/ottawa-delivery-startup-trexity-raises-195004716.html",
+   "auto": true,
+   "added": "2026-12-04",
+   "story": "a95ea2f870f9e"
+  },
+  {
+   "id": "unitedairlines",
+   "n": "United Airlines Ventures Management",
+   "realm": "capital",
+   "own": null,
+   "tk": null,
+   "parent": null,
+   "hq": null,
+   "yr": null,
+   "s": "Investor that took part in the round.",
+   "al": [],
+   "src": "https://ca.finance.yahoo.com/news/ottawa-delivery-startup-trexity-raises-195004716.html",
+   "auto": true,
+   "added": "2026-12-04",
+   "story": "a95ea2f870f9e"
   }
  ],
  "edges": [
@@ -7434,6 +7482,33 @@
    "t": "FedEx-led group buys control of InPost",
    "url": "https://wisevoter.com/world/2026/11/30/consortium-completes-inpost-acquisition",
    "story": "a12a0959065db"
+  },
+  {
+   "a": "rockcreekgroup",
+   "b": "trexity",
+   "k": "acquired",
+   "y": "2026",
+   "t": "Rock Creek Group leads $15M Trexity Series A",
+   "url": "https://ca.finance.yahoo.com/news/ottawa-delivery-startup-trexity-raises-195004716.html",
+   "story": "a95ea2f870f9e"
+  },
+  {
+   "a": "unitedairlines",
+   "b": "rockcreekgroup",
+   "k": "invested",
+   "y": null,
+   "t": "Backs Rock Creek Group",
+   "url": "https://ca.finance.yahoo.com/news/ottawa-delivery-startup-trexity-raises-195004716.html",
+   "story": "a95ea2f870f9e"
+  },
+  {
+   "a": "walmart",
+   "b": "ziplineinterna",
+   "k": "partner",
+   "y": "2026",
+   "t": "Walmart and Zipline sign multi-year deal to add 300 delivery sites",
+   "url": "https://aviationweek.com/aerospace/advanced-air-mobility/amazon-crash-focuses-attention-drone-delivery-expansion-plans",
+   "story": "a48c2bcb13972"
   }
  ],
  "moves": [
@@ -7732,6 +7807,16 @@
    "url": "https://www.ups.com/us/en/healthcare/news/press-releases/ups-logistics-news-update",
    "t": "UPS signed an agreement to acquire Smartways Logistics, to join UPS Healthcare. The deal needs regulatory approval and is expected to close in the first half of",
    "role": "Healthcare courier and logistics in Australia and New Zealan"
+  },
+  {
+   "id": "trexity",
+   "k": "bought",
+   "parent": "rockcreekgroup",
+   "from": null,
+   "d": "2026-12-04",
+   "url": "https://ca.finance.yahoo.com/news/ottawa-delivery-startup-trexity-raises-195004716.html",
+   "t": "Rock Creek Group leads $15M Trexity Series A",
+   "story": "a95ea2f870f9e"
   }
  ],
  "checks": {

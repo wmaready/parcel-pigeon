@@ -1,9 +1,9 @@
 {
- "run": "2026-12-06T21:40Z",
+ "run": "2026-12-06T21:48Z",
  "clock_add": [],
  "clock_link": [
   {
-   "clock": "xabe32fb4690c90",
+   "clock": "xab26e3872315f0",
    "story": "wa95920935a68"
   }
  ],
@@ -145,7 +145,7 @@
   {
    "sev": "med",
    "type": "date-not-on-clock",
-   "msg": "Linked \"UPS posts 2027 Retail Rates preview, starting with Next Day Air Early rates\" to rate clock entry 2026-12-21 \"UPS minimums rise with 2027 Daily Rates; Ground to $12.70\"",
+   "msg": "Linked \"UPS posts 2027 Retail Rates preview, starting with Next Day Air Early rates\" to rate clock entry 2026-12-21 \"UPS 5.9% average rate increase takes effect\"",
    "ids": [
     "wa95920935a68"
    ],
@@ -159,6 +159,15 @@
     "nrb01db6"
    ],
    "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "primary-attached",
+   "msg": "Attached carrier-site source https://www.fedex.com/content/dam/fedex/us-united-states/services/2026_Peak_Last_Day_to_ship.pdf to \"UPS, FedEx raise residential and handling fees 7% to 9.2% for 2027\"",
+   "ids": [
+    "ab26e3872315f"
+   ],
+   "fixed": true
   },
   {
    "sev": "high",
@@ -252,16 +261,6 @@
   {
    "sev": "med",
    "type": "duplicate",
-   "msg": "Possible duplicate stories: \"FedEx adds four weekly China-US air cargo flights on Boeing 777F\" and \"FedEx adds weekly China-US air routes from Shanghai and Guangzhou\"",
-   "ids": [
-    "ada0476433eae",
-    "a348dd40fe288"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
    "msg": "Possible duplicate stories: \"Wing outlines Walmart drone delivery plan for Union Township\" and \"Wing starts Walmart drone delivery in Memphis area, free in apps\"",
    "ids": [
     "a679a283e8a36",
@@ -276,6 +275,16 @@
    "ids": [
     "a73e290a90706",
     "a743e307cb77c"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"Amazon opens Prime Air drone delivery center in Markham, Ill.\" and \"Amazon launches Prime Air drone delivery in metro Atlanta from Stone Mountain\"",
+   "ids": [
+    "a73e290a90706",
+    "a160909864fbc"
    ],
    "fixed": false
   },
@@ -312,10 +321,40 @@
   {
    "sev": "med",
    "type": "duplicate",
+   "msg": "Possible duplicate stories: \"Amazon starts Prime Air drone deliveries in Atlanta; no Georgia FAA file\" and \"Amazon launches Prime Air drone delivery in metro Atlanta from Stone Mountain\"",
+   "ids": [
+    "a743e307cb77c",
+    "a160909864fbc"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
    "msg": "Possible duplicate stories: \"Amazon starts Prime Air drone deliveries in Atlanta; no Georgia FAA file\" and \"Amazon starts Prime Air drone delivery in eastern Columbus, Ohio\"",
    "ids": [
     "a743e307cb77c",
     "a258cb77ab792"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"Amazon launches Prime Air drone delivery in metro Atlanta from Stone Mountain\" and \"Amazon starts Prime Air drone delivery in eastern Columbus, Ohio\"",
+   "ids": [
+    "a160909864fbc",
+    "a258cb77ab792"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"Amazon launches Prime Air drone delivery in metro Atlanta from Stone Mountain\" and \"Amazon launches Prime Air drone delivery in Toledo area from Rossford\"",
+   "ids": [
+    "a160909864fbc",
+    "a36d59d9b3c9f"
    ],
    "fixed": false
   },
@@ -386,6 +425,16 @@
    "ids": [
     "aeafeee4b17da",
     "ae4ef12cf16bb"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"Amazon Prime Air offers same-hour drone delivery in Tampa area\" and \"Amazon Prime Air prepares drone delivery launch in Australia\"",
+   "ids": [
+    "a8b0d5163a4b0",
+    "aff6a32292653"
    ],
    "fixed": false
   },
@@ -550,16 +599,6 @@
   {
    "sev": "med",
    "type": "duplicate",
-   "msg": "Possible duplicate stories: \"FedEx adds four weekly China-US air cargo flights on Boeing 777F\" and \"FedEx adds weekly China-US air routes from Shanghai and Guangzhou\"",
-   "ids": [
-    "ada0476433eae",
-    "a348dd40fe288"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
    "msg": "Possible duplicate stories: \"Wing outlines Walmart drone delivery plan for Union Township\" and \"Wing starts Walmart drone delivery in Memphis area, free in apps\"",
    "ids": [
     "a679a283e8a36",
@@ -574,6 +613,16 @@
    "ids": [
     "a73e290a90706",
     "a743e307cb77c"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"Amazon opens Prime Air drone delivery center in Markham, Ill.\" and \"Amazon launches Prime Air drone delivery in metro Atlanta from Stone Mountain\"",
+   "ids": [
+    "a73e290a90706",
+    "a160909864fbc"
    ],
    "fixed": false
   },
@@ -610,10 +659,40 @@
   {
    "sev": "med",
    "type": "duplicate",
+   "msg": "Possible duplicate stories: \"Amazon starts Prime Air drone deliveries in Atlanta; no Georgia FAA file\" and \"Amazon launches Prime Air drone delivery in metro Atlanta from Stone Mountain\"",
+   "ids": [
+    "a743e307cb77c",
+    "a160909864fbc"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
    "msg": "Possible duplicate stories: \"Amazon starts Prime Air drone deliveries in Atlanta; no Georgia FAA file\" and \"Amazon starts Prime Air drone delivery in eastern Columbus, Ohio\"",
    "ids": [
     "a743e307cb77c",
     "a258cb77ab792"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"Amazon launches Prime Air drone delivery in metro Atlanta from Stone Mountain\" and \"Amazon starts Prime Air drone delivery in eastern Columbus, Ohio\"",
+   "ids": [
+    "a160909864fbc",
+    "a258cb77ab792"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"Amazon launches Prime Air drone delivery in metro Atlanta from Stone Mountain\" and \"Amazon launches Prime Air drone delivery in Toledo area from Rossford\"",
+   "ids": [
+    "a160909864fbc",
+    "a36d59d9b3c9f"
    ],
    "fixed": false
   },
@@ -684,6 +763,16 @@
    "ids": [
     "aeafeee4b17da",
     "ae4ef12cf16bb"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"Amazon Prime Air offers same-hour drone delivery in Tampa area\" and \"Amazon Prime Air prepares drone delivery launch in Australia\"",
+   "ids": [
+    "a8b0d5163a4b0",
+    "aff6a32292653"
    ],
    "fixed": false
   },
