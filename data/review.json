@@ -1,10 +1,21 @@
 [
  {
-  "type": "page-picture",
-  "title": "FedEx: FedEx Fiscal Q4 2026 (Mar–May 2026) 10-Q filing",
-  "url": "https://www.sec.gov/Archives/edgar/data/0001048911/000104891126000105/fdx-20260531.htm",
-  "date": "2026-12-05",
-  "note": "Doc watch didn't save a picture of this page (status 403). The previous picture is kept. Check the page by hand."
+  "type": "headline-only",
+  "title": "Amazon drone delivers a bottle of shampoo. Then things go very wrong",
+  "url": "https://www.al.com/news/2026/12/amazon-drone-delivers-a-bottle-of-shampoo-then-things-go-very-wrong.html",
+  "src": "AL.com",
+  "date": "2026-12-03",
+  "retried": false,
+  "note": "Couldn't read the article automatically. Write it up by hand or delete this entry."
+ },
+ {
+  "type": "headline-only",
+  "title": "Amazon Prime Air drone delivery now available from Nampa, Idaho site (Video)",
+  "url": "https://www.idahostatesman.com/news/business/article318384070.html",
+  "src": "Idaho Statesman",
+  "date": "2026-12-03",
+  "retried": false,
+  "note": "Couldn't read the article automatically. Write it up by hand or delete this entry."
  },
  {
   "type": "headline-only",
@@ -12,26 +23,33 @@
   "url": "https://app.dealroom.co/news/note/trexity-raises-15m-series-a-to-push-last-mile-delivery-across-the-us",
   "src": "Dealroom",
   "date": "2026-12-04",
-  "retried": false,
+  "retried": true,
   "note": "Couldn't read the article automatically. Write it up by hand or delete this entry."
  },
  {
   "type": "headline-only",
-  "title": "Walmart's futuristic drone delivery service coming to two more stores in 2027 - but there’s a catch",
-  "url": "https://www.the-sun.com/news/17401751/walmart-drone-delivery-wing-colorado/",
-  "src": "The Sun",
+  "title": "The Observers - Backlash grows in the US over Amazon delivery drones",
+  "url": "https://www.france24.com/en/tv-shows/the-observers/20261204-backlash-grows-us-amazon-delivery-drones",
+  "src": "France 24",
   "date": "2026-12-04",
   "retried": false,
   "note": "Couldn't read the article automatically. Write it up by hand or delete this entry."
  },
  {
-  "type": "headline-only",
-  "title": "UPS CEO Carol Tome at Reuters NEXT New York",
-  "url": "https://www.reuters.com/video/watch/idRCV00H16L/",
-  "src": "Reuters",
-  "date": "2026-12-02",
-  "retried": false,
-  "note": "Couldn't read the article automatically. Write it up by hand or delete this entry."
+  "type": "old-article",
+  "title": "FedEx (FDX) Q3 2026 Earnings Call Transcript",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE92NXhBYWV0RTBmbzlkQTJLaThmSHNlQy1pTFY3UE9pbEFUS2VZVFRQOGVOUzhVV3Q0aHFJX1dTRGFkREhVanQ1TmZqaWZTNDVfV2Q3el9RR3VPSlpoRFJUYw?oc=5",
+  "src": "Fortune",
+  "date": "2026-12-03",
+  "content_verified": null,
+  "note": "Kept out of the feed: old article: https://fortune.com/company/fedex/ was published 2023-12-17, 1085 days before it was found (2026-12-06) Publish it by hand only as a clearly labeled Reminder or Background item."
+ },
+ {
+  "type": "page-picture",
+  "title": "FedEx: FedEx Fiscal Q4 2026 (Mar–May 2026) 10-Q filing",
+  "url": "https://www.sec.gov/Archives/edgar/data/0001048911/000104891126000105/fdx-20260531.htm",
+  "date": "2026-12-05",
+  "note": "Doc watch didn't save a picture of this page (status 403). The previous picture is kept. Check the page by hand."
  },
  {
   "type": "page-picture",
@@ -1572,20 +1590,6 @@
   "key": "fuel-event-flat|2026-02-28|U.S. and Israel strike Iran; Strait of H",
   "event": "U.S. and Israel strike Iran; Strait of Hormuz shipping halts",
   "d": "2026-02-28",
-  "note": "No diesel move of $0.25 within 28 days of this event. Check it still belongs on the chart."
- },
- {
-  "type": "fuel-event",
-  "key": "fuel-event-flat|2026-06-22|Strait of Hormuz gradually reopens",
-  "event": "Strait of Hormuz gradually reopens",
-  "d": "2026-06-22",
-  "note": "No diesel move of $0.25 within 28 days of this event. Check it still belongs on the chart."
- },
- {
-  "type": "fuel-event",
-  "key": "fuel-event-flat|2026-07-13|Conflict over the Strait of Hormuz resum",
-  "event": "Conflict over the Strait of Hormuz resumes",
-  "d": "2026-07-13",
   "note": "No diesel move of $0.25 within 28 days of this event. Check it still belongs on the chart."
  }
 ]
