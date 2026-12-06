@@ -1,5 +1,94 @@
 [
  {
+  "status": "published",
+  "story": {
+   "id": "w1cb9cbea2187",
+   "date": "2026-12-06",
+   "c": [
+    "FedEx"
+   ],
+   "title": "FedEx posts National Service Disruption alert for Memphis hub weather delays",
+   "sum": "FedEx added a new active alert saying it has activated contingency plans after weather disruptions at the Memphis hub. Some time-definite shipments with a delivery commitment of Friday, December 4, 2026 may arrive later than scheduled. The Middle East and Russia/Belarus alerts are unchanged apart from updated dates (September 22, 2026 to December 4, 2026).",
+   "plain": "Shippers with time-definite packages committed for December 4, 2026 may see late deliveries, with impact varying by service, city, state and ZIP Code. Shipments delayed by the weather are not eligible for a Money-Back Guarantee refund or credit.",
+   "imp": "watch",
+   "lvl": 2,
+   "cat": "Network & operations",
+   "act": "2026-12-04",
+   "inferred": null,
+   "detected": "2026-12-06",
+   "changes": [
+    {
+     "what": "New National Service Disruption alert for Memphis hub weather",
+     "before": null,
+     "after": "Contingency plans activated; some time-definite shipments committed for Friday, December 4, 2026 may arrive later than scheduled",
+     "effective": "2026-12-04",
+     "who": "Time-definite shipments with a December 4, 2026 delivery commitment, varying by service, city, state and ZIP Code",
+     "impact": "Possible delivery delays; no size stated"
+    },
+    {
+     "what": "Money-Back Guarantee exclusion for weather-delayed shipments",
+     "before": null,
+     "after": "Shipments delayed due to inclement weather are not eligible for a refund or credit under the Money-Back Guarantee policy",
+     "effective": "2026-12-04",
+     "who": "Shippers whose packages are delayed by the Memphis hub weather disruption",
+     "impact": "No refund or credit for affected late deliveries"
+    },
+    {
+     "what": "Middle East Service Update date refreshed",
+     "before": "Last updated September 22, 2026",
+     "after": "Last updated December 4, 2026",
+     "effective": null,
+     "who": "Shipments to or from the Middle East",
+     "impact": "Wording unchanged; extended transit times and no Money-Back Guarantee refund continue"
+    },
+    {
+     "what": "Russia and Belarus suspension reconfirmed",
+     "before": "Last confirmed September 22, 2026",
+     "after": "Last confirmed December 4, 2026",
+     "effective": null,
+     "who": "International shipments to or from Russia and Belarus",
+     "impact": "Suspension continues until further notice; no change"
+    }
+   ],
+   "verdict": "service change",
+   "unknowns": [
+    "How long the Memphis hub disruption will last",
+    "Which specific services, cities or ZIP Codes are most affected"
+   ],
+   "dates": [
+    {
+     "d": "2026-12-04",
+     "w": "FedEx: New National Service Disruption alert for Memphis hub weather",
+     "imp": "info",
+     "fees": [
+      [
+       "FedEx",
+       "Money-Back Guarantee exclusion for weather-delayed shipments",
+       "No refund or credit for affected late deliveries"
+      ]
+     ]
+    }
+   ],
+   "kind": "Alert",
+   "src": "FedEx Service alerts (spotted by Parcel Pigeon)",
+   "url": "https://www.fedex.com/en-us/service-alerts.html",
+   "srcs": [
+    {
+     "src": "FedEx Service alerts",
+     "url": "https://www.fedex.com/en-us/service-alerts.html"
+    }
+   ],
+   "auto": true,
+   "audit": {
+    "verdicts": "service change",
+    "dropped": 0,
+    "compared": []
+   },
+   "exclusive": true,
+   "primary": true
+  }
+ },
+ {
   "status": "not material",
   "date": "2026-12-05",
   "page": "https://www.uniuni.com/news/",

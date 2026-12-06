@@ -1,5 +1,91 @@
 [
  {
+  "id": "w1cb9cbea2187",
+  "date": "2026-12-06",
+  "c": [
+   "FedEx"
+  ],
+  "title": "FedEx posts National Service Disruption alert for Memphis hub weather delays",
+  "sum": "FedEx added a new active alert saying it has activated contingency plans after weather disruptions at the Memphis hub. Some time-definite shipments with a delivery commitment of Friday, December 4, 2026 may arrive later than scheduled. The Middle East and Russia/Belarus alerts are unchanged apart from updated dates (September 22, 2026 to December 4, 2026).",
+  "plain": "Shippers with time-definite packages committed for December 4, 2026 may see late deliveries, with impact varying by service, city, state and ZIP Code. Shipments delayed by the weather are not eligible for a Money-Back Guarantee refund or credit.",
+  "imp": "watch",
+  "lvl": 2,
+  "cat": "Network & operations",
+  "act": "2026-12-04",
+  "inferred": null,
+  "detected": "2026-12-06",
+  "changes": [
+   {
+    "what": "New National Service Disruption alert for Memphis hub weather",
+    "before": null,
+    "after": "Contingency plans activated; some time-definite shipments committed for Friday, December 4, 2026 may arrive later than scheduled",
+    "effective": "2026-12-04",
+    "who": "Time-definite shipments with a December 4, 2026 delivery commitment, varying by service, city, state and ZIP Code",
+    "impact": "Possible delivery delays; no size stated"
+   },
+   {
+    "what": "Money-Back Guarantee exclusion for weather-delayed shipments",
+    "before": null,
+    "after": "Shipments delayed due to inclement weather are not eligible for a refund or credit under the Money-Back Guarantee policy",
+    "effective": "2026-12-04",
+    "who": "Shippers whose packages are delayed by the Memphis hub weather disruption",
+    "impact": "No refund or credit for affected late deliveries"
+   },
+   {
+    "what": "Middle East Service Update date refreshed",
+    "before": "Last updated September 22, 2026",
+    "after": "Last updated December 4, 2026",
+    "effective": null,
+    "who": "Shipments to or from the Middle East",
+    "impact": "Wording unchanged; extended transit times and no Money-Back Guarantee refund continue"
+   },
+   {
+    "what": "Russia and Belarus suspension reconfirmed",
+    "before": "Last confirmed September 22, 2026",
+    "after": "Last confirmed December 4, 2026",
+    "effective": null,
+    "who": "International shipments to or from Russia and Belarus",
+    "impact": "Suspension continues until further notice; no change"
+   }
+  ],
+  "verdict": "service change",
+  "unknowns": [
+   "How long the Memphis hub disruption will last",
+   "Which specific services, cities or ZIP Codes are most affected"
+  ],
+  "dates": [
+   {
+    "d": "2026-12-04",
+    "w": "FedEx: New National Service Disruption alert for Memphis hub weather",
+    "imp": "info",
+    "fees": [
+     [
+      "FedEx",
+      "Money-Back Guarantee exclusion for weather-delayed shipments",
+      "No refund or credit for affected late deliveries"
+     ]
+    ]
+   }
+  ],
+  "kind": "Alert",
+  "src": "FedEx Service alerts (spotted by Parcel Pigeon)",
+  "url": "https://www.fedex.com/en-us/service-alerts.html",
+  "srcs": [
+   {
+    "src": "FedEx Service alerts",
+    "url": "https://www.fedex.com/en-us/service-alerts.html"
+   }
+  ],
+  "auto": true,
+  "audit": {
+   "verdicts": "service change",
+   "dropped": 0,
+   "compared": []
+  },
+  "exclusive": true,
+  "primary": true
+ },
+ {
   "id": "a2a4e26aefa5e",
   "date": "2026-12-05",
   "c": [
@@ -13211,54 +13297,6 @@
    {
     "who": "UK sellers",
     "what": "Independent shipping remains available alongside integrated shipping through Evri."
-   }
-  ],
-  "exclusive": true,
-  "tried": "2026-11-15",
-  "unconf": true
- },
- {
-  "id": "a44924e18ff35",
-  "date": "2026-11-05",
-  "c": [
-   "Amazon"
-  ],
-  "cat": "Legal",
-  "kind": "News",
-  "title": "Former Amazon DSP driver files class action over alleged no-poach scheme",
-  "sum": "A former Delivery Service Partner driver from Washington state filed a class action in New Jersey federal court against Amazon.com Inc., Amazon.com Services LLC and Amazon Logistics Inc., Top Class Actions reported on Nov. 5, 2026. The plaintiff claims Amazon uses its control over delivery companies and a hidden no-poach practice to keep driver pay low, affecting hundreds of thousands of drivers in the U.S.",
-  "imp": "watch",
-  "lvl": 1,
-  "plain": "No change to shipper rates or service. The claims are allegations in a newly filed suit.",
-  "why": "The suit challenges the DSP model, in which separately owned companies deliver Amazon packages; the plaintiff cites hundreds of thousands of drivers.",
-  "score": 5,
-  "tie": null,
-  "act": null,
-  "dates": [],
-  "added": "2026-11-05T19:18:54Z",
-  "src": "Top Class Actions",
-  "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/amazon-class-action-lawsuit-claims-no-poach-scheme-suppresses-driver-wages/",
-  "srcs": [
-   {
-    "src": "Top Class Actions",
-    "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/amazon-class-action-lawsuit-claims-no-poach-scheme-suppresses-driver-wages/"
-   }
-  ],
-  "auto": true,
-  "thread": "amazon-driver-no-poach-suit",
-  "syn": "A former Delivery Service Partner (DSP) driver from Washington state filed a class action in New Jersey federal court against Amazon.com Inc., Amazon.com Services LLC and Amazon Logistics Inc., according to Top Class Actions on Nov. 5, 2026. The plaintiff claims Amazon orchestrated a wage suppression scheme affecting hundreds of thousands of drivers across the U.S. The suit alleges Amazon uses its control over delivery companies and a hidden no-poach practice to keep driver pay low. DSPs are separately owned companies that deliver Amazon packages.",
-  "aff": [
-   {
-    "who": "DSP drivers",
-    "what": "Plaintiff claims a wage suppression scheme affects hundreds of thousands of drivers across the U.S."
-   },
-   {
-    "who": "Amazon",
-    "what": "Named with Amazon.com Services LLC and Amazon Logistics Inc. as defendants in a New Jersey federal court class action."
-   },
-   {
-    "who": "Shippers",
-    "what": "No change to rates or service."
    }
   ],
   "exclusive": true,
