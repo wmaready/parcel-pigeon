@@ -138,8 +138,7 @@ def test_deal_corrections():
 def test_no_dropped_story_in_the_feed_or_a_storyline():
     gone = dropped()
     assert not gone & set(news())
-    for k, t in j("threads.json").items():
-        assert not gone & set(t.get("ids", [])), k
+    # storylines are off (Dec 2026): threads.json is no longer read by the app or kept up by the robot
     assert "a418fdd3e6f05" in gone and "a418fdd3e6f05" not in news()
 
 

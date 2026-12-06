@@ -38,7 +38,7 @@ def keep_window(live):
     """The newest KEEP_LIVE stories, plus every older story an M&A card points to (its main story or a timeline step).
     Those used to age out, leaving cards in M&A whose story was gone from News (Venipak, Stord, ReturnPro, Dec 2026)."""
     pinned = set()
-    for d in load("deals.json", []):
+    for d in load("deals.json", []) + (load("seed.json", {}) or {}).get("deals", []):     # live cards and built-in ones
         if isinstance(d, dict):
             pinned.add(d.get("story"))
             pinned.update(u.get("story") for u in d.get("updates") or [] if isinstance(u, dict))

@@ -103,3 +103,13 @@ def test_saved_stories_never_carry_writer_notes(data_dir):
                                "plain": "Prices go up. The excerpt gives no amounts."}])
     s = common.load("news.json", [])[0]
     assert s["sum"] == "USPS filed notice to raise prices." and s["plain"] == "Prices go up."
+
+
+def test_built_in_ma_cards_keep_their_stories_too(data_dir, monkeypatch):
+    import common
+    import news as N
+    monkeypatch.setattr(N, "KEEP_LIVE", 1)
+    common.save("deals.json", [])
+    common.save("seed.json", {"news": [], "deals": [{"title": "ReturnPro buys iF Returns", "story": "dl-x"}]})
+    live = [{"id": "n1", "date": "2026-12-05"}, {"id": "dl-x", "date": "2026-07-08"}, {"id": "old", "date": "2026-07-01"}]
+    assert [s["id"] for s in N.keep_window(live)] == ["n1", "dl-x"]
