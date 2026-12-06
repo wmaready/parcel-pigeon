@@ -2822,25 +2822,20 @@ details.chg[open]>summary{border-bottom:1px solid var(--grid)}
 .chgv .chg-b::before{content:"Before"}.chgv .chg-a::before{content:"Now"}
 .chg-new{font:600 10px/1 var(--font-mono);text-transform:uppercase;letter-spacing:.05em;color:var(--accent)}
 
-/* Fuel cards: three weeks at a glance (Dec 2026) */
+/* Fuel cards: every service, three weeks plus next (Dec 2026) */
 .fcard{--cc:var(--ink-2)}.fcard.c-ups{--cc:var(--ups)}.fcard.c-fdx{--cc:var(--fdx)}.fcard.c-ontrac{--cc:var(--ontrac)}.fcard.c-dhl{--cc:var(--dhl)}.fcard.c-dsl{--cc:#E8EDF2}.fcard.c-jet{--cc:#5BB8E8}.fcard.c-oil{--cc:#C4A57B}
-.fwl{padding:12px 14px 0;font-family:var(--font-mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2)}
-.fw3{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:6px;padding:6px 10px 6px}
-.fwc{display:flex;flex-direction:column;align-items:center;gap:3px;min-width:0;padding:8px 2px 6px;border-radius:var(--r-md)}
-.fwc.now{background:rgba(255,255,255,.045)}
-.fwv{font-family:var(--font-mono);font-weight:600;font-size:15px;color:var(--ink-2)}.fwc.now .fwv{font-size:var(--fs-xl);line-height:1.1;color:var(--ink)}.fwc.next .fwv{color:var(--ink)}
-.fwb{width:100%;height:64px;display:flex;align-items:flex-end;justify-content:center}
-.fwb i{display:block;width:62%;max-width:46px;height:var(--h);background:var(--cc);opacity:.38;border-radius:4px 4px 0 0;transform-origin:bottom;animation:fwg .7s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--k)*80ms)}
-.fwc.now .fwb i{opacity:1}
-.fwc.next .fwb i{background:transparent;border:1.5px dashed var(--cc);border-bottom:0;opacity:.9}
-@keyframes fwg{from{transform:scaleY(.04);opacity:0}}
-@media (prefers-reduced-motion:reduce){.fwb i{animation:none}}
-.fwd{font-family:var(--font-mono);font-size:11px;color:var(--ink-2)}
-.fwt{min-height:12px;font-size:9.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-2)}.fwc.now .fwt{color:var(--cc);font-weight:700}
-.fwx{min-height:14px;font-family:var(--font-mono);font-size:11px;color:var(--ink-2)}.fwx.up{color:var(--up)}.fwx.down{color:var(--down)}
-.fcard .fsvc{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:4px;padding:10px 14px;border-top:1px solid var(--grid)}
-.fsv2{display:inline-flex;align-items:baseline;gap:6px;font-size:13px}.fsv2 small{font-size:12px;color:var(--ink-2)}.fsv2 b{font-family:var(--font-mono);font-weight:600}
-.fsv2 em{font-style:normal;font-family:var(--font-mono);font-size:11px}.fsv2 em.up{color:var(--up)}.fsv2 em.down{color:var(--down)}.fsv2 em.nx{color:var(--ink-2)}
+.fzb{padding:4px 10px 6px}
+.fzr{display:grid;grid-template-columns:minmax(74px,1.15fr) repeat(var(--n),minmax(0,1fr));align-items:stretch;border-top:1px solid var(--grid)}
+.fzr.fzh{border-top:0}
+.fzl{display:flex;align-items:center;padding:8px 4px;font-size:13px;color:var(--ink)}
+.fzc{display:flex;flex-direction:column;align-items:flex-end;justify-content:center;gap:1px;min-height:42px;padding:6px 7px;font-family:var(--font-mono);font-size:13px;color:var(--ink-2)}
+.fzh .fzc{min-height:0;align-items:flex-end;font-size:11px;padding-bottom:5px}
+.fzh .fzc small{min-height:11px;font-size:9.5px;letter-spacing:.09em;text-transform:uppercase}
+.fzc.now{background:rgba(255,255,255,.05);color:var(--ink);font-weight:700;font-size:15px}
+.fzh .fzc.now{font-size:11px;border-radius:var(--r-md) var(--r-md) 0 0}.fzh .fzc.now small{color:var(--cc)}
+.fzc.next{color:var(--ink);border-left:1px dashed var(--grid-strong)}
+.fzc.na{color:var(--ink-3,#5C6773);font-weight:400}
+.fzc em{font-style:normal;font-size:10.5px;font-weight:400;color:var(--ink-2)}.fzc em.up{color:var(--up)}.fzc em.down{color:var(--down)}
 .fexp b.up{color:var(--up)}.fexp b.down{color:var(--down)}
 /* Fuel tab tidy (Dec 2026): old dates read quietly; the chart keeps three ranges and the main lines */
 .fstale,.fwk.fstale,.fwkl.fstale{color:inherit}
@@ -2984,7 +2979,7 @@ details.chg[open]>summary{border-bottom:1px solid var(--grid)}
       <p class="fsum" id="fuelSum"></p>
       <div id="fuelNotice"></div>
       <div class="fcards" id="fuelNow"></div>
-      <details class="about pb"><summary>Sources and how to read this</summary><div id="fuelSrcs"></div><p>Fuel surcharges are a percentage of transportation charges. Changes are in percentage points (diesel in dollars). Each card shows the last three weeks, with this week lit and the week already posted ahead as a dashed bar. Bars show the shape of those weeks, not a scale from zero. Red means fuel costs went up, green means they went down. "—" means no published rate for that week.</p></details></div>
+      <details class="about pb"><summary>Sources and how to read this</summary><div id="fuelSrcs"></div><p>Fuel surcharges are a percentage of transportation charges. Changes are in percentage points (diesel in dollars). Each card shows the last three weeks, with this week lit and the week already posted ahead after the dashed line. Red means fuel costs went up, green means they went down. "—" means no published rate for that week.</p></details></div>
     <div class="panel"><div class="ph"><h2 id="fcTitle">Fuel surcharge over time</h2></div>
       <div class="pb fctl">
         <div class="seg" id="fcRange" role="group" aria-label="Time range"><button data-r="w12">12 wks</button><button data-r="ytd">This year</button><button data-r="y1">1 year</button><button data-r="all">Since 2017</button><button data-r="custom">Custom</button></div>
@@ -8665,41 +8660,36 @@ function renderFuelNow(){
   const dow=new Date(TODAY+'T12:00:00').getDay(),nextMon=addDays(TODAY,dow===1?7:(8-dow)%7||7);
   const src=(u,l)=>`<a class="lbl fsrc" href="${escU(u)}" target="_blank" rel="noopener" title="Open the official source">${l} ↗</a>`;
   const f2=x=>x.toFixed(2),d2=x=>'$'+x.toFixed(2),pp=x=>pct(x);
-  // Three weeks at a glance: a bar per week (this week lit, earlier weeks dimmer), then the week already posted ahead as a dashed bar.
-  // Bars show the shape of those weeks, not a scale from zero.
-  const dl=(d,fd)=>`<div class="fwx ${d==null||!d?'':d>0?'up':'down'}">${d==null?'':!d?'■ '+fd(0):(d>0?'▲ ':'▼ ')+fd(Math.abs(d))}</div>`;
-  const wkRow=(label,cols,fv,fd)=>{const vs=cols.map(c=>c.v).filter(v=>v!=null),lo=Math.min(...vs),hi=Math.max(...vs),sp=hi-lo;
-    return `<div class="fwl">${label}</div><div class="fw3" style="--n:${cols.length}">`+cols.map((c,k)=>{
-      const pv=k?cols[k-1].v:null,d=c.v!=null&&pv!=null?c.v-pv:null,h=c.v==null?30:Math.round(26+(sp?(c.v-lo)/sp:.5)*60);
-      return `<div class="fwc ${c.s}"><div class="fwv">${c.v==null?'—':fv(c.v)}</div><div class="fwb"><i style="--h:${h}%;--k:${k}"></i></div><div class="fwd">${esc(fmtD(c.d))}</div><div class="fwt">${c.s==='now'?'Now':c.s==='next'?(c.v==null?'Not posted':'Next'):''}</div>${dl(d,fd)}</div>`}).join('')+'</div>'};
+  // Every service in one small table: the last three weeks, then the week already posted ahead (dashed). This week is lit.
+  const at=(i,d)=>{const r=FUELDB.find(x=>x[0]===d);return r&&r[i]!=null?r[i]:null};
+  const dlt=(v,pv,fd)=>v==null||pv==null||v===pv?'':`<em class="${v>pv?'up':'down'}">${v>pv?'▲':'▼'} ${fd(Math.abs(v-pv))}</em>`;
+  const tbl=(cols,rows,fd)=>`<div class="fzb" style="--n:${cols.length}"><div class="fzr fzh"><span class="fzl"></span>${cols.map(c=>`<span class="fzc ${c.s}">${esc(fmtD(c.d))}<small>${c.s==='now'?'Now':c.s==='next'?'Next':''}</small></span>`).join('')}</div>`+
+    rows.map(r=>`<div class="fzr"><span class="fzl">${r.l}</span>${cols.map((c,k)=>{const v=r.v[k],pv=k?r.v[k-1]:null;
+      return `<span class="fzc ${c.s}${v==null?' na':''}">${v==null?'—':r.f(v)}${c.s==='past'?'':dlt(v,pv,fd)}</span>`}).join('')}</div>`).join('')+'</div>';
   const yoy=(d,unit,fd)=>d==null?'<b></b>':`<b class="${d>0?'up':d<0?'down':''}">${d>0?'▲':d<0?'▼':'■'} ${fd(Math.abs(d))}${unit} vs a year ago</b>`;
   const foot=(l,r)=>`<div class="fexp"><span>${l}</span>${r}</div>`;
-  const sv=(l,v,ch,fd,nx)=>`<span class="fsv2"><small>${l}</small><b>${v}</b>${ch!=null&&ch!==0?`<em class="${ch>0?'up':'down'}">${ch>0?'▲':'▼'} ${fd(Math.abs(ch))}</em>`:''}${nx||''}</span>`;
-  // the carriers: ground is the centerpiece; air and international sit beside it
+  // the carriers: columns are the carrier's last three ground weeks plus the next one
   const gcols=gi=>{const past=FUELDB.filter(r=>r[0]<=TODAY&&r[gi]!=null).slice(-3),nx=fuelNext(gi);
-    return past.map((r,k)=>({d:r[0],v:r[gi],s:k===past.length-1?'now':'past'})).concat([{d:nx?nx[0]:nextMon,v:nx?nx[gi]:null,s:'next'}])};
-  const svc=(l,i,g)=>{const n=fuelNow(i),g0=fuelNow(g);if(!n||(g0&&g0[0]!==n[0]&&fuelOld(n[0])))return'';   // a service weeks behind ground is left off, not flagged
-    const pr=FUELDB.filter(x=>x[0]<n[0]&&x[i]!=null).at(-1),ch=pr&&T0(n[0])-T0(pr[0])<=8*864e5?n[i]-pr[i]:null,nx=fuelNext(i);
-    return sv(l,pct(n[i]),ch,f2,nx?`<em class="nx">▸ ${pct(nx[i])} ${esc(fmtD(nx[0]))}</em>`:'')};
-  const card=(c,cls,gi,svcs,u)=>{const n=fuelNow(gi);if(!n)return'';const ago=fuelAt(gi,isoD(T0(n[0])-364*864e5));
-    return `<div class="fcard ${cls}"><div class="fch"><span class="car ${cls}">${logoImg(c,'lgx')}${c}</span>${u?src(u,'Official rates'):''}</div>${wkRow('Ground',gcols(gi),pp,f2)}${svcs?`<div class="fsvc">${svcs}</div>`:''}${foot('New rate every Monday',yoy(ago==null?null:n[gi]-ago,' pts',f2))}</div>`};
+    return past.map((r,k)=>({d:r[0],s:k===past.length-1?'now':'past'})).concat([{d:nx?nx[0]:nextMon,s:'next'}])};
+  const card=(c,cls,gi,svcs,u)=>{const n=fuelNow(gi);if(!n)return'';const cols=gcols(gi),ago=fuelAt(gi,isoD(T0(n[0])-364*864e5));
+    const rows=svcs.map(([l,i])=>({l,f:pp,v:cols.map(x=>at(i,x.d))})),miss=rows.filter(r=>r.v.every(v=>v==null)).map(r=>r.l);
+    return `<div class="fcard ${cls}"><div class="fch"><span class="car ${cls}">${logoImg(c,'lgx')}${c}</span>${u?src(u,'Official rates'):''}</div>${tbl(cols,rows,f2)}${foot('New rate every Monday'+(miss.length?` · ${miss.join(' and ')} not available yet`:''),yoy(ago==null?null:n[gi]-ago,' pts',f2))}</div>`};
   const dhl=()=>{const ks=Object.keys(DHLFUEL).sort(),past=ks.filter(k=>k<=TODAY).slice(-3),next=ks.filter(k=>k>TODAY);if(!past.length)return'';
-    const now=past.at(-1),cols=past.map((k,i)=>({d:k,v:DHLFUEL[k][0],s:i===past.length-1?'now':'past'})).concat([{d:next[0]||nextMon,v:next[0]?DHLFUEL[next[0]][0]:null,s:'next'}]);
-    const yk=ks.filter(k=>k<=addDays(now,-357)).at(-1),pv=past.length>1?DHLFUEL[now][1]-DHLFUEL[past.at(-2)][1]:null;
-    const imp=sv('Import',pct(DHLFUEL[now][1]),pv,f2,next[0]?`<em class="nx">▸ ${pct(DHLFUEL[next[0]][1])} ${esc(fmtD(next[0]))}</em>`:'');
-    return `<div class="fcard c-dhl"><div class="fch"><span class="car c-dhl">${logoImg('DHL Express','lgx')}DHL Express</span>${src(DHL_SRC,'Official rates')}</div>${wkRow('Export',cols,pp,f2)}<div class="fsvc">${imp}</div>${foot(next[1]?`Also posted: ${esc(fmtD(next[1]))} ${pct(DHLFUEL[next[1]][0])} export`:'New rate every Monday',yoy(yk?DHLFUEL[now][0]-DHLFUEL[yk][0]:null,' pts',f2))}</div>`};
+    const now=past.at(-1),cols=past.map((k,i)=>({d:k,s:i===past.length-1?'now':'past'})).concat([{d:next[0]||nextMon,s:'next'}]),yk=ks.filter(k=>k<=addDays(now,-357)).at(-1);
+    const rows=[['Export',0],['Import',1]].map(([l,j])=>({l,f:pp,v:cols.map(c=>DHLFUEL[c.d]?DHLFUEL[c.d][j]:null)}));
+    return `<div class="fcard c-dhl"><div class="fch"><span class="car c-dhl">${logoImg('DHL Express','lgx')}DHL Express</span>${src(DHL_SRC,'Official rates')}</div>${tbl(cols,rows,f2)}${foot(next[1]?`Also posted: ${esc(fmtD(next[1]))} ${pct(DHLFUEL[next[1]][0])} export`:'New rate every Monday',yoy(yk?DHLFUEL[now][0]-DHLFUEL[yk][0]:null,' pts',f2))}</div>`};
   // the fuel prices the surcharges follow: the last three weekly readings
-  const mcols=pts=>pts.map((r,k)=>({d:r[0],v:r[1],s:k===pts.length-1?'now':'past'}));
-  const mcard=(title,cls,head,label,pts,fv,more,left,ya)=>`<div class="fcard ${cls}"><div class="fch"><span class="car">${title}</span>${head}</div>${wkRow(label,mcols(pts),fv,d2)}${more?`<div class="fsvc">${more}</div>`:''}${foot(left,yoy(ya,'',d2))}</div>`;
-  const dn=DIESEL.at(-1),jt=oilNow('jet'),wt=oilNow('wti'),br=oilNow('brent'),brp=OILDB.brent.at(-2);
+  const mcard=(title,cls,head,series,left,ya)=>{const cols=series[0][1].map((r,k)=>({d:r[0],s:k===series[0][1].length-1?'now':'past'}));
+    return `<div class="fcard ${cls}"><div class="fch"><span class="car">${title}</span>${head}</div>${tbl(cols,series.map(([l,pts])=>({l,f:d2,v:pts.map(r=>r[1])})),d2)}${foot(left,yoy(ya,'',d2))}</div>`};
+  const dn=DIESEL.at(-1);
   const oh=k=>`<a class="lbl fsrc" href="${OIL_SRC}" target="_blank" rel="noopener">EIA · ${fmtD(oilNow(k)[0])} ↗</a>`;
   $('fuelNow').innerHTML=
-    card('UPS','c-ups',1,svc('Domestic air',4,1)+svc('Intl export',7,1),0,FUEL_SRCS.UPS)+
-    card('FedEx','c-fdx',2,svc('Domestic air',5,2)+svc('Intl export',8,2),0,FUEL_SRCS.FedEx)+
-    card('OnTrac','c-ontrac',3,'',0,FUEL_SRCS.OnTrac)+dhl()+
-    mcard('Diesel','c-dsl',src(FUEL_SRCS.diesel,'EIA · '+fmtD(dn[0])),'U.S. average $/gal',DIESEL.slice(-3),d2,'','Sets ground fuel ~2 weeks later',dn[1]-DIESEL_YAGO.v)+
-    mcard('Jet fuel','c-jet',oh('jet'),'U.S. Gulf Coast $/gal',OILDB.jet.slice(-3),d2,'','Sets air and intl fuel',oilYago('jet'))+
-    mcard('Crude oil','c-oil',oh('wti'),'WTI $/bbl',OILDB.wti.slice(-3),d2,sv('Brent',d2(br[1]),brp?br[1]-brp[1]:null,d2,''),'Moves first',oilYago('wti'));
+    card('UPS','c-ups',1,[['Ground',1],['Air',4],['Intl export',7],['Intl import',10]],FUEL_SRCS.UPS)+
+    card('FedEx','c-fdx',2,[['Ground',2],['Air',5],['Intl export',8],['Intl import',11]],FUEL_SRCS.FedEx)+
+    card('OnTrac','c-ontrac',3,[['Ground',3]],FUEL_SRCS.OnTrac)+dhl()+
+    mcard('Diesel','c-dsl',src(FUEL_SRCS.diesel,'EIA · '+fmtD(dn[0])),[['U.S. average',DIESEL.slice(-3)]],'Sets ground fuel ~2 weeks later',dn[1]-DIESEL_YAGO.v)+
+    mcard('Jet fuel','c-jet',oh('jet'),[['Gulf Coast',OILDB.jet.slice(-3)]],'Sets air and intl fuel',oilYago('jet'))+
+    mcard('Crude oil','c-oil',oh('wti'),[['WTI',OILDB.wti.slice(-3)],['Brent',OILDB.brent.slice(-3)]],'Moves first',oilYago('wti'));
   $('fuelSrcs')&&($('fuelSrcs').innerHTML='<div class="fsrcs">'+FUEL_SRC_LIST.map(([l,u])=>`<a href="${escU(u)}" target="_blank" rel="noopener">${l} ↗</a>`).join('')+'</div>');
   const u=fuelNow(1),f=fuelNow(2),ua=fuelAt(1,isoD(T0(u[0])-364*864e5)),fa=fuelAt(2,isoD(T0(f[0])-364*864e5));
   const hl=(a,b)=>`${Math.abs(a-b).toFixed(2)} points ${a>=b?'higher':'lower'} than a year ago (${pct(b)})`;
