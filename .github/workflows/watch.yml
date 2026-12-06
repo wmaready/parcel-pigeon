@@ -9,7 +9,15 @@
     "cron": "35 12-23 * * 1-5"
    }
   ],
-  "workflow_dispatch": {}
+  "workflow_dispatch": {
+   "inputs": {
+    "by": {
+     "description": "Who started this run: leave as 'hand'. The outside scheduler sends 'scheduler', which runs like a timed run.",
+     "type": "string",
+     "default": "hand"
+    }
+   }
+  }
  },
  "permissions": {
   "contents": "write",
@@ -108,6 +116,30 @@
      "name": "Turn the run red if a robot step failed",
      "if": "always()",
      "run": "if [ -n \"$PP_FAILED\" ]; then echo \"::error title=Robot steps failed::$PP_FAILED Data was still saved and the site deployed.\"; exit 1; fi\n"
+    }
+   ],
+   "needs": "gate",
+   "if": "needs.gate.outputs.go == 'true'"
+  },
+  "gate": {
+   "runs-on": "ubuntu-latest",
+   "permissions": {
+    "actions": "read"
+   },
+   "outputs": {
+    "go": "${{ steps.g.outputs.go }}"
+   },
+   "steps": [
+    {
+     "id": "g",
+     "name": "Skip a late GitHub-timer run if the scheduler just ran",
+     "env": {
+      "GH_TOKEN": "${{ github.token }}",
+      "EV": "${{ github.event_name }}",
+      "MIN": "50",
+      "WF": "watch.yml"
+     },
+     "run": "# The outside scheduler (cron-job.org) starts these runs on time; GitHub's own timer is only a backup now, because it\n# runs late or not at all when GitHub is busy (Dec 2026: \"hourly\" ran every 3-4 hours). A GitHub-timed run that comes\n# soon after a scheduler run is skipped, so the robot doesn't run (and spend) twice.\nif [ \"$EV\" != \"schedule\" ]; then echo \"go=true\" >> \"$GITHUB_OUTPUT\"; exit 0; fi\nsince=$(date -u -d \"-$MIN minutes\" +%Y-%m-%dT%H:%M:%SZ)\nn=$(gh api \"repos/$GITHUB_REPOSITORY/actions/workflows/$WF/runs?event=workflow_dispatch&created=%3E%3D$since\" --jq '.total_count' 2>/dev/null || echo 0)\nif [ \"${n:-0}\" -gt 0 ]; then\n  echo \"The scheduler started this workflow in the last $MIN minutes; skipping GitHub's late timer run.\"\n  echo \"go=false\" >> \"$GITHUB_OUTPUT\"\nelse\n  echo \"go=true\" >> \"$GITHUB_OUTPUT\"\nfi\n"
     }
    ]
   }
