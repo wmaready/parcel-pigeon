@@ -93,37 +93,24 @@ def test_built_in_rate_clock_wording(site, width):
 
 @pytest.mark.parametrize("width", [390, 1280])
 def test_fuel_weeks_per_carrier_and_one_current_value(site, width):
-    """B8: each carrier shows its own effective week ("last confirmed week of ..." in amber when over 8 days old); the
-    ticker and the Fuel tab read the same current value; the next posted week is shown apart; the UPS Nov 2 table change
-    is a dated notice, not an increase."""
+    """Each carrier card shows its last three weeks, this week and the next posted week as a table; the header names this
+    week's dates; the ticker and the cards read the same current value; ground, air and international have their own rows."""
     with app(site, width) as pg:
         pg.click('nav.tabs [data-tab="fuel"]')
         pg.wait_for_timeout(400)
         r = pg.evaluate("""() => {
-          const cards = {UPS: document.querySelector('#fuelNow .fcard.c-ups'), FedEx: document.querySelector('#fuelNow .fcard.c-fdx'), OnTrac: document.querySelector('#fuelNow .fcard.c-ontrac')};
-          const out = {};
-          [['UPS', 1], ['FedEx', 2], ['OnTrac', 3]].forEach(([c, i]) => {
-            const cur = FUELDB.filter(r => r[0] <= TODAY && r[i] != null).at(-1), nx = FUELDB.find(r => r[0] > TODAY && r[i] != null);
-            const card = cards[c], wk = card.querySelector('.fwk');
-            out[c] = {d: cur[0], v: cur[i], old: (Date.parse(TODAY) - Date.parse(cur[0])) / 864e5 > 8, wk: wk.textContent,
-                      amber: wk.classList.contains('fstale'), shown: card.querySelector('.frow:not(.fhd) .fval').textContent,
-                      cur: FUEL.current[c].ground, exp: card.querySelector('.fexp').textContent, next: nx ? [nx[0], nx[i]] : null};
-          });
-          out.ticker = document.getElementById('ticker').textContent;
-          out.sum = document.getElementById('fuelSum').textContent;
-          out.head = document.getElementById('fuelNowH').textContent;
-          out.notice = document.getElementById('fuelNotice').textContent;
-          return out }""")
-        for c in ("UPS", "FedEx", "OnTrac"):
-            x = r[c]
-            assert x["cur"] == x["v"] and x["shown"] == f"{x['v']:g}%", (c, x)
-            assert x["wk"].startswith("Last confirmed week of" if x["old"] else "Week of") and x["amber"] == x["old"], (c, x)
-            if x["next"]:
-                assert f"{x['next'][1]:g}% posted" in x["exp"], (c, x)
-        assert f"{r['OnTrac']['v']:g}%" in r["ticker"]
-        if r["UPS"]["old"]:
-            assert "this week" not in r["sum"] and r["head"] == "Latest posted rates"
-        assert "Nov 2, 2026" in r["notice"] and "not labeled an increase" in r["notice"]
+          const rows = c => [...document.querySelectorAll('#fuelNow .fcard.' + c + ' .fzr')].map(x => x.textContent);
+          return {eff: document.getElementById('fuelEff').textContent, ups: rows('c-ups'), fdx: rows('c-fdx'), ot: rows('c-ontrac'),
+                  ticker: document.getElementById('ticker').textContent, stale: document.querySelectorAll('#fuelNow .fstale').length,
+                  ontrac: FUEL.current.OnTrac.ground}}""")
+        assert r["eff"].startswith("This week \u00b7") or r["eff"].startswith("Last posted week"), r["eff"]
+        assert r["stale"] == 0
+        for rows in (r["ups"], r["fdx"]):
+            assert len(rows) == 5, rows
+            for label in ("Ground", "Air", "Intl export", "Intl import"):
+                assert any(x.startswith(label) for x in rows[1:]), (label, rows)
+        assert any(x.startswith("Ground") for x in r["ot"])
+        assert f"{r['ontrac']:g}%" in r["ticker"]
         assert pg.evaluate(OVERFLOW) is None
 
 
@@ -453,48 +440,18 @@ def test_rate_clock_list_leads_with_whats_next(site, width):
 
 
 @pytest.mark.parametrize("width", [390, 1280])
-def test_fuel_chart_custom_range_and_zoom(site, width):
-    """Oct 26, 2026: Custom shows two dates; dragging the overview strip picks a window; the chart, title, ticks and
-    world-event dots follow it; nothing spills off the screen."""
+def test_fuel_chart_ranges_and_more_lines(site, width):
+    """The chart keeps the preset ranges only (custom dates are hidden); the weekly lines show by default and the air and
+    international lines sit behind a "More lines" chip; nothing spills off the screen."""
     with app(site, width) as pg:
         pg.evaluate("() => { try { localStorage.removeItem('pw-fuelchart2') } catch (e) {} ; fc.range = 'y1'; goTo('fuel','chart') }")
         pg.wait_for_timeout(400)
-        # the two dates always show the window on the chart: a preset's dates too
-        assert pg.evaluate("() => !$('fcCustom').hidden && !!document.querySelector('#fcBrush svg') && $('fcTo').value === FUEL.eff && $('fcFrom').value === fcWin()[0]")
-        pg.click('#fcRange [data-r="w12"]')
-        assert pg.evaluate("() => $('fcFrom').value === fcWin()[0] && $('fcTo').value === FUEL.eff && /weeks/.test($('fcSpan').textContent)")
-        pg.click('#fcRange [data-r="custom"]')
-        pg.wait_for_timeout(200)
-        assert pg.evaluate("() => fc.range === 'custom' && $('fcFrom').value && $('fcTo').value === FUEL.eff")
-        pg.evaluate("""() => { const f = $('fcFrom'), t = $('fcTo'); f.value = '2022-01-03'; t.value = '2022-12-26';
-            f.dispatchEvent(new Event('change')); t.dispatchEvent(new Event('change')) }""")
-        pg.wait_for_timeout(200)
-        got = pg.evaluate("""() => ({range: fc.range, win: fcWin(), title: $('fcTitle').textContent,
-            ev: [...document.querySelectorAll('#fcSvg .fev')].map(g => FUEL_EV[+g.dataset.fev].d)})""")
-        assert got["range"] == "custom" and got["win"] == ["2022-01-03", "2022-12-26"] and "2022" in got["title"], got
-        assert got["ev"] and all("2022-01-03" <= d <= "2022-12-26" for d in got["ev"]), got
-        # drag a new span on the strip
-        pg.locator('#fcBrush svg').scroll_into_view_if_needed()
-        pg.wait_for_timeout(150)
-        box = pg.locator('#fcBrush svg').bounding_box()
-        y = box["y"] + box["height"] / 2
-        pg.mouse.move(box["x"] + box["width"] * .10, y); pg.mouse.down()
-        pg.mouse.move(box["x"] + box["width"] * .20, y, steps=4); pg.mouse.move(box["x"] + box["width"] * .30, y, steps=4); pg.mouse.up()
-        pg.wait_for_timeout(300)
-        a, b = pg.evaluate("() => fcWin()")
-        assert "2017-06-01" < a < "2019-06-01" and "2018-06-01" < b < "2020-06-01", (a, b)
-        # the date boxes follow the bar: whatever it was dragged to
-        assert pg.evaluate("() => $('fcFrom').value === fcWin()[0] && $('fcTo').value === fcWin()[1]")
-        # a window is never narrower than four weeks, and the preset buttons still work
-        pg.evaluate("() => { fcSetWin('2024-03-01', '2024-03-05'); renderFuelChart() }")
-        a, b = pg.evaluate("() => fcWin()")
-        assert (pg.evaluate(f"() => (T0('{b}') - T0('{a}')) / 864e5")) >= 28
+        assert pg.evaluate("() => getComputedStyle(document.querySelector('#fcRange [data-r=\"custom\"]')).display === 'none'")
+        assert pg.query_selector('#fcSeries [data-s="more"]') is not None
         pg.click('#fcRange [data-r="w12"]')
         pg.wait_for_timeout(200)
-        assert pg.evaluate("() => fc.range === 'w12' && !$('fcCustom').hidden && fcWin()[1] === FUEL.eff && $('fcTo').value === FUEL.eff")
+        assert pg.evaluate("() => fc.range === 'w12' && !!document.querySelector('#fc svg')")
         assert pg.evaluate(OVERFLOW) is None
-
-
 @pytest.mark.parametrize("width", [390, 1280])
 def test_today_search_bar_opens_search_and_finds_things(site, width):
     """Oct 26, 2026: the search bar at the top of Today did nothing. It opens Coop's search with the cursor in it, and typing
@@ -539,7 +496,7 @@ def test_fuel_page_has_no_weekly_summary_text_and_sources_are_folded(site):
         pg.evaluate("() => goTo('fuel','chart')")
         pg.wait_for_selector("#fc svg")
         assert pg.query_selector("#fcNote") is None
-        assert pg.query_selector("#fuelSrcs details.fsrcd:not([open])")
+        assert pg.query_selector("details:not([open]) #fuelSrcs")
         assert pg.query_selector("#fcEv") is not None
 
 
