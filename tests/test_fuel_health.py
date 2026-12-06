@@ -11,7 +11,7 @@ def _no_page_reads(data_dir):
 
 
 def _offline(monkeypatch, fuel):
-    for f in ("ontrac", "dhl_express", "eia_spot", "fred_diesel"):
+    for f in ("ontrac", "dhl_express", "usps", "eia_spot", "fred_diesel"):
         monkeypatch.setattr(fuel, f, lambda *a, **k: (_ for _ in ()).throw(RuntimeError("offline")))
 
 

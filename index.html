@@ -8641,9 +8641,11 @@ function renderFuelNotice(){const el=$('fuelNotice');if(!el)return;const L=FUEL_
 const DHLFUEL={'2026-09-21':[34.00,37.75],'2026-09-28':[35.00,38.75],'2026-10-05':[36.25,40.00],'2026-10-12':[37.00,40.75],'2026-10-19':[37.50,41.25]};
 const FUEL_SRCS={UPS:'https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates/fuel-surcharges',FedEx:'https://www.fedex.com/en-us/shipping/fuel-surcharge.html',
   OnTrac:'https://www.ontrac.com/west-coast-fuel-surcharge',diesel:'https://www.eia.gov/petroleum/gasdiesel/'};
-const FUEL_SRC_LIST=[['UPS fuel surcharges',FUEL_SRCS.UPS],['FedEx fuel surcharge',FUEL_SRCS.FedEx],['FedEx history','https://www.fedex.com/en-us/shipping/historical-fuel-surcharge.html'],['OnTrac fuel surcharge',FUEL_SRCS.OnTrac],
+const FUEL_SRC_LIST=[['USPS fuel surcharge','https://pe.usps.com/FuelSurcharge'],['UPS fuel surcharges',FUEL_SRCS.UPS],['FedEx fuel surcharge',FUEL_SRCS.FedEx],['FedEx history','https://www.fedex.com/en-us/shipping/historical-fuel-surcharge.html'],['OnTrac fuel surcharge',FUEL_SRCS.OnTrac],
   ['DHL Express fuel surcharge','https://www.dhl.com/us-en/home/express/products-and-solutions/products-and-services-overview/surcharges.html'],['EIA diesel prices (weekly)',FUEL_SRCS.diesel],
   ['EIA jet fuel and crude spot prices','https://www.eia.gov/dnav/pet/pet_pri_spt_s1_w.htm']];
+const USPS_SRC='https://pe.usps.com/FuelSurcharge';
+const USPSFUEL={'2026-04-26':[8,8],'2027-01-17':[11,11]};   /* start of each period: [Priority, Ground Advantage / Parcel Select] */
 const DHL_SRC='https://www.dhl.com/us-en/home/express/products-and-solutions/products-and-services-overview/surcharges.html';
 function dhlCard(chg,hd){const ks=Object.keys(DHLFUEL).sort(),past=ks.filter(k=>k<=TODAY),now=past.at(-1),prev=past.at(-2),next=ks.filter(k=>k>TODAY);if(!now)return'';
   const yago=ks.filter(k=>k<=addDays(now,-357)).at(-1);
@@ -8680,6 +8682,10 @@ function renderFuelNow(){
     const now=past.at(-1),cols=past.map((k,i)=>({d:k,s:i===past.length-1?'now':'past'})).concat([{d:next[0]||nextMon,s:'next'}]),yk=ks.filter(k=>k<=addDays(now,-357)).at(-1);
     const rows=[['Export',0],['Import',1]].map(([l,j])=>({l,f:pp,v:cols.map(c=>DHLFUEL[c.d]?DHLFUEL[c.d][j]:null)}));
     return `<div class="fcard c-dhl"><div class="fch"><span class="car c-dhl">${logoImg('DHL Express','lgx')}DHL Express</span>${src(DHL_SRC,'Official rates')}</div>${tbl(cols,rows,f2)}${foot(next[1]?`Also posted: ${esc(fmtD(next[1]))} ${pct(DHLFUEL[next[1]][0])} export`:'New rate every Monday',yoy(yk?DHLFUEL[now][0]-DHLFUEL[yk][0]:null,' pts',f2))}</div>`};
+  const usps=()=>{const ks=Object.keys(USPSFUEL).sort(),past=ks.filter(k=>k<=TODAY).slice(-3),next=ks.filter(k=>k>TODAY);if(!past.length)return'';
+    const cols=past.map((k,i)=>({d:k,s:i===past.length-1?'now':'past'})).concat(next.length?[{d:next[0],s:'next'}]:[]);
+    const rows=[['Priority',0],['Ground Adv.',1]].map(([l,j])=>({l,f:pp,v:cols.map(c=>USPSFUEL[c.d]?USPSFUEL[c.d][j]:null)}));
+    return `<div class="fcard c-usps"><div class="fch"><span class="car c-usps">${logoImg('USPS','lgx')}USPS</span>${src(USPS_SRC,'Official rates')}</div>${tbl(cols,rows,f2)}${foot(next.length?`Flat until ${esc(fmtD(next[0]))}; weekly rates are planned later in 2027`:'Posted by Thursday, effective the second Sunday after',yoy(null))}</div>`};
   // the fuel prices the surcharges follow: the last three weekly readings
   const mcard=(title,cls,head,series,left,ya)=>{const cols=series[0][1].map((r,k)=>({d:r[0],s:k===series[0][1].length-1?'now':'past'}));
     return `<div class="fcard ${cls}"><div class="fch"><span class="car">${title}</span>${head}</div>${tbl(cols,series.map(([l,pts])=>({l,f:d2,v:pts.map(r=>r[1])})),d2)}${foot(left,yoy(ya,'',d2))}</div>`};
@@ -8688,7 +8694,7 @@ function renderFuelNow(){
   $('fuelNow').innerHTML=
     card('UPS','c-ups',1,[['Ground',1],['Air',4],['Intl export',7],['Intl import',10]],FUEL_SRCS.UPS)+
     card('FedEx','c-fdx',2,[['Ground',2],['Air',5],['Intl export',8],['Intl import',11]],FUEL_SRCS.FedEx)+
-    card('OnTrac','c-ontrac',3,[['Ground',3]],FUEL_SRCS.OnTrac)+dhl()+
+    card('OnTrac','c-ontrac',3,[['Ground',3]],FUEL_SRCS.OnTrac)+dhl()+usps()+
     mcard('Diesel','c-dsl',src(FUEL_SRCS.diesel,'EIA · '+fmtD(dn[0])),[['U.S. average',DIESEL.slice(-3)]],'Sets ground fuel ~2 weeks later',dn[1]-DIESEL_YAGO.v)+
     mcard('Jet fuel','c-jet',oh('jet'),[['Gulf Coast',OILDB.jet.slice(-3)]],'Sets air and intl fuel',oilYago('jet'))+
     mcard('Crude oil','c-oil',oh('wti'),[['WTI',OILDB.wti.slice(-3)],['Brent',OILDB.brent.slice(-3)]],'Moves first',oilYago('wti'));
@@ -10085,6 +10091,7 @@ function oneOfEach(){let changed=false;
     DATES.sort((a,b)=>a.d.localeCompare(b.d))}
   if(fuel&&fuel.hist){['UPS','FedEx'].forEach(c=>{if(fuel.hist[c])Object.assign(FUEL.hist[c],fuel.hist[c])});
     if(fuel.hist.OnTrac)Object.assign(FUEL.ontracHist,fuel.hist.OnTrac);
+    if(fuel.usps)Object.entries(fuel.usps).forEach(([d,v])=>{if(Array.isArray(v)&&v.length===2)USPSFUEL[d]=v});
     if(fuel.dhl)Object.entries(fuel.dhl).forEach(([d,v])=>{if(Array.isArray(v)&&v.length===2)DHLFUEL[d]=v});
     if(Array.isArray(fuel.diesel)&&fuel.diesel.length){fuel.diesel.forEach(([d,v])=>{if(v==null)return;const r=DIESELDB.find(x=>x[0]===d);if(r)r[1]=v;else DIESELDB.push([d,v])});syncDiesel()}
     if(fuel.spot)['jet','wti','brent'].forEach(k=>(fuel.spot[k]||[]).forEach(([d,v])=>{if(v==null)return;const a=OILDB[k],r=a.find(x=>x[0]===d);if(r)r[1]=v;else{a.push([d,v]);a.sort((x,y)=>x[0].localeCompare(y[0]))}}));

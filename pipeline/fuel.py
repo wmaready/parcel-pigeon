@@ -1,6 +1,7 @@
 """Update fuel surcharges and diesel prices. Free sources first; optional keys add more.
 
 - OnTrac: read straight from ontrac.com (no key needed).
+- USPS: fuel surcharge (jet-fuel scale for Priority, diesel scale for Ground Advantage / Parcel Select) from pe.usps.com/FuelSurcharge.
 - DHL Express: weekly export/import fuel surcharges read from dhl.com's U.S. surcharges page (no key needed).
 - UPS and FedEx: OilPriceAPI parcel fuel endpoints if OILPRICE_API_KEY is set (free tier available).
 - Diesel: U.S. EIA weekly on-highway diesel if EIA_API_KEY is set (free key from eia.gov).
@@ -25,6 +26,21 @@ def ontrac(fuel):
     for m, d, y, pct in rows:
         if m in MONTHS:
             hist[iso(m, d, y)] = float(pct)
+    return len(rows)
+
+
+def usps(fuel):
+    """USPS posts its fuel surcharge by week (Sunday to Saturday) on pe.usps.com: one rate for Priority Mail Express and Priority
+    Mail (jet fuel scale) and one for Ground Advantage and Parcel Select (diesel scale). Stored as {start date: [air, ground]}.
+    The flat 8% transportation-related surcharge that ran from Apr 26, 2026 is kept as the first period."""
+    out = fuel.setdefault("usps", {})
+    out.setdefault("2026-04-26", [8.0, 8.0])
+    text = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", get("https://pe.usps.com/FuelSurcharge").text))
+    rows = re.findall(r"(\d{2})/(\d{2})/(\d{2})\s*[-\u2013]\s*\d{2}/\d{2}/\d{2}\s*\|?\s*([\d.]+)%\s*\|?\s*([\d.]+)%", text)
+    if not rows:
+        raise ValueError("USPS fuel surcharge table not found on pe.usps.com")
+    for m, d, y, air, gnd in rows:
+        out[f"20{y}-{m}-{d}"] = [float(air), float(gnd)]
     return len(rows)
 
 
@@ -353,7 +369,7 @@ def carriers(fuel):
 
 def main():
     fuel = load("fuel.json", {})
-    for name, fn in [("OnTrac", lambda: ontrac(fuel)), ("DHL Express", lambda: dhl_express(fuel)), ("Spot (jet, WTI, Brent)", lambda: fred_spot(fuel) or eia_spot(fuel))]:
+    for name, fn in [("OnTrac", lambda: ontrac(fuel)), ("DHL Express", lambda: dhl_express(fuel)), ("USPS", lambda: usps(fuel)), ("Spot (jet, WTI, Brent)", lambda: fred_spot(fuel) or eia_spot(fuel))]:
         try: print(name, fn())
         except Exception as e:
             # a reader that gets nothing is loud on the run page, not a quiet zero in the log (DHL and spot sat stale for weeks)

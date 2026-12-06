@@ -75,6 +75,26 @@ def test_dhl_with_no_table_anywhere_is_an_error(monkeypatch):
         F.dhl_express({})
 
 
+USPS_PAGE = """<h2>Effective Fuel Surcharge</h2><table><tr><th>Effective Date Range</th><th>Priority Mail Express and Priority Mail (Jet Fuel)</th><th>USPS Ground Advantage and Parcel Select (Diesel)</th></tr>
+<tr><td>01/24/27 - 01/30/27</td><td>11.50%</td><td>11.25%</td></tr>
+<tr><td>01/17/27 - 01/23/27</td><td>11.00%</td><td>11.00%</td></tr></table>"""
+
+
+def test_usps_reads_its_weekly_fuel_table_and_keeps_the_8_percent_start(monkeypatch):
+    monkeypatch.setattr(F, "get", lambda url: R(USPS_PAGE))
+    fuel = {}
+    assert F.usps(fuel) == 2
+    assert fuel["usps"]["2027-01-17"] == [11.0, 11.0]
+    assert fuel["usps"]["2027-01-24"] == [11.5, 11.25]
+    assert fuel["usps"]["2026-04-26"] == [8.0, 8.0]
+
+
+def test_usps_with_no_table_is_an_error(monkeypatch):
+    monkeypatch.setattr(F, "get", lambda url: R("<p>nothing here</p>"))
+    with pytest.raises(ValueError):
+        F.usps({})
+
+
 # ---------------------------------------------------------------- M&A card stories stay in News (Dec 2026)
 def test_stories_behind_ma_cards_never_age_out(data_dir, monkeypatch):
     import common
