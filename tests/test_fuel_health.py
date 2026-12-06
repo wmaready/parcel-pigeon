@@ -101,3 +101,27 @@ def test_every_service_level_is_kept_and_an_upcoming_week_is_not_this_weeks_rate
     n = len(asked)
     fuel.oilprice(f, "UPS", "x")                                              # same day: one call, history is not read again
     assert len(asked) == n + 1
+
+
+def test_gap_fill_adds_missing_weeks_and_never_replaces_the_pages_figures(monkeypatch):
+    import datetime as dt, fuel, requests
+    today = dt.date.today()
+    mon = today - dt.timedelta(days=today.weekday())
+    old = mon - dt.timedelta(days=7)
+
+    class R:
+        def __init__(self, data): self.data = data
+        def raise_for_status(self): pass
+        def json(self): return {"data": self.data}
+
+    def get(url, params=None, **k):
+        if url.endswith("/latest"):
+            return R({"service_levels": [{"service_level": "air", "surcharge_percent": 99.0, "effective_date": mon.isoformat()}]})
+        return R({"history": [{"surcharge_percent": 99.0, "effective_date": mon.isoformat()},
+                              {"surcharge_percent": 31.0, "effective_date": old.isoformat()}]})
+    monkeypatch.setattr(requests, "get", get)
+    f = {"hist2": {"FedEx": {"air": {mon.isoformat(): 30.0}}}, "current": {"FedEx": {"air": 30.0}}}
+    fuel.oilprice(f, "FedEx", "x", fill_only=True)
+    air = f["hist2"]["FedEx"]["air"]
+    assert air[mon.isoformat()] == 30.0 and air[old.isoformat()] == 31.0      # the page's week kept; the missing week added
+    assert f["current"]["FedEx"]["air"] == 30.0

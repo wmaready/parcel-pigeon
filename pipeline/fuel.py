@@ -63,9 +63,11 @@ def _svc_key(name):
     return None
 
 
-def oilprice(fuel, carrier, key):
+def oilprice(fuel, carrier, key, fill_only=False):
     """One call for every service level (ground, air, international export / import / ground), and each level's weekly
-    history once a day. Weeks already posted for next Monday are kept as upcoming weeks, never shown as this week's rate."""
+    history once a day. Weeks already posted for next Monday are kept as upcoming weeks, never shown as this week's rate.
+    fill_only: the carrier's own page was read, so only weeks the page didn't carry are added; nothing the page gave is replaced."""
+    put = (lambda d, k, v: d.setdefault(k, v)) if fill_only else (lambda d, k, v: d.__setitem__(k, v))
     base = f"https://api.oilpriceapi.com/v1/fuel-surcharge/parcel/{carrier.lower()}"
     hdr = {"Authorization": f"Token {key}"}
     import requests
@@ -88,7 +90,9 @@ def oilprice(fuel, carrier, key):
         if val is None or not svc:
             continue
         if wk:
-            h2.setdefault(svc, {})[wk] = float(val)          # every posted week is kept, including an upcoming one
+            put(h2.setdefault(svc, {}), wk, float(val))      # every posted week is kept, including an upcoming one
+        if fill_only:
+            continue
         if wk and wk > today:
             continue                                         # not this week's rate yet
         if svc in asof and asof.get(svc) and wk and wk < asof[svc]:
@@ -97,17 +101,17 @@ def oilprice(fuel, carrier, key):
         if wk:
             asof[svc] = wk                     # the week this value is for; the app only labels a value with a week it knows
     day = fuel.setdefault("oilprice_day", {})
-    if day.get(carrier) == today:
+    if not fill_only and day.get(carrier) == today:
         return len(rows or [])                 # the weekly history is read once a day; the free plan has a daily request cap
     r = requests.get(base + "/history", params={"service_level": levels.get("ground", "ground"), "per_page": 100}, headers=hdr, timeout=20)
     r.raise_for_status()
     hist = r.json().get("data", {}).get("history", [])
-    if not hist:
+    if not hist and not fill_only:
         raise RuntimeError("the service returned no weekly history")
     h = fuel.setdefault("hist", {}).setdefault(carrier, {})
     for w in hist:
-        h[w["effective_date"][:10]] = float(w["surcharge_percent"])
-        h2.setdefault("ground", {})[w["effective_date"][:10]] = float(w["surcharge_percent"])
+        put(h, w["effective_date"][:10], float(w["surcharge_percent"]))
+        put(h2.setdefault("ground", {}), w["effective_date"][:10], float(w["surcharge_percent"]))
     got = ["ground"]
     for svc, raw in levels.items():            # air and the international services: a miss on one never fails the rest
         if svc == "ground":
@@ -117,12 +121,13 @@ def oilprice(fuel, carrier, key):
             rr.raise_for_status()
             for w in rr.json().get("data", {}).get("history", []):
                 if w.get("surcharge_percent") is not None and w.get("effective_date"):
-                    h2.setdefault(svc, {})[w["effective_date"][:10]] = float(w["surcharge_percent"])
+                    put(h2.setdefault(svc, {}), w["effective_date"][:10], float(w["surcharge_percent"]))
             got.append(svc)
         except Exception as e:
             print(f"::warning title={carrier} {svc} history::{str(e)[:160]}")
-    day[carrier] = today
-    print(f"{carrier} fuel history: {', '.join(got)}")
+    if not fill_only:
+        day[carrier] = today
+    print(f"{carrier} fuel history{' (filling gaps)' if fill_only else ''}: {', '.join(got)}")
     return len(hist)
 
 
@@ -325,6 +330,13 @@ def carriers(fuel):
     for c in ("UPS", "FedEx"):
         pg = health.get(c) or {}
         if pg.get("via") == "page" and pg.get("ok") and pg.get("latest") and (dt.date.today() - dt.date.fromisoformat(pg["latest"])).days <= 9:
+            today = dt.date.today().isoformat()
+            if key and (fuel.get("oilprice_day") or {}).get(c + " fill") != today:
+                try:                          # once a day, add any week the carrier's page didn't carry (it never replaces the page's figures)
+                    oilprice(fuel, c, key, fill_only=True)
+                    fuel.setdefault("oilprice_day", {})[c + " fill"] = today
+                except Exception as e:
+                    print(f"::warning title={c} fuel gap fill::{str(e)[:160]}")
             continue                          # read from the carrier's own page this week (fuelpages.py): no key needed
         if not key:
             loud(f"OILPRICE_API_KEY is not set, so {c} weekly fuel was NOT updated. Add the secret in GitHub (Settings > Secrets).")
