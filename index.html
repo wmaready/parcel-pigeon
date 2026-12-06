@@ -8400,7 +8400,7 @@ function renderClockList(){
         <span class="rtags">${String(x.c).split(/\s*(?:·|,)\s*/).filter(Boolean).map(c=>logoImg(c,'lgm')||`<span class="rchip ${carCls(c)}">${esc(c)}</span>`).join('')}</span></span>
       <span class="cdn">${cd}</span></summary>
       <div class="drbody">
-      ${x.note?`<p class="note">${esc(x.note)}</p>`:''}${x.fees?`<div class="fees">${x.fees.map(feeDiv).join('')}</div>`:''}
+      ${x.note?`<p class="note">${esc(x.note)}</p>`:''}${(()=>{const F=(x.fees||[]).filter(f=>!(fx&&fx.t==='gri'&&/minimum billable weight|minimum charge/i.test(String(f[1]))));return F.length?`<div class="fees">${F.map(feeDiv).join('')}</div>`:''})()}
       ${st.map(s=>`<button class="storylink" data-open="${s.id}">${esc(s.title)}<small>${IMPACT[s.imp].w} · ${esc(s.plain)}</small></button>`).join('')}</div></details>`};
   const live=DATES.filter(x=>dn(x)<0&&x.end&&daysTo(x.end)>=0);
   const just=DATES.filter(x=>dn(x)<0&&dn(x)>=-2&&!live.includes(x));
@@ -10081,7 +10081,7 @@ function oneOfEach(){let changed=false;
         const same=x=>{const xi=new Set([...idsOf(x.c),...mentions(x.w)]);return own.size?[...xi].some(i=>own.has(i)):!xi.size};
         const near=DATES.find(x=>x.d<=d.d&&d.d<=(x.end||x.d)&&same(x)&&sameLabel(x.w,d.w)&&x.imp===(d.imp||'up'));
         if(near){near.news=near.news||[];if(!near.news.includes(n.id))near.news.push(n.id)}
-        else DATES.push({id:'x'+n.id+i,d:d.d,w:d.w,c:(storyCars(n).length?storyCars(n):n.c).join(' · '),imp:d.imp||'up',news:[n.id],...(d.fx&&d.fx.t?{fx:d.fx}:{}),...(Array.isArray(d.fees)&&d.fees.length?{fees:d.fees}:{})})})});
+        else DATES.push({id:'x'+n.id+i,d:d.d,w:d.w,c:(()=>{const all=storyCars(n).length?storyCars(n):n.c,m=new Set([...mentions(d.w||''),...(d.fx&&d.fx.car?[logoId(d.fx.car)]:[])]),own=all.filter(c=>m.has(logoId(c)));return (own.length?own:all).join(' · ')})(),imp:d.imp||'up',news:[n.id],...(d.fx&&d.fx.t?{fx:d.fx}:{}),...(Array.isArray(d.fees)&&d.fees.length?{fees:d.fees}:{})})})});
     DATES.sort((a,b)=>a.d.localeCompare(b.d))}
   if(fuel&&fuel.hist){['UPS','FedEx'].forEach(c=>{if(fuel.hist[c])Object.assign(FUEL.hist[c],fuel.hist[c])});
     if(fuel.hist.OnTrac)Object.assign(FUEL.ontracHist,fuel.hist.OnTrac);
