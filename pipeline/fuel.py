@@ -50,29 +50,56 @@ def dhl_express(fuel):
     return len(rows)
 
 
+def _svc_key(name):
+    """OilPriceAPI's service level -> the key this app stores it under (ground, air, intlExport, intlImport, intlGround)."""
+    n = (name or "").lower().replace("-", "_").replace(" ", "_")
+    if "international" in n or n.startswith("intl"):
+        if "export" in n: return "intlExport"
+        if "import" in n: return "intlImport"
+        if "ground" in n: return "intlGround"
+        return None
+    if "ground" in n: return "ground"
+    if "air" in n or "express" in n: return "air"
+    return None
+
+
 def oilprice(fuel, carrier, key):
+    """One call for every service level (ground, air, international export / import / ground), and each level's weekly
+    history once a day. Weeks already posted for next Monday are kept as upcoming weeks, never shown as this week's rate."""
     base = f"https://api.oilpriceapi.com/v1/fuel-surcharge/parcel/{carrier.lower()}"
     hdr = {"Authorization": f"Token {key}"}
     import requests
+    today = dt.date.today().isoformat()
     r = requests.get(base + "/latest", headers=hdr, timeout=20)
     r.raise_for_status()                      # a 401/403/500 is a failure, not an empty week
     latest = r.json().get("data", {})
     cur = fuel.setdefault("current", {}).setdefault(carrier, {})
     asof = fuel.setdefault("asof", {}).setdefault(carrier, {})
+    h2 = fuel.setdefault("hist2", {}).setdefault(carrier, {})
     rows = latest.get("service_levels", latest if isinstance(latest, list) else []) if isinstance(latest, dict) else latest
+    levels = {}                               # this app's key -> OilPriceAPI's own service_level name
     for row in rows or []:
-        name = (row.get("service_level") or row.get("name") or "").lower()
+        raw = row.get("service_level") or row.get("name") or ""
         val = row.get("surcharge_percent")
         wk = str(row.get("effective_date") or (latest.get("effective_date") if isinstance(latest, dict) else "") or "")[:10]
-        if val is None: continue
-        svc = "ground" if "ground" in name and "international" not in name else \
-              "air" if ("air" in name or "express" in name) and "international" not in name else None
-        if not svc or (svc == "air" and "air" in cur and asof.get("air") and wk and wk < asof["air"]):
+        svc = _svc_key(raw)
+        if svc and raw:
+            levels[svc] = raw
+        if val is None or not svc:
             continue
+        if wk:
+            h2.setdefault(svc, {})[wk] = float(val)          # every posted week is kept, including an upcoming one
+        if wk and wk > today:
+            continue                                         # not this week's rate yet
+        if svc in asof and asof.get(svc) and wk and wk < asof[svc]:
+            continue                                         # never step back to an older week
         cur[svc] = float(val)                  # each run replaces the value (it used to keep the first air value forever)
         if wk:
             asof[svc] = wk                     # the week this value is for; the app only labels a value with a week it knows
-    r = requests.get(base + "/history", params={"service_level": "ground"}, headers=hdr, timeout=20)
+    day = fuel.setdefault("oilprice_day", {})
+    if day.get(carrier) == today:
+        return len(rows or [])                 # the weekly history is read once a day; the free plan has a daily request cap
+    r = requests.get(base + "/history", params={"service_level": levels.get("ground", "ground"), "per_page": 100}, headers=hdr, timeout=20)
     r.raise_for_status()
     hist = r.json().get("data", {}).get("history", [])
     if not hist:
@@ -80,6 +107,22 @@ def oilprice(fuel, carrier, key):
     h = fuel.setdefault("hist", {}).setdefault(carrier, {})
     for w in hist:
         h[w["effective_date"][:10]] = float(w["surcharge_percent"])
+        h2.setdefault("ground", {})[w["effective_date"][:10]] = float(w["surcharge_percent"])
+    got = ["ground"]
+    for svc, raw in levels.items():            # air and the international services: a miss on one never fails the rest
+        if svc == "ground":
+            continue
+        try:
+            rr = requests.get(base + "/history", params={"service_level": raw, "per_page": 100}, headers=hdr, timeout=20)
+            rr.raise_for_status()
+            for w in rr.json().get("data", {}).get("history", []):
+                if w.get("surcharge_percent") is not None and w.get("effective_date"):
+                    h2.setdefault(svc, {})[w["effective_date"][:10]] = float(w["surcharge_percent"])
+            got.append(svc)
+        except Exception as e:
+            print(f"::warning title={carrier} {svc} history::{str(e)[:160]}")
+    day[carrier] = today
+    print(f"{carrier} fuel history: {', '.join(got)}")
     return len(hist)
 
 

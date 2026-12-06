@@ -8622,10 +8622,13 @@ const fuelNow=i=>fuelCur(i);
 const swatch=s=>`<svg width="24" height="8" aria-hidden="true" style="vertical-align:middle;margin-right:6px"><line x1="0" x2="24" y1="4" y2="4" stroke="${s.c}" stroke-width="${s.w||2.5}" stroke-dasharray="${s.d}"/></svg>`;
 
 function renderFuel(){
-  // each carrier's own week; one line when they agree, amber when a week is more than 8 days old
-  const G=[['UPS',1],['FedEx',2],['OnTrac',3]].map(([c,i])=>[c,(fuelCur(i)||[])[0]]).filter(x=>x[1]),am=d=>fuelOld(d)?' class="fstale"':'';
-  $('fuelEff').innerHTML=!G.length?'':G.every(x=>x[1]===G[0][1])?`<span${am(G[0][1])}>${esc(fuelWkTxt(G[0][1],true))}</span>`
-    :'Latest posted week: '+G.map(([c,d])=>`<span${am(d)}>${esc(c)} ${esc(fmtD(d))}${fuelOld(d)?' (last confirmed)':''}</span>`).join(' · ');
+  // each carrier's own week; one line when they agree: the Monday-to-Sunday span being billed now, and when the next rates start
+  const G=[['UPS',1],['FedEx',2],['OnTrac',3]].map(([c,i])=>[c,(fuelCur(i)||[])[0]]).filter(x=>x[1]);
+  const wd={weekday:'short',month:'short',day:'numeric'},span=d=>`${fmtD(d,wd)} – ${fmtD(addDays(d,6),wd)}`;
+  $('fuelEff').innerHTML=!G.length?'':G.every(x=>x[1]===G[0][1])?(addDays(G[0][1],6)<TODAY
+      ?`<span>Last posted week · ${esc(span(G[0][1]))}</span> · <span>This week's rates are not posted yet</span>`
+      :`<span>This week · ${esc(span(G[0][1]))}</span> · <span>Next rates start ${esc(fmtD(addDays(G[0][1],7),wd))}</span>`)
+    :'Latest posted week: '+G.map(([c,d])=>`<span>${esc(c)} ${esc(span(d))}</span>`).join(' · ');
   const h=$('fuelNowH');if(h)h.textContent='Latest rates';
   renderFuelNotice();renderFuelNow();renderFuelChart();
 }
