@@ -2822,6 +2822,32 @@ details.chg[open]>summary{border-bottom:1px solid var(--grid)}
 .chgv .chg-b::before{content:"Before"}.chgv .chg-a::before{content:"Now"}
 .chg-new{font:600 10px/1 var(--font-mono);text-transform:uppercase;letter-spacing:.05em;color:var(--accent)}
 
+/* Fuel cards: three weeks at a glance (Dec 2026) */
+.fcard{--cc:var(--ink-2)}.fcard.c-ups{--cc:var(--ups)}.fcard.c-fdx{--cc:var(--fdx)}.fcard.c-ontrac{--cc:var(--ontrac)}.fcard.c-dhl{--cc:var(--dhl)}.fcard.c-dsl{--cc:#E8EDF2}.fcard.c-jet{--cc:#5BB8E8}.fcard.c-oil{--cc:#C4A57B}
+.fwl{padding:12px 14px 0;font-family:var(--font-mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2)}
+.fw3{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:6px;padding:6px 10px 6px}
+.fwc{display:flex;flex-direction:column;align-items:center;gap:3px;min-width:0;padding:8px 2px 6px;border-radius:var(--r-md)}
+.fwc.now{background:rgba(255,255,255,.045)}
+.fwv{font-family:var(--font-mono);font-weight:600;font-size:15px;color:var(--ink-2)}.fwc.now .fwv{font-size:var(--fs-xl);line-height:1.1;color:var(--ink)}.fwc.next .fwv{color:var(--ink)}
+.fwb{width:100%;height:64px;display:flex;align-items:flex-end;justify-content:center}
+.fwb i{display:block;width:62%;max-width:46px;height:var(--h);background:var(--cc);opacity:.38;border-radius:4px 4px 0 0;transform-origin:bottom;animation:fwg .7s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--k)*80ms)}
+.fwc.now .fwb i{opacity:1}
+.fwc.next .fwb i{background:transparent;border:1.5px dashed var(--cc);border-bottom:0;opacity:.9}
+@keyframes fwg{from{transform:scaleY(.04);opacity:0}}
+@media (prefers-reduced-motion:reduce){.fwb i{animation:none}}
+.fwd{font-family:var(--font-mono);font-size:11px;color:var(--ink-2)}
+.fwt{min-height:12px;font-size:9.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-2)}.fwc.now .fwt{color:var(--cc);font-weight:700}
+.fwx{min-height:14px;font-family:var(--font-mono);font-size:11px;color:var(--ink-2)}.fwx.up{color:var(--up)}.fwx.down{color:var(--down)}
+.fcard .fsvc{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:4px;padding:10px 14px;border-top:1px solid var(--grid)}
+.fsv2{display:inline-flex;align-items:baseline;gap:6px;font-size:13px}.fsv2 small{font-size:12px;color:var(--ink-2)}.fsv2 b{font-family:var(--font-mono);font-weight:600}
+.fsv2 em{font-style:normal;font-family:var(--font-mono);font-size:11px}.fsv2 em.up{color:var(--up)}.fsv2 em.down{color:var(--down)}.fsv2 em.nx{color:var(--ink-2)}
+.fexp b.up{color:var(--up)}.fexp b.down{color:var(--down)}
+/* Fuel tab tidy (Dec 2026): old dates read quietly; the chart keeps three ranges and the main lines */
+.fstale,.fwk.fstale,.fwkl.fstale{color:inherit}
+#fcRange [data-r="ytd"],#fcRange [data-r="custom"],#fcCustom{display:none!important}
+.fcmore{border-style:dashed;color:var(--ink-2)}
+#fcSeries.chips,#fcSeries{justify-content:flex-start!important}
+.fcards>.fcard{display:flex;flex-direction:column}.fcards>.fcard .fexp{margin-top:auto}
 /* Fuel tab: the numbers only (Dec 2026) — the written summary and notice above the rate cards are gone */
 #fuelSum,#fuelNotice{display:none!important}
 </style>
@@ -2958,8 +2984,7 @@ details.chg[open]>summary{border-bottom:1px solid var(--grid)}
       <p class="fsum" id="fuelSum"></p>
       <div id="fuelNotice"></div>
       <div class="fcards" id="fuelNow"></div>
-      <div id="fuelSrcs"></div>
-      <details class="about pb"><summary>How to read this</summary><p>Fuel surcharges are a percentage of transportation charges. Changes are in percentage points (diesel in dollars). Red means fuel costs went up, green means they went down. "—" means no published rate for that week.</p></details></div>
+      <details class="about pb"><summary>Sources and how to read this</summary><div id="fuelSrcs"></div><p>Fuel surcharges are a percentage of transportation charges. Changes are in percentage points (diesel in dollars). Each card shows the last three weeks, with this week lit and the week already posted ahead as a dashed bar. Bars show the shape of those weeks, not a scale from zero. Red means fuel costs went up, green means they went down. "—" means no published rate for that week.</p></details></div>
     <div class="panel"><div class="ph"><h2 id="fcTitle">Fuel surcharge over time</h2></div>
       <div class="pb fctl">
         <div class="seg" id="fcRange" role="group" aria-label="Time range"><button data-r="w12">12 wks</button><button data-r="ytd">This year</button><button data-r="y1">1 year</button><button data-r="all">Since 2017</button><button data-r="custom">Custom</button></div>
@@ -3478,7 +3503,7 @@ const LONG={UPS:[],FedEx:[],OnTrac:[]}, JAN={};
 const fuelCur=i=>FUELDB.filter(r=>r[0]<=TODAY&&r[i]!=null).at(-1)||null;
 const fuelNext=i=>FUELDB.find(r=>r[0]>TODAY&&r[i]!=null)||null;
 const fuelOld=d=>!d||(T0(TODAY)-T0(d))/864e5>8;
-const fuelWkTxt=(d,cap)=>d?(fuelOld(d)?(cap?'L':'l')+'ast confirmed week of ':(cap?'W':'w')+'eek of ')+fmtD(d,{month:'short',day:'numeric',year:'numeric'}):'';
+const fuelWkTxt=(d,cap)=>d?(cap?'W':'w')+'eek of '+fmtD(d,{month:'short',day:'numeric',year:'numeric'}):'';
 function fuelSync(){FUEL.wk={};
   Object.entries(FCOL).forEach(([c,m])=>{FUEL.current[c]=FUEL.current[c]||{};FUEL.wk[c]={};Object.entries(m).forEach(([k,i])=>{const r=fuelCur(i);if(r){FUEL.current[c][k]=r[i];FUEL.wk[c][k]=r[0]}})});
   const g=['UPS','FedEx','OnTrac'].map(c=>FUEL.wk[c].ground).filter(Boolean).sort();if(g.length)FUEL.eff=g.at(-1);
@@ -8582,6 +8607,8 @@ const oilNow=k=>OILDB[k].at(-1);
 const oilWk=k=>{const a=OILDB[k],n=a.at(-1),p=a.at(-2);return p&&T0(n[0])-T0(p[0])<=8*864e5?n[1]-p[1]:null};
 const oilYago=k=>{const a=OILDB[k],t=T0(a.at(-1)[0])-364*864e5;let b=null;a.forEach(r=>{const d=Math.abs(T0(r[0])-t);if(d<=20*864e5&&(!b||d<b[0]))b=[d,r[1]]});return b?a.at(-1)[1]-b[1]:null};
 let fc={range:'y1',on:['ups-g','fdx-g'],dsl:true,jet:false};
+const FC_MORE=['ups-a','fdx-a','ups-i','fdx-i','jet'];
+const fcMoreOpen=()=>fc.more===undefined?(FC_MORE.some(k=>k==='jet'?fc.jet:fc.on.includes(k))):!!fc.more;
 try{const s=JSON.parse(store.get('pw-fuelchart2','null'));if(s&&s.range)fc=Object.assign(fc,s)}catch(e){}
 const fcSave=()=>store.set('pw-fuelchart2',JSON.stringify(fc));
 const T0=d=>Date.parse(d+'T00:00:00Z'),isoD=t=>new Date(t).toISOString().slice(0,10);
@@ -8629,28 +8656,51 @@ function renderFuelNow(){
   const chg=(d,unit)=>d==null?'<span class="fchg">—</span>':`<span class="fchg ${d>0?'up':d<0?'down':'flat'}">${d>0?'▲':d<0?'▼':'■'} ${unit==='$'?'$'+Math.abs(d).toFixed(2):Math.abs(d).toFixed(2)}</span>`;
   // a service whose newest week differs from the carrier's ground week says which week it is
   const line=(l,i,g)=>{const n=fuelNow(i);if(!n)return'';const g0=g&&fuelNow(g);
+    if(g0&&g0[0]!==n[0]&&fuelOld(n[0]))return'';   /* a service weeks behind its carrier's ground week is left off, not flagged */
     const prevR=FUELDB.filter(x=>x[0]<n[0]&&x[i]!=null).at(-1),prev=prevR&&T0(n[0])-T0(prevR[0])<=8*864e5?prevR[i]:null;
     const ago=fuelAt(i,isoD(T0(n[0])-364*864e5));
-    const wk=g0&&g0[0]!==n[0]?` <small class="fwkl${fuelOld(n[0])?' fstale':''}">${fuelOld(n[0])?'last confirmed ':'week of '}${esc(fmtD(n[0]))}</small>`:'';
+    const wk=g0&&g0[0]!==n[0]?` <small class="fwkl">week of ${esc(fmtD(n[0]))}</small>`:'';
     return `<div class="frow"><span class="fsv">${l}${wk}</span><b class="fval">${pct(n[i])}</b>${chg(prev==null?null:n[i]-prev)}${chg(ago==null?null:n[i]-ago)}</div>`};
-  const hd=(u)=>`<div class="frow fhd"><span></span><span>${u||'Now'}</span><span>1 wk</span><span>1 yr</span></div>`;
   // when to expect the next rate: UPS, FedEx and OnTrac reset every Monday (set by fuel prices two weeks earlier)
   const dow=new Date(TODAY+'T12:00:00').getDay(),nextMon=addDays(TODAY,dow===1?7:(8-dow)%7||7);
-  // the next posted week, shown apart from the current one (never mixed into "now")
-  const expect=i=>{const nx=fuelNext(i);
-    return `<div class="fexp"><span>New rate every Monday</span><b>${nx?`${fmtD(nx[0],{weekday:'short',month:'short',day:'numeric'})}: ${pct(nx[i])} posted`:`Next: ${fmtD(nextMon,{weekday:'short',month:'short',day:'numeric'})}`}</b></div>`};
   const src=(u,l)=>`<a class="lbl fsrc" href="${escU(u)}" target="_blank" rel="noopener" title="Open the official source">${l} ↗</a>`;
-  const card=(c,cls,rows,ex,u,g)=>{const w=g&&fuelNow(g);
-    return `<div class="fcard ${cls}"><div class="fch"><span class="car ${cls}">${logoImg(c,'lgx')}${c}</span>${u?src(u,'Official rates'):''}</div>${w?`<div class="fwk${fuelOld(w[0])?' fstale':''}">${esc(fuelWkTxt(w[0],true))}</div>`:''}${hd()}${rows}${ex||''}</div>`};
-  const dn=DIESEL.at(-1),dp=DIESEL.at(-2);
+  const f2=x=>x.toFixed(2),d2=x=>'$'+x.toFixed(2),pp=x=>pct(x);
+  // Three weeks at a glance: a bar per week (this week lit, earlier weeks dimmer), then the week already posted ahead as a dashed bar.
+  // Bars show the shape of those weeks, not a scale from zero.
+  const dl=(d,fd)=>`<div class="fwx ${d==null||!d?'':d>0?'up':'down'}">${d==null?'':!d?'■ '+fd(0):(d>0?'▲ ':'▼ ')+fd(Math.abs(d))}</div>`;
+  const wkRow=(label,cols,fv,fd)=>{const vs=cols.map(c=>c.v).filter(v=>v!=null),lo=Math.min(...vs),hi=Math.max(...vs),sp=hi-lo;
+    return `<div class="fwl">${label}</div><div class="fw3" style="--n:${cols.length}">`+cols.map((c,k)=>{
+      const pv=k?cols[k-1].v:null,d=c.v!=null&&pv!=null?c.v-pv:null,h=c.v==null?30:Math.round(26+(sp?(c.v-lo)/sp:.5)*60);
+      return `<div class="fwc ${c.s}"><div class="fwv">${c.v==null?'—':fv(c.v)}</div><div class="fwb"><i style="--h:${h}%;--k:${k}"></i></div><div class="fwd">${esc(fmtD(c.d))}</div><div class="fwt">${c.s==='now'?'Now':c.s==='next'?(c.v==null?'Not posted':'Next'):''}</div>${dl(d,fd)}</div>`}).join('')+'</div>'};
+  const yoy=(d,unit,fd)=>d==null?'<b></b>':`<b class="${d>0?'up':d<0?'down':''}">${d>0?'▲':d<0?'▼':'■'} ${fd(Math.abs(d))}${unit} vs a year ago</b>`;
+  const foot=(l,r)=>`<div class="fexp"><span>${l}</span>${r}</div>`;
+  const sv=(l,v,ch,fd,nx)=>`<span class="fsv2"><small>${l}</small><b>${v}</b>${ch!=null&&ch!==0?`<em class="${ch>0?'up':'down'}">${ch>0?'▲':'▼'} ${fd(Math.abs(ch))}</em>`:''}${nx||''}</span>`;
+  // the carriers: ground is the centerpiece; air and international sit beside it
+  const gcols=gi=>{const past=FUELDB.filter(r=>r[0]<=TODAY&&r[gi]!=null).slice(-3),nx=fuelNext(gi);
+    return past.map((r,k)=>({d:r[0],v:r[gi],s:k===past.length-1?'now':'past'})).concat([{d:nx?nx[0]:nextMon,v:nx?nx[gi]:null,s:'next'}])};
+  const svc=(l,i,g)=>{const n=fuelNow(i),g0=fuelNow(g);if(!n||(g0&&g0[0]!==n[0]&&fuelOld(n[0])))return'';   // a service weeks behind ground is left off, not flagged
+    const pr=FUELDB.filter(x=>x[0]<n[0]&&x[i]!=null).at(-1),ch=pr&&T0(n[0])-T0(pr[0])<=8*864e5?n[i]-pr[i]:null,nx=fuelNext(i);
+    return sv(l,pct(n[i]),ch,f2,nx?`<em class="nx">▸ ${pct(nx[i])} ${esc(fmtD(nx[0]))}</em>`:'')};
+  const card=(c,cls,gi,svcs,u)=>{const n=fuelNow(gi);if(!n)return'';const ago=fuelAt(gi,isoD(T0(n[0])-364*864e5));
+    return `<div class="fcard ${cls}"><div class="fch"><span class="car ${cls}">${logoImg(c,'lgx')}${c}</span>${u?src(u,'Official rates'):''}</div>${wkRow('Ground',gcols(gi),pp,f2)}${svcs?`<div class="fsvc">${svcs}</div>`:''}${foot('New rate every Monday',yoy(ago==null?null:n[gi]-ago,' pts',f2))}</div>`};
+  const dhl=()=>{const ks=Object.keys(DHLFUEL).sort(),past=ks.filter(k=>k<=TODAY).slice(-3),next=ks.filter(k=>k>TODAY);if(!past.length)return'';
+    const now=past.at(-1),cols=past.map((k,i)=>({d:k,v:DHLFUEL[k][0],s:i===past.length-1?'now':'past'})).concat([{d:next[0]||nextMon,v:next[0]?DHLFUEL[next[0]][0]:null,s:'next'}]);
+    const yk=ks.filter(k=>k<=addDays(now,-357)).at(-1),pv=past.length>1?DHLFUEL[now][1]-DHLFUEL[past.at(-2)][1]:null;
+    const imp=sv('Import',pct(DHLFUEL[now][1]),pv,f2,next[0]?`<em class="nx">▸ ${pct(DHLFUEL[next[0]][1])} ${esc(fmtD(next[0]))}</em>`:'');
+    return `<div class="fcard c-dhl"><div class="fch"><span class="car c-dhl">${logoImg('DHL Express','lgx')}DHL Express</span>${src(DHL_SRC,'Official rates')}</div>${wkRow('Export',cols,pp,f2)}<div class="fsvc">${imp}</div>${foot(next[1]?`Also posted: ${esc(fmtD(next[1]))} ${pct(DHLFUEL[next[1]][0])} export`:'New rate every Monday',yoy(yk?DHLFUEL[now][0]-DHLFUEL[yk][0]:null,' pts',f2))}</div>`};
+  // the fuel prices the surcharges follow: the last three weekly readings
+  const mcols=pts=>pts.map((r,k)=>({d:r[0],v:r[1],s:k===pts.length-1?'now':'past'}));
+  const mcard=(title,cls,head,label,pts,fv,more,left,ya)=>`<div class="fcard ${cls}"><div class="fch"><span class="car">${title}</span>${head}</div>${wkRow(label,mcols(pts),fv,d2)}${more?`<div class="fsvc">${more}</div>`:''}${foot(left,yoy(ya,'',d2))}</div>`;
+  const dn=DIESEL.at(-1),jt=oilNow('jet'),wt=oilNow('wti'),br=oilNow('brent'),brp=OILDB.brent.at(-2);
+  const oh=k=>`<a class="lbl fsrc" href="${OIL_SRC}" target="_blank" rel="noopener">EIA · ${fmtD(oilNow(k)[0])} ↗</a>`;
   $('fuelNow').innerHTML=
-    card('UPS','c-ups',line('Ground',1,1)+line('Domestic air',4,1)+line('Intl export',7,1),expect(1),FUEL_SRCS.UPS,1)+
-    card('FedEx','c-fdx',line('Ground',2,2)+line('Domestic air',5,2)+line('Intl export',8,2),expect(2),FUEL_SRCS.FedEx,2)+
-    card('OnTrac','c-ontrac',line('Ground',3,3),expect(3),FUEL_SRCS.OnTrac,3)+dhlCard(chg,hd)+
-    `<div class="fcard c-dsl"><div class="fch"><span class="car">Diesel</span>${src(FUEL_SRCS.diesel,'EIA · '+fmtD(dn[0]))}</div>${hd('$/gal')}<div class="frow"><span class="fsv">U.S. average</span><b class="fval">$${dn[1].toFixed(2)}</b>${chg(dp?dn[1]-dp[1]:null,'$')}${chg(dn[1]-DIESEL_YAGO.v,'$')}</div></div>`+
-    `<div class="fcard c-jet"><div class="fch"><span class="car">Jet fuel</span><a class="lbl fsrc" href="${OIL_SRC}" target="_blank" rel="noopener">EIA · ${fmtD(oilNow('jet')[0])} ↗</a></div>${hd('$/gal')}<div class="frow"><span class="fsv">U.S. Gulf Coast</span><b class="fval">$${oilNow('jet')[1].toFixed(2)}</b>${chg(oilWk('jet'),'$')}${chg(oilYago('jet'),'$')}</div><p class="fnote">The index UPS and FedEx domestic air and international fuel surcharges are set from.</p></div>`+
-    `<div class="fcard c-oil"><div class="fch"><span class="car">Crude oil</span><a class="lbl fsrc" href="${OIL_SRC}" target="_blank" rel="noopener">EIA · ${fmtD(oilNow('wti')[0])} ↗</a></div>${hd('$/bbl')}${['wti','brent'].map(k=>`<div class="frow"><span class="fsv">${k==='wti'?'WTI':'Brent'}</span><b class="fval">$${oilNow(k)[1].toFixed(2)}</b>${chg(oilWk(k),'$')}${chg(oilYago(k),'$')}</div>`).join('')}<p class="fnote">Crude sets the cost of diesel and jet fuel, so it moves first. The 1 yr change compares with the monthly average a year earlier.</p></div>`;
-  $('fuelSrcs')&&($('fuelSrcs').innerHTML='<details class="fsrcd"><summary>Sources</summary><div class="fsrcs">'+FUEL_SRC_LIST.map(([l,u])=>`<a href="${escU(u)}" target="_blank" rel="noopener">${l} ↗</a>`).join('')+'</div></details>');
+    card('UPS','c-ups',1,svc('Domestic air',4,1)+svc('Intl export',7,1),0,FUEL_SRCS.UPS)+
+    card('FedEx','c-fdx',2,svc('Domestic air',5,2)+svc('Intl export',8,2),0,FUEL_SRCS.FedEx)+
+    card('OnTrac','c-ontrac',3,'',0,FUEL_SRCS.OnTrac)+dhl()+
+    mcard('Diesel','c-dsl',src(FUEL_SRCS.diesel,'EIA · '+fmtD(dn[0])),'U.S. average $/gal',DIESEL.slice(-3),d2,'','Sets ground fuel ~2 weeks later',dn[1]-DIESEL_YAGO.v)+
+    mcard('Jet fuel','c-jet',oh('jet'),'U.S. Gulf Coast $/gal',OILDB.jet.slice(-3),d2,'','Sets air and intl fuel',oilYago('jet'))+
+    mcard('Crude oil','c-oil',oh('wti'),'WTI $/bbl',OILDB.wti.slice(-3),d2,sv('Brent',d2(br[1]),brp?br[1]-brp[1]:null,d2,''),'Moves first',oilYago('wti'));
+  $('fuelSrcs')&&($('fuelSrcs').innerHTML='<div class="fsrcs">'+FUEL_SRC_LIST.map(([l,u])=>`<a href="${escU(u)}" target="_blank" rel="noopener">${l} ↗</a>`).join('')+'</div>');
   const u=fuelNow(1),f=fuelNow(2),ua=fuelAt(1,isoD(T0(u[0])-364*864e5)),fa=fuelAt(2,isoD(T0(f[0])-364*864e5));
   const hl=(a,b)=>`${Math.abs(a-b).toFixed(2)} points ${a>=b?'higher':'lower'} than a year ago (${pct(b)})`;
   const wk=d=>`<span${fuelOld(d)?' class="fstale"':''}>${esc(fuelWkTxt(d))}</span>`;
@@ -8667,9 +8717,10 @@ function fcSetWin(a,b){fc.range='custom';fc.from=a;fc.to=b}
 function niceStep(span,n=5){const t=span/n,m=Math.pow(10,Math.floor(Math.log10(t)));return [1,2,2.5,5,10].map(k=>k*m).find(k=>k>=t)||10*m}
 function renderFuelChart(){
   document.querySelectorAll('#fcRange button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.r===fc.range));
-  $('fcSeries').innerHTML=FSER.map(s=>`<button class="chip" data-s="${s.k}" aria-pressed="${fc.on.includes(s.k)}">${swatch(s)}${s.l}</button>`).join('')+
-    `<button class="chip" data-s="dsl" aria-pressed="${fc.dsl}">${swatch(DSL_SER)}Diesel $/gal</button>`+
-    `<button class="chip" data-s="jet" aria-pressed="${fc.jet}">${swatch(JET_SER)}Jet fuel $/gal</button>`;
+  {const mo=fcMoreOpen(),chip=s=>`<button class="chip" data-s="${s.k}" aria-pressed="${s.k==='jet'?fc.jet:s.k==='dsl'?fc.dsl:fc.on.includes(s.k)}">${swatch(s)}${s.l}</button>`;
+   $('fcSeries').innerHTML=FSER.filter(s=>!FC_MORE.includes(s.k)).map(chip).join('')+chip(DSL_SER)+
+    (mo?FSER.filter(s=>FC_MORE.includes(s.k)).map(chip).join('')+chip(JET_SER):'')+
+    `<button class="chip fcmore" data-s="more" aria-expanded="${mo}">${mo?'Fewer lines':'More lines'}</button>`}
   const [s0,s1]=fcWin(),rows=FUELDB.filter(r=>r[0]>=s0&&r[0]<=s1);
   // the two dates always show the window on the chart, however it was set (a preset, the strip, or typing here)
   {const f=$('fcFrom'),t=$('fcTo');[f,t].forEach(i=>{i.min=FUELDB[0][0];i.max=FUEL.eff});
@@ -8767,7 +8818,7 @@ function fcBrush(s0,s1){const el=$('fcBrush');if(!el)return;const lo=FUELDB[0][0
   el.addEventListener('keydown',e=>{if(!e.target.closest('svg')||!/^Arrow(Left|Right)$/.test(e.key))return;e.preventDefault();const [s0,s1]=fcWin(),d=(e.key==='ArrowLeft'?-7:7)*864e5;
     if(e.shiftKey)fcSetWin(s0,isoD(Math.max(T0(s0)+FC_MIN*864e5,T0(s1)+d)));else fcSetWin(isoD(T0(s0)+d),isoD(T0(s1)+d));fcSave();renderFuelChart();el.querySelector('svg').focus()})})();
 $('fcSeries').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(!b)return;const k=b.dataset.s;
-  if(k==='dsl')fc.dsl=!fc.dsl;else if(k==='jet')fc.jet=!fc.jet;else fc.on=fc.on.includes(k)?fc.on.filter(x=>x!==k):[...fc.on,k];
+  if(k==='more')fc.more=!fcMoreOpen();else if(k==='dsl')fc.dsl=!fc.dsl;else if(k==='jet')fc.jet=!fc.jet;else fc.on=fc.on.includes(k)?fc.on.filter(x=>x!==k):[...fc.on,k];
   fcSave();renderFuelChart()});
 window.addEventListener('resize',()=>{clearTimeout(window._rz);window._rz=setTimeout(renderFuelChart,200)});
 // "The fuel bill on one package": the fuel surcharge on a $12 UPS Ground charge, built up year by year
