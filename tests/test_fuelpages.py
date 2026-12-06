@@ -66,3 +66,17 @@ def test_a_failed_page_is_loud_and_keeps_what_is_on_file(data_dir, capsys):
     assert f["health"]["FedEx"]["ok"] and not f["health"]["UPS"]["ok"] and f["health"]["UPS"]["last_ok"] == "2026-10-20T01:00Z"
     assert f["hist"]["UPS"] == {"2026-10-19": 29.25}                                   # nothing overwritten
     assert "::warning title=UPS fuel page::" in capsys.readouterr().out
+
+
+def test_fedex_rows_printed_without_a_comma_after_the_day_are_read():
+    """FedEx's history page prints some weeks as 'Nov. 23 2026–Nov. 29, 2026'; those weeks were being skipped."""
+    import fuelpages
+    text = "\n".join([
+        "Nov. 23 2026–Nov. 29, 2026 | 29.50% | 31.75% | $0.704 per lb. | 42.00%",
+        "Nov. 16, 2026–Nov. 22, 2026 | 30.00% | 32.00% | $0.708 per lb. | 42.50%",
+        "Nov. 9 2026–Nov. 15, 2026 | 30.50% | 34.00% | $0.740 per lb. | 44.75%",
+        "Nov. 2, 2026–Nov. 8, 2026 | 29.25% | 33.25% | $0.730 per lb. | 45.75%"])
+    w = fuelpages.fedex_weeks(text)
+    assert sorted(w) == ["2026-11-02", "2026-11-09", "2026-11-16", "2026-11-23"]
+    assert w["2026-11-23"] == {"ground": 29.5, "air": 31.75, "intl": 42.0}
+    assert w["2026-11-09"]["intl"] == 44.75
