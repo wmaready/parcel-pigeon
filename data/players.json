@@ -4265,55 +4265,35 @@
    "enriched": "2026-12-05"
   },
   {
-   "id": "arinvestments",
-   "n": "A&R Investments",
-   "realm": "capital",
-   "own": null,
-   "tk": null,
-   "parent": null,
-   "hq": null,
-   "yr": null,
-   "s": "Investor in the consortium that completed the deal",
-   "al": [],
-   "src": "https://theloadstar.com/fedexs-inpost-bet-shows-last-mile-delivery-problem-needs-a-solution/",
-   "auto": true,
-   "pending": true,
-   "added": "2026-11-20",
-   "story": "ac4e823ba2952"
-  },
-  {
-   "id": "shipduo",
-   "n": "Shipduo",
-   "realm": "software",
-   "own": null,
-   "tk": null,
-   "parent": null,
-   "hq": null,
-   "yr": null,
-   "s": "Shipping software offering rate comparison, parcel and LTL booking, invoice auditing and a shipping API",
-   "al": [],
-   "src": "https://www.freightwaves.com/news/shipduo-is-building-shipping-into-business-software-and-ai-workflows-to-save-users-time-and-money",
-   "auto": true,
-   "pending": true,
-   "added": "2026-12-04",
-   "story": "a2548991b33f0"
-  },
-  {
    "id": "priority1",
    "n": "Priority1",
-   "realm": "software",
-   "own": null,
+   "realm": "3pl",
+   "own": "sub",
    "tk": null,
    "parent": null,
-   "hq": null,
-   "yr": null,
-   "s": "Shipping provider named as an alternative businesses may evaluate",
-   "al": [],
-   "src": "https://www.freightwaves.com/news/shipduo-is-building-shipping-into-business-software-and-ai-workflows-to-save-users-time-and-money",
+   "hq": "Little Rock, AR, USA",
+   "yr": "1995",
+   "s": "Priority1 is a privately held, non-asset-based 3PL and freight broker that quotes, books and tracks LTL, truckload and expedited shipments for U.S. shippers through its Cabo TMS and a network of partner carriers.",
+   "al": [
+    "Priority 1 Inc",
+    "Priority-1, Inc."
+   ],
+   "src": "https://www.priority1.com/about-us/",
    "auto": true,
-   "pending": true,
+   "pending": false,
    "added": "2026-12-04",
-   "story": "a2548991b33f0"
+   "story": "a2548991b33f0",
+   "site": "priority1.com",
+   "geo": [
+    -92.29,
+    34.746
+   ],
+   "srcs": [
+    "https://www.priority1.com/about-us/",
+    "https://www.3plogistics.com/product/priority-1-inc/",
+    "https://shippeek.com/carriers/priority1/"
+   ],
+   "enriched": "2026-12-06"
   },
   {
    "id": "ziplineinterna",
@@ -7386,15 +7366,6 @@
    "story": "a4f0361497be8"
   },
   {
-   "a": "arinvestments",
-   "b": "inpost",
-   "k": "acquired",
-   "y": "2026",
-   "t": "A&R Investments joins FedEx-led consortium in InPost deal",
-   "url": "https://theloadstar.com/fedexs-inpost-bet-shows-last-mile-delivery-problem-needs-a-solution/",
-   "story": "ac4e823ba2952"
-  },
-  {
    "a": "ppf",
    "b": "inpost",
    "k": "acquired",
@@ -7875,7 +7846,8 @@
   "yusenlogistics": "2026-12-05",
   "periship": "2026-12-05",
   "nuvizz": "2026-12-05",
-  "inxpress": "2026-12-05"
+  "inxpress": "2026-12-05",
+  "priority1": "2026-12-06"
  },
  "facts": {
   "ups": {
