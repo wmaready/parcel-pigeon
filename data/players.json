@@ -4297,68 +4297,65 @@
   },
   {
    "id": "ziplineinterna",
-   "n": "Zipline International",
+   "n": "Zipline International Inc.",
    "realm": "auto",
-   "own": null,
+   "own": "private",
    "tk": null,
    "parent": null,
-   "hq": null,
-   "yr": null,
-   "s": "Operates electric delivery drones for food, prescriptions and retail products",
-   "al": [],
-   "src": "https://tucson.com/news/local/environment/article_d64bbd9a-476e-437a-931a-02ea9d93c3a1.html",
+   "hq": "South San Francisco, CA, USA",
+   "yr": "2014",
+   "s": "Zipline designs, manufactures and operates autonomous electric delivery drones and runs a drone delivery network for retail, food, grocery and healthcare orders, including home delivery for Walmart in U.S. markets.",
+   "al": [
+    "Romotive",
+    "Zipline",
+    "Zipline International"
+   ],
+   "src": "https://en.wikipedia.org/wiki/Zipline_(drone_delivery_company)",
    "auto": true,
-   "pending": true,
+   "pending": false,
    "added": "2026-12-04",
-   "story": "a724fd578fc5a"
-  },
-  {
-   "id": "arinvestments",
-   "n": "A&R Investments",
-   "realm": "capital",
-   "own": null,
-   "tk": null,
-   "parent": null,
-   "hq": null,
-   "yr": null,
-   "s": "Investment firm that joined the acquiring consortium.",
-   "al": [],
-   "src": "https://wisevoter.com/world/2026/11/30/consortium-completes-inpost-acquisition",
-   "auto": true,
-   "added": "2026-11-30",
-   "story": "a12a0959065db"
-  },
-  {
-   "id": "rockcreekgroup",
-   "n": "Rock Creek Group",
-   "realm": "capital",
-   "own": null,
-   "tk": null,
-   "parent": null,
-   "hq": "Washington, D.C., United States",
-   "yr": null,
-   "s": "Washington, D.C.-based investment firm that led the round.",
-   "al": [],
-   "src": "https://ca.finance.yahoo.com/news/ottawa-delivery-startup-trexity-raises-195004716.html",
-   "auto": true,
-   "added": "2026-12-04",
-   "story": "a95ea2f870f9e"
+   "story": "a724fd578fc5a",
+   "site": "zipline.com",
+   "geo": [
+    -122.408,
+    37.655
+   ],
+   "srcs": [
+    "https://en.wikipedia.org/wiki/Zipline_(drone_delivery_company)",
+    "https://dronelife.com/2026/11/05/zipline-1-5-billion-funding-drone-delivery/",
+    "https://qz.com/zipline-walmart-drone-delivery-valuation-funding-110526"
+   ],
+   "enriched": "2026-12-07"
   },
   {
    "id": "trexity",
    "n": "Trexity",
-   "realm": "regional",
-   "own": null,
+   "realm": "gig",
+   "own": "private",
    "tk": null,
    "parent": "rockcreekgroup",
    "hq": "Ottawa, Canada",
    "yr": "2019",
-   "s": "Ottawa-based delivery startup founded in 2019 that uses independent-contractor couriers.",
-   "al": [],
-   "src": "https://ca.finance.yahoo.com/news/ottawa-delivery-startup-trexity-raises-195004716.html",
+   "s": "Trexity, founded in 2019, helps small local businesses deliver products to customers through a network of independent-contractor couriers in cities across Canada and the U.S.",
+   "al": [
+    "Trexity Inc."
+   ],
+   "src": "https://ca.finance.yahoo.com/news/ottawa-delivery-startup-trexity-raises-195004088.html",
    "auto": true,
    "added": "2026-12-04",
-   "story": "a95ea2f870f9e"
+   "story": "a95ea2f870f9e",
+   "site": "trexity.com",
+   "geo": [
+    -75.697,
+    45.422
+   ],
+   "srcs": [
+    "https://ca.finance.yahoo.com/news/ottawa-delivery-startup-trexity-raises-195004088.html",
+    "https://trexity.com/",
+    "https://dealroom.co/news/179065-trexity-raises-15m-series-a-to-push-last-mile-delivery-across-the-us/"
+   ],
+   "enriched": "2026-12-07",
+   "pending": false
   },
   {
    "id": "unitedairlines",
@@ -7475,33 +7472,6 @@
    "story": "a016a97036acb"
   },
   {
-   "a": "arinvestments",
-   "b": "inpost",
-   "k": "acquired",
-   "y": "2026",
-   "t": "FedEx-led group buys control of InPost",
-   "url": "https://wisevoter.com/world/2026/11/30/consortium-completes-inpost-acquisition",
-   "story": "a12a0959065db"
-  },
-  {
-   "a": "rockcreekgroup",
-   "b": "trexity",
-   "k": "acquired",
-   "y": "2026",
-   "t": "Rock Creek Group leads $15M Trexity Series A",
-   "url": "https://ca.finance.yahoo.com/news/ottawa-delivery-startup-trexity-raises-195004716.html",
-   "story": "a95ea2f870f9e"
-  },
-  {
-   "a": "unitedairlines",
-   "b": "rockcreekgroup",
-   "k": "invested",
-   "y": null,
-   "t": "Backs Rock Creek Group",
-   "url": "https://ca.finance.yahoo.com/news/ottawa-delivery-startup-trexity-raises-195004716.html",
-   "story": "a95ea2f870f9e"
-  },
-  {
    "a": "walmart",
    "b": "ziplineinterna",
    "k": "partner",
@@ -7509,6 +7479,87 @@
    "t": "Walmart and Zipline sign multi-year deal to add 300 delivery sites",
    "url": "https://aviationweek.com/aerospace/advanced-air-mobility/amazon-crash-focuses-attention-drone-delivery-expansion-plans",
    "story": "a48c2bcb13972"
+  },
+  {
+   "a": "ziplineinterna",
+   "b": "walmart",
+   "k": "partner",
+   "y": "2026",
+   "t": "Multi-year national agreement for 300 additional drone delivery sites",
+   "url": "https://qz.com/zipline-walmart-drone-delivery-valuation-funding-110526",
+   "story": "a724fd578fc5a"
+  },
+  {
+   "a": "uber",
+   "b": "ziplineinterna",
+   "k": "invested",
+   "y": "2026",
+   "t": "Participated in $1.5B round",
+   "url": "https://qz.com/zipline-walmart-drone-delivery-valuation-funding-110526",
+   "story": "a724fd578fc5a"
+  },
+  {
+   "a": "tigerglobal",
+   "b": "ziplineinterna",
+   "k": "invested",
+   "y": "2026",
+   "t": "Participated in $1.5B round",
+   "url": "https://qz.com/zipline-walmart-drone-delivery-valuation-funding-110526",
+   "story": "a724fd578fc5a"
+  },
+  {
+   "a": "paradigm",
+   "b": "ziplineinterna",
+   "k": "invested",
+   "y": "2026",
+   "t": "Co-led $1.5B round",
+   "url": "https://techfundingnews.com/zipline-1-5b-raise-21-5b-valuation-walmart-300-sites/",
+   "story": "a724fd578fc5a"
+  },
+  {
+   "a": "layerglobal",
+   "b": "ziplineinterna",
+   "k": "invested",
+   "y": "2026",
+   "t": "Co-led $1.5B round",
+   "url": "https://techfundingnews.com/zipline-1-5b-raise-21-5b-valuation-walmart-300-sites/",
+   "story": "a724fd578fc5a"
+  },
+  {
+   "a": "a16z",
+   "b": "ziplineinterna",
+   "k": "invested",
+   "y": null,
+   "t": "Early investor",
+   "url": "https://sacra.com/c/zipline/",
+   "story": "a724fd578fc5a"
+  },
+  {
+   "a": "rockcreekgroup",
+   "b": "trexity",
+   "k": "invested",
+   "y": "2026",
+   "t": "Led $15M Series A",
+   "url": "https://ca.finance.yahoo.com/news/ottawa-delivery-startup-trexity-raises-195004088.html",
+   "story": "a95ea2f870f9e"
+  },
+  {
+   "a": "unitedairlines",
+   "b": "trexity",
+   "k": "invested",
+   "y": "2026",
+   "t": "Participated in $15M Series A",
+   "url": "https://ca.finance.yahoo.com/news/ottawa-delivery-startup-trexity-raises-195004088.html",
+   "story": "a95ea2f870f9e"
+  },
+  {
+   "a": "trexity",
+   "b": "homedepot",
+   "k": "partner",
+   "y": "2026",
+   "t": "Delivery carrier for Home Depot Canada at 66 Canadian stores",
+   "url": "https://ca.finance.yahoo.com/news/ottawa-delivery-startup-trexity-raises-195004088.html",
+   "story": "a95ea2f870f9e"
   }
  ],
  "moves": [
@@ -7957,7 +8008,9 @@
   "periship": "2026-12-05",
   "nuvizz": "2026-12-05",
   "inxpress": "2026-12-05",
-  "priority1": "2026-12-06"
+  "priority1": "2026-12-06",
+  "ziplineinterna": "2026-12-07",
+  "trexity": "2026-12-07"
  },
  "facts": {
   "ups": {
