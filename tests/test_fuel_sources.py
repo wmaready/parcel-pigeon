@@ -95,6 +95,24 @@ def test_usps_with_no_table_is_an_error(monkeypatch):
         F.usps({})
 
 
+def test_amazon_rate_follows_its_service_guide_table_with_a_week_lag():
+    assert F.amazon_pct(2.90) == 14.50 and F.amazon_pct(3.01) == 14.50 and F.amazon_pct(3.02) == 14.75
+    assert F.amazon_pct(4.69) == 18.00 and F.amazon_pct(5.10) == 19.00          # the guide's own example
+    assert F.amazon_pct(2.50) is None
+    fuel = {"diesel": [["2026-11-30", 5.474]]}
+    F.amazon(fuel)
+    assert fuel["amazon"] == {"2026-12-07": [19.75]}
+
+
+def test_ontrac_west_and_dhl_ecommerce_tables_are_read(monkeypatch):
+    pages = {"west": "<td>December 7, 2026 to December 13, 2026</td><td>27.25%</td><td>November 30, 2026 to December 6, 2026</td><td>28.00%</td>",
+             "dhl": "<p>December 1-31, 2026</p><td>$0.32</td><td>$0.62</td><p>November 1-30, 2026</p><td>$0.32</td><td>$0.60</td>"}
+    monkeypatch.setattr(F, "get", lambda url: R(pages["west" if "west-coast" in url else "dhl"]))
+    fuel = {}
+    assert F.ontrac_west(fuel) == 2 and fuel["ontrac_west"]["2026-12-07"] == [27.25]
+    assert F.dhl_ecom(fuel) == 2 and fuel["dhl_ecom"]["2026-12-01"] == [0.32, 0.62] and fuel["dhl_ecom"]["2026-11-01"] == [0.32, 0.60]
+
+
 # ---------------------------------------------------------------- M&A card stories stay in News (Dec 2026)
 def test_stories_behind_ma_cards_never_age_out(data_dir, monkeypatch):
     import common

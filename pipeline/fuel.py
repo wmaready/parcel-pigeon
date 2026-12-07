@@ -18,15 +18,70 @@ def iso(month, day, year):
     return f"{int(year):04d}-{MONTHS[month]:02d}-{int(day):02d}"
 
 
+def _ontrac_rows(url):
+    text = re.sub(r"<[^>]+>", " ", get(url).text)
+    return re.findall(r"([A-Z][a-z]+) (\d{1,2}), (\d{4}) to [A-Z][a-z]+ \d{1,2}, \d{4}\s*\|?\s*([\d.]+)%", text)
+
+
 def ontrac(fuel):
-    html = get("https://www.ontrac.com/surchargesandrates/").text
-    text = re.sub(r"<[^>]+>", " ", html)
-    rows = re.findall(r"([A-Z][a-z]+) (\d{1,2}), (\d{4}) to [A-Z][a-z]+ \d{1,2}, \d{4}\s*\|?\s*([\d.]+)%", text)
+    rows = _ontrac_rows("https://www.ontrac.com/surchargesandrates/")
     hist = fuel.setdefault("hist", {}).setdefault("OnTrac", {})
     for m, d, y, pct in rows:
         if m in MONTHS:
             hist[iso(m, d, y)] = float(pct)
     return len(rows)
+
+
+def ontrac_west(fuel):
+    """OnTrac's West Coast fuel surcharge: same weekly bands as its national rate, read off EIA West Coast (PADD 5) diesel.
+    Stored as {Monday: [pct]}."""
+    rows = _ontrac_rows("https://www.ontrac.com/west-coast-fuel-surcharge")
+    if not rows:
+        raise ValueError("OnTrac West Coast fuel table not found")
+    out = fuel.setdefault("ontrac_west", {})
+    for m, d, y, pct in rows:
+        if m in MONTHS:
+            out[iso(m, d, y)] = [float(pct)]
+    return len(rows)
+
+
+def dhl_ecom(fuel):
+    """DHL eCommerce sets its fuel surcharge monthly, in dollars per pound (domestic from EIA diesel, international from Gulf Coast
+    jet fuel, each two months behind). Stored as {first of the month: [domestic $/lb, international $/lb]}."""
+    text = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", get("https://www.dhl.com/us-en/home/ecommerce/business-help-center/surcharge-policies.html").text))
+    rows = re.findall(r"([A-Z][a-z]+) 1\s*[-\u2013]\s*\d{1,2},? (\d{4})\D{0,40}?\$\s?(\d+\.\d{2})\D{0,40}?\$\s?(\d+\.\d{2})", text)
+    out = fuel.setdefault("dhl_ecom", {})
+    n = 0
+    for m, y, dom, intl in rows:
+        if m in MONTHS:
+            out[iso(m, "1", y)] = [float(dom), float(intl)]; n += 1
+    if not n:
+        raise ValueError("DHL eCommerce fuel surcharge table not found")
+    return n
+
+
+# Amazon Shipping posts no weekly rate, only a table in its Service Guide: national EIA diesel from $2.90 = 14.50%, each further
+# $0.12 adds 0.25% (the guide's own example: $5.10 = 19%). The rate for a week is worked out from the diesel price posted the
+# Monday before (the same one-week lag UPS and FedEx use; Amazon does not state its lag).
+AMZ_BASE, AMZ_PCT, AMZ_STEP = 2.90, 14.50, 0.12
+
+
+def amazon_pct(price):
+    if price < AMZ_BASE:
+        return None
+    return AMZ_PCT + 0.25 * int((price - AMZ_BASE) / AMZ_STEP + 1e-9)
+
+
+def amazon(fuel):
+    out = {}
+    for d, p in fuel.get("diesel") or []:
+        if p is None:
+            continue
+        v = amazon_pct(float(p))
+        if v is not None:
+            out[(dt.date.fromisoformat(d) + dt.timedelta(days=7)).isoformat()] = [v]
+    fuel["amazon"] = out
+    return len(out)
 
 
 def usps(fuel):
@@ -369,7 +424,7 @@ def carriers(fuel):
 
 def main():
     fuel = load("fuel.json", {})
-    for name, fn in [("OnTrac", lambda: ontrac(fuel)), ("DHL Express", lambda: dhl_express(fuel)), ("USPS", lambda: usps(fuel)), ("Spot (jet, WTI, Brent)", lambda: fred_spot(fuel) or eia_spot(fuel))]:
+    for name, fn in [("OnTrac", lambda: ontrac(fuel)), ("OnTrac West Coast", lambda: ontrac_west(fuel)), ("DHL Express", lambda: dhl_express(fuel)), ("DHL eCommerce", lambda: dhl_ecom(fuel)), ("USPS", lambda: usps(fuel)), ("Spot (jet, WTI, Brent)", lambda: fred_spot(fuel) or eia_spot(fuel))]:
         try: print(name, fn())
         except Exception as e:
             # a reader that gets nothing is loud on the run page, not a quiet zero in the log (DHL and spot sat stale for weeks)
@@ -395,6 +450,10 @@ def main():
     else:
         print("::warning title=Diesel not updated::" + "; ".join(why))
         h["diesel"] = {"ok": False, "why": "; ".join(why)[:300], "at": now, "last_ok": (h.get("diesel") or {}).get("last_ok")}
+    try:
+        print("Amazon (from EIA diesel):", amazon(fuel))
+    except Exception as e:
+        print(f"::warning title=Amazon fuel::{e}")
     # current ground = latest history week that has started
     today = dt.date.today().isoformat()
     for c, h in fuel.get("hist", {}).items():
