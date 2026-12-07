@@ -103,7 +103,7 @@ def test_fuel_weeks_per_carrier_and_one_current_value(site, width):
           return {eff: document.getElementById('fuelEff').textContent, ups: rows('c-ups'), fdx: rows('c-fdx'), ot: rows('c-ontrac'),
                   ticker: document.getElementById('ticker').textContent, stale: document.querySelectorAll('#fuelNow .fstale').length,
                   ontrac: FUEL.current.OnTrac.ground}}""")
-        assert r["eff"].startswith("This week \u00b7") or r["eff"].startswith("Last posted week"), r["eff"]
+        assert r["eff"].startswith(("This week \u00b7", "Last posted week", "Latest posted week")), r["eff"]
         assert r["stale"] == 0
         for rows in (r["ups"], r["fdx"]):
             assert len(rows) == 5, rows

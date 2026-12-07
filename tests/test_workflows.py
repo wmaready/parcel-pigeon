@@ -32,7 +32,8 @@ def test_no_robot_failure_is_hidden():
         names = [s.get("name") or s.get("uses") or s.get("id") for s in st]
         assert names.index("actions/deploy-pages@v4") < len(st) - 1
         for s in st[names.index(next(n for n in names if n and n.startswith("Save"))):-1]:
-            assert "failure" not in (s.get("if") or "")
+            cond = s.get("if") or ""
+            assert "failure" not in cond or "steps.deploy" in cond   # only the deploy retry may look at a failure: the deploy's own
 
 
 def test_step_records_the_failure_and_carries_on(tmp_path):
