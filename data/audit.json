@@ -1,5 +1,5 @@
 {
- "run": "2026-12-07T00:18Z",
+ "run": "2026-12-07T01:19Z",
  "clock_add": [],
  "clock_link": [
   {
@@ -134,15 +134,6 @@
    "fixed": false
   },
   {
-   "sev": "high",
-   "type": "price-no-date",
-   "msg": "Price increase has no effective date, so it is not on the rate clock: \"USPS files to raise Ground Advantage, Priority Mail prices for 2027\"",
-   "ids": [
-    "a0740b56c6649"
-   ],
-   "fixed": false
-  },
-  {
    "sev": "med",
    "type": "date-not-on-clock",
    "msg": "Linked \"UPS posts 2027 Retail Rates preview, starting with Next Day Air Early rates\" to rate clock entry 2026-12-21 \"UPS 5.9% average rate increase takes effect\"",
@@ -181,24 +172,6 @@
   {
    "sev": "high",
    "type": "no-primary",
-   "msg": "No carrier source for a price story; figures rest on press reports: \"USPS plans 11% fuel surcharge, near 6% average rise for 2027\"",
-   "ids": [
-    "a9303a60a74b3"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "high",
-   "type": "no-primary",
-   "msg": "No carrier source for a price story; figures rest on press reports: \"Retailers adjust free-shipping terms as USPS proposes 11% fuel surcharge\"",
-   "ids": [
-    "a98dc9ba3a102"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "high",
-   "type": "no-primary",
    "msg": "No carrier source for a price story; figures rest on press reports: \"Joe & Bella conversion falls after free-shipping minimum rises to $100\"",
    "ids": [
     "a9fbb927a026c"
@@ -217,7 +190,7 @@
   {
    "sev": "med",
    "type": "watch-thin",
-   "msg": "Carrier page reads back almost empty (probably hidden behind scripts or drop-downs): UPS Developer portal https://developer.ups.com/. Server said: HTTP 403, text/html, 369 bytes, starts: '<HTML><HEAD>\\n<TITLE>Access Denied</TITLE>\\n</HEAD><BODY>\\n<H1>Access Denied</H1>\\n \\nYou don\\'t have permission to access \"http&#58;&#47;&#47;dev'",
+   "msg": "Carrier page reads back almost empty (probably hidden behind scripts or drop-downs): UPS Developer portal https://developer.ups.com/. Server said: HTTP 403, text/html, 371 bytes, starts: '<HTML><HEAD>\\n<TITLE>Access Denied</TITLE>\\n</HEAD><BODY>\\n<H1>Access Denied</H1>\\n \\nYou don\\'t have permission to access \"http&#58;&#47;&#47;dev'",
    "ids": [],
    "fixed": false
   },
@@ -293,16 +266,6 @@
    "ids": [
     "a3de5c6ac088c",
     "a258cb77ab792"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"Retailers adjust free-shipping terms as USPS proposes 11% fuel surcharge\" and \"Small sellers rework free shipping as USPS sets 11% fuel fee\"",
-   "ids": [
-    "a98dc9ba3a102",
-    "ab193e6648b0f"
    ],
    "fixed": false
   },
@@ -507,15 +470,6 @@
   },
   {
    "sev": "high",
-   "type": "price-no-date",
-   "msg": "Price increase has no effective date, so it is not on the rate clock: \"USPS files to raise Ground Advantage, Priority Mail prices for 2027\"",
-   "ids": [
-    "a0740b56c6649"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "high",
    "type": "no-primary",
    "msg": "No carrier source for a price story; figures rest on press reports: \"FedEx reclassifies 239 ZIP codes into higher delivery area tiers and adds EU inbound fee\"",
    "ids": [
@@ -535,24 +489,6 @@
   {
    "sev": "high",
    "type": "no-primary",
-   "msg": "No carrier source for a price story; figures rest on press reports: \"USPS plans 11% fuel surcharge, near 6% average rise for 2027\"",
-   "ids": [
-    "a9303a60a74b3"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "high",
-   "type": "no-primary",
-   "msg": "No carrier source for a price story; figures rest on press reports: \"Retailers adjust free-shipping terms as USPS proposes 11% fuel surcharge\"",
-   "ids": [
-    "a98dc9ba3a102"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "high",
-   "type": "no-primary",
    "msg": "No carrier source for a price story; figures rest on press reports: \"Joe & Bella conversion falls after free-shipping minimum rises to $100\"",
    "ids": [
     "a9fbb927a026c"
@@ -562,7 +498,7 @@
   {
    "sev": "med",
    "type": "watch-thin",
-   "msg": "Carrier page reads back almost empty (probably hidden behind scripts or drop-downs): UPS Developer portal https://developer.ups.com/. Server said: HTTP 403, text/html, 369 bytes, starts: '<HTML><HEAD>\\n<TITLE>Access Denied</TITLE>\\n</HEAD><BODY>\\n<H1>Access Denied</H1>\\n \\nYou don\\'t have permission to access \"http&#58;&#47;&#47;dev'",
+   "msg": "Carrier page reads back almost empty (probably hidden behind scripts or drop-downs): UPS Developer portal https://developer.ups.com/. Server said: HTTP 403, text/html, 371 bytes, starts: '<HTML><HEAD>\\n<TITLE>Access Denied</TITLE>\\n</HEAD><BODY>\\n<H1>Access Denied</H1>\\n \\nYou don\\'t have permission to access \"http&#58;&#47;&#47;dev'",
    "ids": [],
    "fixed": false
   },
@@ -638,16 +574,6 @@
    "ids": [
     "a3de5c6ac088c",
     "a258cb77ab792"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"Retailers adjust free-shipping terms as USPS proposes 11% fuel surcharge\" and \"Small sellers rework free shipping as USPS sets 11% fuel fee\"",
-   "ids": [
-    "a98dc9ba3a102",
-    "ab193e6648b0f"
    ],
    "fixed": false
   },
