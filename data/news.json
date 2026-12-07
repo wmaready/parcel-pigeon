@@ -1,5 +1,102 @@
 [
  {
+  "id": "wa1ea2fbba143",
+  "date": "2026-12-07",
+  "c": [
+   "UPS"
+  ],
+  "title": "UPS raises Worldwide surge emergency fee to $0.42/lb from Dec 6 and shifts country lists",
+  "sum": "UPS updated its Surge Emergency Fee document (now dated November 30, 2026, previously November 12, 2026). The per-lb fee on UPS Worldwide Express, Express Saver, Express Plus, Expedited, Worldwide Saver Pallet and Express Freight Time of Day rises from $0.32 to $0.42, with the effective date moving from May 3, 2026 to December 6, 2026. Several countries also moved between the Rest of Asia, ISMEA and Middle East lists, and Iraq was added to the Middle East list.",
+  "plain": "International shippers using the listed Worldwide services pay $0.10 more per lb in surge fees from December 6, 2026. Shipments to Afghanistan, Egypt, French Polynesia and Iraq are now listed under the Middle East region, which may change which surge fee row applies to them.",
+  "imp": "up",
+  "lvl": 2,
+  "cat": "Guide changes",
+  "act": "2026-12-06",
+  "inferred": null,
+  "detected": "2026-12-07",
+  "changes": [
+   {
+    "what": "Surge Emergency Fee per lb on UPS Worldwide Express, Worldwide Express Saver, Worldwide Express Plus, Worldwide Expedited, Worldwide Saver Pallet and Express Freight Time of Day",
+    "before": "$0.32 USD per lb., effective May 3, 2026",
+    "after": "$0.42 USD per lb., effective December 6, 2026, remaining in effect until further notice",
+    "effective": "2026-12-06",
+    "who": "International shipments on the listed UPS Worldwide services subject to this fee row",
+    "impact": "$0.32 -> $0.42, +$0.10 per lb"
+   },
+   {
+    "what": "Document update date",
+    "before": "Update effective as of November 12, 2026",
+    "after": "Update effective as of November 30, 2026",
+    "effective": "2026-11-30",
+    "who": "All shippers reading the surge fee notice",
+    "impact": "Date moved 18 days later"
+   },
+   {
+    "what": "Middle East country list",
+    "before": "Bahrain, Bangladesh, Jordan, Kuwait, Lebanon, Nepal, Oman, Pakistan, Qatar, Saudi Arabia, Sri Lanka",
+    "after": "Afghanistan, Bahrain, Bangladesh, Egypt, French Polynesia, Iraq, Jordan, Kuwait, Lebanon, Nepal, Oman, Pakistan, Qatar, Saudi Arabia, Sri Lanka",
+    "effective": null,
+    "who": "Shipments to Afghanistan, Egypt, French Polynesia and Iraq",
+    "impact": "Four destinations added to the Middle East list"
+   },
+   {
+    "what": "ISMEA country list",
+    "before": "Included Afghanistan and Egypt",
+    "after": "Afghanistan and Egypt no longer listed under ISMEA",
+    "effective": null,
+    "who": "Shipments to Afghanistan and Egypt",
+    "impact": "Two destinations removed from ISMEA (now under Middle East)"
+   },
+   {
+    "what": "Rest of Asia country list",
+    "before": "Included French Polynesia",
+    "after": "French Polynesia no longer listed under Rest of Asia (now under Middle East)",
+    "effective": null,
+    "who": "Shipments to French Polynesia",
+    "impact": "One destination removed from Rest of Asia"
+   }
+  ],
+  "verdict": "price change",
+  "unknowns": [
+   "Which origin-destination lanes the $0.42 per lb fee row applies to cannot be fully confirmed from the changed sections shown.",
+   "Fee amounts for the region lists (Rest of Asia, ISMEA, Middle East and others) are not shown, so the cost effect of regional moves cannot be sized.",
+   "Whether other fee rows in the document changed is not visible in the excerpted sections."
+  ],
+  "dates": [
+   {
+    "d": "2026-11-30",
+    "w": "UPS: Document update date",
+    "imp": "up"
+   },
+   {
+    "d": "2026-12-06",
+    "w": "UPS: Surge Emergency Fee per lb on UPS Worldwide Express, Worldwide Express Saver, Worldwide Express Plus, Worldwide Expedited, Worldwide Saver Pallet and Express Freight Time of Day",
+    "imp": "up"
+   }
+  ],
+  "kind": "Alert",
+  "exclusive": true,
+  "src": "UPS",
+  "url": "https://assets.ups.com/adobe/assets/urn:aaid:aem:2840054d-e7bd-47d5-925d-a940bcd4efe5/original/as/surge-fee-us-en.pdf",
+  "srcs": [
+   {
+    "src": "UPS: UPS surge emergency fee update",
+    "url": "https://assets.ups.com/adobe/assets/urn:aaid:aem:2840054d-e7bd-47d5-925d-a940bcd4efe5/original/as/surge-fee-us-en.pdf"
+   }
+  ],
+  "auto": true,
+  "audit": {
+   "verdicts": "price change",
+   "dropped": 0,
+   "compared": [
+    {
+     "new": "https://assets.ups.com/adobe/assets/urn:aaid:aem:2840054d-e7bd-47d5-925d-a940bcd4efe5/original/as/surge-fee-us-en.pdf",
+     "old": "https://assets.ups.com/adobe/assets/urn:aaid:aem:2840054d-e7bd-47d5-925d-a940bcd4efe5/original/as/surge-fee-us-en.pdf (previous version)"
+    }
+   ]
+  }
+ },
+ {
   "id": "w1cb9cbea2187",
   "date": "2026-12-06",
   "c": [
