@@ -1,5 +1,12 @@
 [
  {
+  "type": "page-picture",
+  "title": "FedEx: FedEx rate tools (zone locator, rate downloads)",
+  "url": "https://www.fedex.com/ratetools/RateToolsMain.do?locale=US_en",
+  "date": "2026-12-07",
+  "note": "Doc watch didn't save a picture of this page (page text under 500 characters). The previous picture is kept. Check the page by hand."
+ },
+ {
   "type": "headline-only",
   "title": "What 1,600 merchants are doing about rising shipping costs",
   "url": "https://www.fresnobee.com/news/business/article318336121.html",
@@ -1588,72 +1595,5 @@
   "date": "2026-10-25",
   "content_verified": null,
   "note": "Kept out of the feed: old article: https://scanx.trade/stock-market-news/companies/gap-gap-factory-partner-doordash-demand-delivery/48608104 was published 2026-08-23, 64 days before it was found (2026-10-26) Publish it by hand only as a clearly labeled Reminder or Background item."
- },
- {
-  "type": "fuel-event",
-  "key": "fuel-event-flat|2020-03-11|COVID-19 declared a pandemic",
-  "event": "COVID-19 declared a pandemic",
-  "d": "2020-03-11",
-  "note": "No diesel move of $0.25 within 28 days of this event. Check it still belongs on the chart."
- },
- {
-  "type": "earnings-missing",
-  "key": "earnings-new|FedEx Freight|Jun–Sep 2026 transition period|missing",
-  "company": "FedEx Freight",
-  "q": "Jun–Sep 2026 transition period",
-  "d": "2026-10-29",
-  "ir": "https://ir.fedexfreight.com/financial-information/quarterly-results",
-  "note": "The release wasn't found automatically. Add this quarter by hand from the company's release: revenue, adjusted EPS, then packages a day, operating days and revenue per piece from the 10-Q."
- },
- {
-  "type": "earnings-missing",
-  "key": "earnings-new|USPS|FY26 Q4|missing",
-  "company": "USPS",
-  "q": "FY26 Q4",
-  "d": "2026-11-14",
-  "ir": "https://about.usps.com/what/financials/",
-  "note": "USPS FY26 Q4 results were expected around 2026-11-14 and aren't in the history. Add the quarter by hand from USPS's results release (total operating revenue and Shipping and Packages pieces, this year and last), then set the next expected date."
- },
- {
-  "type": "fuel-event",
-  "key": "fuel-event-flat|2022-02-24|Russia invades Ukraine",
-  "event": "Russia invades Ukraine",
-  "d": "2022-02-24",
-  "note": "No diesel move of $0.25 within 28 days of this event. Check it still belongs on the chart."
- },
- {
-  "type": "fuel-event",
-  "key": "fuel-event-flat|2022-06-20|Diesel record at the time: $5.81",
-  "event": "Diesel record at the time: $5.81",
-  "d": "2022-06-20",
-  "note": "No diesel move of $0.25 within 28 days of this event. Check it still belongs on the chart."
- },
- {
-  "type": "fuel-event",
-  "key": "fuel-event-flat|2022-10-05|OPEC+ cuts output targets by 2 million b",
-  "event": "OPEC+ cuts output targets by 2 million barrels a day",
-  "d": "2022-10-05",
-  "note": "No diesel move of $0.25 within 28 days of this event. Check it still belongs on the chart."
- },
- {
-  "type": "fuel-event",
-  "key": "fuel-event-flat|2026-02-28|U.S. and Israel strike Iran; Strait of H",
-  "event": "U.S. and Israel strike Iran; Strait of Hormuz shipping halts",
-  "d": "2026-02-28",
-  "note": "No diesel move of $0.25 within 28 days of this event. Check it still belongs on the chart."
- },
- {
-  "type": "fuel-event",
-  "key": "fuel-event-flat|2026-06-22|Strait of Hormuz gradually reopens",
-  "event": "Strait of Hormuz gradually reopens",
-  "d": "2026-06-22",
-  "note": "No diesel move of $0.25 within 28 days of this event. Check it still belongs on the chart."
- },
- {
-  "type": "fuel-event",
-  "key": "fuel-event-flat|2026-07-13|Conflict over the Strait of Hormuz resum",
-  "event": "Conflict over the Strait of Hormuz resumes",
-  "d": "2026-07-13",
-  "note": "No diesel move of $0.25 within 28 days of this event. Check it still belongs on the chart."
  }
 ]
