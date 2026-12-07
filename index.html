@@ -1617,7 +1617,7 @@ details.dr.i-down .rtile i{background:#1E4A38;color:#D3F5E6}
  /* brief: map on the left, the stops as a list on the right */
  #s-today .cfly{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);grid-template-areas:"h h" "m l" "c l";column-gap:var(--sp-6);row-gap:var(--sp-2);align-items:start}
  #s-today .cfh{grid-area:h}#s-today .cmap{grid-area:m;max-width:none;margin:0}#s-today .cbctl{grid-area:c}
- #s-today #cblist{grid-area:l;display:grid!important;align-self:stretch;align-content:center;margin:0;gap:var(--sp-2)}
+ #s-today #cblist{grid-area:l;display:grid!important;align-self:stretch;align-content:start;margin:var(--sp-4) 0 0;gap:var(--sp-2)}
  #s-today .cball{display:none}
  #cblist li{display:grid;grid-template-columns:28px 1fr;gap:10px;align-items:start;padding:12px 14px;border:var(--line) solid var(--grid-strong);border-radius:12px;background:var(--panel);transition:border-color .25s,background .25s}
  #cblist li.on{border-color:color-mix(in srgb,var(--accent) 70%,transparent);background:color-mix(in srgb,var(--accent) 8%,var(--panel))}
@@ -2845,6 +2845,14 @@ details.chg[open]>summary{border-bottom:1px solid var(--grid)}
 .fcards>.fcard{display:flex;flex-direction:column}.fcards>.fcard .fexp{margin-top:auto}
 /* Fuel tab: the numbers only (Dec 2026) — the written summary and notice above the rate cards are gone */
 #fuelSum,#fuelNotice{display:none!important}
+
+#tdFuelRows{display:flex;flex-direction:column}
+#tdFuelRows .tfr{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:baseline;gap:10px;padding:9px 14px;border-top:1px solid var(--line,rgba(255,255,255,.08))}
+#tdFuelRows .tfr:first-child{border-top:0}
+#tdFuelRows .tfl{font-size:13px;color:var(--ink2,#b9c3cc)}#tdFuelRows .tfl small{display:block;font-size:11px;color:var(--mut,#7f8b96)}
+#tdFuelRows .tfv{font-family:var(--mono,monospace);font-size:16px;font-weight:600}
+#tdFuelRows .tfd{font-family:var(--mono,monospace);font-size:12px;min-width:52px;text-align:right}
+#tdFuelRows .up{color:#f0a35b}#tdFuelRows .dn{color:#4fd18b}#tdFuelRows .fl{color:var(--mut,#7f8b96)}
 </style>
 </head>
 <body>
@@ -2900,6 +2908,7 @@ details.chg[open]>summary{border-bottom:1px solid var(--grid)}
       </div>
       <aside class="col">
         <div class="panel mini next o4"><div class="ph"><h2>Coming up</h2><button class="link" data-goto="clock:list">Rate clock</button></div><div id="next"></div><div id="upcoming"></div></div>
+        <div class="panel mini o4" id="tdFuel" hidden><div class="ph"><h2>Fuel this week</h2><button class="link" data-goto="fuel">Fuel</button></div><div id="tdFuelRows"></div></div>
       </aside>
     </div>
     <div class="panel etoday" id="earnToday" aria-label="Earnings and market"></div>
@@ -7934,12 +7943,19 @@ function fitTop(){const ul=$('top');if(!ul)return;const items=[...ul.children];i
   const L=ul.closest('.panel'),R=$('next')&&$('next').closest('.panel');if(!L||!R||L.offsetParent===null)return;
   if(innerWidth<980){items.forEach((li,i)=>li.hidden=i>=6);return}
   const pb=e=>parseFloat(getComputedStyle(e).paddingBottom)||0;
-  const target=R.lastElementChild.getBoundingClientRect().bottom+pb(R);
+  const F=$('tdFuel'),RR=F&&!F.hidden&&F.offsetParent!==null?F:R;   // the right column ends with Fuel this week when it shows
+  const target=RR.lastElementChild.getBoundingClientRect().bottom+pb(RR);
   const lb=()=>{const v=items.filter(li=>!li.hidden);return v.at(-1).getBoundingClientRect().bottom+pb(L)};
   for(let i=items.length-1;i>=4;i--){if(lb()<=target+1)break;items[i].hidden=true}
   // let the panel stretch to the exact line
 }
 addEventListener('resize',()=>{clearTimeout(window._ft);window._ft=setTimeout(fitTop,150)});
+function renderTodayFuel(){const el=$('tdFuelRows'),box=$('tdFuel');if(!el||typeof fuelCur!=='function')return;
+  const L=[['UPS','Ground',FCOL.UPS.ground],['UPS','Air',FCOL.UPS.air],['FedEx','Ground',FCOL.FedEx.ground],['FedEx','Express',FCOL.FedEx.air],['OnTrac','Ground',FCOL.OnTrac.ground]];
+  const rows=L.map(([c,l,i])=>{const r=fuelCur(i);if(!r)return'';const prev=FUELDB.filter(x=>x[0]<r[0]&&x[i]!=null).at(-1),d=prev?r[i]-prev[i]:null;
+    const cls=d==null||Math.abs(d)<1e-9?'fl':d>0?'up':'dn',dt=d==null?'':Math.abs(d)<1e-9?'flat':(d>0?'\u25b2 ':'\u25bc ')+Math.abs(d).toFixed(2).replace(/\.?0+$/,'');
+    return `<div class="tfr"><span class="tfl">${esc(c)} ${esc(l)}<small>wk of ${esc(fmtD(r[0],{month:'short',day:'numeric'}))}</small></span><span class="tfv">${(+r[i]).toFixed(2).replace(/\.?0+$/,'')}%</span><span class="tfd ${cls}">${dt}</span></div>`}).join('');
+  el.innerHTML=rows;box.hidden=!rows}
 function renderToday(){
   renderEarnToday();
   $('brief').innerHTML=BRIEF.map((t,i)=>{const s=BRIEF_IDS[i]&&NEWS.find(n=>n.id===BRIEF_IDS[i]);return `<li${s?` class="bl" data-open="${s.id}" role="button" tabindex="0"`:''}><span class="n">${i+1}</span>${s?media(s,'bthumb'):''}<span class="t">${t}</span></li>`}).join('');
@@ -7957,7 +7973,8 @@ function renderToday(){
   requestAnimationFrame(fitTop);
   renderNext();
   const nx=nextChange(),up=DATES.filter(x=>daysTo(x.d)>=0&&x!==nx).slice(0,5);
-  $('upcoming').innerHTML=up.map(x=>{const n=daysTo(x.d);return `<button class="r" data-clock="${x.id}"><span class="d">${span(x)}<small>${n===0?'today':n===1?'tomorrow':'in '+n+'d'}</small></span><span><span class="${impCls(x.imp)}">${IMPACT[x.imp].s}</span> ${esc(x.w)}<small class="ucar">${carList(x.c)}</small></span></button>`}).join('');
+  renderTodayFuel();
+  $('upcoming').innerHTML=up.map(x=>{const n=daysTo(x.d);return `<button class="r" data-clock="${x.id}"><span class="d">${span(x)}<small>${n===0?'today':n===1?'tomorrow':'in '+n+'d'}</small></span><span>${esc(x.w)}<small class="ucar">${esc(String(x.c||'').split(/\s*·\s*/).filter(Boolean).join(', '))}</small></span></button>`}).join('');
 }
 function renderNext(){
   const x=nextChange();if(!x){$('next').innerHTML='';return}
