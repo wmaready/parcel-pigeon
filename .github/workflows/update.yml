@@ -77,7 +77,24 @@
     },
     {
      "id": "deploy",
+     "uses": "actions/deploy-pages@v4",
+     "continue-on-error": true
+    },
+    {
+     "name": "Wait a minute before retrying the Pages deploy",
+     "if": "steps.deploy.outcome == 'failure'",
+     "run": "sleep 60"
+    },
+    {
+     "name": "Retry the Pages deploy",
+     "id": "deploy3",
+     "if": "steps.deploy.outcome == 'failure'",
      "uses": "actions/deploy-pages@v4"
+    },
+    {
+     "name": "Fail only if the retry failed too",
+     "if": "steps.deploy.outcome == 'failure' && steps.deploy3.outcome != 'success'",
+     "run": "echo '::error::Pages deploy failed twice'; exit 1"
     },
     {
      "name": "Turn the run red if a robot step failed",
@@ -87,7 +104,7 @@
    ],
    "environment": {
     "name": "github-pages",
-    "url": "${{ steps.deploy.outputs.page_url }}"
+    "url": "${{ steps.deploy3.outputs.page_url || steps.deploy.outputs.page_url }}"
    },
    "needs": "gate",
    "if": "needs.gate.outputs.go == 'true'"
