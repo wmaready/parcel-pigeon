@@ -155,8 +155,12 @@ def entries():
                 if s["id"] not in near["news"]:
                     near["news"].append(s["id"])
             else:
+                all_c = [c for c in s.get("c") or [] if c != "Industry"] or ["Industry"]
+                fx = d.get("fx") if isinstance(d.get("fx"), dict) and d["fx"].get("t") else None
+                m = set(cos.mentions(d.get("w"))) | ({cos.logo_id(fx.get("car"))} if fx and fx.get("car") else set())
+                own_c = [c for c in all_c if cos.logo_id(c) and cos.logo_id(c) in m]   # only the carrier this change is about
                 clock.append({"id": f"x{s['id']}{i}", "d": d["d"], "w": d.get("w") or s.get("title"), "imp": d.get("imp") or "up",
-                              "c": " · ".join(c for c in s.get("c") or [] if c != "Industry") or "Industry", "news": [s["id"]],
+                              "c": " · ".join(own_c or all_c), "news": [s["id"]], **({"fx": fx} if fx else {}),
                               **({"fees": d["fees"]} if isinstance(d.get("fees"), list) and d["fees"] else {})})
     audit = load("audit.json", {}) or {}
     for x in audit.get("clock_add") or []:
@@ -170,10 +174,41 @@ def entries():
         y = next((y for y in clock if y["id"] == l.get("clock")), None)
         if y:
             y["news"] = [s for s in y.get("news") or [] if s not in (l.get("stories") or [])]
-    clock = one_per_change(clock)
+    clock = fold_riders(sorted(one_per_change(clock), key=lambda x: x["d"]))
     for x in clock:
         x["_stories"] = [stories[i] for i in x.get("news") or [] if i in stories]
-    return sorted(clock, key=lambda x: x["d"])
+    return clock
+
+
+# ---------------------------------------------------------------- fees that ride with a general rate increase (mirrors foldRiders() in index.html)
+_RIDER = re.compile(r"fee|surcharge|zip|minimum|rate card|charge|delivery.area|remote", re.I)
+_KEEP = re.compile(r"billable weight", re.I)
+_GRI = re.compile(r"general rate increase|\bGRI\b|rate increase.*\d+(\.\d+)?%|\d+(\.\d+)?%.*(rate|price) increase", re.I)
+
+
+def _is_gri(x):
+    return (x.get("fx") or {}).get("t") == "gri" or bool(_GRI.search(x.get("w") or ""))
+
+
+def fold_riders(clock):
+    """Delivery-area and remote fees, ZIP changes, minimum charges and the new rate card take effect with a carrier's general
+    rate increase, so the clock lists the GRI once; their stories join it. The minimum billable weight stays its own change."""
+    def cs(c):
+        return {p for p in re.split(r"\s*[\u00b7,]\s*", str(c or "")) if p}
+    gs = [x for x in clock if _is_gri(x)]
+    for i in range(len(clock) - 1, -1, -1):
+        x = clock[i]
+        w = x.get("w") or ""
+        if _KEEP.search(w) or not (_is_gri(x) or _RIDER.search(w)):
+            continue
+        xc = cs(x.get("c"))
+        g = next((y for y in gs if y is not x and y["d"] == x["d"] and any(y is z for z in clock) and cs(y.get("c")) & xc
+                  and ((y.get("fx") or {}).get("t") == "gri" or not _is_gri(x) or next(k for k, z in enumerate(clock) if z is y) < i)), None)
+        if not g:
+            continue
+        g["news"] = list(dict.fromkeys((g.get("news") or []) + (x.get("news") or [])))
+        del clock[i]
+    return clock
 
 
 # ---------------------------------------------------------------- one entry per change (mirrors clockSame() in index.html)

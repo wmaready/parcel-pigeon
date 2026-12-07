@@ -7914,6 +7914,18 @@ function wireItem(n){
     <div><h3>${FRESHSET.has(n.id)&&!MS.read.has(n.id)?'<span class="newtag">New</span> ':''}${esc(n.title)}</h3><div class="meta">${statusTag(n)}<span>${carList((storyCars(n).length?storyCars(n):n.c).join(' · '))}</span><span>${esc(n.cat)}</span>${(x=>x&&thrStories(x.k).length>1?`<button type="button" class="stmini" data-thread="${x.k}">${esc(x.t.n)}${x.i>0?` · update ${x.i+1}`:''}</button>`:'')(typeof thrOf==='function'&&thrOf(n))}</div>
       <div class="eff"><div class="lbl">Effect · ${IMPACT[n.imp].w}</div>${esc(n.plain)}
         <div class="row" style="display:flex;gap:var(--sp-3);flex-wrap:wrap;align-items:center"><span class="lbl">${srcLinks(n)}</span><button class="link" data-open="${n.id}">Full story</button></div></div></div></li>`}
+/* Fees that take effect with a carrier's general rate increase (delivery-area and remote fees, ZIP changes, minimum charges, the new rate card)
+   ride along with it, so the Rate clock lists the GRI once. The minimum billable weight is its own change and stays on its own line. */
+function foldRiders(){
+  const rid=/fee|surcharge|zip|minimum|rate card|charge|delivery.area|remote/i,keep=/billable weight/i,cs=c=>String(c||'').split(/\s*[·,]\s*/).filter(Boolean);
+  const isG=x=>(x.fx&&x.fx.t==='gri')||/general rate increase|\bGRI\b|rate increase.*\d+(\.\d+)?%|\d+(\.\d+)?%.*(rate|price) increase/i.test(x.w||'');
+  const gs=DATES.filter(isG);
+  for(let i=DATES.length-1;i>=0;i--){const x=DATES[i];
+    if(keep.test(x.w||'')||!(isG(x)||rid.test(x.w||'')))continue;
+    const xc=new Set(cs(x.c)),g=gs.find(y=>y.d===x.d&&y!==x&&DATES.includes(y)&&cs(y.c).some(c=>xc.has(c))&&(y.fx&&y.fx.t==='gri'||!isG(x)||DATES.indexOf(y)<i));
+    if(!g)continue;
+    g.news=g.news||[];(x.news||[]).forEach(id=>{if(!g.news.includes(id))g.news.push(id)});
+    DATES.splice(i,1)}}
 function nextChange(){return DATES.filter(x=>daysTo(x.d)>=0&&x.imp==='up'&&!x.verify)[0]}
 function countParts(d){const ms=Math.max(0,new Date(d+'T00:00:00')-Date.now());return [Math.floor(ms/864e5),Math.floor(ms/36e5)%24,Math.floor(ms/6e4)%60]}
 /* Top stories shows as many stories as fit beside Coming up, so both columns end on the same line (phones show six) */
@@ -10088,7 +10100,7 @@ function oneOfEach(){let changed=false;
         const near=DATES.find(x=>x.d<=d.d&&d.d<=(x.end||x.d)&&same(x)&&sameLabel(x.w,d.w)&&x.imp===(d.imp||'up'));
         if(near){near.news=near.news||[];if(!near.news.includes(n.id))near.news.push(n.id)}
         else DATES.push({id:'x'+n.id+i,d:d.d,w:d.w,c:(()=>{const all=storyCars(n).length?storyCars(n):n.c,m=new Set([...mentions(d.w||''),...(d.fx&&d.fx.car?[logoId(d.fx.car)]:[])]),own=all.filter(c=>m.has(logoId(c)));return (own.length?own:all).join(' · ')})(),imp:d.imp||'up',news:[n.id],...(d.fx&&d.fx.t?{fx:d.fx}:{}),...(Array.isArray(d.fees)&&d.fees.length?{fees:d.fees}:{})})})});
-    DATES.sort((a,b)=>a.d.localeCompare(b.d))}
+    DATES.sort((a,b)=>a.d.localeCompare(b.d));foldRiders()}
   if(fuel&&fuel.hist){['UPS','FedEx'].forEach(c=>{if(fuel.hist[c])Object.assign(FUEL.hist[c],fuel.hist[c])});
     if(fuel.hist.OnTrac)Object.assign(FUEL.ontracHist,fuel.hist.OnTrac);
     if(fuel.usps)Object.entries(fuel.usps).forEach(([d,v])=>{if(Array.isArray(v)&&v.length===2)USPSFUEL[d]=v});
@@ -10123,7 +10135,7 @@ function oneOfEach(){let changed=false;
     (audit.clock_add||[]).forEach(x=>{if(!x||!x.d||DATES.some(y=>y.id===x.id))return;const st=(x.news||[]).map(id=>NEWS.find(n=>n.id===id)).find(Boolean);if(st&&!clockWorthy(st,{w:x.w,imp:x.imp}))return;DATES.push(x)});
     (audit.clock_link||[]).forEach(l=>{const c=DATES.find(y=>y.id===l.clock);if(c){c.news=c.news||[];if(!c.news.includes(l.story))c.news.push(l.story)}});
     (audit.clock_unlink||[]).forEach(l=>{const c=DATES.find(y=>y.id===l.clock);if(c)c.news=(c.news||[]).filter(s=>!l.stories.includes(s))});
-    DATES.sort((a,b)=>a.d.localeCompare(b.d));ch=true}
+    DATES.sort((a,b)=>a.d.localeCompare(b.d));foldRiders();ch=true}
   NEWS.forEach(n=>{if(!n.srcs)n.srcs=[{src:n.src,url:n.url}];n.srcs=[...n.srcs].sort((a,b)=>(isPrimary(a.url)?0:1)-(isPrimary(b.url)?0:1));n.src=n.srcs[0].src;n.url=n.srcs[0].url});
   if(typeof peerLabels==='function')peerLabels(NEWS);
   if(typeof thrSplit==='function'&&THR_RAW){thrSplit();thrIndex()}   // yearly storylines re-cut once live stories are in
