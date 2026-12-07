@@ -63,7 +63,7 @@ def _tile(label, M, today, j=0, money=False, monthly=False):
     unit = "" if money else (" pt" if d is not None and abs(abs(d) - 1) < 1e-9 else " pts")
     chg = "" if d is None else ("no change" if abs(d) < 1e-9 else f"{'up' if d > 0 else 'down'} {'$' if money else ''}{abs(d):.2f}".rstrip("0").rstrip(".") + unit)
     x = dt.date.fromisoformat(ks[-1])
-    return (label, f"${cur:.2f}/lb" if money else f"{cur:g}%", chg, x.strftime("%B") if monthly else _wk(ks[-1]))
+    return (label, f"${cur:.2f}/lb" if money else f"{cur:.2f}%", chg, x.strftime("%B") if monthly else _wk(ks[-1]))
 
 
 def fuel_rows(today):

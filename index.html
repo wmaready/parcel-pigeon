@@ -7800,7 +7800,7 @@ const TODAY=isoOf(day0());
 fuelSync();
 const daysTo=d=>Math.round((new Date(d+'T00:00:00')-day0())/864e5);
 const addDays=(iso,n)=>{const d=new Date(iso+'T12:00:00');d.setDate(d.getDate()+n);return isoOf(d)};
-const pct=n=>n==null?'—':(+n.toFixed(2))+'%';
+const pct=n=>n==null?'—':(+n).toFixed(2)+'%';   // fuel rates always show two decimals (29.00%)
 const sgn=n=>(n>0?'+':n<0?'−':'±')+Math.abs(n).toFixed(2);
 const cls=n=>n>0?'up':n<0?'down':'flat';
 const arw=n=>n>0?'▲':n<0?'▼':'■';
@@ -7961,7 +7961,7 @@ function renderTodayFuel(){const el=$('tdFuelRows'),box=$('tdFuel');if(!el||type
   const L=[['UPS','Ground',FCOL.UPS.ground],['UPS','Air',FCOL.UPS.air],['FedEx','Ground',FCOL.FedEx.ground],['FedEx','Express',FCOL.FedEx.air],['OnTrac','Ground',FCOL.OnTrac.ground]];
   const rows=L.map(([c,l,i])=>{const r=fuelCur(i);if(!r)return'';const prev=FUELDB.filter(x=>x[0]<r[0]&&x[i]!=null).at(-1),d=prev?r[i]-prev[i]:null;
     const cls=d==null||Math.abs(d)<1e-9?'fl':d>0?'up':'dn',dt=d==null?'':Math.abs(d)<1e-9?'flat':(d>0?'\u25b2 ':'\u25bc ')+Math.abs(d).toFixed(2).replace(/\.?0+$/,'');
-    return `<div class="tfr"><span class="tfl">${esc(c)} ${esc(l)}<small>wk of ${esc(fmtD(r[0],{month:'short',day:'numeric'}))}</small></span><span class="tfv">${(+r[i]).toFixed(2).replace(/\.?0+$/,'')}%</span><span class="tfd ${cls}">${dt}</span></div>`}).join('');
+    return `<div class="tfr"><span class="tfl">${esc(c)} ${esc(l)}<small>wk of ${esc(fmtD(r[0],{month:'short',day:'numeric'}))}</small></span><span class="tfv">${(+r[i]).toFixed(2)}%</span><span class="tfd ${cls}">${dt}</span></div>`}).join('');
   el.innerHTML=rows;box.hidden=!rows}
 function renderToday(){
   renderEarnToday();
