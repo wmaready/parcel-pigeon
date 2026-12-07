@@ -4,7 +4,8 @@ Readers sign up in the app (Docs & alerts > Alerts > Weekly brief by email); One
 subscriptions. OneSignal's email API has no attachment field, so the email carries a button to the week's PDF
 (data/weekly-brief.pdf) instead. Goes out on the first run at or after 7 a.m. U.S. Eastern each Monday, once per week.
 Settings: ONESIGNAL_APP_ID and ONESIGNAL_API_KEY (already set for alerts); BRIEF_FROM_NAME / BRIEF_FROM_ADDRESS optional
-(OneSignal's email sender setup must be done once in its dashboard). Usage:  python emailbrief.py [--force]
+(OneSignal's email sender setup must be done once in its dashboard). Parked until the repository variable BRIEF_EMAIL is set to on.
+Usage:  python emailbrief.py [--force]
 """
 import datetime as dt, html, os, sys
 from zoneinfo import ZoneInfo
@@ -42,6 +43,9 @@ def body(mon):
 
 def send(now=None, force=False):
     now = now or dt.datetime.now(ZoneInfo("America/New_York"))
+    if os.environ.get("BRIEF_EMAIL", "").strip().lower() != "on":
+        print("weekly brief email is parked (set the repository variable BRIEF_EMAIL to on to send it)")
+        return False
     app, key = os.environ.get("ONESIGNAL_APP_ID", "").strip(), os.environ.get("ONESIGNAL_API_KEY", "").strip()
     if not app or not key:
         print("::warning title=Weekly brief email not sent::the OneSignal keys aren't set")

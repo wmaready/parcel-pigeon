@@ -194,6 +194,11 @@ def test_weekly_brief_email_goes_to_signups_once_a_week_with_a_pdf_link(monkeypa
 
     monkeypatch.setattr(emailbrief.requests, "post", lambda url, **k: sent.append((url, k)) or R())
     monkeypatch.delenv("ONESIGNAL_API_KEY", raising=False)
+    monkeypatch.delenv("BRIEF_EMAIL", raising=False)
+    monday_8 = dt.datetime(2026, 12, 7, 8, 0, tzinfo=ZoneInfo("America/New_York"))
+    monkeypatch.setenv("ONESIGNAL_APP_ID", "app"); monkeypatch.setenv("ONESIGNAL_API_KEY", "k")
+    assert emailbrief.send(monday_8) is False and not sent                     # parked: nothing goes out
+    monkeypatch.setenv("BRIEF_EMAIL", "on"); monkeypatch.delenv("ONESIGNAL_API_KEY")
     monday_8 = dt.datetime(2026, 12, 7, 8, 0, tzinfo=ZoneInfo("America/New_York"))
     assert emailbrief.send(monday_8) is False and not sent                     # no keys: nothing goes out
     monkeypatch.setenv("ONESIGNAL_APP_ID", "app"); monkeypatch.setenv("ONESIGNAL_API_KEY", "k")
