@@ -202,3 +202,21 @@ def test_weekly_brief_email_attaches_the_pdf_once_a_week_and_idles_without_setti
     assert body["to"] == ["a@x.com", "b@x.com"] and body["attachments"][0]["filename"].endswith("2026-12-07.pdf")
     assert emailbrief.send(monday_8 + dt.timedelta(hours=3)) is False         # already sent this week
     assert emailbrief.send(monday_8 + dt.timedelta(days=7)) is True           # next Monday goes out again
+
+
+def test_share_page_has_preview_tags_and_opens_the_story(tmp_path, monkeypatch):
+    import sharepages
+    monkeypatch.setattr(sharepages, "OUT", tmp_path)
+    s = {"id": "abc123", "title": "UPS sets 5.9% <b>increase</b>", "date": "2026-11-19", "c": ["UPS", "Industry"],
+         "sum": "UPS says rates rise Dec. 21. More detail follows here."}
+    h = sharepages.page(s)
+    assert 'property="og:title" content="UPS sets 5.9% increase"' in h
+    assert "UPS · Nov 19, 2026" in h and "og.png" in h
+    assert "#s=abc123" in h and "http-equiv=\"refresh\"" in h
+
+
+def test_share_pages_only_for_new_stories_and_the_test_story():
+    import sharepages
+    assert sharepages.wanted({"id": "x", "date": "2026-12-09"})
+    assert sharepages.wanted({"id": "w50cdb890fc1d", "date": "2026-11-19"})
+    assert not sharepages.wanted({"id": "y", "date": "2026-11-30"})

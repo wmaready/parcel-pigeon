@@ -11,6 +11,7 @@
 <meta name="apple-mobile-web-app-title" content="Parcel Pigeon">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <title>Parcel Pigeon</title>
+<meta property="og:title" content="Parcel Pigeon"><meta property="og:description" content="Small parcel news, rate changes and fuel, for every carrier."><meta property="og:image" content="https://wmaready.github.io/parcel-pigeon/og.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://wmaready.github.io" crossorigin>
 <link rel="preconnect" href="https://server.arcgisonline.com" crossorigin>
@@ -7307,6 +7308,11 @@ document.addEventListener('click',e=>{
   if(!e.target.closest('.shpop'))shareClose()},true);
 /* Share: phones use their own share sheet (Teams, Messages, Mail, Slack… whatever is installed). Elsewhere a small menu
    offers Microsoft Teams (Microsoft's own Share to Teams button), email, and copy link. */
+/* Stories from SHARE_FROM on (and SHARE_IDS) have their own small page, so a pasted link shows a headline preview card
+   (pipeline/sharepages.py uses the same rule). Older stories share the app link. */
+const SHARE_FROM='2026-12-07',SHARE_IDS=['w50cdb890fc1d'];
+function shareUrl(n){const base=location.origin+location.pathname;
+  return String(n.date||'')>=SHARE_FROM||SHARE_IDS.includes(n.id)?base.replace(/[^/]*$/,'')+'data/s/'+n.id+'.html':base+'#s='+n.id}
 function shareClose(){document.querySelectorAll('.shpop').forEach(p=>p.remove())}
 function shareOpen(btn){const url=btn.dataset.dshare,title=btn.dataset.dtitle||document.title;shareClose();
   const touch=matchMedia('(pointer:coarse)').matches;
@@ -7526,7 +7532,7 @@ let POP_LAYER=false,POP_SKIP=false,NAV_PENDING=false;
 function openStory(id){id=(typeof NEWS_ALIAS!=='undefined'&&NEWS_ALIAS[id])||id;const n=NEWS.find(x=>x.id===id);if(!n)return;
   let sh=$('storySheet');if(!sh){sh=document.createElement('div');sh.id='storySheet';sh.className='ssheet';sh.setAttribute('role','dialog');sh.setAttribute('aria-modal','true');document.body.appendChild(sh)}
   sh.innerHTML=`<div class="ssbg" data-ssclose></div><div class="sspanel"><div class="ssbar"><button type="button" class="ssback" data-ssclose aria-label="Back to the feed">‹ Back</button><span class="lbl">${esc(n.cat||'')}</span>
-    <button type="button" class="ssshare" data-dshare="${location.origin+location.pathname}#s=${n.id}" data-dtitle="${esc(n.title)}">Share</button><button type="button" class="ssx" data-ssclose aria-label="Close">×</button></div><div class="ssbody">${card(n,true)}</div></div>`;
+    <button type="button" class="ssshare" data-dshare="${shareUrl(n)}" data-dtitle="${esc(n.title)}">Share</button><button type="button" class="ssx" data-ssclose aria-label="Close">×</button></div><div class="ssbody">${card(n,true)}</div></div>`;
   // comments start open on the story page
   setTimeout(()=>{const b=sh.querySelector('[data-cmt]');if(b&&b.getAttribute('aria-expanded')!=='true')b.click()},60);
   sh.setAttribute('aria-label',n.title);sh.hidden=false;document.body.classList.add('ss-open');requestAnimationFrame(()=>sh.classList.add('open'));
