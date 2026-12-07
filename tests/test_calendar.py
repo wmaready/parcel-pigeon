@@ -165,3 +165,16 @@ def test_story_date_sub_items_reach_the_calendar(data_dir):
     flat = text.replace("\r\n ", "").replace("\\,", ",")
     assert "Additional Handling minimum billable weight 40 to 50 lb" in flat and "Area Surcharge ZIP list: changes" in flat
     assert ratecal.fee_line(["UPS", "Residential", "$0.50"]) == "UPS · Residential: $0.50"
+
+
+def test_weekly_brief_pdf_lists_the_clock_and_fuel_and_is_one_page(tmp_path, data_dir):
+    import weeklybrief
+    from pypdf import PdfReader
+    p = weeklybrief.build(today="2026-12-07", path=str(tmp_path / "b.pdf"))
+    r = PdfReader(p)
+    text = r.pages[0].extract_text()
+    assert len(r.pages) == 1
+    assert "Weekly parcel brief" in text and "Coming up" in text and "Fuel surcharges" in text
+    assert "last day of" not in text.lower()
+    # the same fold the app and the calendar feed use: one UPS rate increase on Dec 21, with the minimum weight kept apart
+    assert text.count("UPS rate increase") + text.count("UPS 5.9% average rate increase") == 1
