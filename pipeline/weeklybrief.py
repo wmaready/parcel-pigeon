@@ -31,7 +31,7 @@ def monday(today):
     return t - dt.timedelta(days=t.weekday())
 
 
-def coming(today, limit=7):
+def coming(today, limit=6):
     out = []
     for x in ratecal.entries():
         end = x.get("end") or x["d"]
@@ -47,22 +47,38 @@ def _series(fuel, car, svc):
     return s if isinstance(s, dict) else {}
 
 
+def _wk(d):
+    x = dt.date.fromisoformat(d)
+    return f"Week of {x.strftime('%b')} {x.day}"
+
+
+def _tile(label, M, today, j=0, money=False, monthly=False):
+    """A tile from {start date: value or [values]}: the newest period that has started, and its change from the one before."""
+    get = lambda v: v[j] if isinstance(v, list) else v
+    ks = sorted(k for k in M if k <= today and get(M[k]) is not None)
+    if not ks:
+        return None
+    cur = get(M[ks[-1]]); prev = get(M[ks[-2]]) if len(ks) > 1 else None
+    d = None if prev is None else cur - prev
+    unit = "" if money else (" pt" if d is not None and abs(abs(d) - 1) < 1e-9 else " pts")
+    chg = "" if d is None else ("no change" if abs(d) < 1e-9 else f"{'up' if d > 0 else 'down'} {'$' if money else ''}{abs(d):.2f}".rstrip("0").rstrip(".") + unit)
+    x = dt.date.fromisoformat(ks[-1])
+    return (label, f"${cur:.2f}/lb" if money else f"{cur:g}%", chg, x.strftime("%B") if monthly else _wk(ks[-1]))
+
+
 def fuel_rows(today):
+    """Ten tiles in two rows. Row one: UPS, FedEx, Amazon. Row two keeps each carrier's pair side by side: OnTrac National and
+    West Coast, then DHL Express and DHL eCommerce."""
     fuel = load("fuel.json", {}) or {}
-    rows = []
-    for car, svc, label in (("UPS", "ground", "UPS Ground"), ("UPS", "air", "UPS Air"), ("FedEx", "ground", "FedEx Ground"),
-                            ("FedEx", "air", "FedEx Express"), ("OnTrac", "ground", "OnTrac Ground")):
-        cur = (fuel.get("current") or {}).get(car, {}).get(svc)
-        if cur is None:
-            continue
-        s = _series(fuel, car, svc)
-        wk = sorted(d for d in s if d <= today)
-        prev = s[wk[-2]] if len(wk) >= 2 and abs(s[wk[-1]] - cur) < 1e-9 else None
-        d = ((cur - prev) if prev is not None else None)
-        chg = "" if d is None else ("no change" if abs(d) < 1e-9 else f"{'up' if d > 0 else 'down'} {abs(d):g} {'pt' if abs(d) == 1 else 'pts'}")
-        eff = (fuel.get("eff") or {}).get(car)
-        rows.append((label, f"{cur:g}%", chg, f"week of {nice(eff)}" if eff else ""))
-    return rows
+    s = lambda car, svc: _series(fuel, car, svc)
+    tiles = [_tile("UPS Ground", s("UPS", "ground"), today), _tile("UPS Air", s("UPS", "air"), today),
+             _tile("FedEx Ground", s("FedEx", "ground"), today), _tile("FedEx Express", s("FedEx", "air"), today),
+             _tile("Amazon Shipping", fuel.get("amazon") or {}, today),
+             _tile("OnTrac National", s("OnTrac", "ground"), today), _tile("OnTrac West Coast", fuel.get("ontrac_west") or {}, today),
+             _tile("DHL Express export", fuel.get("dhl") or {}, today),
+             _tile("DHL eCom domestic", fuel.get("dhl_ecom") or {}, today, 0, True, True),
+             _tile("DHL eCom intl", fuel.get("dhl_ecom") or {}, today, 1, True, True)]
+    return [t for t in tiles if t]
 
 
 _ABBR = ("Jan", "Feb", "Mar", "Apr", "Jun", "Jul", "Aug", "Sep", "Sept", "Oct", "Nov", "Dec", "U.S", "Inc", "Co", "Corp", "No", "St", "vs")
@@ -160,24 +176,25 @@ def build(today=None, path=None):
         cars = [p for p in who.split(" \u00b7 ") if p]
         text(W - M, y, ", ".join(cars[:2]) + (f" +{len(cars) - 2}" if len(cars) > 2 else ""), "PP-Sans", 8.5, GREY, "r")
         y = min(y - 36, end - 22)
-    y -= 4
+    y -= 10
 
     section("Fuel surcharges")
     fr = fuel_rows(today)
     if fr:
-        n, gap = len(fr), 8
-        tw = (W - 2 * M - gap * (n - 1)) / n
+        per, gap, th = 5, 7, 66
+        tw = (W - 2 * M - gap * (per - 1)) / per
         for i, (label, val, chg, wk) in enumerate(fr):
-            x = M + i * (tw + gap)
-            c.setFillColor(TILE); c.roundRect(x, y - 62, tw, 72, 3, stroke=0, fill=1)
-            text(x + 9, y - 4, label, "PP-Bold", 8.5, TEXT)
-            text(x + 9, y - 30, val, "PP-Black", 19, NAVY)
+            r, k = divmod(i, per)
+            x, yy = M + k * (tw + gap), y - r * (th + gap)
+            c.setFillColor(TILE); c.roundRect(x, yy - th + 10, tw, th, 3, stroke=0, fill=1)
+            text(x + 8, yy - 3, label, "PP-Bold", 8, TEXT)
+            text(x + 8, yy - 15, wk, "PP-Bold", 7.5, TEAL)
+            text(x + 8, yy - 36, val, "PP-Black", 16 if "$" in val else 17, NAVY)
             up, down = chg.startswith("up"), chg.startswith("down")
-            text(x + 9, y - 45, ("\u25b2 " if up else "\u25bc " if down else "") + chg, "PP-Bold", 8, UPC if up else DOWNC if down else GREY)
-            text(x + 9, y - 56, wk.replace("week of ", "wk of ").replace("Mon, ", ""), "PP-Sans", 7.5, GREY)
-        y -= 80
-        text(M, y, "Latest posted rate for each carrier and the change from the week before. A carrier that has not posted the new week still shows its last posted week.", "PP-Sans", 7.5, GREY)
-        y -= 22
+            text(x + 8, yy - 49, ("\u25b2 " if up else "\u25bc " if down else "") + chg, "PP-Bold", 7.5, UPC if up else DOWNC if down else GREY)
+        rows = (len(fr) + per - 1) // per
+        y -= rows * (th + gap) + 6
+        y = para(M, y, "Latest posted rate and the change from the period before. Amazon is worked out from EIA diesel with its Service Guide table; DHL eCommerce is dollars per pound, set monthly.", W - 2 * M, "PP-Sans", 7.5, GREY, 10, 2) - 12
     else:
         y -= 6
 

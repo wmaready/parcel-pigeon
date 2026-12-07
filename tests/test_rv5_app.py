@@ -109,7 +109,8 @@ def test_fuel_weeks_per_carrier_and_one_current_value(site, width):
             assert len(rows) == 5, rows
             for label in ("Ground", "Air", "Intl export", "Intl import"):
                 assert any(x.startswith(label) for x in rows[1:]), (label, rows)
-        assert any(x.startswith("National") for x in r["ot"]) and any(x.startswith("West Coast") for x in r["ot"])
+        assert any(x.startswith("Ground") for x in r["ot"])
+        assert pg.evaluate("() => [...document.querySelectorAll('#fuelNow .fcard.c-ontrac .car')].map(e => e.textContent.trim())") == ["OnTracOnTrac National", "OnTracOnTrac West Coast"]
         assert f"{r['ontrac']:g}%" in r["ticker"]
         assert pg.evaluate(OVERFLOW) is None
 

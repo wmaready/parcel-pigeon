@@ -2830,10 +2830,10 @@ details.chg[open]>summary{border-bottom:1px solid var(--grid)}
 .fzr.fzh{border-top:0}
 .fzl{display:flex;align-items:center;padding:8px 4px;font-size:13px;color:var(--ink)}
 .fzc{display:flex;flex-direction:column;align-items:flex-end;justify-content:center;gap:1px;min-height:42px;padding:6px 7px;font-family:var(--font-mono);font-size:13px;color:var(--ink-2)}
-.fzh .fzc{min-height:0;align-items:flex-end;font-size:11px;padding-bottom:5px}
-.fzh .fzc small{min-height:11px;font-size:9.5px;letter-spacing:.09em;text-transform:uppercase}
+.fzh .fzc{min-height:0;align-items:flex-end;font-family:var(--font-sans,system-ui);font-size:12.5px;font-weight:600;color:var(--ink);letter-spacing:.01em;padding-bottom:6px}
+.fzh .fzc small{min-height:11px;font-family:var(--font-mono);font-size:9.5px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:color-mix(in srgb,var(--cc,var(--accent)) 75%,var(--ink))}
 .fzc.now{background:rgba(255,255,255,.05);color:var(--ink);font-weight:700;font-size:15px}
-.fzh .fzc.now{font-size:11px;border-radius:var(--r-md) var(--r-md) 0 0}.fzh .fzc.now small{color:var(--cc)}
+.fzh .fzc.now{font-size:12.5px;border-radius:var(--r-md) var(--r-md) 0 0}.fzh .fzc.now small{color:var(--cc)}
 .fzc.next{color:var(--ink);border-left:1px dashed var(--grid-strong)}
 .fzc.na{color:var(--ink-3,#5C6773);font-weight:400}
 .fzc em{font-style:normal;font-size:10.5px;font-weight:400;color:var(--ink-2)}.fzc em.up{color:var(--up)}.fzc em.down{color:var(--down)}
@@ -8681,7 +8681,7 @@ const FUEL_SRC_LIST=[['OnTrac West Coast fuel surcharge','https://www.ontrac.com
   ['DHL Express fuel surcharge','https://www.dhl.com/us-en/home/express/products-and-solutions/products-and-services-overview/surcharges.html'],['EIA diesel prices (weekly)',FUEL_SRCS.diesel],
   ['EIA jet fuel and crude spot prices','https://www.eia.gov/dnav/pet/pet_pri_spt_s1_w.htm']];
 const XFUEL={ontrac_west:{},amazon:{},dhl_ecom:{}};   /* OnTrac West Coast, Amazon Shipping (calculated), DHL eCommerce ($/lb, monthly) */
-const AMZ_SRC='https://m.media-amazon.com/images/G/01/amazonshipping/Guides/US_Service_Guide.pdf',DHLE_SRC='https://www.dhl.com/us-en/home/ecommerce/business-help-center/surcharge-policies.html';
+const WEST_SRC='https://www.ontrac.com/west-coast-fuel-surcharge',AMZ_SRC='https://m.media-amazon.com/images/G/01/amazonshipping/Guides/US_Service_Guide.pdf',DHLE_SRC='https://www.dhl.com/us-en/home/ecommerce/business-help-center/surcharge-policies.html';
 const USPS_SRC='https://pe.usps.com/FuelSurcharge';
 const USPSFUEL={'2026-04-26':[8,8],'2027-01-17':[11,11]};   /* start of each period: [Priority, Ground Advantage / Parcel Select] */
 const DHL_SRC='https://www.dhl.com/us-en/home/express/products-and-solutions/products-and-services-overview/surcharges.html';
@@ -8705,7 +8705,7 @@ function renderFuelNow(){
   // Every service in one small table: the last three weeks, then the week already posted ahead (dashed). This week is lit.
   const at=(i,d)=>{const r=FUELDB.find(x=>x[0]===d);return r&&r[i]!=null?r[i]:null};
   const dlt=(v,pv,fd)=>v==null||pv==null||v===pv?'':`<em class="${v>pv?'up':'down'}">${v>pv?'▲':'▼'} ${fd(Math.abs(v-pv))}</em>`;
-  const tbl=(cols,rows,fd)=>`<div class="fzb" style="--n:${cols.length}"><div class="fzr fzh"><span class="fzl"></span>${cols.map(c=>`<span class="fzc ${c.s}">${esc(fmtD(c.d))}<small>${c.s==='now'?'Now':c.s==='next'?'Next':''}</small></span>`).join('')}</div>`+
+  const tbl=(cols,rows,fd)=>`<div class="fzb" style="--n:${cols.length}"><div class="fzr fzh"><span class="fzl"></span>${cols.map(c=>`<span class="fzc ${c.s}">${esc(c.m?fmtD(c.d,{month:'short',year:'numeric'}):fmtD(c.d))}<small>${c.s==='now'?(c.m?'This month':'This week'):c.s==='next'?'Next':(c.m?'Month':'Week of')}</small></span>`).join('')}</div>`+
     rows.map(r=>`<div class="fzr"><span class="fzl">${r.l}</span>${cols.map((c,k)=>{const v=r.v[k],pv=k?r.v[k-1]:null;
       return `<span class="fzc ${c.s}${v==null?' na':''}">${v==null?'—':r.f(v)}${c.s==='past'?'':dlt(v,pv,fd)}</span>`}).join('')}</div>`).join('')+'</div>';
   const yoy=(d,unit,fd)=>d==null?'<b></b>':`<b class="${d>0?'up':d<0?'down':''}">${d>0?'▲':d<0?'▼':'■'} ${fd(Math.abs(d))}${unit} vs a year ago</b>`;
@@ -8713,16 +8713,16 @@ function renderFuelNow(){
   // the carriers: columns are the carrier's last three ground weeks plus the next one
   const gcols=gi=>{const past=FUELDB.filter(r=>r[0]<=TODAY&&r[gi]!=null).slice(-3),nx=fuelNext(gi);
     return past.map((r,k)=>({d:r[0],s:k===past.length-1?'now':'past'})).concat([{d:nx?nx[0]:nextMon,s:'next'}])};
-  const card=(c,cls,gi,svcs,u)=>{const n=fuelNow(gi);if(!n)return'';const cols=gcols(gi),ago=fuelAt(gi,isoD(T0(n[0])-364*864e5));
+  const card=(c,cls,gi,svcs,u,label)=>{const n=fuelNow(gi);if(!n)return'';const cols=gcols(gi),ago=fuelAt(gi,isoD(T0(n[0])-364*864e5));
     const rows=svcs.map(([l,i])=>({l,f:pp,v:cols.map(x=>typeof i==='function'?i(x.d):at(i,x.d))})),miss=rows.filter(r=>r.v.every(v=>v==null)).map(r=>r.l);
-    return `<div class="fcard ${cls}"><div class="fch"><span class="car ${cls}">${logoImg(c,'lgx')}${c}</span>${u?src(u,'Official rates'):''}</div>${tbl(cols,rows,f2)}${foot('New rate every Monday'+(miss.length?` · ${miss.join(' and ')} not available yet`:''),yoy(ago==null?null:n[gi]-ago,' pts',f2))}</div>`};
+    return `<div class="fcard ${cls}"><div class="fch"><span class="car ${cls}">${logoImg(c,'lgx')}${label||c}</span>${u?src(u,'Official rates'):''}</div>${tbl(cols,rows,f2)}${foot('New rate every Monday'+(miss.length?` · ${miss.join(' and ')} not available yet`:''),yoy(ago==null?null:n[gi]-ago,' pts',f2))}</div>`};
   const dhl=()=>{const ks=Object.keys(DHLFUEL).sort(),past=ks.filter(k=>k<=TODAY).slice(-3),next=ks.filter(k=>k>TODAY);if(!past.length)return'';
     const now=past.at(-1),cols=past.map((k,i)=>({d:k,s:i===past.length-1?'now':'past'})).concat([{d:next[0]||nextMon,s:'next'}]),yk=ks.filter(k=>k<=addDays(now,-357)).at(-1);
     const rows=[['Export',0],['Import',1]].map(([l,j])=>({l,f:pp,v:cols.map(c=>DHLFUEL[c.d]?DHLFUEL[c.d][j]:null)}));
     return `<div class="fcard c-dhl"><div class="fch"><span class="car c-dhl">${logoImg('DHL Express','lgx')}DHL Express</span>${src(DHL_SRC,'Official rates')}</div>${tbl(cols,rows,f2)}${foot(next[1]?`Also posted: ${esc(fmtD(next[1]))} ${pct(DHLFUEL[next[1]][0])} export`:'New rate every Monday',yoy(yk?DHLFUEL[now][0]-DHLFUEL[yk][0]:null,' pts',f2))}</div>`};
   /* carriers stored as {start date: [values]} (Amazon, DHL eCommerce): the last three periods, then the next one if posted */
-  const xcard=(name,cls,logo,M,defs,u,fl,fmt,fd)=>{const ks=Object.keys(M||{}).sort(),past=ks.filter(k=>k<=TODAY).slice(-3),next=ks.filter(k=>k>TODAY);if(!past.length)return'';
-    const cols=past.map((k,i)=>({d:k,s:i===past.length-1?'now':'past'})).concat(next.length?[{d:next[0],s:'next'}]:[]);
+  const xcard=(name,cls,logo,M,defs,u,fl,fmt,fd,monthly)=>{const ks=Object.keys(M||{}).sort(),past=ks.filter(k=>k<=TODAY).slice(-3),next=ks.filter(k=>k>TODAY);if(!past.length)return'';
+    const cols=past.map((k,i)=>({d:k,m:monthly,s:i===past.length-1?'now':'past'})).concat(next.length?[{d:next[0],m:monthly,s:'next'}]:[]);
     const rows=defs.map(([l,j])=>({l,f:fmt,v:cols.map(c=>M[c.d]?M[c.d][j]:null)}));
     return `<div class="fcard ${cls}"><div class="fch"><span class="car ${cls}">${logoImg(logo,'lgx')}${esc(name)}</span>${src(u,u===AMZ_SRC?'Service Guide':'Official rates')}</div>${tbl(cols,rows,fd)}${foot(fl,'<b></b>')}</div>`};
   const usps=()=>{const ks=Object.keys(USPSFUEL).sort();if(ks.length<3)return'';   /* hidden until USPS posts weekly rates: until then it is just 8% now, 11% from Jan 17 (the Rate clock has that) */
@@ -8738,7 +8738,7 @@ function renderFuelNow(){
   $('fuelNow').innerHTML=
     card('UPS','c-ups',1,[['Ground',1],['Air',4],['Intl export',7],['Intl import',10]],FUEL_SRCS.UPS)+
     card('FedEx','c-fdx',2,[['Ground',2],['Air',5],['Intl export',8],['Intl import',11]],FUEL_SRCS.FedEx)+
-    card('OnTrac','c-ontrac',3,[['National',3],['West Coast',d=>XFUEL.ontrac_west[d]?XFUEL.ontrac_west[d][0]:null]],FUEL_SRCS.OnTrac)+xcard('Amazon Shipping','c-amz','Amazon',XFUEL.amazon,[['All services',0]],AMZ_SRC,'Worked out from EIA diesel with Amazon’s Service Guide table · Amazon doesn’t post a weekly rate',pp,f2)+dhl()+xcard('DHL eCommerce','c-dhl','DHL eCommerce',XFUEL.dhl_ecom,[['Domestic',0],['International',1]],DHLE_SRC,'Dollars per pound · new rate on the 1st of each month',d2,f2)+usps()+
+    card('OnTrac','c-ontrac',3,[['Ground',3]],FUEL_SRCS.OnTrac,'OnTrac National')+xcard('OnTrac West Coast','c-ontrac','OnTrac',XFUEL.ontrac_west,[['Ground',0]],WEST_SRC,'Set by West Coast diesel, so it runs higher · new rate every Monday',pp,f2)+dhl()+xcard('DHL eCommerce','c-dhl','DHL eCommerce',XFUEL.dhl_ecom,[['Domestic',0],['International',1]],DHLE_SRC,'Dollars per pound · new rate on the 1st of each month',d2,f2,true)+xcard('Amazon Shipping','c-amz','Amazon',XFUEL.amazon,[['All services',0]],AMZ_SRC,'Worked out from EIA diesel with Amazon’s Service Guide table · Amazon doesn’t post a weekly rate',pp,f2)+usps()+
     mcard('Diesel','c-dsl',src(FUEL_SRCS.diesel,'EIA · '+fmtD(dn[0])),[['U.S. average',DIESEL.slice(-3)]],'Sets ground fuel ~2 weeks later',dn[1]-DIESEL_YAGO.v)+
     mcard('Jet fuel','c-jet',oh('jet'),[['Gulf Coast',OILDB.jet.slice(-3)]],'Sets air and intl fuel',oilYago('jet'))+
     mcard('Crude oil','c-oil',oh('wti'),[['WTI',OILDB.wti.slice(-3)],['Brent',OILDB.brent.slice(-3)]],'Moves first',oilYago('wti'));
