@@ -6,20 +6,19 @@ data files, with fixed PDF metadata so the file only changes when its content do
 Usage:  python weeklybrief.py            (writes the PDF)
 """
 import datetime as dt, html, re
-from xml.sax.saxutils import escape
+from pathlib import Path
 
 from reportlab.lib import colors
-from reportlab.lib.enums import TA_LEFT
 from reportlab.lib.pagesizes import letter
-from reportlab.lib.styles import ParagraphStyle
-from reportlab.lib.units import inch
-from reportlab.platypus import HRFlowable, Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
+from reportlab.lib.utils import simpleSplit
+from reportlab.pdfbase import pdfmetrics
+from reportlab.pdfbase.ttfonts import TTFont
+from reportlab.pdfgen import canvas
 
 import ratecal
 from common import DATA, load
 
 SITE = "https://wmaready.github.io/parcel-pigeon/"
-INK, MUTED, RULE, ACCENT = colors.HexColor("#14202b"), colors.HexColor("#5b6773"), colors.HexColor("#d5dbe0"), colors.HexColor("#0b6e8a")
 
 
 def nice(d, year=False):
@@ -32,7 +31,7 @@ def monday(today):
     return t - dt.timedelta(days=t.weekday())
 
 
-def coming(today, limit=8):
+def coming(today, limit=7):
     out = []
     for x in ratecal.entries():
         end = x.get("end") or x["d"]
@@ -88,51 +87,116 @@ def headlines():
     return out
 
 
+FONTS = Path(__file__).resolve().parent / "fonts"
+NAVY, TEAL, TILE, TEXT = colors.HexColor("#12263A"), colors.HexColor("#0B7A8F"), colors.HexColor("#F1F4F7"), colors.HexColor("#3A3A3A")
+UPC, DOWNC, GREY = colors.HexColor("#B4540A"), colors.HexColor("#1D7A4B"), colors.HexColor("#7A8794")
+W, H, M = letter[0], letter[1], 46
+
+
+def _fonts():
+    """Arial-like body and a heavy display face, like the monthly newsletter (Liberation Sans and Archivo Black are bundled so the
+    PDF looks the same on any machine, including the GitHub runner)."""
+    pdfmetrics.registerFont(TTFont("PP-Sans", str(FONTS / "LiberationSans-Regular.ttf")))
+    pdfmetrics.registerFont(TTFont("PP-Bold", str(FONTS / "LiberationSans-Bold.ttf")))
+    pdfmetrics.registerFont(TTFont("PP-Black", str(FONTS / "ArchivoBlack-Regular.ttf")))
+
+
 def build(today=None, path=None):
+    _fonts()
     today = today or dt.datetime.now(dt.timezone.utc).date().isoformat()
     path = path or str(DATA / "weekly-brief.pdf")
-    st = lambda **k: ParagraphStyle("s", fontName=k.pop("font", "Helvetica"), alignment=TA_LEFT, **k)
-    kick, title = st(fontSize=9, textColor=MUTED, leading=12), st(font="Helvetica-Bold", fontSize=22, textColor=INK, leading=26)
-    h2 = st(font="Helvetica-Bold", fontSize=11, textColor=ACCENT, leading=14, spaceBefore=14, spaceAfter=4)
-    body, small = st(fontSize=10, textColor=INK, leading=14), st(fontSize=8.5, textColor=MUTED, leading=11)
-    head = st(font="Helvetica-Bold", fontSize=10, textColor=INK, leading=14)
-    P = lambda t, s=body: Paragraph(escape(t), s)
+    mon = monday(today)
+    c = canvas.Canvas(path, pagesize=letter, invariant=1)
+    c.setTitle(f"Parcel Pigeon weekly brief, week of {mon.isoformat()}")
+    c.setAuthor("Parcel Pigeon")
 
-    doc = SimpleDocTemplate(path, pagesize=letter, leftMargin=0.8 * inch, rightMargin=0.8 * inch, topMargin=0.7 * inch,
-                            bottomMargin=0.7 * inch, title=f"Parcel Pigeon weekly brief, week of {monday(today).isoformat()}",
-                            author="Parcel Pigeon", invariant=1)
-    s = [P(f"PARCEL PIGEON  |  WEEK OF {nice(monday(today).isoformat()).upper()}", kick), Spacer(1, 4), P("Weekly parcel brief", title),
-         Spacer(1, 4), HRFlowable(width="100%", thickness=0.6, color=RULE)]
+    def text(x, y, t, font="PP-Sans", size=10, color=TEXT, align="l", track=0):
+        c.setFillColor(color)
+        c.setFont(font, size)
+        if track:
+            t = t.upper()
+            w = pdfmetrics.stringWidth(t, font, size) + track * (len(t) - 1)
+            x = x - w if align == "r" else x
+            o = c.beginText(x, y)
+            o.setFont(font, size); o.setCharSpace(track); o.textOut(t); o.setCharSpace(0); c.drawText(o)
+        else:
+            {"l": c.drawString, "r": c.drawRightString, "c": c.drawCentredString}[align](x, y, t)
 
-    s.append(Paragraph("Coming up", h2))
-    c = coming(today)
-    if c:
-        t = Table([[P(nice(d, True), head), P(w, body), P(who, small)] for d, who, w in c], colWidths=[1.35 * inch, 3.9 * inch, 1.65 * inch])
-        t.setStyle(TableStyle([("VALIGN", (0, 0), (-1, -1), "TOP"), ("LINEBELOW", (0, 0), (-1, -1), 0.4, RULE),
-                               ("TOPPADDING", (0, 0), (-1, -1), 5), ("BOTTOMPADDING", (0, 0), (-1, -1), 5), ("LEFTPADDING", (0, 0), (-1, -1), 0)]))
-        s.append(t)
-    else:
-        s.append(P("No dated cost changes on the rate clock right now."))
+    def para(x, y, t, width, font="PP-Sans", size=10, color=TEXT, lead=13, maxlines=3):
+        lines = simpleSplit(t, font, size, width)[:maxlines]
+        for i, ln in enumerate(lines):
+            text(x, y - i * lead, ln, font, size, color)
+        return y - len(lines) * lead
 
-    s.append(Paragraph("Fuel surcharges", h2))
+    # header band
+    c.setFillColor(NAVY); c.rect(0, H - 118, W, 118, stroke=0, fill=1)
+    c.setFillColor(TEAL); c.rect(0, H - 122, W, 4, stroke=0, fill=1)
+    text(M, H - 40, "Parcel Pigeon", "PP-Bold", 9, colors.HexColor("#8FD3E0"), track=2.2)
+    text(M, H - 80, "Weekly Parcel Brief", "PP-Black", 31, colors.white)
+    text(W - M, H - 40, "Week of", "PP-Bold", 9, colors.HexColor("#8FD3E0"), "r", track=2.2)
+    text(W - M, H - 80, f"{mon.strftime('%b').upper()} {mon.day}", "PP-Black", 31, colors.white, "r")
+    text(M, H - 104, "What changes next, where fuel stands, and the stories that matter", "PP-Sans", 10, colors.HexColor("#C9D6E2"))
+
+    y = H - 150
+
+    def section(label):
+        nonlocal y
+        text(M, y, label, "PP-Black", 10, NAVY, track=1.4)
+        c.setStrokeColor(TEAL); c.setLineWidth(1.4); c.line(M, y - 6, M + 34, y - 6)
+        c.setStrokeColor(colors.HexColor("#DDE3E8")); c.setLineWidth(0.6); c.line(M + 38, y - 6, W - M, y - 6)
+        y -= 24
+
+    section("Coming up")
+    rows = coming(today)
+    if not rows:
+        text(M, y, "No dated cost changes on the rate clock right now.", size=10); y -= 20
+    for d, who, w in rows:
+        x = dt.date.fromisoformat(d)
+        c.setFillColor(TILE); c.roundRect(M, y - 22, 46, 32, 3, stroke=0, fill=1)
+        text(M + 23, y + 1, x.strftime("%b").upper(), "PP-Bold", 7.5, TEAL, "c", track=1)
+        text(M + 23, y - 17, str(x.day), "PP-Black", 15, NAVY, "c")
+        end = para(M + 60, y, w, W - 2 * M - 60 - 120, "PP-Bold", 10.5, NAVY, 12.5, 2)
+        text(M + 60, end, f"{x.strftime('%A, %B')} {x.day}, {x.year}", "PP-Sans", 8, GREY)
+        cars = [p for p in who.split(" \u00b7 ") if p]
+        text(W - M, y, ", ".join(cars[:2]) + (f" +{len(cars) - 2}" if len(cars) > 2 else ""), "PP-Sans", 8.5, GREY, "r")
+        y = min(y - 36, end - 22)
+    y -= 4
+
+    section("Fuel surcharges")
     fr = fuel_rows(today)
     if fr:
-        t = Table([[P(a, head), P(b, head), P(c_, body), P(d, small)] for a, b, c_, d in fr], colWidths=[1.6 * inch, 0.9 * inch, 1.5 * inch, 2.9 * inch])
-        t.setStyle(TableStyle([("VALIGN", (0, 0), (-1, -1), "MIDDLE"), ("LINEBELOW", (0, 0), (-1, -1), 0.4, RULE),
-                               ("TOPPADDING", (0, 0), (-1, -1), 4), ("BOTTOMPADDING", (0, 0), (-1, -1), 4), ("LEFTPADDING", (0, 0), (-1, -1), 0)]))
-        s.append(t)
-        s.append(Spacer(1, 3))
-        s.append(P("Latest posted rate for each carrier, with the change from the week before. A carrier that has not posted the new week still shows its last posted week.", small))
+        n, gap = len(fr), 8
+        tw = (W - 2 * M - gap * (n - 1)) / n
+        for i, (label, val, chg, wk) in enumerate(fr):
+            x = M + i * (tw + gap)
+            c.setFillColor(TILE); c.roundRect(x, y - 62, tw, 72, 3, stroke=0, fill=1)
+            text(x + 9, y - 4, label, "PP-Bold", 8.5, TEXT)
+            text(x + 9, y - 30, val, "PP-Black", 19, NAVY)
+            up, down = chg.startswith("up"), chg.startswith("down")
+            text(x + 9, y - 45, ("\u25b2 " if up else "\u25bc " if down else "") + chg, "PP-Bold", 8, UPC if up else DOWNC if down else GREY)
+            text(x + 9, y - 56, wk.replace("week of ", "wk of ").replace("Mon, ", ""), "PP-Sans", 7.5, GREY)
+        y -= 80
+        text(M, y, "Latest posted rate for each carrier and the change from the week before. A carrier that has not posted the new week still shows its last posted week.", "PP-Sans", 7.5, GREY)
+        y -= 22
+    else:
+        y -= 6
 
     hl = headlines()
     if hl:
-        s.append(Paragraph("Top stories", h2))
-        for h, first in hl:
-            s += [Paragraph(f"<b>{escape(h)}.</b> {escape(first)}" if h else escape(first), body), Spacer(1, 5)]
+        section("Top stories")
+        for i, (h, first) in enumerate(hl, 1):
+            c.setFillColor(NAVY); c.circle(M + 9, y - 3, 9, stroke=0, fill=1)
+            text(M + 9, y - 6.2, str(i), "PP-Black", 10, colors.white, "c")
+            e = para(M + 28, y, h, W - 2 * M - 28, "PP-Bold", 10.5, NAVY, 13, 2)
+            e = para(M + 28, e - 0.5, first, W - 2 * M - 28, "PP-Sans", 9.5, TEXT, 12.5, 3)
+            y = e - 13
 
-    s += [Spacer(1, 10), HRFlowable(width="100%", thickness=0.6, color=RULE), Spacer(1, 4),
-          Paragraph(f'Live version, sources and every story: <link href="{SITE}" color="#0b6e8a">{SITE}</link>. Updated {nice(today, True)}.', small)]
-    doc.build(s)
+    c.setFillColor(NAVY); c.rect(0, 0, W, 40, stroke=0, fill=1)
+    text(M, 16, f"Live version, sources and every story: {SITE}", "PP-Sans", 8.5, colors.HexColor("#C9D6E2"))
+    text(W - M, 16, f"Updated {nice(today, True)}", "PP-Sans", 8.5, colors.HexColor("#C9D6E2"), "r")
+    c.linkURL(SITE, (M, 8, W - M - 150, 30), relative=0)
+    c.showPage()
+    c.save()
     return path
 
 

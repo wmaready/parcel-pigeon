@@ -174,7 +174,31 @@ def test_weekly_brief_pdf_lists_the_clock_and_fuel_and_is_one_page(tmp_path, dat
     r = PdfReader(p)
     text = r.pages[0].extract_text()
     assert len(r.pages) == 1
-    assert "Weekly parcel brief" in text and "Coming up" in text and "Fuel surcharges" in text
-    assert "last day of" not in text.lower()
+    low = text.lower()
+    assert "weekly parcel brief" in low and "coming up" in low and "fuel surcharges" in low
+    assert "last day of" not in low
     # the same fold the app and the calendar feed use: one UPS rate increase on Dec 21, with the minimum weight kept apart
-    assert text.count("UPS rate increase") + text.count("UPS 5.9% average rate increase") == 1
+    assert low.count("ups rate increase") + low.count("ups 5.9% average rate increase") == 1
+
+
+def test_weekly_brief_email_attaches_the_pdf_once_a_week_and_idles_without_settings(monkeypatch, data_dir):
+    import datetime as dt, emailbrief
+    from zoneinfo import ZoneInfo
+    (data_dir / "weekly-brief.pdf").write_bytes(b"%PDF-1.4 test")
+    sent = []
+
+    class R:
+        status_code = 200
+        text = "ok"
+
+    monkeypatch.setattr(emailbrief.requests, "post", lambda url, **k: sent.append(k) or R())
+    monkeypatch.delenv("RESEND_API_KEY", raising=False)
+    monday_8 = dt.datetime(2026, 12, 7, 8, 0, tzinfo=ZoneInfo("America/New_York"))
+    assert emailbrief.send(monday_8) is False and not sent                     # no settings: nothing goes out
+    monkeypatch.setenv("RESEND_API_KEY", "k"); monkeypatch.setenv("BRIEF_TO", "a@x.com, b@x.com")
+    assert emailbrief.send(dt.datetime(2026, 12, 7, 6, 0, tzinfo=ZoneInfo("America/New_York"))) is False   # before 7 a.m. Monday
+    assert emailbrief.send(monday_8) is True
+    body = sent[0]["json"]
+    assert body["to"] == ["a@x.com", "b@x.com"] and body["attachments"][0]["filename"].endswith("2026-12-07.pdf")
+    assert emailbrief.send(monday_8 + dt.timedelta(hours=3)) is False         # already sent this week
+    assert emailbrief.send(monday_8 + dt.timedelta(days=7)) is True           # next Monday goes out again
