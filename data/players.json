@@ -4356,6 +4356,87 @@
    ],
    "enriched": "2026-12-07",
    "pending": false
+  },
+  {
+   "id": "radiantlogisti",
+   "n": "Radiant Logistics, Inc.",
+   "realm": "3pl",
+   "own": "public",
+   "tk": "RLGT",
+   "parent": null,
+   "hq": "Renton, WA, USA",
+   "yr": null,
+   "s": "Non-asset-based third-party logistics company that provides domestic and international freight forwarding, truck and rail brokerage, customs brokerage and value-added logistics through company-owned and operating-partner locations across North America, and grows by acquiring regional forwarders.",
+   "al": [
+    "RLGT",
+    "Radiant",
+    "Radiant Global Logistics"
+   ],
+   "src": "https://radiantdelivers.com/about/history",
+   "auto": true,
+   "added": "2026-12-07",
+   "from": "discover",
+   "site": "radiantdelivers.com",
+   "geo": [
+    -122.217,
+    47.483
+   ],
+   "srcs": [
+    "https://radiantdelivers.com/about/history",
+    "https://www.prnewswire.com/news-releases/radiant-logistics-acquires-whitacre-logistics-dallas-operations-302900349.html",
+    "https://www.freightwaves.com/news/radiant-logistics-latest-deal-expands-its-bi-modal-broker-platform"
+   ],
+   "enriched": "2026-12-07",
+   "pending": false
+  },
+  {
+   "id": "cargojet",
+   "n": "Cargojet Inc.",
+   "realm": "national",
+   "own": "public",
+   "tk": "CJT",
+   "parent": null,
+   "hq": "Mississauga, Canada",
+   "yr": "2001",
+   "s": "Cargojet is a Canadian all-cargo airline. It runs a domestic overnight air network for Amazon, DHL, and Canada Post/Purolator, and it also flies ACMI and international charters, including China–Canada e-commerce flights.",
+   "al": [
+    "Canada 3000 Cargo",
+    "Cargojet",
+    "Cargojet Airways",
+    "Cargojet Canada Ltd."
+   ],
+   "src": "https://www.freightwaves.com/news/cargojet-enters-charter-deal-for-chinese-e-commerce",
+   "auto": true,
+   "added": "2026-12-07",
+   "from": "discover",
+   "site": "cargojet.com",
+   "geo": [
+    -79.644,
+    43.589
+   ],
+   "srcs": [
+    "https://www.freightwaves.com/news/cargojet-enters-charter-deal-for-chinese-e-commerce",
+    "https://finance.yahoo.com/quote/CJT.TO/profile/",
+    "https://en.wikipedia.org/wiki/Cargojet"
+   ],
+   "enriched": "2026-12-07",
+   "pending": false
+  },
+  {
+   "id": "wayfair",
+   "n": "Wayfair",
+   "realm": "retail",
+   "own": null,
+   "tk": null,
+   "parent": null,
+   "hq": null,
+   "yr": null,
+   "s": "Online home-goods marketplace that runs CastleGate, its own warehouse and delivery network for bulky home goods, which also offers multichannel fulfillment to suppliers.",
+   "al": [],
+   "src": "https://www.supplychaindive.com/news/wayfair-castlegate-logistics-offering-multichannel-service/758661/",
+   "auto": true,
+   "added": "2026-12-07",
+   "from": "discover"
   }
  ],
  "edges": [
@@ -7535,6 +7616,51 @@
    "t": "Delivery carrier for Home Depot Canada at 66 Canadian stores",
    "url": "https://ca.finance.yahoo.com/news/ottawa-delivery-startup-trexity-raises-195004088.html",
    "story": "a95ea2f870f9e"
+  },
+  {
+   "a": "cargojet",
+   "b": "amazon",
+   "k": "partner",
+   "y": "2025",
+   "t": "Air transportation services agreement, extended to 2029 with an option to 2031",
+   "url": "https://www.alpa.org/supporting-pilots/pilot-groups/cargojet",
+   "story": null
+  },
+  {
+   "a": "amazon",
+   "b": "cargojet",
+   "k": "invested",
+   "y": null,
+   "t": "Amazon minority stake in Cargojet (reported as about 10%)",
+   "url": "https://www.key.aero/article/canadas-cargojet-vision-delivers",
+   "story": null
+  },
+  {
+   "a": "cargojet",
+   "b": "dhl",
+   "k": "partner",
+   "y": "2022",
+   "t": "Air transportation agreement with DHL Aviation (Netherlands) B.V., an affiliate of DHL Group",
+   "url": "https://www.marketscreener.com/quote/stock/CARGOJET-INC-58136309/news/Cargojet-2024-AIF-Cargojet-2024-AIF-Final-49079575/",
+   "story": null
+  },
+  {
+   "a": "cargojet",
+   "b": "canadapost",
+   "k": "partner",
+   "y": "2021",
+   "t": "Master services agreement, extended to 2029",
+   "url": "https://www.theglobeandmail.com/investing/markets/stocks/CJT-T/pressreleases/13358305/cargojet-and-canada-post-extend-services-agreement-to-2029/",
+   "story": null
+  },
+  {
+   "a": "cargojet",
+   "b": "purolator",
+   "k": "partner",
+   "y": "2014",
+   "t": "Master services agreement, first signed in 2014 and later extended",
+   "url": "https://www.theglobeandmail.com/investing/markets/stocks/CJT-T/pressreleases/13358305/cargojet-and-canada-post-extend-services-agreement-to-2029/",
+   "story": null
   }
  ],
  "moves": [
@@ -7985,7 +8111,9 @@
   "inxpress": "2026-12-05",
   "priority1": "2026-12-06",
   "ziplineinterna": "2026-12-07",
-  "trexity": "2026-12-07"
+  "trexity": "2026-12-07",
+  "radiantlogisti": "2026-12-07",
+  "cargojet": "2026-12-07"
  },
  "facts": {
   "ups": {
