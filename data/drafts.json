@@ -1,5 +1,459 @@
 [
  {
+  "status": "published",
+  "story": {
+   "id": "wa1757d92617a",
+   "date": "2026-12-08",
+   "c": [
+    "FedEx"
+   ],
+   "title": "FedEx raises Additional Handling dimension threshold to 50 lbs, adds fee coverage",
+   "sum": "FedEx's rate changes page now says the Additional Handling Surcharge – Dimension minimum billable weight will rise from 40 lbs. to 50 lbs. effective Jan. 18, 2027. The page also adds Inbound Processing Fee coverage for Australia and New Zealand, publishes the Residential Delivery Charge country list, announces a Dec. 4, 2026 international Demand Surcharge increase, and says FedEx retail rates will increase.",
+   "plain": "Shippers sending large-dimension packages face a 10 lb. higher minimum billable weight on the Additional Handling Surcharge – Dimension from Jan. 18, 2027. International shippers, especially those sending to Australia and New Zealand or residential addresses abroad, face added or higher fees. Dollar amounts are not stated.",
+   "imp": "up",
+   "lvl": 2,
+   "cat": "Fees & rules",
+   "act": "2027-01-18",
+   "inferred": null,
+   "detected": "2026-12-08",
+   "changes": [
+    {
+     "what": "Additional Handling Surcharge – Dimension minimum billable weight",
+     "before": null,
+     "after": "Minimum billable weight increases from 40 lbs. to 50 lbs.",
+     "effective": "2027-01-18",
+     "who": "Packages charged the Additional Handling Surcharge – Dimension",
+     "impact": "+10 lbs. on the minimum billable weight"
+    },
+    {
+     "what": "Inbound Processing Fee coverage extended to Australia and New Zealand",
+     "before": null,
+     "after": "The Inbound Processing Fee will apply to all shipments destined to Australia and New Zealand.",
+     "effective": "2027-01-18",
+     "who": "Shipments destined to Australia and New Zealand",
+     "impact": null
+    },
+    {
+     "what": "Residential Delivery Charge destination country list published",
+     "before": "List of destination countries to be available at a later date",
+     "after": "List of countries where the Residential Delivery Charge applies from Jan. 18, 2027 is now available to view",
+     "effective": "2027-01-18",
+     "who": "International package and express freight shippers delivering to residences in select countries",
+     "impact": null
+    },
+    {
+     "what": "International Demand Surcharge increase",
+     "before": "FedEx would adjust the Demand Surcharge for U.S. international services throughout the holiday season",
+     "after": "Demand Surcharge for certain international services increases beginning Dec. 4, 2026",
+     "effective": "2026-12-04",
+     "who": "Shippers using certain U.S. international services",
+     "impact": "Increase; amount not stated"
+    },
+    {
+     "what": "FedEx retail rates increase announced",
+     "before": null,
+     "after": "FedEx retail rates will increase.",
+     "effective": null,
+     "who": "Shippers using FedEx retail rates",
+     "impact": "Increase; amount not stated"
+    },
+    {
+     "what": "2027 FedEx One Rate preview date",
+     "before": null,
+     "after": "2027 rates for FedEx One Rate available for preview on Dec. 18, 2026",
+     "effective": "2026-12-18",
+     "who": "Shippers using FedEx One Rate",
+     "impact": null
+    }
+   ],
+   "verdict": "rule change",
+   "unknowns": [
+    "Amount of the Dec. 4, 2026 international Demand Surcharge increase is not stated",
+    "Effective date and size of the retail rate increase are not stated",
+    "Whether the Aug. 3, 2026 and July 20, 2026 entries were removed from the page cannot be confirmed",
+    "Older version not on file"
+   ],
+   "dates": [
+    {
+     "d": "2026-12-04",
+     "w": "FedEx: International Demand Surcharge increase",
+     "imp": "up"
+    },
+    {
+     "d": "2026-12-18",
+     "w": "FedEx: 2027 FedEx One Rate preview date",
+     "imp": "up"
+    },
+    {
+     "d": "2027-01-18",
+     "w": "FedEx: Additional Handling Surcharge – Dimension minimum billable weight",
+     "imp": "up",
+     "fees": [
+      [
+       "FedEx",
+       "Inbound Processing Fee coverage extended to Australia and New Zealand",
+       "The Inbound Processing Fee will apply to all shipments destined to Australia and New Zealand."
+      ],
+      [
+       "FedEx",
+       "Residential Delivery Charge destination country list published",
+       "List of countries where the Residential Delivery Charge applies from Jan. 18, 2027 is now available to view"
+      ]
+     ]
+    }
+   ],
+   "kind": "Alert",
+   "src": "FedEx Rate changes hub (spotted by Parcel Pigeon)",
+   "url": "https://www.fedex.com/en-us/shipping/rate-changes.html",
+   "srcs": [
+    {
+     "src": "FedEx Rate changes hub",
+     "url": "https://www.fedex.com/en-us/shipping/rate-changes.html"
+    }
+   ],
+   "auto": true,
+   "audit": {
+    "verdicts": "price change (FedEx_Retail_Rates_2027.pdf), new document (residential-delivery-charge-country-list.pdf), rule change",
+    "dropped": 0,
+    "compared": []
+   },
+   "exclusive": true,
+   "primary": true
+  }
+ },
+ {
+  "status": "published",
+  "story": {
+   "id": "wa76298c0c1c3",
+   "date": "2026-12-08",
+   "c": [
+    "FedEx"
+   ],
+   "title": "FedEx posts Residential Delivery Charge country list for international, effective Jan. 18, 2027",
+   "sum": "FedEx posted a destination country list for its Residential Delivery Charge on international package and express freight services. The charge applies to qualifying shipments to the listed countries and territories beginning January 18, 2027, at the amount in the FedEx Service Guide. FedEx says the list may be amended at any time without notice.",
+   "plain": "Shippers sending international package or express freight shipments to residential addresses in the listed countries will be assessed the charge. The dollar amount isn't stated in this list, so the cost per package can't be determined from it.",
+   "imp": "up",
+   "lvl": 2,
+   "cat": "Fees & rules",
+   "act": "2027-01-18",
+   "inferred": null,
+   "detected": "2026-12-08",
+   "changes": [
+    {
+     "what": "Residential Delivery Charge starts applying to international package and express freight services for select destination countries",
+     "before": null,
+     "after": "Charge applies from January 18, 2027 to qualifying shipments to the listed countries and territories",
+     "effective": "2027-01-18",
+     "who": "International package and express freight shippers delivering to residential addresses in listed destinations",
+     "impact": null
+    },
+    {
+     "what": "Charge amount is set by the FedEx Service Guide, not in this list",
+     "before": null,
+     "after": "Qualifying shipments are assessed the charge per the FedEx Service Guide",
+     "effective": "2027-01-18",
+     "who": "All shippers with qualifying shipments to listed destinations",
+     "impact": null
+    },
+    {
+     "what": "List is subject to change without notice",
+     "before": null,
+     "after": "List is current as of January 18, 2027 and may be amended at any time without notice",
+     "effective": "2027-01-18",
+     "who": "All international shippers using the list",
+     "impact": null
+    },
+    {
+     "what": "Europe destinations covered: Austria, Belgium, Bulgaria, Czech Republic, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Netherlands, Norway, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden, Switzerland, Turkey, United Kingdom",
+     "before": null,
+     "after": "Residential Delivery Charge applies to the listed European countries",
+     "effective": "2027-01-18",
+     "who": "Shipments to residences in these European countries",
+     "impact": null
+    },
+    {
+     "what": "Middle East/Indian Subcontinent/Africa destinations covered: South Africa and United Arab Emirates",
+     "before": null,
+     "after": "Residential Delivery Charge applies to South Africa and United Arab Emirates",
+     "effective": "2027-01-18",
+     "who": "Shipments to residences in these countries",
+     "impact": null
+    },
+    {
+     "what": "North America destinations covered: Canada and United States",
+     "before": null,
+     "after": "Residential Delivery Charge applies to Canada and United States as destinations",
+     "effective": "2027-01-18",
+     "who": "International shipments delivered to residences in Canada or the United States",
+     "impact": null
+    },
+    {
+     "what": "Asia-Pacific destination covered: New Zealand",
+     "before": null,
+     "after": "Residential Delivery Charge applies to New Zealand",
+     "effective": "2027-01-18",
+     "who": "Shipments to residences in New Zealand",
+     "impact": null
+    },
+    {
+     "what": "Latin America and the Caribbean destinations covered: Argentina, Bahamas, Colombia, Panama",
+     "before": null,
+     "after": "Residential Delivery Charge applies to Argentina, Bahamas, Colombia and Panama",
+     "effective": "2027-01-18",
+     "who": "Shipments to residences in these countries",
+     "impact": null
+    }
+   ],
+   "verdict": "new document",
+   "unknowns": [
+    "The charge amount per package is not stated in this list; it is in the FedEx Service Guide",
+    "Whether these destinations were previously subject to the charge cannot be confirmed",
+    "How FedEx defines a qualifying residential shipment is not stated in this list",
+    "Older version not on file"
+   ],
+   "dates": [
+    {
+     "d": "2027-01-18",
+     "w": "FedEx: Residential Delivery Charge starts applying to international package and express freight services for select destination countries",
+     "imp": "up",
+     "fees": [
+      [
+       "FedEx",
+       "Charge amount is set by the FedEx Service Guide, not in this list",
+       "Qualifying shipments are assessed the charge per the FedEx Service Guide"
+      ],
+      [
+       "FedEx",
+       "List is subject to change without notice",
+       "List is current as of January 18, 2027 and may be amended at any time without notice"
+      ],
+      [
+       "FedEx",
+       "Europe destinations covered: Austria, Belgium, Bulgaria, Czech Republic, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Netherlands, Norway, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden, Switzerland, Turkey, United Kingdom",
+       "Residential Delivery Charge applies to the listed European countries"
+      ],
+      [
+       "FedEx",
+       "Middle East/Indian Subcontinent/Africa destinations covered: South Africa and United Arab Emirates",
+       "Residential Delivery Charge applies to South Africa and United Arab Emirates"
+      ],
+      [
+       "FedEx",
+       "North America destinations covered: Canada and United States",
+       "Residential Delivery Charge applies to Canada and United States as destinations"
+      ],
+      [
+       "FedEx",
+       "Asia-Pacific destination covered: New Zealand",
+       "Residential Delivery Charge applies to New Zealand"
+      ],
+      [
+       "FedEx",
+       "Latin America and the Caribbean destinations covered: Argentina, Bahamas, Colombia, Panama",
+       "Residential Delivery Charge applies to Argentina, Bahamas, Colombia and Panama"
+      ]
+     ]
+    }
+   ],
+   "kind": "Alert",
+   "src": "FedEx Rate changes hub (spotted by Parcel Pigeon)",
+   "url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/residential-delivery-charge-country-list.pdf",
+   "srcs": [
+    {
+     "src": "FedEx Rate changes hub",
+     "url": "https://www.fedex.com/en-us/shipping/rate-changes.html"
+    },
+    {
+     "src": "FedEx: residential-delivery-charge-country-list.pdf",
+     "url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/residential-delivery-charge-country-list.pdf"
+    }
+   ],
+   "auto": true,
+   "audit": {
+    "verdicts": "price change (FedEx_Retail_Rates_2027.pdf), new document (residential-delivery-charge-country-list.pdf), rule change",
+    "dropped": 0,
+    "compared": [
+     {
+      "new": "https://www.fedex.com/content/dam/fedex/us-united-states/services/residential-delivery-charge-country-list.pdf",
+      "old": null
+     }
+    ]
+   },
+   "exclusive": true,
+   "primary": true
+  }
+ },
+ {
+  "status": "published",
+  "story": {
+   "id": "w5ecb399686a2",
+   "date": "2026-12-08",
+   "c": [
+    "FedEx"
+   ],
+   "title": "FedEx raises 2027 Retail Rates for U.S. Zone 2 packages, effective Jan 4, 2027",
+   "sum": "FedEx posted its Retail Rates for 2027, effective January 4, 2027, replacing the version effective January 5, 2026. The first listed Zone 2 rate in each of six rate columns rises by $0.83 to $3.12, roughly 3.5% to 6.9%. The sentence \"These rates are subject to change without notice\" is no longer in the cover-page notice.",
+   "plain": "Shippers who use FedEx retail rates for U.S. Zone 2 packages will pay more per package from January 4, 2027. The six rates compared rise about 3.5% to 6.9%. Other zones and weights were not compared.",
+   "imp": "up",
+   "lvl": 3,
+   "cat": "Pricing & GRI",
+   "act": "2027-01-04",
+   "inferred": null,
+   "detected": "2026-12-08",
+   "changes": [
+    {
+     "what": "Retail Rates effective date",
+     "before": "January 5, 2026",
+     "after": "January 4, 2027",
+     "effective": "2027-01-04",
+     "who": "All shippers using FedEx retail rates",
+     "impact": "New rate year begins one day earlier in the calendar than the prior year's"
+    },
+    {
+     "what": "U.S. package rates, Zone 2: first listed rate in the first rate column",
+     "before": "$76.22",
+     "after": "$79.34",
+     "effective": "2027-01-04",
+     "who": "Zone 2 U.S. package shipments priced from this column",
+     "impact": "+$3.12 per package (+4.1%)"
+    },
+    {
+     "what": "U.S. package rates, Zone 2: first listed rate in the second rate column",
+     "before": "$45.22",
+     "after": "$48.34",
+     "effective": "2027-01-04",
+     "who": "Zone 2 U.S. package shipments priced from this column",
+     "impact": "+$3.12 per package (+6.9%)"
+    },
+    {
+     "what": "U.S. package rates, Zone 2: first listed rate in the third rate column",
+     "before": "$40.82",
+     "after": "$43.22",
+     "effective": "2027-01-04",
+     "who": "Zone 2 U.S. package shipments priced from this column",
+     "impact": "+$2.40 per package (+5.9%)"
+    },
+    {
+     "what": "U.S. package rates, Zone 2: first listed rate in the fourth rate column",
+     "before": "$26.46",
+     "after": "$28.15",
+     "effective": "2027-01-04",
+     "who": "Zone 2 U.S. package shipments priced from this column",
+     "impact": "+$1.69 per package (+6.4%)"
+    },
+    {
+     "what": "U.S. package rates, Zone 2: first listed rate in the fifth rate column",
+     "before": "$23.84",
+     "after": "$24.67",
+     "effective": "2027-01-04",
+     "who": "Zone 2 U.S. package shipments priced from this column",
+     "impact": "+$0.83 per package (+3.5%)"
+    },
+    {
+     "what": "U.S. package rates, Zone 2: first listed rate in the sixth rate column",
+     "before": "$30.21",
+     "after": "$31.99",
+     "effective": "2027-01-04",
+     "who": "Zone 2 U.S. package shipments priced from this column",
+     "impact": "+$1.78 per package (+5.9%)"
+    },
+    {
+     "what": "Cover notice about rate changes and fee information",
+     "before": "Rates \"are subject to change without notice\"; additional fee information linked at fedex.com/en-us/shipping/rate-changes/additional-shipping-fees.html",
+     "after": "The \"subject to change without notice\" sentence is gone; additional rate, fee and surcharge information now points to the FedEx Service Guide",
+     "effective": "2027-01-04",
+     "who": "All shippers reading the rate document",
+     "impact": null
+    },
+    {
+     "what": "Contents page numbers shifted (international express freight now two pages, Ground sections moved one page later)",
+     "before": "International express freight rates 69; U.S. Ground rates Zones 2–8 pp. 70–72",
+     "after": "International express freight rates 69–70; U.S. Ground rates Zones 2–8 pp. 71–73",
+     "effective": null,
+     "who": "Anyone navigating the document",
+     "impact": "Layout change; the added page may hold extra international express freight content"
+    }
+   ],
+   "verdict": "price change",
+   "unknowns": [
+    "Which named service each Zone 2 rate column belongs to could not be confirmed, so the changes are labeled by column position",
+    "Only the first listed rate in each Zone 2 column was compared; other weights, zones, Ground, Home Delivery, international and freight rates were not compared",
+    "The weight each compared rate applies to is not stated",
+    "Whether dropping the \"subject to change without notice\" sentence alters FedEx's rights is not stated"
+   ],
+   "dates": [
+    {
+     "d": "2027-01-04",
+     "w": "FedEx: Retail Rates effective date",
+     "imp": "up",
+     "fees": [
+      [
+       "FedEx",
+       "U.S. package rates, Zone 2: first listed rate in the first rate column",
+       "+$3.12 per package (+4.1%)"
+      ],
+      [
+       "FedEx",
+       "U.S. package rates, Zone 2: first listed rate in the second rate column",
+       "+$3.12 per package (+6.9%)"
+      ],
+      [
+       "FedEx",
+       "U.S. package rates, Zone 2: first listed rate in the third rate column",
+       "+$2.40 per package (+5.9%)"
+      ],
+      [
+       "FedEx",
+       "U.S. package rates, Zone 2: first listed rate in the fourth rate column",
+       "+$1.69 per package (+6.4%)"
+      ],
+      [
+       "FedEx",
+       "U.S. package rates, Zone 2: first listed rate in the fifth rate column",
+       "+$0.83 per package (+3.5%)"
+      ],
+      [
+       "FedEx",
+       "U.S. package rates, Zone 2: first listed rate in the sixth rate column",
+       "+$1.78 per package (+5.9%)"
+      ],
+      [
+       "FedEx",
+       "Cover notice about rate changes and fee information",
+       "The \"subject to change without notice\" sentence is gone; additional rate, fee and surcharge information now points to the FedEx Service Guide"
+      ]
+     ]
+    }
+   ],
+   "kind": "Alert",
+   "src": "FedEx Rate changes hub (spotted by Parcel Pigeon)",
+   "url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/FedEx_Retail_Rates_2027.pdf",
+   "srcs": [
+    {
+     "src": "FedEx Rate changes hub",
+     "url": "https://www.fedex.com/en-us/shipping/rate-changes.html"
+    },
+    {
+     "src": "FedEx: FedEx_Retail_Rates_2027.pdf",
+     "url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/FedEx_Retail_Rates_2027.pdf"
+    }
+   ],
+   "auto": true,
+   "audit": {
+    "verdicts": "price change (FedEx_Retail_Rates_2027.pdf), new document (residential-delivery-charge-country-list.pdf), rule change",
+    "dropped": 0,
+    "compared": [
+     {
+      "new": "https://www.fedex.com/content/dam/fedex/us-united-states/services/FedEx_Retail_Rates_2027.pdf",
+      "old": "https://www.fedex.com/content/dam/fedex/us-united-states/services/FedEx_Retail_Rates_2026.pdf"
+     }
+    ]
+   },
+   "exclusive": true,
+   "primary": true
+  }
+ },
+ {
   "status": "same as published",
   "story": {
    "id": "w3de29f78aac6",

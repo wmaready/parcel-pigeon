@@ -10,8 +10,22 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
+UID:xwa1757d92617a1@parcel-pigeon
+DTSTAMP:20261208T121751Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:▲ FedEx: 2027 FedEx One Rate preview date
+DESCRIPTION:Carriers: FedEx\nTakes effect Dec 18\, 2026.\nStory: FedEx rais
+ es Additional Handling dimension threshold to 50 lbs\, adds fee coverage\n
+ On Parcel Pigeon: https://wmaready.github.io/parcel-pigeon/#s=wa1757d92617
+ a
+URL:https://wmaready.github.io/parcel-pigeon/#s=wa1757d92617a
+TRANSP:TRANSPARENT
+CATEGORIES:Rate change
+END:VEVENT
+BEGIN:VEVENT
 UID:xab26e3872315f0@parcel-pigeon
-DTSTAMP:20261207T015659Z
+DTSTAMP:20261208T121751Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:▲ UPS rate increase: 5.9% average (Ground\, Air\, International)
@@ -27,7 +41,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:xab26e3872315f2@parcel-pigeon
-DTSTAMP:20261207T015659Z
+DTSTAMP:20261208T121751Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:▲ UPS extra-handling minimum billable weight rises to 50 lb
@@ -40,7 +54,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:xa6ca4e9e1dc7a0@parcel-pigeon
-DTSTAMP:20261207T015659Z
+DTSTAMP:20261208T121751Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:▼ Last day of UPS holiday oversize surcharge
@@ -53,7 +67,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:e09@parcel-pigeon
-DTSTAMP:20261207T015659Z
+DTSTAMP:20261208T121751Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261229
 SUMMARY:▼ Peak-week fees end: home-delivery peak fee drops back to $0.50 
@@ -71,7 +85,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:xa6ca4e9e1dc7a1@parcel-pigeon
-DTSTAMP:20261207T015659Z
+DTSTAMP:20261208T121751Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:▼ Last day of FedEx holiday oversize surcharge
@@ -84,7 +98,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:e15@parcel-pigeon
-DTSTAMP:20261207T015659Z
+DTSTAMP:20261208T121751Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:▲ DHL Express 2027 rate increase for U.S. accounts: 5.9% average
@@ -99,7 +113,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:e10@parcel-pigeon
-DTSTAMP:20261207T015659Z
+DTSTAMP:20261208T121751Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:▲ FedEx 2027 general rate increase: 5.9% average
@@ -111,8 +125,33 @@ TRANSP:TRANSPARENT
 CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
+UID:xw5ecb399686a20@parcel-pigeon
+DTSTAMP:20261208T121751Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:▲ FedEx: Retail Rates effective date
+DESCRIPTION:Carriers: FedEx\nTakes effect Jan 4\, 2027.\nFedEx · U.S. pack
+ age rates\, Zone 2: first listed rate in the first rate column: +$3.12 per
+  package (+4.1%)\nFedEx · U.S. package rates\, Zone 2: first listed rate 
+ in the second rate column: +$3.12 per package (+6.9%)\nFedEx · U.S. packa
+ ge rates\, Zone 2: first listed rate in the third rate column: +$2.40 per 
+ package (+5.9%)\nFedEx · U.S. package rates\, Zone 2: first listed rate i
+ n the fourth rate column: +$1.69 per package (+6.4%)\nFedEx · U.S. packag
+ e rates\, Zone 2: first listed rate in the fifth rate column: +$0.83 per p
+ ackage (+3.5%)\nFedEx · U.S. package rates\, Zone 2: first listed rate in
+  the sixth rate column: +$1.78 per package (+5.9%)\nFedEx · Cover notice 
+ about rate changes and fee information: The "subject to change without not
+ ice" sentence is gone\; additional rate\, fee and surcharge information no
+ w points to the FedEx Service Guide\nStory: FedEx raises 2027 Retail Rates
+  for U.S. Zone 2 packages\, effective Jan 4\, 2027\nOn Parcel Pigeon: http
+ s://wmaready.github.io/parcel-pigeon/#s=w5ecb399686a2
+URL:https://wmaready.github.io/parcel-pigeon/#s=w5ecb399686a2
+TRANSP:TRANSPARENT
+CATEGORIES:Rate change
+END:VEVENT
+BEGIN:VEVENT
 UID:xw4bd2059c04440@parcel-pigeon
-DTSTAMP:20261207T015659Z
+DTSTAMP:20261208T121751Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:▲ Spee-Dee: Chart effective date
@@ -138,7 +177,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:xa626f55d7e64a0@parcel-pigeon
-DTSTAMP:20261207T015659Z
+DTSTAMP:20261208T121751Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:▲ GOFO 5.2% average GRI takes effect for U.S. shipments
@@ -152,7 +191,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:xa626f55d7e64a0-ann@parcel-pigeon
-DTSTAMP:20261207T015659Z
+DTSTAMP:20261208T121751Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Announced: GOFO 5.2% average GRI takes effect for U.S. shipments
@@ -164,7 +203,7 @@ CATEGORIES:Announcement
 END:VEVENT
 BEGIN:VEVENT
 UID:e11@parcel-pigeon
-DTSTAMP:20261207T015659Z
+DTSTAMP:20261208T121751Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270118
 SUMMARY:▼ Peak surcharges end at every major carrier\; USPS holiday price
@@ -181,7 +220,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:xa2cc2b5ce63dc0@parcel-pigeon
-DTSTAMP:20261207T015659Z
+DTSTAMP:20261208T121751Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:▲ Amazon FBA fee rises an average 19 cents per unit
@@ -194,7 +233,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:xa50bdae886ef41@parcel-pigeon
-DTSTAMP:20261207T015659Z
+DTSTAMP:20261208T121751Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:▲ SpeedX 5% average GRI takes effect
@@ -208,7 +247,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:xa50bdae886ef41-ann@parcel-pigeon
-DTSTAMP:20261207T015659Z
+DTSTAMP:20261208T121751Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:Announced: SpeedX 5% average GRI takes effect
@@ -220,7 +259,7 @@ CATEGORIES:Announcement
 END:VEVENT
 BEGIN:VEVENT
 UID:xace4695bdf13d0@parcel-pigeon
-DTSTAMP:20261207T015659Z
+DTSTAMP:20261208T121751Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:▲ USPS international competitive prices rise an average 7.9%
@@ -234,7 +273,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:xace4695bdf13d0-ann@parcel-pigeon
-DTSTAMP:20261207T015659Z
+DTSTAMP:20261208T121751Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Announced: USPS international competitive prices rise an average 7.
@@ -247,7 +286,7 @@ CATEGORIES:Announcement
 END:VEVENT
 BEGIN:VEVENT
 UID:xaa516eddc83e20@parcel-pigeon
-DTSTAMP:20261207T015659Z
+DTSTAMP:20261208T121751Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:▲ USPS competitive prices rise 5.9% overall\; service fees change
@@ -261,7 +300,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:xaa516eddc83e20-ann@parcel-pigeon
-DTSTAMP:20261207T015659Z
+DTSTAMP:20261208T121751Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:Announced: USPS competitive prices rise 5.9% overall\; service fees
@@ -274,7 +313,7 @@ CATEGORIES:Announcement
 END:VEVENT
 BEGIN:VEVENT
 UID:e12@parcel-pigeon
-DTSTAMP:20261207T015659Z
+DTSTAMP:20261208T121751Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:▲ FedEx paper document fees start
@@ -288,8 +327,60 @@ TRANSP:TRANSPARENT
 CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
+UID:xwa1757d92617a2@parcel-pigeon
+DTSTAMP:20261208T121751Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:▲ FedEx: Additional Handling Surcharge – Dimension minimum bill
+ able weight
+DESCRIPTION:Carriers: FedEx\nTakes effect Jan 18\, 2027.\nFedEx · Inbound 
+ Processing Fee coverage extended to Australia and New Zealand: The Inbound
+  Processing Fee will apply to all shipments destined to Australia and New 
+ Zealand.\nFedEx · Residential Delivery Charge destination country list pu
+ blished: List of countries where the Residential Delivery Charge applies f
+ rom Jan. 18\, 2027 is now available to view\nStory: FedEx raises Additiona
+ l Handling dimension threshold to 50 lbs\, adds fee coverage\nOn Parcel Pi
+ geon: https://wmaready.github.io/parcel-pigeon/#s=wa1757d92617a
+URL:https://wmaready.github.io/parcel-pigeon/#s=wa1757d92617a
+TRANSP:TRANSPARENT
+CATEGORIES:Rate change
+END:VEVENT
+BEGIN:VEVENT
+UID:xwa76298c0c1c30@parcel-pigeon
+DTSTAMP:20261208T121751Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:▲ FedEx: Residential Delivery Charge starts applying to internati
+ onal package and express freight services for select destination countries
+DESCRIPTION:Carriers: FedEx\nTakes effect Jan 18\, 2027.\nFedEx · Charge a
+ mount is set by the FedEx Service Guide\, not in this list: Qualifying shi
+ pments are assessed the charge per the FedEx Service Guide\nFedEx · List 
+ is subject to change without notice: List is current as of January 18\, 20
+ 27 and may be amended at any time without notice\nFedEx · Europe destinat
+ ions covered: Austria\, Belgium\, Bulgaria\, Czech Republic\, Denmark\, Es
+ tonia\, Finland\, France\, Germany\, Greece\, Hungary\, Ireland\, Italy\, 
+ Latvia\, Lithuania\, Luxembourg\, Netherlands\, Norway\, Poland\, Portugal
+ \, Romania\, Slovakia\, Slovenia\, Spain\, Sweden\, Switzerland\, Turkey\,
+  United Kingdom: Residential Delivery Charge applies to the listed Europea
+ n countries\nFedEx · Middle East/Indian Subcontinent/Africa destinations 
+ covered: South Africa and United Arab Emirates: Residential Delivery Charg
+ e applies to South Africa and United Arab Emirates\nFedEx · North America
+  destinations covered: Canada and United States: Residential Delivery Char
+ ge applies to Canada and United States as destinations\nFedEx · Asia-Paci
+ fic destination covered: New Zealand: Residential Delivery Charge applies 
+ to New Zealand\nFedEx · Latin America and the Caribbean destinations cove
+ red: Argentina\, Bahamas\, Colombia\, Panama: Residential Delivery Charge 
+ applies to Argentina\, Bahamas\, Colombia and Panama\nStory: FedEx posts R
+ esidential Delivery Charge country list for international\, effective Jan.
+  18\, 2027\nOn Parcel Pigeon: https://wmaready.github.io/parcel-pigeon/#s=
+ wa76298c0c1c3
+URL:https://wmaready.github.io/parcel-pigeon/#s=wa76298c0c1c3
+TRANSP:TRANSPARENT
+CATEGORIES:Rate change
+END:VEVENT
+BEGIN:VEVENT
 UID:e13@parcel-pigeon
-DTSTAMP:20261207T015659Z
+DTSTAMP:20261208T121751Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:▲ FedEx zones change for select U.S. domestic ZIP pairs
@@ -303,7 +394,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:xa2cc2b5ce63dc1@parcel-pigeon
-DTSTAMP:20261207T015659Z
+DTSTAMP:20261208T121751Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:▲ Amazon 3.5% fuel and logistics surcharge extends to MCF and WD
