@@ -4456,18 +4456,18 @@
    "pending": false
   },
   {
-   "id": "dpdgermanydpdd",
-   "n": "DPD Germany (DPD Deutschland GmbH)",
+   "id": "dpdgermanygeop",
+   "n": "DPD Germany (Geopost)",
    "realm": "3pl",
    "own": "sub",
    "tk": null,
    "parent": null,
    "hq": null,
    "yr": null,
-   "s": "Parcel carrier in Germany, owned by Geopost",
-   "role": "Parcel carrier in Germany, owned by Geopost",
+   "s": "German domestic parcel delivery under the DPD brand",
+   "role": "German domestic parcel delivery under the DPD brand",
    "al": [],
-   "src": "https://postandparcel.info/163378/news/e-commerce/gls-this-joint-venture-marks-a-significant-milestone-in-the-german-parcel-market/",
+   "src": "https://www.lapostegroupe.com/assets/media/le-groupe-laposte/7P5mtt8lVvBVQ63D_Planned_JointVenture_Germany_PRESSRELEASE_ENG.pdf",
    "auto": true,
    "added": "2026-12-08"
   }
@@ -8014,6 +8014,18 @@
    "url": "https://postandparcel.info/163378/news/e-commerce/gls-this-joint-venture-marks-a-significant-milestone-in-the-german-parcel-market/",
    "t": "GLS Group (IDS) and Geopost announced plans to merge their German parcel businesses into a joint venture under the GLS brand, with GLS as majority owner (report",
    "role": "Parcel carrier in Germany, owned by Geopost"
+  },
+  {
+   "id": "dpdgermanygeop",
+   "k": "pending",
+   "parent": null,
+   "from": null,
+   "pend": "laposte",
+   "into": null,
+   "d": "2026-11-18",
+   "url": "https://www.lapostegroupe.com/assets/media/le-groupe-laposte/7P5mtt8lVvBVQ63D_Planned_JointVenture_Germany_PRESSRELEASE_ENG.pdf",
+   "t": "GLS Group and Geopost announced plans to merge their German parcel businesses into a joint venture under the GLS brand, with GLS as majority owner (reported as ",
+   "role": "German domestic parcel delivery under the DPD brand"
   }
  ],
  "checks": {
