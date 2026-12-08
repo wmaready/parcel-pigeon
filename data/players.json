@@ -4473,21 +4473,36 @@
    "story": "aa134d58c584f"
   },
   {
-   "id": "shippingbo",
-   "n": "Shippingbo",
-   "realm": "software",
-   "own": null,
-   "tk": null,
+   "id": "chewy",
+   "n": "Chewy, Inc.",
+   "realm": "retail",
+   "own": "public",
+   "tk": "CHWY",
    "parent": null,
-   "hq": null,
-   "yr": null,
-   "s": "Toulouse-based SaaS provider of order, warehouse and transport management for e-commerce logistics",
-   "al": [],
-   "src": "https://www.prnewswire.com/news-releases/gofo-becomes-a-carrier-partner-of-shippingbo-302960572.html",
+   "hq": "Plantation, FL, USA",
+   "yr": "2011",
+   "s": "Online pet products retailer that ships orders to U.S. customers from its own network of leased fulfillment centers and runs Chewy Freight Services, an in-house linehaul (middle-mile) operation, with outbound parcels shipped under a FedEx contract.",
+   "al": [
+    "Chewy",
+    "Chewy Freight Services",
+    "Chewy.com"
+   ],
+   "src": "https://www.sec.gov/Archives/edgar/data/1766502/000176650226000034/chwy-20260201.htm",
    "auto": true,
-   "pending": true,
    "added": "2026-12-08",
-   "story": "af80567b76add"
+   "from": "discover",
+   "site": "chewy.com",
+   "geo": [
+    -80.233,
+    26.128
+   ],
+   "srcs": [
+    "https://www.sec.gov/Archives/edgar/data/1766502/000176650226000034/chwy-20260201.htm",
+    "https://www.truckingdive.com/news/chewy-expands-in-house-freight-service-linehaul-fulfillment-centers/625303/",
+    "https://www.retaildive.com/news/chewy-launches-freight-service-to-fulfill-linehaul-needs/622125"
+   ],
+   "enriched": "2026-12-08",
+   "pending": false
   }
  ],
  "edges": [
@@ -7723,13 +7738,13 @@
    "story": "aa134d58c584f"
   },
   {
-   "a": "gofo",
-   "b": "shippingbo",
+   "a": "fedex",
+   "b": "chewy",
    "k": "partner",
-   "y": "2026",
-   "t": "GOFO joins Shippingbo as a partner carrier in France",
-   "url": "https://www.prnewswire.com/news-releases/gofo-becomes-a-carrier-partner-of-shippingbo-302960572.html",
-   "story": "af80567b76add"
+   "y": "2022",
+   "t": "FedEx outbound parcel shipping contract for Chewy",
+   "url": "https://www.retaildive.com/news/chewy-launches-freight-service-to-fulfill-linehaul-needs/622125",
+   "story": null
   }
  ],
  "moves": [
@@ -8207,7 +8222,8 @@
   "trexity": "2026-12-07",
   "radiantlogisti": "2026-12-07",
   "cargojet": "2026-12-07",
-  "wayfair": "2026-12-08"
+  "wayfair": "2026-12-08",
+  "chewy": "2026-12-08"
  },
  "facts": {
   "ups": {
