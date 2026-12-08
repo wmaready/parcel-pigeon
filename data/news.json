@@ -1,5 +1,83 @@
 [
  {
+  "id": "w3a667242f818",
+  "date": "2026-12-08",
+  "c": [
+   "FedEx"
+  ],
+  "title": "FedEx 2027 Service Guide preview: rates effective Jan 4, 2027, Home Delivery residential surcharge up $0.45",
+  "sum": "FedEx posted a 2027 Service Guide preview with standard list rates effective January 4, 2027. These will supersede the rates in the January 5, 2026 guide. The FedEx Home Delivery residential surcharge goes from $6.45 to $6.90 per package.",
+  "plain": "Shippers using FedEx Home Delivery would pay $0.45 more per package in residential surcharge from January 4, 2027. The full rate tables and other fees were not visible, so the total effect on shippers is not yet known.",
+  "imp": "up",
+  "lvl": 2,
+  "cat": "Pricing & GRI",
+  "act": "2027-01-04",
+  "inferred": null,
+  "detected": "2026-12-08",
+  "changes": [
+   {
+    "what": "Effective date of FedEx standard list rates in the Service Guide",
+    "before": "January 5, 2026",
+    "after": "January 4, 2027",
+    "effective": "2027-01-04",
+    "who": "All shippers paying FedEx standard list rates for U.S., U.S. export and U.S. import services",
+    "impact": "New rate cycle begins; the January 5, 2026 rates are superseded"
+   },
+   {
+    "what": "FedEx Home Delivery residential surcharge per package",
+    "before": "$6.45 per package",
+    "after": "$6.90 per package",
+    "effective": "2027-01-04",
+    "who": "FedEx Home Delivery shipments",
+    "impact": "$6.45 -> $6.90, +$0.45 per package (about +7%)"
+   }
+  ],
+  "verdict": "price change",
+  "unknowns": [
+   "Changes to the zone-based rate tables, other surcharges and the fuel table could not be confirmed from the visible portions of the guide",
+   "Page references in the contents shifted by about two pages, which suggests added or reorganized content, but the content itself was not visible",
+   "Whether the surcharge change applies on the same January 4, 2027 date is inferred from the guide's stated effective date"
+  ],
+  "dates": [
+   {
+    "d": "2027-01-04",
+    "w": "FedEx: Effective date of FedEx standard list rates in the Service Guide",
+    "imp": "up",
+    "fees": [
+     [
+      "FedEx",
+      "FedEx Home Delivery residential surcharge per package",
+      "$6.45 -> $6.90, +$0.45 per package (about +7%)"
+     ]
+    ]
+   }
+  ],
+  "kind": "Alert",
+  "src": "FedEx Service Guide (spotted by Parcel Pigeon)",
+  "url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/Service_Guide_2027_preview.pdf",
+  "srcs": [
+   {
+    "src": "FedEx Service Guide",
+    "url": "https://www.fedex.com/en-us/service-guide.html"
+   },
+   {
+    "src": "FedEx: Service_Guide_2027_preview.pdf",
+    "url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/Service_Guide_2027_preview.pdf"
+   }
+  ],
+  "auto": true,
+  "audit": {
+   "verdicts": "price change (Service_Guide_2027_preview.pdf), cosmetic",
+   "dropped": 0,
+   "compared": [
+    {
+     "new": "https://www.fedex.com/content/dam/fedex/us-united-states/services/Service_Guide_2027_preview.pdf",
+     "old": "https://www.fedex.com/en-us/service-guide.html"
+    }
+   ]
+  }
+ },
+ {
   "id": "wa1757d92617a",
   "date": "2026-12-08",
   "c": [
