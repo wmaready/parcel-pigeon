@@ -1,5 +1,5 @@
 {
- "cursor": 77,
+ "cursor": 92,
  "docs": {
   "https://m.media-amazon.com/images/G/01/amazonshipping/Guides/US_Service_Guide.pdf": {
    "hash": "2b6d3ac0bc55",
@@ -1374,7 +1374,7 @@
     "txt": "data/snapshots/d902c14c35e6/2026-10-26.txt"
    },
    "last_try": "2026-12-08",
-   "fails": 2,
+   "fails": 3,
    "err": "blocked by the carrier's site (plain: block page; impersonate: block page; browser: refused; proxy: refused; archive: ConnectionError)",
    "blocked": true
   },
@@ -1392,16 +1392,16 @@
    "changed": "2026-11-16"
   },
   "https://www.ontrac.com/west-coast-fuel-surcharge": {
-   "hash": "b4260780e5ff",
+   "hash": "dc3f890e3659",
    "first": "2026-10-26",
    "checked": "2026-12-08",
    "n": "OnTrac West Coast fuel surcharge",
    "snap": {
-    "d": "2026-12-05",
-    "img": "data/snapshots/b9d4439ee72f/2026-12-05.jpg",
-    "prev": "data/snapshots/b9d4439ee72f/2026-11-25.jpg"
+    "d": "2026-12-08",
+    "img": "data/snapshots/b9d4439ee72f/2026-12-08.jpg",
+    "prev": "data/snapshots/b9d4439ee72f/2026-12-05.jpg"
    },
-   "changed": "2026-12-05"
+   "changed": "2026-12-08"
   },
   "https://www.ontrac.com/surchargesandrates/": {
    "hash": "a616edb34d34",
@@ -2427,14 +2427,14 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 110626 - Postage Statement Draft Redlines.zip": {
    "n": "January 2027 Postage Statements Redlines",
-   "fails": 225,
+   "fails": 226,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-08"
   },
   "https://pe.usps.com/resources/PriceChange/July 2026 - 062626 - Final Postage Statements.zip": {
    "n": "July 2026 Postage Statements",
-   "fails": 225,
+   "fails": 226,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-08"
@@ -2531,7 +2531,7 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 11122026 - SKU Price Files - Piped.zip": {
    "n": "January 2027 Price Change - SKU Price Files - Pipe-Delimited",
-   "fails": 143,
+   "fails": 144,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-08"
@@ -2543,7 +2543,7 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 11122026 - Notice 123.zip": {
    "n": "January 2027 Price Files - CSV",
-   "fails": 143,
+   "fails": 144,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-08"
@@ -2803,7 +2803,7 @@
   },
   "https://speedeedelivery.com/files/2027/Rates/SPDY2027.zip": {
    "n": "2027 Complete Rate Package",
-   "fails": 55,
+   "fails": 56,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-08"
