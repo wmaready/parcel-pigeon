@@ -1,5 +1,5 @@
 {
- "run": "2026-12-08T17:26Z",
+ "run": "2026-12-08T18:17Z",
  "clock_add": [],
  "clock_link": [
   {
@@ -235,6 +235,13 @@
    "sev": "med",
    "type": "feed-dead",
    "msg": "3 news feeds failing or empty: SEC: UPS 8-K; SEC: Pitney Bowes 8-K; Federal Register: de minimis and postal imports",
+   "ids": [],
+   "fixed": false
+  },
+  {
+   "sev": "high",
+   "type": "docs-blocked",
+   "msg": "1 watched carrier documents can't be read (bot protection): UPS_Ship_API_EU_PID_Requirements_v1.1.pdf",
    "ids": [],
    "fixed": false
   },
@@ -558,6 +565,13 @@
    "sev": "med",
    "type": "feed-dead",
    "msg": "3 news feeds failing or empty: SEC: UPS 8-K; SEC: Pitney Bowes 8-K; Federal Register: de minimis and postal imports",
+   "ids": [],
+   "fixed": false
+  },
+  {
+   "sev": "high",
+   "type": "docs-blocked",
+   "msg": "1 watched carrier documents can't be read (bot protection): UPS_Ship_API_EU_PID_Requirements_v1.1.pdf",
    "ids": [],
    "fixed": false
   },

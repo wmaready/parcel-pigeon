@@ -1,5 +1,5 @@
 {
- "cursor": 47,
+ "cursor": 62,
  "docs": {
   "https://m.media-amazon.com/images/G/01/amazonshipping/Guides/US_Service_Guide.pdf": {
    "hash": "2b6d3ac0bc55",
@@ -1515,7 +1515,7 @@
     "prev_d": "2026-11-07"
    },
    "changed": "2026-11-08",
-   "fails": 2,
+   "fails": 3,
    "err": "blocked by the carrier's site (plain: refused; impersonate: refused; browser: refused; proxy: refused; archive: ConnectionError)",
    "blocked": true
   },
@@ -2427,14 +2427,14 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 110626 - Postage Statement Draft Redlines.zip": {
    "n": "January 2027 Postage Statements Redlines",
-   "fails": 223,
+   "fails": 224,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-08"
   },
   "https://pe.usps.com/resources/PriceChange/July 2026 - 062626 - Final Postage Statements.zip": {
    "n": "July 2026 Postage Statements",
-   "fails": 223,
+   "fails": 224,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-08"
@@ -2531,7 +2531,7 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 11122026 - SKU Price Files - Piped.zip": {
    "n": "January 2027 Price Change - SKU Price Files - Pipe-Delimited",
-   "fails": 141,
+   "fails": 142,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-08"
@@ -2543,7 +2543,7 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 11122026 - Notice 123.zip": {
    "n": "January 2027 Price Files - CSV",
-   "fails": 141,
+   "fails": 142,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-08"
@@ -2803,7 +2803,7 @@
   },
   "https://speedeedelivery.com/files/2027/Rates/SPDY2027.zip": {
    "n": "2027 Complete Rate Package",
-   "fails": 53,
+   "fails": 54,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-08"
@@ -2839,7 +2839,12 @@
    "first": "2026-12-08",
    "n": "residential-delivery-charge-country-list.pdf",
    "hash": "f6f74742bf4e",
-   "checked": "2026-12-08"
+   "checked": "2026-12-08",
+   "snap": {
+    "d": "2026-12-08",
+    "pdf": "https://www.fedex.com/content/dam/fedex/us-united-states/services/residential-delivery-charge-country-list.pdf",
+    "txt": "data/snapshots/1302ca62cd2b/2026-12-08.txt"
+   }
   },
   "https://www.fedex.com/content/dam/fedex/us-united-states/services/Service_Guide_2027_preview.pdf": {
    "first": "2026-12-08",
