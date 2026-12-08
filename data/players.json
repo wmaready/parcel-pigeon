@@ -4454,6 +4454,22 @@
    ],
    "enriched": "2026-12-08",
    "pending": false
+  },
+  {
+   "id": "dpdgermanydpdd",
+   "n": "DPD Germany (DPD Deutschland GmbH)",
+   "realm": "3pl",
+   "own": "sub",
+   "tk": null,
+   "parent": null,
+   "hq": null,
+   "yr": null,
+   "s": "Parcel carrier in Germany, owned by Geopost",
+   "role": "Parcel carrier in Germany, owned by Geopost",
+   "al": [],
+   "src": "https://postandparcel.info/163378/news/e-commerce/gls-this-joint-venture-marks-a-significant-milestone-in-the-german-parcel-market/",
+   "auto": true,
+   "added": "2026-12-08"
   }
  ],
  "edges": [
@@ -7986,6 +8002,18 @@
    "url": "https://ca.finance.yahoo.com/news/ottawa-delivery-startup-trexity-raises-195004716.html",
    "t": "Rock Creek Group leads $15M Trexity Series A",
    "story": "a95ea2f870f9e"
+  },
+  {
+   "id": "dpdgermanydpdd",
+   "k": "pending",
+   "parent": null,
+   "from": null,
+   "pend": "ids",
+   "into": null,
+   "d": "2026-11-18",
+   "url": "https://postandparcel.info/163378/news/e-commerce/gls-this-joint-venture-marks-a-significant-milestone-in-the-german-parcel-market/",
+   "t": "GLS Group (IDS) and Geopost announced plans to merge their German parcel businesses into a joint venture under the GLS brand, with GLS as majority owner (report",
+   "role": "Parcel carrier in Germany, owned by Geopost"
   }
  ],
  "checks": {
