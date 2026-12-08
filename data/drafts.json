@@ -1,5 +1,194 @@
 [
  {
+  "status": "same as published",
+  "story": {
+   "id": "w3de29f78aac6",
+   "date": "2026-12-08",
+   "c": [
+    "FedEx"
+   ],
+   "title": "FedEx announces Dec. 4 increase to international Demand Surcharge",
+   "sum": "FedEx's Demand surcharges page now says that beginning Dec. 4, 2026, the Demand Surcharge for certain international services will increase. The earlier version only said FedEx would adjust the international surcharge throughout the holiday season, with no date. The page does not state the new amounts.",
+   "plain": "Shippers using the affected U.S. international services (export or import) face a higher Demand Surcharge from Dec. 4, 2026. The size of the increase is not stated on the page; it is in the linked export and import surcharge documents.",
+   "imp": "up",
+   "lvl": 2,
+   "cat": "Peak season",
+   "act": "2026-12-04",
+   "inferred": null,
+   "detected": "2026-12-08",
+   "changes": [
+    {
+     "what": "U.S. international Demand Surcharge increase",
+     "before": "No specific increase date; FedEx said it would adjust the surcharge throughout the holiday season",
+     "after": "Demand Surcharge for certain international services will increase beginning Dec. 4, 2026",
+     "effective": "2026-12-04",
+     "who": "Shipments on certain U.S. international services (export and import)",
+     "impact": "Increase announced; amount not stated on the page"
+    },
+    {
+     "what": "Wording on the Sept. 21, 2026 international surcharge and non-standard fees updated from future to past tense",
+     "before": "FedEx will adjust the Demand Surcharge and apply Demand — Non-standard shipments fees, effective Sept. 21, 2026",
+     "after": "FedEx adjusted the Demand Surcharge and began applying Demand—Non-standard shipments fees, effective Sept. 21, 2026",
+     "effective": "2026-09-21",
+     "who": "International package shipments",
+     "impact": null
+    }
+   ],
+   "verdict": "price change",
+   "unknowns": [
+    "Amount of the Dec. 4, 2026 increase",
+    "Which international services are covered by the increase",
+    "Whether the increase applies to export, import, or both",
+    "Page update date moved from Nov. 24, 2026 to Dec. 3, 2026; no changes to the domestic surcharge schedule were visible"
+   ],
+   "dates": [
+    {
+     "d": "2026-09-21",
+     "w": "FedEx: Wording on the Sept. 21, 2026 international surcharge and non-standard fees updated from future to past tense",
+     "imp": "up"
+    },
+    {
+     "d": "2026-12-04",
+     "w": "FedEx: U.S. international Demand Surcharge increase",
+     "imp": "up"
+    }
+   ],
+   "kind": "Alert",
+   "src": "FedEx Demand surcharges (spotted by Parcel Pigeon)",
+   "url": "https://www.fedex.com/en-us/shipping/rate-changes/demand-surcharges.html",
+   "srcs": [
+    {
+     "src": "FedEx Demand surcharges",
+     "url": "https://www.fedex.com/en-us/shipping/rate-changes/demand-surcharges.html"
+    }
+   ],
+   "auto": true,
+   "audit": {
+    "verdicts": "price change (12-4-26_US-Import-Demand-Surcharges.pdf), price change",
+    "dropped": 0,
+    "compared": []
+   },
+   "exclusive": true,
+   "primary": true
+  },
+  "twin": "wf77a88f9153d"
+ },
+ {
+  "status": "published",
+  "story": {
+   "id": "wf77a88f9153d",
+   "date": "2026-12-08",
+   "c": [
+    "FedEx"
+   ],
+   "title": "FedEx raises Europe/Israel-to-U.S. import Demand Surcharge for Economy services to $0.35/lb",
+   "sum": "FedEx's import Demand Surcharge for shipments from Europe and Israel to the U.S. was a flat $0.28 per lb for parcel and freight. From Dec. 4, 2026 it is split by service: Priority-type services stay at $0.28 per lb, while Connect Plus, Economy, Economy Freight and Deferred Freight go to $0.35 per lb. The flat $0.28 rate now ends Dec. 3, 2026, and the document's update date moved from Nov. 24 to Dec. 3, 2026.",
+   "plain": "Shippers importing into the U.S. from Europe or Israel on Connect Plus, Economy, Economy Freight or Deferred Freight pay $0.07 more per lb from Dec. 4. Priority, Express and First shipments from those origins see no rate change.",
+   "imp": "up",
+   "lvl": 2,
+   "cat": "Peak season",
+   "act": "2026-12-04",
+   "inferred": null,
+   "detected": "2026-12-08",
+   "changes": [
+    {
+     "what": "Europe to U.S. import Demand Surcharge for Connect Plus, Economy, Economy Freight and Deferred Freight",
+     "before": "$0.28 per lb, parcel and freight",
+     "after": "$0.35 per lb",
+     "effective": "2026-12-04",
+     "who": "Shipments from Europe to the U.S. on FedEx International Connect Plus, Economy, Economy Freight and Deferred Freight",
+     "impact": "$0.28 -> $0.35, +$0.07 per lb"
+    },
+    {
+     "what": "Israel to U.S. import Demand Surcharge for Connect Plus, Economy, Economy Freight and Deferred Freight",
+     "before": "$0.28 per lb, parcel and freight",
+     "after": "$0.35 per lb",
+     "effective": "2026-12-04",
+     "who": "Shipments from Israel to the U.S. on FedEx International Connect Plus, Economy, Economy Freight and Deferred Freight",
+     "impact": "$0.28 -> $0.35, +$0.07 per lb"
+    },
+    {
+     "what": "Europe and Israel to U.S. Demand Surcharge for First, Priority Express, Priority and Priority Freight, now listed by service",
+     "before": "$0.28 per lb, parcel and freight",
+     "after": "$0.28 per lb (unchanged amount)",
+     "effective": "2026-12-04",
+     "who": "Shipments from Europe or Israel to the U.S. on International First, Priority Express, Priority and Priority Freight",
+     "impact": "No change in amount ($0.28 per lb)"
+    },
+    {
+     "what": "End date added to the flat $0.28 per lb Europe/Israel rate",
+     "before": "Effective Nov. 2, 2026 until further notice",
+     "after": "Effective Nov. 2, 2026–Dec. 3, 2026",
+     "effective": "2026-12-03",
+     "who": "Shipments from Europe and Israel to the U.S. before Dec. 4, 2026",
+     "impact": "Flat $0.28 rate for all services ends Dec. 3, 2026"
+    },
+    {
+     "what": "Page update date",
+     "before": "Updated Nov. 24, 2026",
+     "after": "Updated Dec. 3, 2026",
+     "effective": null,
+     "who": "All readers of the document",
+     "impact": null
+    }
+   ],
+   "verdict": "price change",
+   "unknowns": [
+    "The layout of the PDF does not make clear whether the Dec. 4, 2026 effective date line applies only to the Europe and Israel block; it appears to."
+   ],
+   "dates": [
+    {
+     "d": "2026-12-03",
+     "w": "FedEx: End date added to the flat $0.28 per lb Europe/Israel rate",
+     "imp": "up"
+    },
+    {
+     "d": "2026-12-04",
+     "w": "FedEx: Europe to U.S. import Demand Surcharge for Connect Plus, Economy, Economy Freight and Deferred Freight",
+     "imp": "up",
+     "fees": [
+      [
+       "FedEx",
+       "Israel to U.S. import Demand Surcharge for Connect Plus, Economy, Economy Freight and Deferred Freight",
+       "$0.28 -> $0.35, +$0.07 per lb"
+      ],
+      [
+       "FedEx",
+       "Europe and Israel to U.S. Demand Surcharge for First, Priority Express, Priority and Priority Freight, now listed by service",
+       "No change in amount ($0.28 per lb)"
+      ]
+     ]
+    }
+   ],
+   "kind": "Alert",
+   "src": "FedEx Demand surcharges (spotted by Parcel Pigeon)",
+   "url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/12-4-26_US-Import-Demand-Surcharges.pdf",
+   "srcs": [
+    {
+     "src": "FedEx Demand surcharges",
+     "url": "https://www.fedex.com/en-us/shipping/rate-changes/demand-surcharges.html"
+    },
+    {
+     "src": "FedEx: 12-4-26_US-Import-Demand-Surcharges.pdf",
+     "url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/12-4-26_US-Import-Demand-Surcharges.pdf"
+    }
+   ],
+   "auto": true,
+   "audit": {
+    "verdicts": "price change (12-4-26_US-Import-Demand-Surcharges.pdf), price change",
+    "dropped": 0,
+    "compared": [
+     {
+      "new": "https://www.fedex.com/content/dam/fedex/us-united-states/services/12-4-26_US-Import-Demand-Surcharges.pdf",
+      "old": "https://www.fedex.com/content/dam/fedex/us-united-states/services/12-1-26_US-Import-Demand-Surcharges.pdf"
+     }
+    ]
+   },
+   "exclusive": true,
+   "primary": true
+  }
+ },
+ {
   "status": "not material",
   "date": "2026-12-07",
   "page": "https://www.fedex.com/en-us/service-alerts.html",
