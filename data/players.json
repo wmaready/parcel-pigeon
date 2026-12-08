@@ -4454,6 +4454,40 @@
    ],
    "enriched": "2026-12-08",
    "pending": false
+  },
+  {
+   "id": "wholefoodsmark",
+   "n": "Whole Foods Market",
+   "realm": "retail",
+   "own": null,
+   "tk": null,
+   "parent": null,
+   "hq": null,
+   "yr": null,
+   "s": "Amazon-owned grocery chain Amazon is focusing on alongside delivery",
+   "al": [],
+   "src": "https://www.aboutamazon.com/news/retail/amazon-same-day-grocery-delivery-expansion",
+   "auto": true,
+   "pending": true,
+   "added": "2026-12-08",
+   "story": "aa134d58c584f"
+  },
+  {
+   "id": "shippingbo",
+   "n": "Shippingbo",
+   "realm": "software",
+   "own": null,
+   "tk": null,
+   "parent": null,
+   "hq": null,
+   "yr": null,
+   "s": "Toulouse-based SaaS provider of order, warehouse and transport management for e-commerce logistics",
+   "al": [],
+   "src": "https://www.prnewswire.com/news-releases/gofo-becomes-a-carrier-partner-of-shippingbo-302960572.html",
+   "auto": true,
+   "pending": true,
+   "added": "2026-12-08",
+   "story": "af80567b76add"
   }
  ],
  "edges": [
@@ -7678,6 +7712,24 @@
    "t": "Master services agreement, first signed in 2014 and later extended",
    "url": "https://www.theglobeandmail.com/investing/markets/stocks/CJT-T/pressreleases/13358305/cargojet-and-canada-post-extend-services-agreement-to-2029/",
    "story": null
+  },
+  {
+   "a": "amazon",
+   "b": "wholefoodsmark",
+   "k": "owns",
+   "y": "2026",
+   "t": "Amazon focuses on Whole Foods Market and delivery after closing Fresh and Go stores",
+   "url": "https://www.aboutamazon.com/news/retail/amazon-same-day-grocery-delivery-expansion",
+   "story": "aa134d58c584f"
+  },
+  {
+   "a": "gofo",
+   "b": "shippingbo",
+   "k": "partner",
+   "y": "2026",
+   "t": "GOFO joins Shippingbo as a partner carrier in France",
+   "url": "https://www.prnewswire.com/news-releases/gofo-becomes-a-carrier-partner-of-shippingbo-302960572.html",
+   "story": "af80567b76add"
   }
  ],
  "moves": [

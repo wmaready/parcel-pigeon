@@ -1,5 +1,66 @@
 [
  {
+  "id": "aa134d58c584f",
+  "date": "2026-12-08",
+  "c": [
+   "Amazon"
+  ],
+  "cat": "Amazon",
+  "kind": "News",
+  "title": "Amazon extends same-day grocery delivery to more than 3,000 US cities",
+  "sum": "Amazon said Tuesday that same-day delivery of fresh groceries now reaches more than 3,000 U.S. cities and towns, up from 2,300 a year ago, according to GeekWire. The company also added a Grocery tab, a banana ripeness setting and more than 6,000 items over six months.",
+  "imp": "info",
+  "lvl": 1,
+  "plain": "Same-day fresh grocery delivery is available in more than 3,000 U.S. cities and towns. Prime members get free delivery on orders over $25 in most areas; 1-hour and 3-hour options cost extra in select areas.",
+  "why": "Amazon ships perishables from its same-day sites, adding grocery volume to the network that handles its other same-day orders.",
+  "score": 6,
+  "tie": "Amazon closed all 72 Amazon Fresh and Go stores in January to focus on Whole Foods Market and delivery, according to GeekWire and Quartz.",
+  "act": null,
+  "dates": [],
+  "added": "2026-12-08T14:17:54Z",
+  "src": "About Amazon",
+  "url": "https://www.aboutamazon.com/news/retail/amazon-same-day-grocery-delivery-expansion",
+  "srcs": [
+   {
+    "src": "About Amazon",
+    "url": "https://www.aboutamazon.com/news/retail/amazon-same-day-grocery-delivery-expansion"
+   },
+   {
+    "src": "WSJ",
+    "url": "https://www.wsj.com/business/retail/amazon-expands-same-day-delivery-to-more-than-3-000-u-s-cities-ae54e317"
+   },
+   {
+    "src": "GeekWire",
+    "url": "https://www.geekwire.com/2026/is-amazons-grocery-business-finally-ripe-same-day-delivery-reaches-more-than-3000-cities/"
+   },
+   {
+    "src": "Quartz",
+    "url": "https://qz.com/amazon-same-day-grocery-delivery-3000-cities-120826"
+   }
+  ],
+  "auto": true,
+  "ann": "2026-12-08",
+  "syn": "Amazon said on Tuesday that same-day fresh grocery delivery now covers more than 3,000 U.S. cities and towns, up from 2,300 a year ago, according to GeekWire. Newly covered cities include Carson City, Nev.; Daphne, Ala.; and Buffalo, N.Y. Amazon said it added more than 6,000 fresh, pantry and household items in the past six months and is launching a Grocery tab organized into aisles. Perishables ship from the facilities that handle Amazon's other same-day orders, so groceries and other items can arrive in one order, GeekWire reported.",
+  "aff": [
+   {
+    "who": "Same-day grocery customers",
+    "what": "Service now reaches more than 3,000 U.S. cities and towns, up from 2,300 a year ago."
+   },
+   {
+    "who": "Prime members",
+    "what": "Same-day delivery is free on orders over $25 in qualifying items in most areas."
+   },
+   {
+    "who": "1-hour and 3-hour delivery customers",
+    "what": "In select areas: $9.99 and $4.99 for Prime members; $19.99 and $14.99 for others."
+   },
+   {
+    "who": "App and website shoppers",
+    "what": "New Grocery tab, banana ripeness setting, 'Add to Delivery' button and Alexa for Shopping in grocery."
+   }
+  ]
+ },
+ {
   "id": "w3a667242f818",
   "date": "2026-12-08",
   "c": [
@@ -76,6 +137,173 @@
     }
    ]
   }
+ },
+ {
+  "id": "w5ecb399686a2",
+  "date": "2026-12-08",
+  "c": [
+   "FedEx"
+  ],
+  "title": "FedEx raises 2027 Retail Rates for U.S. Zone 2 packages, effective Jan 4, 2027",
+  "sum": "FedEx posted its Retail Rates for 2027, effective January 4, 2027, replacing the version effective January 5, 2026. The first listed Zone 2 rate in each of six rate columns rises by $0.83 to $3.12, roughly 3.5% to 6.9%. The sentence \"These rates are subject to change without notice\" is no longer in the cover-page notice.",
+  "plain": "Shippers who use FedEx retail rates for U.S. Zone 2 packages will pay more per package from January 4, 2027. The six rates compared rise about 3.5% to 6.9%. Other zones and weights were not compared.",
+  "imp": "up",
+  "lvl": 3,
+  "cat": "Pricing & GRI",
+  "act": "2027-01-04",
+  "inferred": null,
+  "detected": "2026-12-08",
+  "changes": [
+   {
+    "what": "Retail Rates effective date",
+    "before": "January 5, 2026",
+    "after": "January 4, 2027",
+    "effective": "2027-01-04",
+    "who": "All shippers using FedEx retail rates",
+    "impact": "New rate year begins one day earlier in the calendar than the prior year's"
+   },
+   {
+    "what": "U.S. package rates, Zone 2: first listed rate in the first rate column",
+    "before": "$76.22",
+    "after": "$79.34",
+    "effective": "2027-01-04",
+    "who": "Zone 2 U.S. package shipments priced from this column",
+    "impact": "+$3.12 per package (+4.1%)"
+   },
+   {
+    "what": "U.S. package rates, Zone 2: first listed rate in the second rate column",
+    "before": "$45.22",
+    "after": "$48.34",
+    "effective": "2027-01-04",
+    "who": "Zone 2 U.S. package shipments priced from this column",
+    "impact": "+$3.12 per package (+6.9%)"
+   },
+   {
+    "what": "U.S. package rates, Zone 2: first listed rate in the third rate column",
+    "before": "$40.82",
+    "after": "$43.22",
+    "effective": "2027-01-04",
+    "who": "Zone 2 U.S. package shipments priced from this column",
+    "impact": "+$2.40 per package (+5.9%)"
+   },
+   {
+    "what": "U.S. package rates, Zone 2: first listed rate in the fourth rate column",
+    "before": "$26.46",
+    "after": "$28.15",
+    "effective": "2027-01-04",
+    "who": "Zone 2 U.S. package shipments priced from this column",
+    "impact": "+$1.69 per package (+6.4%)"
+   },
+   {
+    "what": "U.S. package rates, Zone 2: first listed rate in the fifth rate column",
+    "before": "$23.84",
+    "after": "$24.67",
+    "effective": "2027-01-04",
+    "who": "Zone 2 U.S. package shipments priced from this column",
+    "impact": "+$0.83 per package (+3.5%)"
+   },
+   {
+    "what": "U.S. package rates, Zone 2: first listed rate in the sixth rate column",
+    "before": "$30.21",
+    "after": "$31.99",
+    "effective": "2027-01-04",
+    "who": "Zone 2 U.S. package shipments priced from this column",
+    "impact": "+$1.78 per package (+5.9%)"
+   },
+   {
+    "what": "Cover notice about rate changes and fee information",
+    "before": "Rates \"are subject to change without notice\"; additional fee information linked at fedex.com/en-us/shipping/rate-changes/additional-shipping-fees.html",
+    "after": "The \"subject to change without notice\" sentence is gone; additional rate, fee and surcharge information now points to the FedEx Service Guide",
+    "effective": "2027-01-04",
+    "who": "All shippers reading the rate document",
+    "impact": null
+   },
+   {
+    "what": "Contents page numbers shifted (international express freight now two pages, Ground sections moved one page later)",
+    "before": "International express freight rates 69; U.S. Ground rates Zones 2–8 pp. 70–72",
+    "after": "International express freight rates 69–70; U.S. Ground rates Zones 2–8 pp. 71–73",
+    "effective": null,
+    "who": "Anyone navigating the document",
+    "impact": "Layout change; the added page may hold extra international express freight content"
+   }
+  ],
+  "verdict": "price change",
+  "unknowns": [
+   "Which named service each Zone 2 rate column belongs to could not be confirmed, so the changes are labeled by column position",
+   "Only the first listed rate in each Zone 2 column was compared; other weights, zones, Ground, Home Delivery, international and freight rates were not compared",
+   "The weight each compared rate applies to is not stated",
+   "Whether dropping the \"subject to change without notice\" sentence alters FedEx's rights is not stated"
+  ],
+  "dates": [
+   {
+    "d": "2027-01-04",
+    "w": "FedEx: Retail Rates effective date",
+    "imp": "up",
+    "fees": [
+     [
+      "FedEx",
+      "U.S. package rates, Zone 2: first listed rate in the first rate column",
+      "+$3.12 per package (+4.1%)"
+     ],
+     [
+      "FedEx",
+      "U.S. package rates, Zone 2: first listed rate in the second rate column",
+      "+$3.12 per package (+6.9%)"
+     ],
+     [
+      "FedEx",
+      "U.S. package rates, Zone 2: first listed rate in the third rate column",
+      "+$2.40 per package (+5.9%)"
+     ],
+     [
+      "FedEx",
+      "U.S. package rates, Zone 2: first listed rate in the fourth rate column",
+      "+$1.69 per package (+6.4%)"
+     ],
+     [
+      "FedEx",
+      "U.S. package rates, Zone 2: first listed rate in the fifth rate column",
+      "+$0.83 per package (+3.5%)"
+     ],
+     [
+      "FedEx",
+      "U.S. package rates, Zone 2: first listed rate in the sixth rate column",
+      "+$1.78 per package (+5.9%)"
+     ],
+     [
+      "FedEx",
+      "Cover notice about rate changes and fee information",
+      "The \"subject to change without notice\" sentence is gone; additional rate, fee and surcharge information now points to the FedEx Service Guide"
+     ]
+    ]
+   }
+  ],
+  "kind": "Alert",
+  "src": "FedEx Rate changes hub (spotted by Parcel Pigeon)",
+  "url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/FedEx_Retail_Rates_2027.pdf",
+  "srcs": [
+   {
+    "src": "FedEx Rate changes hub",
+    "url": "https://www.fedex.com/en-us/shipping/rate-changes.html"
+   },
+   {
+    "src": "FedEx: FedEx_Retail_Rates_2027.pdf",
+    "url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/FedEx_Retail_Rates_2027.pdf"
+   }
+  ],
+  "auto": true,
+  "audit": {
+   "verdicts": "price change (FedEx_Retail_Rates_2027.pdf), new document (residential-delivery-charge-country-list.pdf), rule change",
+   "dropped": 0,
+   "compared": [
+    {
+     "new": "https://www.fedex.com/content/dam/fedex/us-united-states/services/FedEx_Retail_Rates_2027.pdf",
+     "old": "https://www.fedex.com/content/dam/fedex/us-united-states/services/FedEx_Retail_Rates_2026.pdf"
+    }
+   ]
+  },
+  "exclusive": true,
+  "primary": true
  },
  {
   "id": "wa1757d92617a",
@@ -349,173 +577,6 @@
     {
      "new": "https://www.fedex.com/content/dam/fedex/us-united-states/services/residential-delivery-charge-country-list.pdf",
      "old": null
-    }
-   ]
-  },
-  "exclusive": true,
-  "primary": true
- },
- {
-  "id": "w5ecb399686a2",
-  "date": "2026-12-08",
-  "c": [
-   "FedEx"
-  ],
-  "title": "FedEx raises 2027 Retail Rates for U.S. Zone 2 packages, effective Jan 4, 2027",
-  "sum": "FedEx posted its Retail Rates for 2027, effective January 4, 2027, replacing the version effective January 5, 2026. The first listed Zone 2 rate in each of six rate columns rises by $0.83 to $3.12, roughly 3.5% to 6.9%. The sentence \"These rates are subject to change without notice\" is no longer in the cover-page notice.",
-  "plain": "Shippers who use FedEx retail rates for U.S. Zone 2 packages will pay more per package from January 4, 2027. The six rates compared rise about 3.5% to 6.9%. Other zones and weights were not compared.",
-  "imp": "up",
-  "lvl": 3,
-  "cat": "Pricing & GRI",
-  "act": "2027-01-04",
-  "inferred": null,
-  "detected": "2026-12-08",
-  "changes": [
-   {
-    "what": "Retail Rates effective date",
-    "before": "January 5, 2026",
-    "after": "January 4, 2027",
-    "effective": "2027-01-04",
-    "who": "All shippers using FedEx retail rates",
-    "impact": "New rate year begins one day earlier in the calendar than the prior year's"
-   },
-   {
-    "what": "U.S. package rates, Zone 2: first listed rate in the first rate column",
-    "before": "$76.22",
-    "after": "$79.34",
-    "effective": "2027-01-04",
-    "who": "Zone 2 U.S. package shipments priced from this column",
-    "impact": "+$3.12 per package (+4.1%)"
-   },
-   {
-    "what": "U.S. package rates, Zone 2: first listed rate in the second rate column",
-    "before": "$45.22",
-    "after": "$48.34",
-    "effective": "2027-01-04",
-    "who": "Zone 2 U.S. package shipments priced from this column",
-    "impact": "+$3.12 per package (+6.9%)"
-   },
-   {
-    "what": "U.S. package rates, Zone 2: first listed rate in the third rate column",
-    "before": "$40.82",
-    "after": "$43.22",
-    "effective": "2027-01-04",
-    "who": "Zone 2 U.S. package shipments priced from this column",
-    "impact": "+$2.40 per package (+5.9%)"
-   },
-   {
-    "what": "U.S. package rates, Zone 2: first listed rate in the fourth rate column",
-    "before": "$26.46",
-    "after": "$28.15",
-    "effective": "2027-01-04",
-    "who": "Zone 2 U.S. package shipments priced from this column",
-    "impact": "+$1.69 per package (+6.4%)"
-   },
-   {
-    "what": "U.S. package rates, Zone 2: first listed rate in the fifth rate column",
-    "before": "$23.84",
-    "after": "$24.67",
-    "effective": "2027-01-04",
-    "who": "Zone 2 U.S. package shipments priced from this column",
-    "impact": "+$0.83 per package (+3.5%)"
-   },
-   {
-    "what": "U.S. package rates, Zone 2: first listed rate in the sixth rate column",
-    "before": "$30.21",
-    "after": "$31.99",
-    "effective": "2027-01-04",
-    "who": "Zone 2 U.S. package shipments priced from this column",
-    "impact": "+$1.78 per package (+5.9%)"
-   },
-   {
-    "what": "Cover notice about rate changes and fee information",
-    "before": "Rates \"are subject to change without notice\"; additional fee information linked at fedex.com/en-us/shipping/rate-changes/additional-shipping-fees.html",
-    "after": "The \"subject to change without notice\" sentence is gone; additional rate, fee and surcharge information now points to the FedEx Service Guide",
-    "effective": "2027-01-04",
-    "who": "All shippers reading the rate document",
-    "impact": null
-   },
-   {
-    "what": "Contents page numbers shifted (international express freight now two pages, Ground sections moved one page later)",
-    "before": "International express freight rates 69; U.S. Ground rates Zones 2–8 pp. 70–72",
-    "after": "International express freight rates 69–70; U.S. Ground rates Zones 2–8 pp. 71–73",
-    "effective": null,
-    "who": "Anyone navigating the document",
-    "impact": "Layout change; the added page may hold extra international express freight content"
-   }
-  ],
-  "verdict": "price change",
-  "unknowns": [
-   "Which named service each Zone 2 rate column belongs to could not be confirmed, so the changes are labeled by column position",
-   "Only the first listed rate in each Zone 2 column was compared; other weights, zones, Ground, Home Delivery, international and freight rates were not compared",
-   "The weight each compared rate applies to is not stated",
-   "Whether dropping the \"subject to change without notice\" sentence alters FedEx's rights is not stated"
-  ],
-  "dates": [
-   {
-    "d": "2027-01-04",
-    "w": "FedEx: Retail Rates effective date",
-    "imp": "up",
-    "fees": [
-     [
-      "FedEx",
-      "U.S. package rates, Zone 2: first listed rate in the first rate column",
-      "+$3.12 per package (+4.1%)"
-     ],
-     [
-      "FedEx",
-      "U.S. package rates, Zone 2: first listed rate in the second rate column",
-      "+$3.12 per package (+6.9%)"
-     ],
-     [
-      "FedEx",
-      "U.S. package rates, Zone 2: first listed rate in the third rate column",
-      "+$2.40 per package (+5.9%)"
-     ],
-     [
-      "FedEx",
-      "U.S. package rates, Zone 2: first listed rate in the fourth rate column",
-      "+$1.69 per package (+6.4%)"
-     ],
-     [
-      "FedEx",
-      "U.S. package rates, Zone 2: first listed rate in the fifth rate column",
-      "+$0.83 per package (+3.5%)"
-     ],
-     [
-      "FedEx",
-      "U.S. package rates, Zone 2: first listed rate in the sixth rate column",
-      "+$1.78 per package (+5.9%)"
-     ],
-     [
-      "FedEx",
-      "Cover notice about rate changes and fee information",
-      "The \"subject to change without notice\" sentence is gone; additional rate, fee and surcharge information now points to the FedEx Service Guide"
-     ]
-    ]
-   }
-  ],
-  "kind": "Alert",
-  "src": "FedEx Rate changes hub (spotted by Parcel Pigeon)",
-  "url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/FedEx_Retail_Rates_2027.pdf",
-  "srcs": [
-   {
-    "src": "FedEx Rate changes hub",
-    "url": "https://www.fedex.com/en-us/shipping/rate-changes.html"
-   },
-   {
-    "src": "FedEx: FedEx_Retail_Rates_2027.pdf",
-    "url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/FedEx_Retail_Rates_2027.pdf"
-   }
-  ],
-  "auto": true,
-  "audit": {
-   "verdicts": "price change (FedEx_Retail_Rates_2027.pdf), new document (residential-delivery-charge-country-list.pdf), rule change",
-   "dropped": 0,
-   "compared": [
-    {
-     "new": "https://www.fedex.com/content/dam/fedex/us-united-states/services/FedEx_Retail_Rates_2027.pdf",
-     "old": "https://www.fedex.com/content/dam/fedex/us-united-states/services/FedEx_Retail_Rates_2026.pdf"
     }
    ]
   },
@@ -13480,327 +13541,6 @@
    }
   ],
   "edge": true
- },
- {
-  "id": "ab3082d84afe6",
-  "date": "2026-11-10",
-  "c": [
-   "Industry"
-  ],
-  "cat": "Same-day & gig delivery",
-  "kind": "News",
-  "title": "Dollar General adds Instacart same-day delivery at about 20,000 stores",
-  "sum": "Dollar General and its subsidiary pOpshelf have introduced same-day delivery through the Instacart Marketplace, according to Retail Insight Network. The service covers around 20,000 stores across 48 US states.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "Shoppers can order same-day delivery from about 20,000 Dollar General and pOpshelf stores through Instacart. No change to carrier rates or surcharges is reported.",
-  "why": "Same-day delivery now reaches about 20,000 Dollar General and pOpshelf stores in 48 states through a third-party marketplace.",
-  "score": 5,
-  "tie": null,
-  "act": null,
-  "dates": [],
-  "added": "2026-11-11T18:07:30Z",
-  "src": "Chain Store Age",
-  "url": "https://chainstoreage.com/dollar-general-expands-instacart-delivery-nationwide",
-  "srcs": [
-   {
-    "src": "Chain Store Age",
-    "url": "https://chainstoreage.com/dollar-general-expands-instacart-delivery-nationwide"
-   },
-   {
-    "src": "Retail Insight Network",
-    "url": "https://www.retail-insight-network.com/news/dollar-general-instacart-delivery-20000-us-stores/"
-   }
-  ],
-  "auto": true,
-  "syn": "Dollar General and its subsidiary pOpshelf have introduced same-day delivery through the Instacart Marketplace, Retail Insight Network reported on 2026-11-11. The service is available at around 20,000 stores across 48 US states. The report describes the move as an expansion of Dollar General's Instacart delivery.",
-  "aff": [
-   {
-    "who": "Dollar General and pOpshelf customers",
-    "what": "Same-day delivery via the Instacart Marketplace at around 20,000 stores in 48 US states."
-   },
-   {
-    "who": "Shippers",
-    "what": "No change to carrier rates or service is reported."
-   }
-  ],
-  "exclusive": true
- },
- {
-  "id": "ab5dd015b24cb",
-  "date": "2026-11-10",
-  "c": [
-   "USPS"
-  ],
-  "cat": "Postal",
-  "kind": "News",
-  "title": "USPS makes fuel surcharge permanent at 11%, Steiner warns of service cuts",
-  "sum": "Postmaster General David Steiner told the USPS board on Nov. 10, 2026 that Congress must act on retirement costs and mandates or USPS will cut service, with plans due in the first quarter of 2027. USPS filed two days later to make its temporary 8% fuel surcharge permanent at 11%, according to WWD. It also proposes a 5.9% average domestic price increase from Jan. 17, 2027.",
-  "imp": "up",
-  "lvl": 3,
-  "plain": "USPS shippers would pay a permanent fuel surcharge of 11%, up from the temporary 8%, and a proposed 5.9% average domestic price increase from Jan. 17, 2027. International prices would rise 7.9% under the proposal, and the surcharge does not apply to international products for now.",
-  "why": "USPS shippers face a permanent 11% fuel surcharge and a proposed 5.9% average domestic price rise from Jan. 17, 2027, with service cuts possible.",
-  "score": 6,
-  "tie": "The remarks follow USPS's Nov. 10, 2026 report of a $6.5 billion fiscal 2026 net loss and a Nov. 4, 2026 congressional caucus letter on its $19.5 billion borrowing request.",
-  "act": "2027-01-17",
-  "dates": [
-   {
-    "d": "2027-01-17",
-    "w": "USPS proposed 5.9% average domestic price increase takes effect",
-    "imp": "up",
-    "fx": {
-     "t": "gri",
-     "car": "USPS",
-     "pct": 5.9
-    }
-   }
-  ],
-  "added": "2026-11-22T17:55:57Z",
-  "src": "WWD",
-  "url": "https://wwd.com/sourcing-journal/logistics/usps-postmaster-general-david-steiner-congress-retirement-drastic-service-cuts-1239422099/",
-  "srcs": [
-   {
-    "src": "WWD",
-    "url": "https://wwd.com/sourcing-journal/logistics/usps-postmaster-general-david-steiner-congress-retirement-drastic-service-cuts-1239422099/"
-   },
-   {
-    "src": "Bloomberg.com",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-12/us-postal-service-to-raise-prices-make-fuel-surcharge-permanent"
-   },
-   {
-    "src": "FreightWaves",
-    "url": "https://www.freightwaves.com/news/usps-to-add-11-permanent-fuel-surcharge-along-with-parcel-rate-hike"
-   },
-   {
-    "src": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/12/usps-fuel-surcharge-package-deliveries.html"
-   },
-   {
-    "src": "Quartz",
-    "url": "https://qz.com/usps-permanent-fuel-surcharge-shipping-rates-111326"
-   },
-   {
-    "src": "Wisevoter",
-    "url": "https://wisevoter.com/world/us/2026/11/22/usps-proposes-11-percent-fuel-surcharge"
-   },
-   {
-    "src": "Supply Chain Dive",
-    "url": "https://www.supplychaindive.com/news/usps-readies-2027-rate-increase-permanent-fuel-surcharge/874524/"
-   },
-   {
-    "src": "Logistics Management",
-    "url": "https://www.logisticsmgmt.com/article/usps_is_set_to_make_fuel_surcharge_permanent_raise_parcel_prices_5.9_in_2027"
-   },
-   {
-    "src": "The Hill",
-    "url": "https://thehill.com/business/6219224-usps-fuel-surcharge-2027/"
-   },
-   {
-    "src": "NewsNation",
-    "url": "https://www.newsnationnow.com/business/your-money/usps-fuel-surcharge-price-increase-2027/"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-10",
-  "thread": "usps-finances",
-  "upd": 8,
-  "new": "WWD adds that the fuel surcharge rises to 11% and becomes permanent, to be reevaluated in July 2027, and that USPS asked Congress for $2 billion, which means shippers will not see the April surcharge expire in January.",
-  "syn": "Postmaster General David Steiner told the USPS board on Nov. 10, 2026 that Congress must act on retirement costs and \"money-losing mandates\" or USPS will cut service sharply, with plans due in the first quarter of 2027. Two days later USPS filed to make its temporary 8% fuel surcharge, in place since April, permanent at 11%, to be reevaluated in July 2027 and later adjusted weekly with fuel prices. USPS also proposes a 5.9% average domestic price increase from Jan. 17, 2027 and a 7.9% international increase, according to WWD.",
-  "aff": [
-   {
-    "who": "USPS shippers",
-    "what": "Fuel surcharge becomes permanent at 11%, up from a temporary 8% that was set to expire Jan. 17, 2027."
-   },
-   {
-    "who": "Domestic shipping prices",
-    "what": "USPS proposes a 5.9% average increase starting Jan. 17, 2027."
-   },
-   {
-    "who": "International shipping prices",
-    "what": "USPS aims to raise prices 7.9%; the fuel surcharge does not apply to international products at this time."
-   },
-   {
-    "who": "Postal service levels",
-    "what": "Steiner said options include fewer post offices and softer service standards for non-First-Class and marketing mail."
-   }
-  ],
-  "exclusive": true
- },
- {
-  "id": "acb9a06a4324c",
-  "date": "2026-11-10",
-  "c": [
-   "FedEx"
-  ],
-  "cat": "Legal",
-  "kind": "News",
-  "title": "California privacy agency fines FedEx $2.975M over ad-tracking opt-outs",
-  "sum": "The California Privacy Protection Agency fined FedEx $2.975 million over alleged violations of the state's privacy law, MediaPost reported on Nov. 10, 2026. The agency said FedEx misrepresented its online behavioral advertising practices and did not honor opt-out signals such as the Global Privacy Control. FedEx agreed to the order without admitting or denying the findings.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "No change to rates or service. The agency said the personal information involved did not include shipping data.",
-  "why": "The order concerns FedEx's website advertising data practices, not shipping data, and sets a fine of $2.975 million under California's privacy law.",
-  "score": 5,
-  "tie": null,
-  "act": null,
-  "dates": [],
-  "added": "2026-11-10T23:32:10Z",
-  "src": "MediaPost",
-  "url": "https://www.mediapost.com/publications/article/419354/california-privacy-agency-fines-fedex-nearly-3m.html?.tsrc=rss",
-  "srcs": [
-   {
-    "src": "MediaPost",
-    "url": "https://www.mediapost.com/publications/article/419354/california-privacy-agency-fines-fedex-nearly-3m.html?.tsrc=rss"
-   },
-   {
-    "src": "MLex",
-    "url": "https://www.mlex.com/mlex/data-privacy-security/articles/2548674/fedex-to-pay-3m-fine-for-privacy-violations-in-california"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-10",
-  "syn": "The California Privacy Protection Agency fined FedEx $2.975 million over alleged violations of the California Consumer Privacy Act, according to MediaPost. The agency said FedEx shared website visitors' personal information with ad-tech companies between July 1, 2023 and October 27, 2025, and did not properly honor opt-out signals such as the Global Privacy Control. FedEx agreed to the order without admitting or denying the findings. The agency said the data did not include shipping data, and MLex reported that FedEx also agreed to adjust its business practices.",
-  "aff": [
-   {
-    "who": "Shippers",
-    "what": "No change to rates or service; the agency said the shared data did not include shipping data."
-   },
-   {
-    "who": "FedEx.com visitors",
-    "what": "The agency said their identifiers were shared with ad-tech firms from July 1, 2023 to October 27, 2025."
-   }
-  ],
-  "exclusive": true
- },
- {
-  "id": "ad4e67498312c",
-  "date": "2026-11-10",
-  "c": [
-   "Amazon"
-  ],
-  "cat": "Market reports",
-  "kind": "News",
-  "title": "Amazon, alternative carriers gain parcel volume in first half of 2026",
-  "sum": "Amazon and alternative carriers gained parcel volume in the first half of 2026, according to an industry analysis cited by Supply Chain Dive on Nov. 10, 2026. The report said Amazon continued to gain market share as it relies less on UPS for shipping and expands its delivery reach.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "No change to rates or service. The item reports a shift in parcel volume among carriers in the first half of 2026.",
-  "why": "The shift in volume toward Amazon and alternative carriers changes how parcel volume is split among carriers, with Amazon relying less on UPS.",
-  "score": 6,
-  "tie": null,
-  "act": null,
-  "dates": [],
-  "added": "2026-11-10T18:00:17Z",
-  "src": "Supply Chain Dive",
-  "url": "https://www.supplychaindive.com/news/amazon-alternative-carriers-gained-parcel-volume-in-2026s-first-half/873932/",
-  "srcs": [
-   {
-    "src": "Supply Chain Dive",
-    "url": "https://www.supplychaindive.com/news/amazon-alternative-carriers-gained-parcel-volume-in-2026s-first-half/873932/"
-   }
-  ],
-  "auto": true,
-  "syn": "Amazon and alternative carriers gained parcel volume in the first half of 2026, according to an industry analysis reported by Supply Chain Dive on Nov. 10, 2026. The report said Amazon has continued to grab market share as it relies less on UPS for shipping and expands its delivery reach. Supply Chain Dive's photo caption said Amazon is driving more shippers to use its delivery services through Amazon Shipping.",
-  "aff": [
-   {
-    "who": "Amazon",
-    "what": "Gained parcel volume and market share in the first half of 2026, per the industry analysis."
-   },
-   {
-    "who": "Alternative carriers",
-    "what": "Gained parcel volume in the first half of 2026."
-   },
-   {
-    "who": "UPS",
-    "what": "Amazon relies less on UPS for shipping, according to the report."
-   }
-  ]
- },
- {
-  "id": "ae99be51e3f47",
-  "date": "2026-11-10",
-  "c": [
-   "Amazon"
-  ],
-  "cat": "Drones & robots",
-  "kind": "News",
-  "title": "Amazon withdraws Westborough, Mass., drone hub application",
-  "sum": "Westborough's Planning Board accepted Amazon's request on November 10 to withdraw its site-plan application for a Prime Air drone hub at 64 Otis Street, without prejudice, according to DroneXL. The town had voted 510 to 13 to ban drone launch pads and drop zones. Amazon told the Boston Globe it will file a revised project soon.",
-  "imp": "watch",
-  "lvl": 1,
-  "plain": "No change to shipper rates or service. Amazon's Westborough drone hub application is withdrawn, and the company says it will file a revised project.",
-  "why": "Amazon, which says it wants nearly 500 US towns by year-end, withdrew a Westborough hub filing after a local vote to ban drone pads.",
-  "score": 5,
-  "tie": "DroneXL reported in November 2026 that Amazon made its first Prime Air deliveries in metro Atlanta on November 14 and 15, with no Georgia document in the FAA's public environmental review index.",
-  "act": null,
-  "dates": [],
-  "added": "2026-11-19T01:57:14Z",
-  "src": "The New York Times",
-  "url": "https://www.nytimes.com/2026/11/18/us/politics/amazon-delivery-drones-massachusetts.html",
-  "srcs": [
-   {
-    "src": "The New York Times",
-    "url": "https://www.nytimes.com/2026/11/18/us/politics/amazon-delivery-drones-massachusetts.html"
-   },
-   {
-    "src": "DroneXL",
-    "url": "https://dronexl.co/2026/11/18/amazon-westborough-drone-nyt-would-probably-not-happen-withdrew/"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-10",
-  "new": "Earlier coverage covered launches and funding by Walmart, Zipline, Wing, Uber and Amazon. This article adds a local zoning setback for an Amazon hub, with no stated change to shipper rates or service.",
-  "syn": "The Planning Board in Westborough, Massachusetts, accepted Amazon's request on November 10 to withdraw its site-plan application for a Prime Air drone hub, without prejudice, according to DroneXL citing the town's Prime Air page. The withdrawal followed a 510 to 13 town vote to ban drone launch pads and drop zones. Amazon told the Boston Globe it will file a revised project soon. The Zoning Board of Appeals meets December 7 on the residents' appeal, and the town's bylaw is under state attorney general review. Amazon has 20 drone hubs and says it wants nearly 500 US cities and towns by the end of the year, the New York Times reported.",
-  "aff": [
-   {
-    "who": "Westborough Prime Air hub",
-    "what": "Site-plan application for 64 Otis Street withdrawn without prejudice on November 10; Amazon says it will refile."
-   },
-   {
-    "who": "Town drone bylaw",
-    "what": "Sent to the attorney general October 22; the 90-day review runs to January 20, 2027, per the date the office gave the Times."
-   },
-   {
-    "who": "Amazon drone expansion",
-    "what": "Amazon has 20 hubs and says it wants nearly 500 US cities and towns by the end of the year, the Times reported."
-   },
-   {
-    "who": "Shippers",
-    "what": "No change to rates or service."
-   }
-  ]
- },
- {
-  "id": "afdc261933474",
-  "date": "2026-11-10",
-  "c": [
-   "Amazon"
-  ],
-  "cat": "Drones & robots",
-  "kind": "News",
-  "title": "Nampa residents say Amazon delivery drones disrupt daily lives",
-  "sum": "Idaho News 6 reported that neighbors in Nampa, Idaho, say Amazon delivery drones are disrupting their daily lives.",
-  "imp": "watch",
-  "lvl": 1,
-  "plain": "No change to shipper rates or service is described in the report. It covers resident complaints about Amazon drone deliveries in Nampa.",
-  "why": "Neighborhood complaints in Nampa are an early local reaction as Amazon expands Prime Air drone delivery to nearly 500 towns.",
-  "score": 4,
-  "tie": "In August 2026, Amazon said Prime Air would reach almost 500 cities and towns by the end of 2026, up from 11 U.S. locations.",
-  "act": null,
-  "dates": [],
-  "added": "2026-11-10T18:01:02Z",
-  "src": "Idaho News 6",
-  "url": "https://www.kivitv.com/videos/nampa/nampa-neighbors-say-amazon-delivery-drones-are-disrupting-their-daily-lives",
-  "srcs": [
-   {
-    "src": "Idaho News 6",
-    "url": "https://www.kivitv.com/videos/nampa/nampa-neighbors-say-amazon-delivery-drones-are-disrupting-their-daily-lives"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-10",
-  "new": "Residents in Nampa, Idaho, are now reporting that Amazon's drone deliveries disrupt their daily lives, a local reaction not in earlier coverage; the text gives no change to shipper rates or service.",
-  "exclusive": true
  },
  {
   "id": "a51635acddd06",
