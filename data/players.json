@@ -4503,6 +4503,57 @@
    ],
    "enriched": "2026-12-08",
    "pending": false
+  },
+  {
+   "id": "rivr",
+   "n": "Rivr",
+   "realm": "auto",
+   "own": null,
+   "tk": null,
+   "parent": null,
+   "hq": null,
+   "yr": null,
+   "s": "Swiss robotics company that makes four-legged delivery robots, acquired by Amazon in March",
+   "al": [],
+   "src": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
+   "auto": true,
+   "pending": true,
+   "added": "2026-12-08",
+   "story": "a738bb75e2bba"
+  },
+  {
+   "id": "dpdgermany",
+   "n": "DPD Germany",
+   "realm": "regional",
+   "own": null,
+   "tk": null,
+   "parent": null,
+   "hq": null,
+   "yr": null,
+   "s": "German operation of Geopost; parcel carrier delivering nearly 50 million parcels annually",
+   "al": [],
+   "src": "https://www.freightwaves.com/news/parcel-locker-in-a-box-tested-as-construction-site-delivery-option",
+   "auto": true,
+   "pending": true,
+   "added": "2026-12-07",
+   "story": "ade22606003a3"
+  },
+  {
+   "id": "adolfwrthgmbhc",
+   "n": "Adolf Würth GmbH & Co.",
+   "realm": "retail",
+   "own": null,
+   "tk": null,
+   "parent": null,
+   "hq": null,
+   "yr": null,
+   "s": "Building materials manufacturer partnering on the locker pilot",
+   "al": [],
+   "src": "https://www.freightwaves.com/news/parcel-locker-in-a-box-tested-as-construction-site-delivery-option",
+   "auto": true,
+   "pending": true,
+   "added": "2026-12-07",
+   "story": "ade22606003a3"
   }
  ],
  "edges": [
@@ -7745,6 +7796,42 @@
    "t": "FedEx outbound parcel shipping contract for Chewy",
    "url": "https://www.retaildive.com/news/chewy-launches-freight-service-to-fulfill-linehaul-needs/622125",
    "story": null
+  },
+  {
+   "a": "amazon",
+   "b": "rivr",
+   "k": "acquired",
+   "y": "2026",
+   "t": "Amazon acquires Swiss robotics company Rivr",
+   "url": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
+   "story": "a738bb75e2bba"
+  },
+  {
+   "a": "dpdgermany",
+   "b": "adolfwrthgmbhc",
+   "k": "partner",
+   "y": "2026",
+   "t": "DPD Germany and Würth pilot construction site parcel lockers",
+   "url": "https://www.freightwaves.com/news/parcel-locker-in-a-box-tested-as-construction-site-delivery-option",
+   "story": "ade22606003a3"
+  },
+  {
+   "a": "geopost",
+   "b": "dpdgermany",
+   "k": "owns",
+   "y": "2026",
+   "t": "Geopost owns DPD Germany",
+   "url": "https://www.freightwaves.com/news/parcel-locker-in-a-box-tested-as-construction-site-delivery-option",
+   "story": "ade22606003a3"
+  },
+  {
+   "a": "geopost",
+   "b": "ids",
+   "k": "sold",
+   "y": "2026",
+   "t": "Geopost agreed to sell 80% of DPD Germany to GLS Group",
+   "url": "https://www.freightwaves.com/news/parcel-locker-in-a-box-tested-as-construction-site-delivery-option",
+   "story": "ade22606003a3"
   }
  ],
  "moves": [

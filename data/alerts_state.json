@@ -363,7 +363,12 @@
   "w3a667242f818",
   "aa134d58c584f",
   "af5d0846470ba",
-  "a3f96b68455b0"
+  "a3f96b68455b0",
+  "a4c4fb9aceb6d",
+  "a738bb75e2bba",
+  "a9148100096c6",
+  "adc8baed03cb9",
+  "ade22606003a3"
  ],
  "clock": [
   "e06:7",
@@ -372,7 +377,7 @@
   "e08:1"
  ],
  "fuel": {
-  "OnTrac": "2026-12-07",
+  "OnTrac": "2026-12-14",
   "UPS": "2026-11-30",
   "FedEx": "2026-12-07"
  },
@@ -1040,7 +1045,14 @@
   "story:amazon extends same day grocery delivery to more than 3 000 us cities",
   "story:usps expects week of dec 14 to be its busiest of 2026",
   "story:amazon shipping to raise base rates and several fees from jan 5",
-  "player:chewy"
+  "player:chewy",
+  "fuel:OnTrac:2026-12-14",
+  "more:story:amazon tests four legged rivr delivery robots in austin,story:dpd germany tests parcel lockers for construction site deliveries,story:fedex to acquire 16 boeing 777f freighters as md 11 exits,story:gofo integrates into shippingbo transport module as carrier partner,story:ofcom opens review of uk parcel consumer protections",
+  "story:fedex to acquire 16 boeing 777f freighters as md 11 exits",
+  "story:amazon tests four legged rivr delivery robots in austin",
+  "story:dpd germany tests parcel lockers for construction site deliveries",
+  "story:ofcom opens review of uk parcel consumer protections",
+  "story:gofo integrates into shippingbo transport module as carrier partner"
  ],
  "titles": [
   "amazon shipping posts full service guide with list rates eff",
@@ -1400,229 +1412,159 @@
   "fedex 2027 service guide preview rates effective jan 4 2027 ",
   "amazon extends same day grocery delivery to more than 3 000 ",
   "usps expects week of dec 14 to be its busiest of 2026",
-  "amazon shipping to raise base rates and several fees from ja"
+  "amazon shipping to raise base rates and several fees from ja",
+  "gofo integrates into shippingbo transport module as carrier ",
+  "amazon tests four legged rivr delivery robots in austin",
+  "fedex to acquire 16 boeing 777f freighters as md 11 exits",
+  "ofcom opens review of uk parcel consumer protections",
+  "dpd germany tests parcel lockers for construction site deliv"
  ],
  "harvested": [
-  "wcebd7b607366",
-  "a40c99078f690",
-  "wa1ea2fbba143",
-  "a531bcaf173d6",
-  "a3bd243da7c6c",
-  "w3357740d1efd",
-  "wa95920935a68",
-  "wf7fe771e76cd",
-  "w9c03b8f99b5f",
-  "a89d7e4beebd9",
-  "af5d0846470ba",
-  "w3a667242f818",
-  "w0b8720b6a0e7",
-  "ae83e0d0c081f",
-  "a665de2800485",
-  "a6ba18049bc99",
-  "w8465aa718dc6",
-  "a831c709e5809",
-  "a9fbb927a026c",
-  "w4d42b194c9f2",
-  "a6c2418bed0a7",
-  "abe32fb4690c9",
-  "aaf63e9db25a0",
-  "a84ca5863e582",
-  "a2f683da86bf8",
-  "w599d9089a65d",
-  "ad71cd24e4ae0",
-  "w63ccf805303f",
-  "aa51e82b50d12",
-  "a50bdae886ef4",
-  "a4f6ca9e3591e",
-  "a3bef44f80d95",
-  "a0f33fb01d0d5",
-  "ad1c6f9269df3",
-  "wea2ccfd5fbaf",
-  "a9b77b62dcd89",
-  "a6ca4e9e1dc7a",
-  "a7d45b9ebd65b",
-  "a06e8f72a005a",
-  "wa61ef102d1b2",
-  "w4bd2059c0444",
-  "a82e057190718",
-  "w5ecb399686a2",
-  "a2f060c358424",
-  "wa76298c0c1c3",
-  "a6e82ba740e99",
-  "a3050815c1e52",
-  "w91588ddb11ed",
-  "wa9c423a83880",
-  "we85aee3857d1",
-  "wa1757d92617a",
-  "af8ee5ed067c6",
-  "a312b45efa358",
-  "a2f60a03dddd7",
-  "wb8827e8c126e",
-  "a195de38cb09b",
-  "acb049d81f751",
-  "a3a45d7f6db20",
-  "af554b135ab19",
-  "a2def09bc43bb",
-  "a069325035b44",
-  "wacb825361479",
-  "a999409ce7860",
-  "rv5-ups-sbr-fuel",
-  "a3d768115c0e6",
-  "a57a06c26359c",
-  "aa134d58c584f",
-  "w9d297068a7a2",
-  "wd4f8d600e36d",
-  "ae0ee67bc4b67",
-  "a1c5cfbd68bcf",
-  "ac78f72e7f458",
-  "w213989b643cf",
-  "w06eafffd070f",
-  "a2b7282f9b8a5",
-  "a48d8a47d9a93",
-  "adc002570b1d6",
-  "a567030ffc76c",
-  "wbfc38914b368",
-  "aa516eddc83e2",
-  "adbdc9a506e95",
-  "a260cc6a2e05e",
-  "a3f96b68455b0",
-  "a663794cc9c55",
-  "acfef8560e2ac",
-  "a6cc2420ad66e",
-  "a72efb5e01b99",
-  "a773d361dac4e",
-  "wdf959a97bcb6",
-  "a9f97ff5f51a3",
-  "wf5014bc150e9",
-  "a30525214f077",
-  "w7c65824b4bde",
-  "a89f005fb1862",
-  "w4657840c16ef",
-  "a74df5c94691e",
-  "w84705482dd2f",
-  "ad851d9e2eb69",
   "af589de326934",
-  "aee6669d325da",
-  "ac3a182b6b020",
-  "aa7358e9cf2dd",
-  "a15404304f17b",
-  "ae2ec177094e3",
-  "a23a4d6fd271d",
-  "a947eb28a3ca3",
-  "aec564d7564e8",
-  "ae12ca75552ef",
-  "a0adb56a55334",
-  "ae5027985518f",
-  "wf7bb9227b2de",
-  "w86cfd39b48f5",
-  "aead0203aab18",
-  "ac89be3e5da8f",
-  "w500a5bdc762c",
-  "aaba50a646259",
-  "a2b81ad721cb8",
-  "w08701235bf24",
-  "w6ddda5705aa4",
-  "a12cdc3699476",
-  "aba40a11b6946",
-  "a8a156a22dc4f",
-  "a0740b56c6649",
-  "wfd6617806a78",
-  "w50cdb890fc1d",
-  "a58373f1b7bc3",
-  "a3bd00f52b121",
+  "a2f060c358424",
+  "wa1ea2fbba143",
   "a351cab9045c7",
-  "a5d45f26f2219",
-  "w1cb9cbea2187",
+  "a15404304f17b",
+  "aead0203aab18",
+  "wf7fe771e76cd",
+  "aff6a32292653",
+  "w9d297068a7a2",
+  "ae374e7320420",
+  "a2def09bc43bb",
+  "wa76298c0c1c3",
+  "a50bdae886ef4",
+  "a947eb28a3ca3",
+  "wcebd7b607366",
+  "aaf63e9db25a0",
+  "a9fbb927a026c",
+  "wa9c423a83880",
+  "w4bd2059c0444",
+  "w213989b643cf",
+  "a12cdc3699476",
+  "aa516eddc83e2",
+  "w84705482dd2f",
+  "acfef8560e2ac",
+  "w08701235bf24",
+  "w0b8720b6a0e7",
   "w68c1687d28a1",
-  "af027f4014177",
+  "we0432db44af6",
+  "a2b81ad721cb8",
+  "a2f683da86bf8",
+  "wf7bb9227b2de",
+  "wbfc38914b368",
+  "w599d9089a65d",
+  "wacb825361479",
+  "a567030ffc76c",
+  "a663794cc9c55",
+  "a773d361dac4e",
+  "aa7358e9cf2dd",
+  "w500a5bdc762c",
+  "adc002570b1d6",
+  "a6ca4e9e1dc7a",
+  "a23a4d6fd271d",
+  "a72efb5e01b99",
+  "af554b135ab19",
+  "a531bcaf173d6",
+  "a3050815c1e52",
+  "wf5014bc150e9",
   "a65867ee1ae2e",
+  "a665de2800485",
+  "a3a45d7f6db20",
+  "adbdc9a506e95",
+  "ac3a182b6b020",
+  "a84ca5863e582",
+  "wa1757d92617a",
+  "w3a667242f818",
+  "aaba50a646259",
+  "w50cdb890fc1d",
+  "af5d0846470ba",
+  "aec564d7564e8",
+  "wdf959a97bcb6",
+  "a6c2418bed0a7",
+  "ae12ca75552ef",
+  "a4f6ca9e3591e",
+  "ae2ec177094e3",
+  "wfd6617806a78",
+  "w1cb9cbea2187",
+  "w6ddda5705aa4",
+  "ad7d0b7072901",
+  "ac89be3e5da8f",
+  "aa51e82b50d12",
+  "a312b45efa358",
+  "ad71cd24e4ae0",
+  "w7c65824b4bde",
+  "w8465aa718dc6",
+  "aa134d58c584f",
+  "ae0ee67bc4b67",
+  "we85aee3857d1",
+  "w06eafffd070f",
+  "ad1c6f9269df3",
+  "ac78f72e7f458",
+  "ae83e0d0c081f",
+  "w9c03b8f99b5f",
+  "a3bd243da7c6c",
+  "a260cc6a2e05e",
+  "a6cc2420ad66e",
+  "w4d42b194c9f2",
+  "abe32fb4690c9",
+  "a7d45b9ebd65b",
+  "aba40a11b6946",
+  "w63ccf805303f",
+  "a3d768115c0e6",
+  "a069325035b44",
+  "a9b77b62dcd89",
+  "wa95920935a68",
+  "a74df5c94691e",
+  "w3357740d1efd",
+  "ad851d9e2eb69",
+  "a6109ec87dec2",
+  "wf77a88f9153d",
+  "wea2ccfd5fbaf",
+  "aee6669d325da",
+  "a2b7282f9b8a5",
+  "a9f97ff5f51a3",
+  "w150132868eae",
+  "a999409ce7860",
+  "a58373f1b7bc3",
+  "a3f96b68455b0",
+  "a0740b56c6649",
+  "a30525214f077",
+  "a6e82ba740e99",
+  "a48d8a47d9a93",
+  "rv5-ups-sbr-fuel",
+  "a6ba18049bc99",
+  "w91588ddb11ed",
+  "a0adb56a55334",
+  "a831c709e5809",
   "a348dd40fe288",
   "afd8784e2b179",
-  "ad7d0b7072901",
-  "we0432db44af6",
-  "aff6a32292653",
-  "wf77a88f9153d",
-  "ae374e7320420",
-  "w150132868eae",
-  "a6109ec87dec2"
+  "a89f005fb1862",
+  "a195de38cb09b",
+  "a0f33fb01d0d5",
+  "ae5027985518f",
+  "wd4f8d600e36d",
+  "a82e057190718",
+  "a06e8f72a005a",
+  "w86cfd39b48f5",
+  "wb8827e8c126e",
+  "af027f4014177",
+  "a89d7e4beebd9",
+  "w4657840c16ef",
+  "a5d45f26f2219",
+  "wa61ef102d1b2",
+  "w5ecb399686a2",
+  "a1c5cfbd68bcf",
+  "a3bd00f52b121",
+  "a40c99078f690",
+  "af8ee5ed067c6",
+  "a8a156a22dc4f",
+  "a2f60a03dddd7",
+  "a57a06c26359c",
+  "acb049d81f751",
+  "a3bef44f80d95"
  ],
  "backfilled": true,
  "recent": [
-  {
-   "id": "w7c65824b4bde",
-   "title": "UPS adds revised Surge Emergency Fees notice effective Nov 12, 2026",
-   "date": "2026-11-12",
-   "c": [
-    "UPS"
-   ],
-   "url": "https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates",
-   "srcs": [
-    {
-     "src": "UPS Rate and Service Guides",
-     "url": "https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates"
-    }
-   ]
-  },
-  {
-   "id": "a0e74942abdf1",
-   "title": "Zipline seeks FAA approval for Phoenix, Tucson drone network",
-   "date": "2026-11-12",
-   "c": [
-    "Regional"
-   ],
-   "url": "https://hoodline.com/2026/11/zipline-pitches-130-000-daily-drone-deliveries-across-phoenix-and-tucson/",
-   "srcs": [
-    {
-     "src": "Hoodline",
-     "url": "https://hoodline.com/2026/11/zipline-pitches-130-000-daily-drone-deliveries-across-phoenix-and-tucson/"
-    }
-   ]
-  },
-  {
-   "id": "a360100dbfe5d",
-   "title": "Amazon cites FAA wildlife review for Nampa drone hub; FAA index lists none",
-   "date": "2026-11-12",
-   "c": [
-    "Amazon"
-   ],
-   "url": "https://dronexl.co/2026/11/12/amazon-nampa-drones-birds-faa-wildlife-review/",
-   "srcs": [
-    {
-     "src": "DroneXL",
-     "url": "https://dronexl.co/2026/11/12/amazon-nampa-drones-birds-faa-wildlife-review/"
-    }
-   ]
-  },
-  {
-   "id": "a88e5da2464bb",
-   "title": "Walmart more than doubles planned Zipline drone delivery sites",
-   "date": "2026-11-12",
-   "c": [
-    "Industry"
-   ],
-   "url": "https://www.retaildive.com/news/walmart-more-than-doubles-planned-drone-delivery-sites-zipline/874378/",
-   "srcs": [
-    {
-     "src": "Retail Dive",
-     "url": "https://www.retaildive.com/news/walmart-more-than-doubles-planned-drone-delivery-sites-zipline/874378/"
-    }
-   ]
-  },
-  {
-   "id": "aa8c0e030c519",
-   "title": "Shein shifts logistics from air freight as de minimis ends, analysis says",
-   "date": "2026-11-12",
-   "c": [
-    "Industry"
-   ],
-   "url": "https://ti-insight.com/briefs/sheins-logistics-adapts-to-the-new-market/",
-   "srcs": [
-    {
-     "src": "Transport Intelligence",
-     "url": "https://ti-insight.com/briefs/sheins-logistics-adapts-to-the-new-market/"
-    }
-   ]
-  },
   {
    "id": "ae2d14bb375b8",
    "title": "UPS' Teamsters contract expires in 2028; experts cite strike risk",
@@ -3933,6 +3875,89 @@
      "url": "https://www.supplychaindive.com/news/amazon-shipping-to-raise-rates-surcharges-in-2027/876583/"
     }
    ]
+  },
+  {
+   "id": "a4c4fb9aceb6d",
+   "title": "GOFO integrates into Shippingbo transport module as carrier partner",
+   "date": "2026-12-08",
+   "c": [
+    "Regional"
+   ],
+   "url": "https://www.prnewswire.co.uk/news-releases/gofo-becomes-a-carrier-partner-of-shippingbo-302960578.html",
+   "srcs": [
+    {
+     "src": "PR Newswire UK",
+     "url": "https://www.prnewswire.co.uk/news-releases/gofo-becomes-a-carrier-partner-of-shippingbo-302960578.html"
+    }
+   ]
+  },
+  {
+   "id": "a738bb75e2bba",
+   "title": "Amazon tests four-legged Rivr delivery robots in Austin",
+   "date": "2026-12-08",
+   "c": [
+    "Amazon"
+   ],
+   "url": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
+   "srcs": [
+    {
+     "src": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html"
+    },
+    {
+     "src": "PYMNTS.com",
+     "url": "https://www.pymnts.com/news/delivery/2026/amazon-deploys-robots-alongside-delivery-associates-in-austin/"
+    },
+    {
+     "src": "GeekWire",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQVlhUEQ2UTFOODBXZ1Jfb2F0UUJaRGRlQnF3ZkI2WkJjOF9qUTJHTE5fZEhDMjdDMTR6anBDY25fVEFxa1ZiSHJ6aUlDWGlLaDkyMFB2VGVuNThMWDYyR3JjNlZLMTFZREdDbGRMV21jblRabWxva1BjbjhJYUZlekxsQk9MelBsVm5Cc3oxNDBZNUdwaUhOTUVNTlNjQXlvOGJ1Z0ljcUhETE1PR0J5TV8xSjhhN3pJS2FTeGcyMG85R0tT?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "a9148100096c6",
+   "title": "FedEx to acquire 16 Boeing 777F freighters as MD-11 exits",
+   "date": "2026-12-08",
+   "c": [
+    "FedEx"
+   ],
+   "url": "https://www.supplychaindive.com/news/fedex-to-scale-freighter-capacity-amid-md-11-phase-out/876462/",
+   "srcs": [
+    {
+     "src": "Supply Chain Dive",
+     "url": "https://www.supplychaindive.com/news/fedex-to-scale-freighter-capacity-amid-md-11-phase-out/876462/"
+    }
+   ]
+  },
+  {
+   "id": "adc8baed03cb9",
+   "title": "Ofcom opens review of UK parcel consumer protections",
+   "date": "2026-12-08",
+   "c": [
+    "Industry"
+   ],
+   "url": "https://postandparcel.info/163500/news/e-commerce/ofcom-royal-mail-is-at-a-critical-juncture-in-trying-to-turn-things-around/",
+   "srcs": [
+    {
+     "src": "Post & Parcel",
+     "url": "https://postandparcel.info/163500/news/e-commerce/ofcom-royal-mail-is-at-a-critical-juncture-in-trying-to-turn-things-around/"
+    }
+   ]
+  },
+  {
+   "id": "ade22606003a3",
+   "title": "DPD Germany tests parcel lockers for construction site deliveries",
+   "date": "2026-12-07",
+   "c": [
+    "Regional"
+   ],
+   "url": "https://www.freightwaves.com/news/parcel-locker-in-a-box-tested-as-construction-site-delivery-option",
+   "srcs": [
+    {
+     "src": "FreightWaves",
+     "url": "https://www.freightwaves.com/news/parcel-locker-in-a-box-tested-as-construction-site-delivery-option"
+    }
+   ]
   }
  ],
  "copy": {
@@ -5219,13 +5244,33 @@
   "a3f96b68455b0": {
    "t": "Amazon Shipping raises base rates",
    "m": "Amazon Shipping base rates and several fees rise for shipments starting Jan 5, 2027; increase size not given."
+  },
+  "a4c4fb9aceb6d": {
+   "t": "GOFO added as Shippingbo carrier",
+   "m": "GOFO is now a carrier option in Shippingbo's transport module; the source reports no change to rates or terms."
+  },
+  "a738bb75e2bba": {
+   "t": "Amazon tests Rivr delivery robots",
+   "m": "Small-scale Austin test of four-legged robots; no change to rates or service, and customers can opt out."
+  },
+  "a9148100096c6": {
+   "t": "FedEx to acquire 16 Boeing 777F",
+   "m": "For expedited delivery; some arrive through 2029. No change to FedEx rates, surcharges or service."
+  },
+  "adc8baed03cb9": {
+   "t": "Ofcom reviews UK parcel protections",
+   "m": "Could lead to new parcel consumer-protection rules; consultation planned by Summer 2027."
+  },
+  "ade22606003a3": {
+   "t": "DPD tests construction-site lockers",
+   "m": "Pilot of a locker prototype at one construction site in Germany; no change to rates or service."
   }
  },
  "queue": [],
  "fuelq": {},
  "day": {
   "d": "2026-12-08",
-  "n": 6
+  "n": 7
  },
- "last_push": "2026-12-08T12:12:39.591937-05:00"
+ "last_push": "2026-12-08T17:03:17.539379-05:00"
 }

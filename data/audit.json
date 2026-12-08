@@ -1,5 +1,5 @@
 {
- "run": "2026-12-08T21:17Z",
+ "run": "2026-12-08T22:03Z",
  "clock_add": [],
  "clock_link": [
   {
@@ -248,16 +248,6 @@
   {
    "sev": "med",
    "type": "duplicate",
-   "msg": "Possible duplicate stories: \"Wing outlines Walmart drone delivery plan for Union Township\" and \"Wing starts Walmart drone delivery in Memphis area, free in apps\"",
-   "ids": [
-    "a679a283e8a36",
-    "a7445a06ce8cb"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
    "msg": "Possible duplicate stories: \"Amazon opens Prime Air drone delivery center in Markham, Ill.\" and \"Amazon starts Prime Air drone deliveries in Atlanta; no Georgia FAA file\"",
    "ids": [
     "a73e290a90706",
@@ -428,10 +418,30 @@
   {
    "sev": "med",
    "type": "duplicate",
+   "msg": "Possible duplicate stories: \"FedEx orders 16 Boeing 777 freighters to replace MD-11s\" and \"FedEx to acquire 16 Boeing 777F freighters as MD-11 exits\"",
+   "ids": [
+    "a8d87d32b355f",
+    "a9148100096c6"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
    "msg": "Possible duplicate stories: \"FedEx raises Vietnam-to-U.S. import Demand Surcharge to $0.73/$0.54 per lb. from Dec. 1\" and \"FedEx raises Europe/Israel-to-U.S. import Demand Surcharge for Economy services to $0.35/lb\"",
    "ids": [
     "wcebd7b607366",
     "wf77a88f9153d"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "high",
+   "type": "superseded",
+   "msg": "\"Amazon Prime Air prepares drone delivery launch in Australia\" may be out of date: newer story \"Amazon tests four-legged Rivr delivery robots in Austin\"",
+   "ids": [
+    "aff6a32292653",
+    "a738bb75e2bba"
    ],
    "fixed": false
   },
@@ -578,16 +588,6 @@
   {
    "sev": "med",
    "type": "duplicate",
-   "msg": "Possible duplicate stories: \"Wing outlines Walmart drone delivery plan for Union Township\" and \"Wing starts Walmart drone delivery in Memphis area, free in apps\"",
-   "ids": [
-    "a679a283e8a36",
-    "a7445a06ce8cb"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
    "msg": "Possible duplicate stories: \"Amazon opens Prime Air drone delivery center in Markham, Ill.\" and \"Amazon starts Prime Air drone deliveries in Atlanta; no Georgia FAA file\"",
    "ids": [
     "a73e290a90706",
@@ -758,10 +758,30 @@
   {
    "sev": "med",
    "type": "duplicate",
+   "msg": "Possible duplicate stories: \"FedEx orders 16 Boeing 777 freighters to replace MD-11s\" and \"FedEx to acquire 16 Boeing 777F freighters as MD-11 exits\"",
+   "ids": [
+    "a8d87d32b355f",
+    "a9148100096c6"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
    "msg": "Possible duplicate stories: \"FedEx raises Vietnam-to-U.S. import Demand Surcharge to $0.73/$0.54 per lb. from Dec. 1\" and \"FedEx raises Europe/Israel-to-U.S. import Demand Surcharge for Economy services to $0.35/lb\"",
    "ids": [
     "wcebd7b607366",
     "wf77a88f9153d"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "high",
+   "type": "superseded",
+   "msg": "\"Amazon Prime Air prepares drone delivery launch in Australia\" may be out of date: newer story \"Amazon tests four-legged Rivr delivery robots in Austin\"",
+   "ids": [
+    "aff6a32292653",
+    "a738bb75e2bba"
    ],
    "fixed": false
   },
