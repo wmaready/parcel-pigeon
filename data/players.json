@@ -4424,19 +4424,36 @@
   },
   {
    "id": "wayfair",
-   "n": "Wayfair",
+   "n": "Wayfair Inc.",
    "realm": "retail",
-   "own": null,
-   "tk": null,
+   "own": "public",
+   "tk": "W",
    "parent": null,
-   "hq": null,
-   "yr": null,
-   "s": "Online home-goods marketplace that runs CastleGate, its own warehouse and delivery network for bulky home goods, which also offers multichannel fulfillment to suppliers.",
-   "al": [],
+   "hq": "Boston, MA, USA",
+   "yr": "2002",
+   "s": "Online home-goods retailer and marketplace that runs CastleGate, its own network of warehouses, inbound freight and outbound delivery for big and bulky goods, and since 2025 sells multichannel fulfillment from that network to suppliers for orders from non-Wayfair channels.",
+   "al": [
+    "CSN Stores",
+    "CastleGate",
+    "Wayfair",
+    "Wayfair LLC"
+   ],
    "src": "https://www.supplychaindive.com/news/wayfair-castlegate-logistics-offering-multichannel-service/758661/",
    "auto": true,
    "added": "2026-12-07",
-   "from": "discover"
+   "from": "discover",
+   "site": "wayfair.com",
+   "geo": [
+    -71.059,
+    42.36
+   ],
+   "srcs": [
+    "https://www.supplychaindive.com/news/wayfair-castlegate-logistics-offering-multichannel-service/758661/",
+    "https://sell.wayfair.com/operate-castlegate-fulfillment",
+    "https://investor.wayfair.com/resources/investor-faqs/default.aspx"
+   ],
+   "enriched": "2026-12-08",
+   "pending": false
   }
  ],
  "edges": [
@@ -8113,7 +8130,8 @@
   "ziplineinterna": "2026-12-07",
   "trexity": "2026-12-07",
   "radiantlogisti": "2026-12-07",
-  "cargojet": "2026-12-07"
+  "cargojet": "2026-12-07",
+  "wayfair": "2026-12-08"
  },
  "facts": {
   "ups": {
