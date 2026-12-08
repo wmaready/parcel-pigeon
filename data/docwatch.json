@@ -1,5 +1,5 @@
 {
- "cursor": 2,
+ "cursor": 17,
  "docs": {
   "https://m.media-amazon.com/images/G/01/amazonshipping/Guides/US_Service_Guide.pdf": {
    "hash": "2b6d3ac0bc55",
@@ -2427,14 +2427,14 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 110626 - Postage Statement Draft Redlines.zip": {
    "n": "January 2027 Postage Statements Redlines",
-   "fails": 220,
+   "fails": 221,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-08"
   },
   "https://pe.usps.com/resources/PriceChange/July 2026 - 062626 - Final Postage Statements.zip": {
    "n": "July 2026 Postage Statements",
-   "fails": 220,
+   "fails": 221,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-08"
@@ -2531,7 +2531,7 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 11122026 - SKU Price Files - Piped.zip": {
    "n": "January 2027 Price Change - SKU Price Files - Pipe-Delimited",
-   "fails": 138,
+   "fails": 139,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-08"
@@ -2543,7 +2543,7 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 11122026 - Notice 123.zip": {
    "n": "January 2027 Price Files - CSV",
-   "fails": 138,
+   "fails": 139,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-08"
@@ -2803,7 +2803,7 @@
   },
   "https://speedeedelivery.com/files/2027/Rates/SPDY2027.zip": {
    "n": "2027 Complete Rate Package",
-   "fails": 50,
+   "fails": 51,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-08"
@@ -2817,7 +2817,12 @@
    "first": "2026-12-08",
    "n": "12-4-26_US-Import-Demand-Surcharges.pdf",
    "hash": "9f1cc51fbbdc",
-   "checked": "2026-12-08"
+   "checked": "2026-12-08",
+   "snap": {
+    "d": "2026-12-08",
+    "pdf": "https://www.fedex.com/content/dam/fedex/us-united-states/services/12-4-26_US-Import-Demand-Surcharges.pdf",
+    "txt": "data/snapshots/107125a68901/2026-12-08.txt"
+   }
   },
   "https://www.fedex.com/content/dam/fedex/us-united-states/services/FedEx_Retail_Rates_2027.pdf": {
    "first": "2026-12-08",
