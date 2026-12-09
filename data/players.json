@@ -4553,6 +4553,101 @@
     "https://www.startupticker.ch/en/news/amazon-acquires-robotics-start-up-rivr"
    ],
    "enriched": "2026-12-09"
+  },
+  {
+   "id": "fanatics",
+   "n": "Fanatics, Inc.",
+   "realm": "retail",
+   "own": "private",
+   "tk": null,
+   "parent": null,
+   "hq": null,
+   "yr": "2011",
+   "s": "Fanatics is a licensed sports merchandise retailer and manufacturer whose Fanatics Commerce unit runs its own e-commerce fulfillment centers, including sites in Frazeysburg OH, Aberdeen MD, Las Vegas NV and Texas, and ships consumer parcels across the U.S.",
+   "al": [
+    "Fanatics",
+    "Fanatics Commerce",
+    "Fanatics Retail Group Fulfillment, LLC",
+    "Football Fanatics"
+   ],
+   "src": "https://business.maryland.gov/news/fanatics-brings-new-facility-135-jobs-aberdeen/",
+   "auto": true,
+   "added": "2026-12-09",
+   "from": "discover",
+   "site": "fanaticsinc.com",
+   "srcs": [
+    "https://business.maryland.gov/news/fanatics-brings-new-facility-135-jobs-aberdeen/",
+    "https://www.fanaticsinc.com/press-releases/fanatics-plans-new-distribution-operations-and-135-jobs-in-aberdeen",
+    "https://www.forbes.com/companies/fanatics/"
+   ],
+   "enriched": "2026-12-09",
+   "pending": false
+  },
+  {
+   "id": "williamssonoma",
+   "n": "Williams-Sonoma, Inc.",
+   "realm": "retail",
+   "own": "public",
+   "tk": "WSM",
+   "parent": null,
+   "hq": "San Francisco, CA, USA",
+   "yr": "1956",
+   "s": "Home furnishings retailer (Pottery Barn, West Elm, Williams Sonoma and other brands) that ships small parcels through UPS and USPS and runs its own distribution centers and a growing furniture home-delivery network (in-sourced and third-party hubs).",
+   "al": [
+    "WSI",
+    "Williams Sonoma",
+    "Williams-Sonoma DTC, Inc."
+   ],
+   "src": "https://www.williams-sonoma.com/customer-service/faq.html",
+   "auto": true,
+   "added": "2026-12-09",
+   "from": "discover",
+   "site": "williams-sonomainc.com",
+   "geo": [
+    -122.419,
+    37.775
+   ],
+   "srcs": [
+    "https://www.williams-sonoma.com/customer-service/faq.html",
+    "https://stocklight.com/stocks/us/nyse-wsm/williams-sonoma/annual-reports/nyse-wsm-2025-10K-25774861.pdf",
+    "https://www.investing.com/equities/williams-sonoma-inc-company-profile"
+   ],
+   "enriched": "2026-12-09",
+   "pending": false
+  },
+  {
+   "id": "newegg",
+   "n": "Newegg Commerce, Inc.",
+   "realm": "retail",
+   "own": "public",
+   "tk": "NEGG",
+   "parent": null,
+   "hq": "Diamond Bar, CA, USA",
+   "yr": "2001",
+   "s": "Online electronics retailer and marketplace whose Shipped by Newegg program stores, picks, packs and ships seller orders (including multichannel orders) from U.S. fulfillment centers, alongside a Newegg Shipping Label Service that sells carrier postage to sellers.",
+   "al": [
+    "Lianluo Smart Limited",
+    "Newegg",
+    "Newegg Inc.",
+    "Newegg.com",
+    "NeweggBusiness"
+   ],
+   "src": "https://www.newegg.com/sellers/index.php/shipped-by-newegg",
+   "auto": true,
+   "added": "2026-12-09",
+   "from": "discover",
+   "site": "newegg.com",
+   "geo": [
+    -117.81,
+    34.029
+   ],
+   "srcs": [
+    "https://www.newegg.com/sellers/index.php/shipped-by-newegg",
+    "https://www.newegg.com/sellers/shipped-newegg-vs-newegg-shipping-label-service-shipping-option-best-your-business/",
+    "https://www.sec.gov/Archives/edgar/data/0001474627/000121390026048633/ea0286017-20f_newegg.htm"
+   ],
+   "enriched": "2026-12-09",
+   "pending": false
   }
  ],
  "edges": [
@@ -7849,6 +7944,33 @@
    "t": "Field testing with Swiss Post and Migros Online in Regensdorf",
    "url": "https://theaiinsider.tech/2026/04/01/amazon-acquires-swiss-robotics-company-rivr/",
    "story": "a738bb75e2bba"
+  },
+  {
+   "a": "softbank",
+   "b": "fanatics",
+   "k": "invested",
+   "y": null,
+   "t": "SoftBank Vision Fund investor in Fanatics",
+   "url": "https://umbrex.com/resources/us-largest-private-companies/fanatics/",
+   "story": null
+  },
+  {
+   "a": "ups",
+   "b": "williamssonoma",
+   "k": "partner",
+   "y": null,
+   "t": "UPS is a parcel carrier for web orders",
+   "url": "https://www.williams-sonoma.com/customer-service/faq.html",
+   "story": null
+  },
+  {
+   "a": "usps",
+   "b": "williamssonoma",
+   "k": "partner",
+   "y": null,
+   "t": "USPS is a parcel carrier for web orders and for APO/FPO and U.S. territories",
+   "url": "https://www.williams-sonoma.com/customer-service/shipping-info.html/m/customer-service/reserve/",
+   "story": null
   }
  ],
  "moves": [
@@ -8329,7 +8451,10 @@
   "wayfair": "2026-12-08",
   "chewy": "2026-12-08",
   "wholefoodsmark": "2026-12-09",
-  "rivr": "2026-12-09"
+  "rivr": "2026-12-09",
+  "fanatics": "2026-12-09",
+  "williamssonoma": "2026-12-09",
+  "newegg": "2026-12-09"
  },
  "facts": {
   "ups": {

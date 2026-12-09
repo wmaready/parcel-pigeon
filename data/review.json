@@ -14,33 +14,6 @@
   "note": "Doc watch didn't save a picture of this page (page text under 500 characters). The previous picture is kept. Check the page by hand."
  },
  {
-  "type": "headline-only",
-  "title": "FreshDirect teams with Instacart for one-hour delivery",
-  "url": "https://chainstoreage.com/freshdirect-teams-instacart-one-hour-delivery",
-  "src": "Chain Store Age",
-  "date": "2026-12-08",
-  "retried": false,
-  "note": "Couldn't read the article automatically. Write it up by hand or delete this entry."
- },
- {
-  "type": "headline-only",
-  "title": "CVS links ExtraCare rewards program to Uber Eats delivery orders",
-  "url": "https://chainstoreage.com/cvs-links-extracare-rewards-program-uber-eats-delivery-orders",
-  "src": "Chain Store Age",
-  "date": "2026-12-08",
-  "retried": false,
-  "note": "Couldn't read the article automatically. Write it up by hand or delete this entry."
- },
- {
-  "type": "headline-only",
-  "title": "DoorDash’s Expanded Pact With Alphabet’s Wing Challenges Uber Eats in the Skies",
-  "url": "https://www.barrons.com/articles/doordash-alphabet-wing-uber-eats-0f15755f",
-  "src": "Barron's",
-  "date": "2026-12-07",
-  "retried": false,
-  "note": "Couldn't read the article automatically. Write it up by hand or delete this entry."
- },
- {
   "type": "page-picture",
   "title": "FedEx: FedEx historical fuel surcharges",
   "url": "https://www.fedex.com/en-us/shipping/historical-fuel-surcharge.html",
@@ -1613,5 +1586,12 @@
   "d": "2026-11-14",
   "ir": "https://about.usps.com/what/financials/",
   "note": "USPS FY26 Q4 results were expected around 2026-11-14 and aren't in the history. Add the quarter by hand from USPS's results release (total operating revenue and Shipping and Packages pieces, this year and last), then set the next expected date."
+ },
+ {
+  "type": "fuel-event",
+  "key": "fuel-event-flat|2020-03-11|COVID-19 declared a pandemic",
+  "event": "COVID-19 declared a pandemic",
+  "d": "2020-03-11",
+  "note": "No diesel move of $0.25 within 28 days of this event. Check it still belongs on the chart."
  }
 ]
