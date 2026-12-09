@@ -68,7 +68,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-09",
-  "entries": 50,
+  "entries": 51,
   "last_ok": "2026-12-09"
  },
  "Wire: GlobeNewswire": {
@@ -97,8 +97,8 @@
  },
  "Newsroom: USPS": {
   "direct": false,
-  "err": null,
-  "fails": 0,
+  "err": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aabout.usps.com%20when%3A7d&hl=e",
+  "fails": 1,
   "last_try": "2026-12-09",
   "entries": 9,
   "last_ok": "2026-12-09"
