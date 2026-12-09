@@ -4459,18 +4459,34 @@
    "id": "wholefoodsmark",
    "n": "Whole Foods Market",
    "realm": "retail",
-   "own": null,
+   "own": "sub",
    "tk": null,
-   "parent": null,
-   "hq": null,
-   "yr": null,
-   "s": "Amazon-owned grocery chain Amazon is focusing on alongside delivery",
-   "al": [],
-   "src": "https://www.aboutamazon.com/news/retail/amazon-same-day-grocery-delivery-expansion",
+   "parent": "amazon",
+   "hq": "Austin, TX, USA",
+   "yr": "1980",
+   "s": "Natural and organic grocery chain, owned by Amazon since 2017, whose stores supply fresh groceries for Amazon's same-day and 1–2 hour grocery delivery and pickup, and which offers Amazon package pickup and returns.",
+   "al": [
+    "WFM",
+    "Whole Foods",
+    "Whole Foods Market Group, Inc.",
+    "Whole Foods Market, Inc."
+   ],
+   "src": "https://www.wholefoodsmarket.com/company-info/whole-foods-market-history",
    "auto": true,
-   "pending": true,
+   "pending": false,
    "added": "2026-12-08",
-   "story": "aa134d58c584f"
+   "story": "aa134d58c584f",
+   "site": "wholefoodsmarket.com",
+   "geo": [
+    -97.743,
+    30.267
+   ],
+   "srcs": [
+    "https://www.wholefoodsmarket.com/company-info/whole-foods-market-history",
+    "https://www.sec.gov/Archives/edgar/data/0000865436/000114420417045261/v474128_8k.htm",
+    "https://www.sec.gov/Archives/edgar/data/0000865436/000104746917004058/a2232461zex-99_1.htm"
+   ],
+   "enriched": "2026-12-09"
   },
   {
    "id": "chewy",
@@ -4506,37 +4522,37 @@
   },
   {
    "id": "rivr",
-   "n": "Rivr",
+   "n": "RIVR Technologies AG",
    "realm": "auto",
-   "own": null,
+   "own": "sub",
    "tk": null,
-   "parent": null,
-   "hq": null,
-   "yr": null,
-   "s": "Swiss robotics company that makes four-legged delivery robots, acquired by Amazon in March",
-   "al": [],
+   "parent": "amazon",
+   "hq": "Zurich, Switzerland",
+   "yr": "2023",
+   "s": "RIVR, an ETH Zurich spin-off now owned by Amazon, builds wheeled-legged, stair-climbing robots that carry packages from delivery vans to customers' doorsteps.",
+   "al": [
+    "Amazon RIVR",
+    "RIVR",
+    "RIVR, an Amazon company",
+    "Rivr",
+    "Swiss-Mile"
+   ],
    "src": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
    "auto": true,
-   "pending": true,
+   "pending": false,
    "added": "2026-12-08",
-   "story": "a738bb75e2bba"
-  },
-  {
-   "id": "dpdgermany",
-   "n": "DPD Germany",
-   "realm": "regional",
-   "own": null,
-   "tk": null,
-   "parent": null,
-   "hq": null,
-   "yr": null,
-   "s": "German operation of Geopost; parcel carrier delivering nearly 50 million parcels annually",
-   "al": [],
-   "src": "https://www.freightwaves.com/news/parcel-locker-in-a-box-tested-as-construction-site-delivery-option",
-   "auto": true,
-   "pending": true,
-   "added": "2026-12-07",
-   "story": "ade22606003a3"
+   "story": "a738bb75e2bba",
+   "site": "rivr.ai",
+   "geo": [
+    8.542,
+    47.377
+   ],
+   "srcs": [
+    "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
+    "https://www.geekwire.com/2026/amazon-confirms-its-testing-rolling-delivery-robots-that-climb-stairs-after-sightings-in-austin/",
+    "https://www.startupticker.ch/en/news/amazon-acquires-robotics-start-up-rivr"
+   ],
+   "enriched": "2026-12-09"
   },
   {
    "id": "adolfwrthgmbhc",
@@ -7807,24 +7823,6 @@
    "story": "a738bb75e2bba"
   },
   {
-   "a": "dpdgermany",
-   "b": "adolfwrthgmbhc",
-   "k": "partner",
-   "y": "2026",
-   "t": "DPD Germany and Würth pilot construction site parcel lockers",
-   "url": "https://www.freightwaves.com/news/parcel-locker-in-a-box-tested-as-construction-site-delivery-option",
-   "story": "ade22606003a3"
-  },
-  {
-   "a": "geopost",
-   "b": "dpdgermany",
-   "k": "owns",
-   "y": "2026",
-   "t": "Geopost owns DPD Germany",
-   "url": "https://www.freightwaves.com/news/parcel-locker-in-a-box-tested-as-construction-site-delivery-option",
-   "story": "ade22606003a3"
-  },
-  {
    "a": "geopost",
    "b": "ids",
    "k": "sold",
@@ -7832,6 +7830,42 @@
    "t": "Geopost agreed to sell 80% of DPD Germany to GLS Group",
    "url": "https://www.freightwaves.com/news/parcel-locker-in-a-box-tested-as-construction-site-delivery-option",
    "story": "ade22606003a3"
+  },
+  {
+   "a": "amazon",
+   "b": "wholefoodsmark",
+   "k": "acquired",
+   "y": "2017",
+   "t": "Amazon acquired Whole Foods Market for about $13.7B",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000865436/000114420417045261/v474128_8k.htm",
+   "story": "aa134d58c584f"
+  },
+  {
+   "a": "rivr",
+   "b": "veho",
+   "k": "partner",
+   "y": "2025",
+   "t": "Austin doorstep-delivery robot pilot",
+   "url": "https://www.therobotreport.com/amazon-acquires-robotic-doorstep-delivery-provider-rivr/",
+   "story": "a738bb75e2bba"
+  },
+  {
+   "a": "rivr",
+   "b": "jet",
+   "k": "partner",
+   "y": "2025",
+   "t": "Zurich food-delivery robot pilot",
+   "url": "https://www.therobotreport.com/amazon-acquires-robotic-doorstep-delivery-provider-rivr/",
+   "story": "a738bb75e2bba"
+  },
+  {
+   "a": "rivr",
+   "b": "swisspost",
+   "k": "partner",
+   "y": null,
+   "t": "Field testing with Swiss Post and Migros Online in Regensdorf",
+   "url": "https://theaiinsider.tech/2026/04/01/amazon-acquires-swiss-robotics-company-rivr/",
+   "story": "a738bb75e2bba"
   }
  ],
  "moves": [
@@ -8310,7 +8344,9 @@
   "radiantlogisti": "2026-12-07",
   "cargojet": "2026-12-07",
   "wayfair": "2026-12-08",
-  "chewy": "2026-12-08"
+  "chewy": "2026-12-08",
+  "wholefoodsmark": "2026-12-09",
+  "rivr": "2026-12-09"
  },
  "facts": {
   "ups": {
