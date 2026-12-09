@@ -1,6 +1,13 @@
 [
  {
   "type": "page-picture",
+  "title": "FedEx: FedEx historical fuel surcharges",
+  "url": "https://www.fedex.com/en-us/shipping/historical-fuel-surcharge.html",
+  "date": "2026-12-09",
+  "note": "Doc watch didn't save a picture of this page (page text under 500 characters). The previous picture is kept. Check the page by hand."
+ },
+ {
+  "type": "page-picture",
   "title": "FedEx: FedEx Freight rules tariff (moved)",
   "url": "https://www.fedex.com/en-us/shipping/freight/tariff.html",
   "date": "2026-12-09",
@@ -1586,12 +1593,5 @@
   "d": "2026-11-14",
   "ir": "https://about.usps.com/what/financials/",
   "note": "USPS FY26 Q4 results were expected around 2026-11-14 and aren't in the history. Add the quarter by hand from USPS's results release (total operating revenue and Shipping and Packages pieces, this year and last), then set the next expected date."
- },
- {
-  "type": "fuel-event",
-  "key": "fuel-event-flat|2020-03-11|COVID-19 declared a pandemic",
-  "event": "COVID-19 declared a pandemic",
-  "d": "2020-03-11",
-  "note": "No diesel move of $0.25 within 28 days of this event. Check it still belongs on the chart."
  }
 ]
