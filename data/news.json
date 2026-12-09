@@ -42,6 +42,149 @@
   "exclusive": true
  },
  {
+  "id": "a142d804031c3",
+  "date": "2026-12-09",
+  "c": [
+   "Amazon"
+  ],
+  "cat": "Amazon",
+  "kind": "Opinion",
+  "title": "Jacobin column disputes Amazon's $5 NYC per-order surcharge warning",
+  "sum": "A Jacobin opinion piece argues that Amazon's warning of a surcharge of up to $5 per order in New York City is larger than the cost increase in a study Amazon commissioned. That study put per-package delivery cost rising from $2.65 to $5.18, according to the piece. The piece estimates $1.39 per package under its own assumptions. The City Council is expected to vote on the Delivery Protection Act soon.",
+  "imp": "watch",
+  "lvl": 1,
+  "plain": "No surcharge has been imposed. Amazon has told NYC customers the council could add up to $5 per order if the bill passes, and the piece disputes that figure.",
+  "why": "Amazon's $5 per-order warning reaches NYC customers while the council weighs a bill covering about 5,000 contracted drivers, per Amazon.",
+  "score": 4,
+  "tie": "In December 2026, Amazon said the Delivery Protection Act could raise delivery costs by as much as $5 per order and reportedly put NYC warehouse expansion on hold.",
+  "act": null,
+  "dates": [],
+  "added": "2026-12-09T18:02:47Z",
+  "src": "Jacobin",
+  "url": "https://jacobin.com/2026/12/amazon-nyc-delivery-wages-insurance",
+  "srcs": [
+   {
+    "src": "Jacobin",
+    "url": "https://jacobin.com/2026/12/amazon-nyc-delivery-wages-insurance"
+   }
+  ],
+  "auto": true,
+  "thread": "last-mile-facility-legislation",
+  "upd": 17,
+  "new": "A Jacobin opinion piece adds its own cost estimate of $1.39 per package against Amazon's $5 warning; no surcharge is in effect, so shipper prices are unchanged for now.",
+  "edge": true,
+  "exclusive": true
+ },
+ {
+  "id": "a5af91615eb28",
+  "date": "2026-12-09",
+  "c": [
+   "USPS"
+  ],
+  "cat": "Postal",
+  "kind": "News",
+  "title": "USPS posts holiday deadlines; 5.9% increase set for Jan. 17, 2027",
+  "sum": "The U.S. Postal Service posted its holiday shipping deadlines and, according to the New York Post, said price increases will extend past its temporary peak-season surcharges. An average 5.9% increase for domestic packages and an 11% fuel surcharge are set to start Jan. 17, 2027.",
+  "imp": "up",
+  "lvl": 3,
+  "plain": "Prices for USPS competitive parcel services rise an average 5.9% from Jan. 17, 2027, with an 11% fuel surcharge, according to the New York Post. The temporary holiday rates that began Oct. 4 were due to run until Jan. 17, 2027.",
+  "why": "Shippers using Priority Mail Express, Priority Mail, USPS Ground Advantage and Parcel Select face a 5.9% average increase and an 11% fuel surcharge from Jan. 17, 2027.",
+  "score": 4,
+  "tie": "In November 2026 USPS published a final rule setting a 5.9% overall increase for competitive products, effective Jan. 17, 2027.",
+  "act": "2027-01-17",
+  "dates": [
+   {
+    "d": "2027-01-17",
+    "w": "USPS 5.9% average increase and 11% fuel surcharge start",
+    "imp": "up",
+    "fx": {
+     "t": "gri",
+     "car": "USPS",
+     "pct": 5.9
+    }
+   }
+  ],
+  "added": "2026-12-09T18:02:11Z",
+  "src": "New York Post",
+  "url": "https://nypost.com/2026/12/09/lifestyle/usps-price-hikes-2027-permanent-postage-and-shipping-rate-increases-explained/",
+  "srcs": [
+   {
+    "src": "New York Post",
+    "url": "https://nypost.com/2026/12/09/lifestyle/usps-price-hikes-2027-permanent-postage-and-shipping-rate-increases-explained/"
+   }
+  ],
+  "auto": true,
+  "thread": "usps-fuel-surcharge",
+  "upd": 3,
+  "new": "The New York Post adds an 11% fuel surcharge, up from 8%, to the 5.9% increase, plus holiday mailing deadlines of Dec. 17 to Dec. 19, which affects shippers' costs from Jan. 17, 2027.",
+  "syn": "The New York Post reported that USPS has said price increases will continue past its temporary 2026 peak-season surcharges, which took effect Oct. 4 and were set to run until 12 a.m. CT on Jan. 17, 2027. The new prices start Jan. 17, 2027, with an average 5.9% increase for domestic packages and an 11% fuel surcharge. The fuel surcharge began as a temporary measure in April at 8%, and USPS plans to reevaluate it in July 2027 based on fuel prices, the paper said. The changes cover Priority Mail Express, Priority Mail, USPS Ground Advantage and Parcel Select. USPS also posted holiday deadlines for Dec. 25 delivery.",
+  "aff": [
+   {
+    "who": "Competitive parcel shippers",
+    "what": "Average 5.9% increase for Priority Mail Express, Priority Mail, USPS Ground Advantage and Parcel Select from Jan. 17, 2027."
+   },
+   {
+    "who": "Shippers paying the fuel surcharge",
+    "what": "Surcharge rises from 8% to 11% in January, with a reevaluation planned for July 2027."
+   },
+   {
+    "who": "Holiday shippers",
+    "what": "Ground Advantage and First-Class Mail deadline Dec. 17; Priority Mail Dec. 18; Priority Mail Express Dec. 19."
+   }
+  ],
+  "exclusive": true,
+  "tried": "2026-12-09",
+  "unconf": true
+ },
+ {
+  "id": "ac29e6f17869f",
+  "date": "2026-12-09",
+  "c": [
+   "USPS"
+  ],
+  "cat": "Postal",
+  "kind": "News",
+  "title": "Ossoff cosponsors bill to bar USPS leaders' bonuses over on-time mail",
+  "sum": "Sen. Jon Ossoff cosponsored the bipartisan No Bonuses for Bad Service Act, first introduced by Sens. Josh Hawley and Richard Blumenthal. The bill would bar bonuses for the postmaster general and deputy postmaster general unless first-class mail meets a 95% on-time target. Ossoff cited Georgia's 84.8% first-class on-time rate, against a current USPS target of 87%.",
+  "imp": "watch",
+  "lvl": 1,
+  "plain": "No change to rates or service now. The bill would only affect bonuses for USPS's top two leaders and require USPS to send its annual delivery report to the Postal Regulatory Commission.",
+  "why": "The bill would set a 95% first-class on-time target, above USPS's current 87% target, and tie the top two USPS leaders' bonuses to it.",
+  "score": 6,
+  "tie": "In September 2026, Reuters reported that Postmaster General David Steiner had told associates he wants to step down, which USPS said had no validity.",
+  "act": null,
+  "dates": [],
+  "added": "2026-12-09T18:00:44Z",
+  "src": "WCTV",
+  "url": "https://www.wctv.tv/2026/12/09/ossoff-cites-usps-performance-failures-georgia-backs-bill-bar-leaders-bonuses/",
+  "srcs": [
+   {
+    "src": "WCTV",
+    "url": "https://www.wctv.tv/2026/12/09/ossoff-cites-usps-performance-failures-georgia-backs-bill-bar-leaders-bonuses/"
+   }
+  ],
+  "auto": true,
+  "thread": "usps-leadership",
+  "upd": 4,
+  "new": "A bipartisan Senate bill with Ossoff as cosponsor would bar USPS leadership bonuses unless first-class mail meets a 95% on-time target; it does not change rates or service for shippers.",
+  "syn": "Sen. Jon Ossoff has cosponsored the bipartisan No Bonuses for Bad Service Act, first introduced by Sens. Josh Hawley, R-Mo., and Richard Blumenthal, D-Conn. The bill would bar bonuses for the postmaster general and deputy postmaster general unless USPS meets or exceeds a 95% on-time rate for first-class mail, a target the bill would set. It would also require USPS to submit its annual delivery report to the Postal Regulatory Commission. Ossoff said Georgia's first-class on-time rate was 84.8% as of the fourth quarter, below the current USPS target of 87%.",
+  "aff": [
+   {
+    "who": "USPS leadership",
+    "what": "No bonuses for the postmaster general and deputy unless first-class mail meets a 95% on-time target."
+   },
+   {
+    "who": "USPS reporting",
+    "what": "The annual delivery report would have to be submitted to the Postal Regulatory Commission."
+   },
+   {
+    "who": "Georgia first-class mail",
+    "what": "On-time rate of 84.8% as of the fourth quarter, below the 87% USPS target."
+   }
+  ],
+  "exclusive": true
+ },
+ {
   "id": "a3f96b68455b0",
   "date": "2026-12-08",
   "c": [
@@ -183,6 +326,52 @@
     "what": "Robots handle one drop-off while the associate handles another, or deliver to the door while the associate stays in the vehicle."
    }
   ]
+ },
+ {
+  "id": "a797a7abdc1c1",
+  "date": "2026-12-08",
+  "c": [
+   "Industry"
+  ],
+  "cat": "Same-day & gig delivery",
+  "kind": "News",
+  "title": "Instacart adds FreshDirect for same-day delivery in New York area",
+  "sum": "Instacart and online grocer FreshDirect entered a commercial agreement to offer same-day delivery without retail markups across the greater New York City area. FreshDirect's catalogue is now available through Instacart's app and website, with delivery times starting from one hour, according to Retail Insight Network.",
+  "imp": "info",
+  "lvl": 1,
+  "plain": "Customers in the greater New York City area can order FreshDirect products through Instacart with no retail markups and delivery from as fast as one hour. The sources report no change to parcel carrier rates or service.",
+  "why": "Adds FreshDirect to Instacart's 2,200-plus retail banners, widening same-day grocery delivery options in the New York City area.",
+  "score": 5,
+  "tie": "Instacart's earlier platform moves mentioned in the report include a September marketplace partnership with Gopuff, an Airbnb delivery expansion and a Dollar General rollout last month.",
+  "act": null,
+  "dates": [],
+  "added": "2026-12-09T18:01:21Z",
+  "src": "Chain Store Age",
+  "url": "https://chainstoreage.com/freshdirect-teams-instacart-one-hour-delivery",
+  "srcs": [
+   {
+    "src": "Chain Store Age",
+    "url": "https://chainstoreage.com/freshdirect-teams-instacart-one-hour-delivery"
+   },
+   {
+    "src": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/news/instacart-freshdirect-partner-same-day-094602738.html"
+   }
+  ],
+  "auto": true,
+  "syn": "Instacart has partnered with FreshDirect to provide same-day grocery delivery without retail markups across the greater New York City area. Under the commercial agreement, FreshDirect's catalogue of produce, meat, seafood, dairy, pantry staples and household goods is available on Instacart's app and website, with delivery from as fast as one hour. FreshDirect joins more than 2,200 retail banners on the Instacart Marketplace, which serves nearly 100,000 store locations across North America. DoorDash agreed in October to buy Instacart at an equity value of approximately $17bn.",
+  "aff": [
+   {
+    "who": "Greater New York City area customers",
+    "what": "Can order FreshDirect products through Instacart with no retail markups and delivery from as fast as one hour."
+   },
+   {
+    "who": "FreshDirect",
+    "what": "Its catalogue is now listed on the Instacart Marketplace, alongside more than 2,200 local retail banners."
+   }
+  ],
+  "edge": true,
+  "exclusive": true
  },
  {
   "id": "a9148100096c6",
@@ -333,6 +522,58 @@
    }
   ],
   "edge": true
+ },
+ {
+  "id": "af154d7c56695",
+  "date": "2026-12-08",
+  "c": [
+   "UPS"
+  ],
+  "cat": "Earnings & markets",
+  "kind": "Analysis",
+  "title": "Stifel lifts UPS target to $122 from $116, keeps Buy rating",
+  "sum": "Stifel analyst J. Bruce Chan raised his UPS price target to $122 from $116 on Dec. 8 and kept a Buy rating. The note cites UPS's third-quarter results, in which U.S. adjusted operating profit rose 14.3% to $1.03 billion while U.S. daily volume fell 3.3%.",
+  "imp": "info",
+  "lvl": 1,
+  "plain": "No change to rates or service. The item reports an analyst's price target and UPS's earlier quarterly results.",
+  "why": "An analyst view of how UPS's smaller post-Amazon network is performing; fuel drove about half of the 6.1% rise in U.S. revenue per piece.",
+  "score": 4,
+  "tie": "In April 2026, UPS said it had completed the Amazon volume reduction, cutting that volume by more than half and closing 23 buildings in early 2026.",
+  "act": null,
+  "dates": [],
+  "added": "2026-12-09T18:02:29Z",
+  "src": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/ups-ceo-better-truly-better-100044827.html",
+  "srcs": [
+   {
+    "src": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/ups-ceo-better-truly-better-100044827.html"
+   }
+  ],
+  "auto": true,
+  "ann": "2026-12-08",
+  "thread": "ups-amazon-glide-down",
+  "upd": 7,
+  "new": "Stifel raised its UPS target to $122 on Dec. 8, and the Q3 data show U.S. revenue per piece up 6.1%, about half of it from fuel, per UPS's CFO; no direct change for shippers.",
+  "syn": "Stifel analyst J. Bruce Chan raised his UPS price target to $122 from $116 on Dec. 8 and kept a Buy rating, according to a Yahoo Finance report on the note. UPS reported on Oct. 27 that third-quarter revenue rose 6.7% to $22.9 billion and U.S. adjusted operating profit rose 14.3% to $1.03 billion, even as U.S. daily volume fell 3.3% after it shed Amazon packages. CFO Brian Dykes said higher fuel rates drove about half of the 6.1% rise in U.S. revenue per piece. The article says the next figure to watch is UPS's 2027 guidance in late January.",
+  "aff": [
+   {
+    "who": "UPS investors",
+    "what": "Stifel's target of $122 compares with a Street average target of $116, per the article."
+   },
+   {
+    "who": "UPS U.S. shippers",
+    "what": "U.S. revenue per piece rose 6.1% in Q3; UPS's CFO said fuel rates drove about half of it."
+   },
+   {
+    "who": "UPS U.S. volume",
+    "what": "U.S. daily volume fell 3.3% in Q3 after UPS chose to shed Amazon packages."
+   }
+  ],
+  "edge": true,
+  "exclusive": true,
+  "tried": "2026-12-09",
+  "unconf": true
  },
  {
   "id": "af5d0846470ba",
@@ -1039,6 +1280,66 @@
   "primary": true
  },
  {
+  "id": "a590c6f86615c",
+  "date": "2026-12-07",
+  "c": [
+   "Regional"
+  ],
+  "cat": "Same-day & gig delivery",
+  "kind": "News",
+  "title": "Wing and DoorDash plan drone delivery in 50 communities across 10 US metros in 2027",
+  "sum": "DoorDash announced on Dec. 7 that it and Alphabet-owned Wing will offer drone delivery from 50 communities across 10 U.S. metropolitan areas in 2027. Seven metros are new: Houston, Cincinnati, Detroit, Kansas City, Orlando, Phoenix and Philadelphia. They join Dallas-Fort Worth, Atlanta and Charlotte, where the companies already operate.",
+  "imp": "info",
+  "lvl": 1,
+  "plain": "No change to parcel rates or carrier service. DoorDash customers in the seven new metro areas are due to get drone delivery from DashMart and other merchants in 2027.",
+  "why": "The expansion takes a drone delivery partnership from 3 to 10 U.S. metro areas, as drone delivery moves beyond pilot programs, according to TechCrunch.",
+  "score": 6,
+  "tie": null,
+  "act": null,
+  "dates": [],
+  "added": "2026-12-09T18:00:31Z",
+  "src": "TechCrunch",
+  "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
+  "srcs": [
+   {
+    "src": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/"
+   },
+   {
+    "src": "WSJ",
+    "url": "https://www.wsj.com/business/alphabets-wing-drone-delivery-service-expands-partnership-with-doordash-d2bdc1b3"
+   },
+   {
+    "src": "Axios",
+    "url": "https://www.axios.com/2026/12/07/doordash-drone-delivery-houston-cincinnati-detroit-kansas-city-orlando-phoenix-and-philadelphia"
+   },
+   {
+    "src": "PYMNTS.com",
+    "url": "https://www.pymnts.com/news/delivery/2026/doordash-expands-drone-delivery-partnership-with-wing/"
+   }
+  ],
+  "auto": true,
+  "ann": "2026-12-07",
+  "thread": "drone-delivery",
+  "upd": 31,
+  "new": "The Dec. 7 announcements add figures the earlier report lacked: 50 communities across 10 metros in 2027, more than doubled weekly deliveries in the first three metros, and no change to parcel rates or service for shippers.",
+  "syn": "DoorDash announced on Dec. 7 that it and Alphabet-owned Wing will offer drone delivery from 50 communities across 10 U.S. metro areas in 2027. Seven are new: Houston, Cincinnati, Detroit, Kansas City, Orlando, Phoenix and Philadelphia. They join Dallas-Fort Worth, Atlanta and Charlotte, where weekly drone deliveries have more than doubled in a few months, the companies said. The deliveries will include multiple DashMart locations. The move comes as Amazon, Zipline and others scale up drone networks, TechCrunch reported.",
+  "aff": [
+   {
+    "who": "DoorDash customers",
+    "what": "Drone delivery in 50 communities across 10 U.S. metro areas in 2027, seven of them new."
+   },
+   {
+    "who": "Wing drone merchants",
+    "what": "A few have seen DoorDash order volume grow by close to 40% after drone delivery launched, the companies said."
+   },
+   {
+    "who": "Parcel shippers",
+    "what": "No change to rates or service."
+   }
+  ]
+ },
+ {
   "id": "a99edd60133f3",
   "date": "2026-12-07",
   "c": [
@@ -1542,7 +1843,7 @@
    }
   ],
   "exclusive": true,
-  "tried": "2026-12-08",
+  "tried": "2026-12-09",
   "unconf": true
  },
  {
@@ -2188,7 +2489,7 @@
   ],
   "edge": true,
   "exclusive": true,
-  "tried": "2026-12-08",
+  "tried": "2026-12-09",
   "unconf": true
  },
  {
@@ -2373,7 +2674,7 @@
    }
   ],
   "exclusive": true,
-  "tried": "2026-12-08",
+  "tried": "2026-12-09",
   "unconf": true
  },
  {
@@ -13222,368 +13523,6 @@
   ],
   "auto": true,
   "ann": "2026-11-10",
-  "exclusive": true
- },
- {
-  "id": "a424ddbd302e3",
-  "date": "2026-11-10",
-  "c": [
-   "Amazon"
-  ],
-  "cat": "Amazon",
-  "kind": "News",
-  "title": "Amazon's Markham drone site hits 300-order daily cap; Homewood cites no warning",
-  "sum": "Amazon's Markham, Illinois, drone delivery site has generally reached its maximum of 300 orders a day since flights began October 12, Amazon's Sam Bailey said at a November 10 ribbon-cutting, according to DroneXL. Homewood Mayor Rich Hofeld told the Chicago Tribune's Daily Southtown the village got no warning or communication from Amazon before the launch. Bailey said 21 MK30 drones fly from the site and that the Matteson warehouse launches next, without a date.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "Customers within 7.5 miles of the Markham site can receive drone deliveries, and Amazon told them to clear the yard and keep children indoors. Rates and fees are unchanged in this report.",
-  "why": "Shows the Chicago-area Prime Air site running at its 300-order daily cap while local officials dispute notice, as Amazon scales drone delivery toward nearly 500 towns.",
-  "score": 4,
-  "tie": "The Markham launch follows Amazon's August 2026 plan to expand Prime Air to nearly 500 towns, including sites near Chicago, and DroneXL's March report that its Richardson, Texas, hub filled about 150 orders a day.",
-  "act": null,
-  "dates": [],
-  "added": "2026-11-12T00:54:04Z",
-  "src": "DroneXL",
-  "url": "https://dronexl.co/2026/11/11/amazon-drones-markham-300-orders-kids-inside-homewood/",
-  "srcs": [
-   {
-    "src": "DroneXL",
-    "url": "https://dronexl.co/2026/11/11/amazon-drones-markham-300-orders-kids-inside-homewood/"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-10",
-  "new": "Amazon said Markham has generally hit its 300-order daily maximum with 21 drones and Homewood officials say they had no warning, while the FAA index still shows only the July draft; no change to shipper fees is reported.",
-  "syn": "Amazon's Markham, Illinois, drone delivery site has generally hit its 300-order daily maximum since flights began October 12, Amazon economic development manager Sam Bailey said at a November 10 ribbon-cutting, according to DroneXL. Homewood Mayor Rich Hofeld told the Chicago Tribune's Daily Southtown that Amazon gave the village no warning before service started, while the FAA's July notice of the Chicago draft went to village officials, per the draft's Appendix A. Bailey said 21 MK30 drones fly from the site, 60% of the warehouse's inventory can go by drone, and Matteson launches next without a date. DroneXL reported that the FAA's environmental review index still lists only the July draft assessment for the Chicago sites, with no decision posted.",
-  "aff": [
-   {
-    "who": "Markham-area drone customers",
-    "what": "Amazon says to clear the yard and keep children indoors during a delivery; the MK30 releases a package from about 12 feet."
-   },
-   {
-    "who": "Homewood, Harvey, South Holland and Dolton residents",
-    "what": "Inside the 7.5-mile radius, per the Tribune; Homewood said it could not ground the drones."
-   },
-   {
-    "who": "Matteson customers",
-    "what": "Matteson warehouse launches next, Bailey said, without giving a date."
-   }
-  ],
-  "edge": true,
-  "exclusive": true
- },
- {
-  "id": "a52fce88876c7",
-  "date": "2026-11-10",
-  "c": [
-   "Industry"
-  ],
-  "cat": "Market reports",
-  "kind": "Analysis",
-  "title": "Scurri survey: 67% of UK shoppers would accept slower Peak delivery for lower cost",
-  "sum": "Scurri research ahead of Peak 2026 found 67% of UK consumers would accept longer delivery times during Peak in return for free or cheaper delivery. Free delivery matters to 61%, against 29% who prioritise next day delivery and 13% same day. The findings come from two Scurri studies of UK retailers and consumers.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "No change to rates or service. The survey describes UK shopper preferences and retailer AI plans ahead of Peak 2026.",
-  "why": "The survey indicates UK shoppers rank free delivery and delivery certainty above speed ahead of Peak 2026, with 61% prioritising free delivery.",
-  "score": 4,
-  "tie": null,
-  "act": null,
-  "dates": [],
-  "added": "2026-11-10T23:34:07Z",
-  "src": "365 Retail",
-  "url": "https://365retail.co.uk/shoppers-trade-delivery-speed-for-lower-costs-scurri/",
-  "srcs": [
-   {
-    "src": "365 Retail",
-    "url": "https://365retail.co.uk/shoppers-trade-delivery-speed-for-lower-costs-scurri/"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-10",
-  "syn": "Scurri, a delivery management software provider, published findings from two studies of UK retailers and consumers carried out ahead of Peak 2026. Free delivery matters to 61% of consumers, compared with 29% prioritising next day delivery and 13% same day, and 67% would accept longer Peak delivery times for free or cheaper delivery. Among retailers, 58% say they are likely to use automated AI to manage ecommerce delivery strategy and carrier operations. Retailers estimate AI automation of carrier management could cut delivery costs by an average of 10.6%.",
-  "aff": [
-   {
-    "who": "UK Peak shoppers",
-    "what": "67% would accept longer delivery times in return for free or cheaper delivery; 47% would accept a late order if warned in advance."
-   },
-   {
-    "who": "UK retailers",
-    "what": "58% are likely to use automated AI for delivery strategy and carrier operations; they estimate an average 10.6% delivery cost reduction."
-   },
-   {
-    "who": "Delivery communications",
-    "what": "53% say real-time tracking matters most and 44% prioritise an accurate delivery date."
-   },
-   {
-    "who": "Customer service",
-    "what": "88% say they should always be able to speak to a human and 85% want to know when they are dealing with AI."
-   }
-  ],
-  "edge": true,
-  "exclusive": true
- },
- {
-  "id": "a665de2800485",
-  "date": "2026-11-10",
-  "c": [
-   "Industry"
-  ],
-  "cat": "Market reports",
-  "kind": "News",
-  "title": "Locus survey: 54% of shoppers abandoned a cart over delivery-date doubts",
-  "sum": "Locus released its first Holiday Delivery Confidence Index on Nov. 10, based on a survey of 1,000 U.S. consumers. It found 54% abandoned an online cart in the past year because they were unsure an order would arrive when needed, and 37% paid extra for delivery by a specific date last holiday season.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "No change to rates or service. The survey reports that shoppers value a promised arrival date and that some pay extra for one.",
-  "why": "The survey of 1,000 U.S. consumers links delivery-date certainty to online holiday purchase completion and to what shoppers pay for delivery.",
-  "score": 4,
-  "tie": null,
-  "act": null,
-  "dates": [],
-  "added": "2026-11-11T11:59:12Z",
-  "src": "PR Newswire",
-  "url": "https://www.prnewswire.com/news-releases/locus-finds-holiday-delivery-doubts-have-driven-54-of-shoppers-to-abandon-online-carts-302934200.html",
-  "srcs": [
-   {
-    "src": "PR Newswire",
-    "url": "https://www.prnewswire.com/news-releases/locus-finds-holiday-delivery-doubts-have-driven-54-of-shoppers-to-abandon-online-carts-302934200.html"
-   },
-   {
-    "src": "Supply Chain 24/7",
-    "url": "https://www.supplychain247.com/article/holiday-delivery-doubts-locus-survey-2026"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-10",
-  "syn": "Locus, a last-mile dispatch software company, released its first annual Holiday Delivery Confidence Index on Nov. 10, surveying 1,000 U.S. consumers. According to the report, 54% abandoned an online shopping cart in the past year because they were unsure an order would arrive when needed, and 80% said a specific promised date would make them more likely to complete a holiday purchase. Lowest total cost was the top factor for 43% of shoppers and delivery-date certainty followed at 40%, while 8% ranked the fastest option first. A separate Radial survey found 70% of consumers would give up a 5% discount for guaranteed delivery on a specific date.",
-  "aff": [
-   {
-    "who": "Online holiday shoppers",
-    "what": "54% abandoned a cart in the past year over doubts about arrival timing; 71% of Gen Z and 27% of baby boomers did."
-   },
-   {
-    "who": "Paid dated-delivery buyers",
-    "what": "37% paid extra for delivery by a specific date last holiday season, including 52% of Gen Z and 9% of baby boomers."
-   },
-   {
-    "who": "Checkout conversion",
-    "what": "80% said a promised date would make them more likely to complete a holiday purchase; 45% said much more likely."
-   },
-   {
-    "who": "Delivery speed expectations",
-    "what": "69% consider three days or less appropriate; 52% expect holiday shipping to be as fast as or faster than usual."
-   }
-  ],
-  "edge": true,
-  "exclusive": true
- },
- {
-  "id": "a679a283e8a36",
-  "date": "2026-11-10",
-  "c": [
-   "Industry"
-  ],
-  "cat": "Drones & robots",
-  "kind": "News",
-  "title": "Wing outlines Walmart drone delivery plan for Union Township",
-  "sum": "Wing Aviation, owned by Alphabet, presented a plan to Union Township trustees on Tuesday to deliver Walmart orders by drone, possibly starting in January. Wing's permitting manager said the drones fly to single-family homes within six miles of the township Walmart and carry up to 2.5 pounds. The company is still seeking township permitting approval for its drone \"nest.\"",
-  "imp": "watch",
-  "lvl": 1,
-  "plain": "Walmart customers within six miles of the Union Township store could get drone delivery of packages up to 2.5 pounds as soon as January, free for Walmart Plus members. The start depends on township permitting approval.",
-  "why": "Walmart Plus members within six miles of one store could get free drone delivery of packages up to 2.5 pounds, if the site is approved.",
-  "score": 4,
-  "tie": null,
-  "act": null,
-  "dates": [],
-  "added": "2026-11-11T11:59:30Z",
-  "src": "WVXU",
-  "url": "https://www.wvxu.org/local-news/2026-11-11/wing-aviation-delivery-drones-might-be-flying-over-union-township-soon",
-  "srcs": [
-   {
-    "src": "WVXU",
-    "url": "https://www.wvxu.org/local-news/2026-11-11/wing-aviation-delivery-drones-might-be-flying-over-union-township-soon"
-   },
-   {
-    "src": "WKRC",
-    "url": "https://local12.com/news/local/drone-grocery-delivery-could-soon-takeoff-drones-groceries-walmart-shop-shopping-eastgate-union-township-air-flight-flying-tech-technology-development-cincinnati-ohio"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-10",
-  "new": "Wing, which was not in earlier coverage, is seeking approval for Walmart drone delivery in Union Township from as soon as January, alongside Walmart's Zipline expansion; it would be free for Walmart Plus members within six miles of the store.",
-  "syn": "Wing Aviation, owned by Alphabet, told Union Township trustees on Tuesday that drones could begin delivering Walmart orders to residents as soon as January. A company representative said the drones fly autonomously at 55 miles per hour to single-family homes within six miles of the Walmart on Eastgate Square Drive, carrying packages up to 2.5 pounds. Wing still needs township permitting approval to build its \"nest\" near the store, and an administrator said the use would be approved under the zoning code. The company said it prefers to wait until three sites are permitted and complete before launching, and it is working on Walmart sites in Evendale and West Chester Township.",
-  "aff": [
-   {
-    "who": "Walmart Plus members near Union Township",
-    "what": "Drone delivery would be free, within six miles of the Eastgate Square Drive store, as soon as January."
-   },
-   {
-    "who": "Packages",
-    "what": "Weight limit of 2.5 pounds; drones may be grounded in snow but can fly in rain, per Wing."
-   },
-   {
-    "who": "Union Township residents",
-    "what": "Drone noise rises from 43 to nearly 63 decibels during delivery, per Wing; trustees asked for a complaint contact."
-   },
-   {
-    "who": "Evendale and West Chester Township",
-    "what": "Wing is working on Walmart partnerships there; West Chester construction is already complete."
-   }
-  ],
-  "edge": true,
-  "exclusive": true
- },
- {
-  "id": "a6954a545e2a4",
-  "date": "2026-11-10",
-  "c": [
-   "Amazon"
-  ],
-  "cat": "Drones & robots",
-  "kind": "News",
-  "title": "Nampa residents report Amazon Prime Air drone noise since Oct. 30 launch",
-  "sum": "Residents near Amazon's Prime Air delivery zone in Nampa, Idaho, told Idaho News 6 that frequent drone flights are audible inside their homes and disrupt daily life. Amazon's Prime Air service began in Nampa on October 30, and one resident said she has looked at homes elsewhere.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "No change to rates or service for shippers. The report concerns neighbor complaints about Prime Air drone noise in Nampa.",
-  "why": "Resident complaints in Nampa show community reaction to Prime Air as Amazon plans drone delivery in almost 500 towns.",
-  "score": 4,
-  "tie": "Amazon said in August 2026 that Prime Air would reach almost 500 cities and towns by the end of 2026.",
-  "act": null,
-  "dates": [],
-  "added": "2026-11-10T12:46:26Z",
-  "src": "Idaho News 6",
-  "url": "https://www.kivitv.com/nampa/nampa-neighbors-say-amazon-delivery-drones-are-disrupting-their-daily-lives-forcing-one-to-consider-moving",
-  "srcs": [
-   {
-    "src": "Idaho News 6",
-    "url": "https://www.kivitv.com/nampa/nampa-neighbors-say-amazon-delivery-drones-are-disrupting-their-daily-lives-forcing-one-to-consider-moving"
-   },
-   {
-    "src": "DroneXL",
-    "url": "https://dronexl.co/2026/11/11/amazon-drones-nampa-complaints-flight-data-permit/"
-   }
-  ],
-  "auto": true,
-  "new": "Residents in Nampa, where Prime Air began Oct. 30, are voicing noise complaints, the first local reaction in this storyline; the report states no change to shipper prices or service.",
-  "syn": "Neighbors living near Amazon's Prime Air delivery zone in Nampa, Idaho, said the drone flights are constant and can be heard indoors with windows and doors closed, according to Idaho News 6. Amazon's Prime Air service started in Nampa on October 30. One resident said she has looked at homes elsewhere, and the city's information page says residents can contact Amazon or file a complaint with the FAA.",
-  "aff": [
-   {
-    "who": "Nampa residents near the Prime Air zone",
-    "what": "Residents said drone buzzing is audible indoors and outdoors; the service began Oct. 30."
-   },
-   {
-    "who": "Complaint channels",
-    "what": "The city's page says residents can contact Amazon directly or submit a complaint to the FAA."
-   }
-  ],
-  "exclusive": true
- },
- {
-  "id": "a6c947b956c1d",
-  "date": "2026-11-10",
-  "c": [
-   "Regional"
-  ],
-  "cat": "Technology & tools",
-  "kind": "News",
-  "title": "ShipBob opens Bobby AI agent to all brands on its platform",
-  "sum": "ShipBob said on Nov. 10 that Bobby, its in-dashboard AI agent, is available to every brand on its fulfillment platform. Bobby answers fulfillment questions and acts on them, and shows each change and waits for approval before it runs. Per Tech Times, the same edits can be made from Claude or ChatGPT through ShipBob's MCP connector, where the AI app sets the approval prompts.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "Every ShipBob brand can use Bobby in the dashboard to query and change fulfillment operations, with changes waiting for the brand's approval. No change to ShipBob rates or fees was announced.",
-  "why": "ShipBob says its teams fulfill more than 100 million orders annually, and every brand on the platform can now use the agent to change live orders.",
-  "score": 4,
-  "tie": "Tech Times reported that ShipBob described Bobby as a beta with a waitlist in August 2026 and planned general availability for fall.",
-  "act": null,
-  "dates": [],
-  "added": "2026-11-12T18:29:09Z",
-  "src": "American Journal of Transportation",
-  "url": "https://www.ajot.com/news/shipbob-opens-ai-agent-bobby-giving-brands-an-ai-supply-chain-partner-that-works-for-them",
-  "srcs": [
-   {
-    "src": "American Journal of Transportation",
-    "url": "https://www.ajot.com/news/shipbob-opens-ai-agent-bobby-giving-brands-an-ai-supply-chain-partner-that-works-for-them"
-   },
-   {
-    "src": "Tech Times",
-    "url": "https://www.techtimes.com/articles/330433/20261111/shipbob-bobby-ai-agent-opens-all-brands-order-edits-via-claude-chatgpt-rely-app-approvals.htm"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-10",
-  "syn": "ShipBob said Bobby, its in-dashboard AI agent, is now available to every brand on its platform. Bobby answers fulfillment questions in plain language and can act on them, such as rerouting shipments or clearing stuck orders, and waits for approval before changing anything. According to Tech Times, the same edits can be made through ShipBob's MCP connector from AI apps such as Claude and ChatGPT, where ShipBob's documentation says the AI app controls approval prompts, not ShipBob. ShipBob said its teams fulfill more than 100 million orders annually.",
-  "aff": [
-   {
-    "who": "ShipBob brands",
-    "what": "Bobby is available to every brand in the dashboard; read access is on by default and account owners decide who can make changes."
-   },
-   {
-    "who": "Order and inventory management",
-    "what": "Bobby can reroute shipments, substitute out-of-stock items in bulk, create replacement orders and flag 30-day stockout risk."
-   },
-   {
-    "who": "Brands using Claude or ChatGPT",
-    "what": "Edits through the MCP connector rely on the AI app's approval prompts; ShipBob's server does not enforce one, per Tech Times."
-   }
-  ],
-  "edge": true,
-  "exclusive": true
- },
- {
-  "id": "a73e290a90706",
-  "date": "2026-11-10",
-  "c": [
-   "Amazon"
-  ],
-  "cat": "Drones & robots",
-  "kind": "News",
-  "title": "Amazon opens Prime Air drone delivery center in Markham, Ill.",
-  "sum": "Amazon cut the ribbon on a Prime Air drone delivery center at its IGQ1 fulfillment center in Markham, Illinois, on Tuesday, the Chicago-area debut of the service, the Chicago Sun-Times reported. Deliveries are set to begin \"this fall\" from the site at 2201 W. 159th St., according to the company. The drones carry packages weighing up to five pounds.",
-  "imp": "watch",
-  "lvl": 1,
-  "plain": "Amazon's Prime Air drone delivery is due to start from the Markham site this fall, for packages up to five pounds. The sources give no change to rates for other shippers.",
-  "why": "Amazon's drone network is moving from announcement to a first Chicago-area site, with a five-pound package limit that bounds what the service can carry.",
-  "score": 5,
-  "tie": "The opening follows Amazon's August 2026 announcement that it was expanding drone delivery to suburban areas in nearly 500 U.S. cities, including the Chicago metro area.",
-  "act": null,
-  "dates": [],
-  "added": "2026-11-10T23:32:41Z",
-  "src": "Chicago Sun-Times",
-  "url": "https://chicago.suntimes.com/business/2026/11/10/amazon-takes-flight-on-drone-delivery-center-in-markham",
-  "srcs": [
-   {
-    "src": "Chicago Sun-Times",
-    "url": "https://chicago.suntimes.com/business/2026/11/10/amazon-takes-flight-on-drone-delivery-center-in-markham"
-   },
-   {
-    "src": "ABC7 Chicago",
-    "url": "https://abc7chicago.com/post/amazon-officially-launches-prime-air-drone-delivery-service-markham-tinley-park-midlothian-homewood-flossmoor-dolton/20031207/"
-   },
-   {
-    "src": "WBEZ",
-    "url": "https://www.wbez.org/business/2026/11/10/amazon-drone-delivery-center-in-markham-set-for-takeoff"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-10",
-  "new": "Amazon's August plan for Chicago-area drone deliveries now has a physical site in Markham, with deliveries set to begin \"this fall\" for packages up to five pounds.",
-  "syn": "Amazon held a ribbon-cutting on Tuesday for a Prime Air drone delivery center at its IGQ1 fulfillment center in Markham, Illinois, the Chicago-area debut of the service. According to the company, drone deliveries are set to begin \"this fall\" from the site. Amazon says the drones can deliver everyday items in as fast as 30 minutes and can carry only packages weighing up to five pounds. The Sun-Times noted challenges including noise concerns, tree cover and pools that can make drop-off zones hard to find.",
-  "aff": [
-   {
-    "who": "Chicago-area Prime Air customers",
-    "what": "Drone deliveries are set to begin \"this fall\" from the Markham center, with items delivered in as fast as 30 minutes."
-   },
-   {
-    "who": "Packages over five pounds",
-    "what": "The drones can carry only packages weighing up to five pounds."
-   },
-   {
-    "who": "Suburban delivery areas",
-    "what": "Drones will primarily fly in suburbs, with each drone site serving multiple cities."
-   }
-  ],
   "exclusive": true
  },
  {
