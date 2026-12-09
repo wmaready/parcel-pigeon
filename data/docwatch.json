@@ -1,5 +1,5 @@
 {
- "cursor": 92,
+ "cursor": 107,
  "docs": {
   "https://m.media-amazon.com/images/G/01/amazonshipping/Guides/US_Service_Guide.pdf": {
    "hash": "2b6d3ac0bc55",
@@ -1461,7 +1461,10 @@
     "pdf": "https://public-inspection.federalregister.gov/2026-21421.pdf?1792413913",
     "txt": "data/snapshots/e5f2c699239a/2026-10-26.txt"
    },
-   "last_try": "2026-11-16"
+   "last_try": "2026-12-09",
+   "fails": 1,
+   "err": "page is blank or blocked; snapshot kept as-is",
+   "blocked": false
   },
   "https://www.federalregister.gov/documents/2026/10/19/2026-21317/new-mailing-standards-for-live-animals": {
    "hash": "5a9c72bb7ccb",
@@ -1474,13 +1477,16 @@
     "txt": "data/snapshots/58373f1b7bc3/2026-11-18.txt",
     "prev_d": "2026-11-14"
    },
-   "last_try": "2026-12-08",
-   "changed": "2026-11-18"
+   "last_try": "2026-12-09",
+   "changed": "2026-11-18",
+   "fails": 1,
+   "err": "page is blank or blocked; snapshot kept as-is",
+   "blocked": false
   },
   "https://public-inspection.federalregister.gov/2026-06162.pdf": {
    "hash": "97f2d2e31dd1",
    "first": "2026-10-26",
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "n": "PRC Order 9490, Docket CP2026-4 (8% temporary increase)",
    "snap": {
     "d": "2026-10-26",
@@ -1491,7 +1497,7 @@
   "https://public-inspection.federalregister.gov/2026-17656.pdf": {
    "hash": "d032e4e6bd31",
    "first": "2026-10-26",
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "n": "PRC Order 9703, Docket CP2026-10 (2026 holiday prices)",
    "snap": {
     "d": "2026-10-26",
@@ -1611,7 +1617,7 @@
   "https://s21.q4cdn.com/665674268/files/doc_financials/2025/q1/790c5b9a-16dd-40fb-9a3f-5615be8b081a.pdf": {
    "hash": "b358c79c4a0f",
    "first": "2026-10-30",
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "n": "FedEx Fiscal Q1 2025 (Jun–Aug 2024) 10-Q filing",
    "snap": {
     "d": "2026-11-06",
@@ -1625,7 +1631,7 @@
   "https://investors.fedex.com/news-and-events/investor-news/investor-news-details/2024/FedEx-Reports-First-Quarter-Diluted-EPS-of-3.21-and-Adjusted-Diluted-EPS-of-3.60/default.aspx": {
    "hash": "56c850a1dd2f",
    "first": "2026-10-30",
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "n": "FedEx Fiscal Q1 2025 (Jun–Aug 2024) results release",
    "snap": {
     "d": "2026-11-16",
@@ -1638,7 +1644,7 @@
   "https://s21.q4cdn.com/665674268/files/doc_financials/2026/q1/edf17e3e-640b-438c-808f-99664c427646.pdf": {
    "hash": "74e90f22afc4",
    "first": "2026-10-30",
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "n": "FedEx Fiscal Q1 2026 (Jun–Aug 2025) 10-Q filing",
    "snap": {
     "d": "2026-10-30",
@@ -2321,8 +2327,11 @@
     "txt": "data/snapshots/c0747e042d57/2026-11-18.txt",
     "prev_d": "2026-11-14"
    },
-   "last_try": "2026-12-08",
-   "changed": "2026-11-18"
+   "last_try": "2026-12-09",
+   "changed": "2026-11-18",
+   "fails": 1,
+   "err": "page is blank or blocked; snapshot kept as-is",
+   "blocked": false
   },
   "https://www.fedex.com/content/dam/fedex/us-united-states/services/11-2-26_US-Import-Demand-Surcharges.pdf": {
    "first": "2026-11-03",
@@ -2358,7 +2367,10 @@
     "pdf": "https://public-inspection.federalregister.gov/2026-22505.pdf?1793713514",
     "txt": "data/snapshots/e12ca75552ef/2026-11-04.txt"
    },
-   "last_try": "2026-12-08"
+   "last_try": "2026-12-09",
+   "fails": 1,
+   "err": "page is blank or blocked; snapshot kept as-is",
+   "blocked": false
   },
   "https://www.dhl.com/discover/en-sg/logistics-advice/import-export-advice/eu-product-identifier--pid--requirement-for-b2c-shipments": {
    "hash": "2c3a4984e56a",
@@ -2369,10 +2381,10 @@
   },
   "https://about.usps.com/resources/publications.htm?cat=notices": {
    "n": "Notices",
-   "fails": 29,
+   "fails": 30,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
-   "last_try": "2026-12-08"
+   "last_try": "2026-12-09"
   },
   "https://group.dhl.com/content/dam/deutschepostdhl/en/media-relations/events/2026/q3/dhl-group-financial-highlights-q3-2026.pdf": {
    "hash": "d0b4faa9654d",
@@ -2418,14 +2430,14 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 110626 - Postage Statement Draft Redlines.zip": {
    "n": "January 2027 Postage Statements Redlines",
-   "fails": 237,
+   "fails": 238,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-09"
   },
   "https://pe.usps.com/resources/PriceChange/July 2026 - 062626 - Final Postage Statements.zip": {
    "n": "July 2026 Postage Statements",
-   "fails": 237,
+   "fails": 238,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-09"
@@ -2490,8 +2502,11 @@
     "txt": "data/snapshots/e374e7320420/2026-11-18.txt",
     "prev_d": "2026-11-14"
    },
-   "last_try": "2026-12-08",
-   "changed": "2026-11-18"
+   "last_try": "2026-12-09",
+   "changed": "2026-11-18",
+   "fails": 1,
+   "err": "page is blank or blocked; snapshot kept as-is",
+   "blocked": false
   },
   "https://assets.ups.com/adobe/assets/urn:aaid:aem:8ea98d87-766b-4135-8267-b9c4d3a6daad/original/as/fuelsurcharge-us-en.pdf": {
    "first": "2026-11-12",
@@ -2519,7 +2534,7 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 11122026 - SKU Price Files - Piped.zip": {
    "n": "January 2027 Price Change - SKU Price Files - Pipe-Delimited",
-   "fails": 155,
+   "fails": 156,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-09"
@@ -2531,7 +2546,7 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 11122026 - Notice 123.zip": {
    "n": "January 2027 Price Files - CSV",
-   "fails": 155,
+   "fails": 156,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-09"
@@ -2613,7 +2628,10 @@
     "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-11-17/pdf/2026-23363.pdf",
     "txt": "data/snapshots/11632770438c/2026-11-20.txt"
    },
-   "last_try": "2026-12-08"
+   "last_try": "2026-12-09",
+   "fails": 1,
+   "err": "page is blank or blocked; snapshot kept as-is",
+   "blocked": false
   },
   "https://www.federalregister.gov/documents/2026/11/19/2026-23595/domestic-competitive-products-pricing-and-mailing-standards-changes": {
    "hash": "8d83601fd89f",
@@ -2641,7 +2659,10 @@
     "prev_d": "2026-11-21"
    },
    "changed": "2026-12-05",
-   "last_try": "2026-12-08"
+   "last_try": "2026-12-09",
+   "fails": 1,
+   "err": "page is blank or blocked; snapshot kept as-is",
+   "blocked": false
   },
   "https://www.federalregister.gov/documents/2026/11/23/2026-23737/product-change-priority-mail-and-usps-ground-advantage-negotiated-service-agreements-priority-mail": {
    "hash": "27c014e59dce",
@@ -2653,7 +2674,10 @@
     "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-11-23/pdf/2026-23737.pdf",
     "txt": "data/snapshots/e83e0d0c081f/2026-11-21.txt"
    },
-   "last_try": "2026-12-08"
+   "last_try": "2026-12-09",
+   "fails": 1,
+   "err": "page is blank or blocked; snapshot kept as-is",
+   "blocked": false
   },
   "https://speedeedelivery.com/files/2027/Rates/2027-ONCALL-RATE-CHART-11X17.pdf": {
    "first": "2026-11-24",
@@ -2775,11 +2799,14 @@
     "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24269.pdf",
     "txt": "data/snapshots/ce4695bdf13d/2026-12-05.txt"
    },
-   "last_try": "2026-12-08"
+   "last_try": "2026-12-09",
+   "fails": 1,
+   "err": "page is blank or blocked; snapshot kept as-is",
+   "blocked": false
   },
   "https://speedeedelivery.com/files/2027/Rates/SPDY2027.zip": {
    "n": "2027 Complete Rate Package",
-   "fails": 67,
+   "fails": 68,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-09"
