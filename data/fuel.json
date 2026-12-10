@@ -16240,15 +16240,18 @@
  "updated": "2026-12-10T19:44Z",
  "health": {
   "UPS": {
-   "ok": true,
-   "at": "2026-12-10T19:44Z",
-   "last_ok": "2026-12-10T19:44Z"
+   "ok": false,
+   "via": "page",
+   "why": "could not render the page: Page.goto: Download is starting",
+   "at": "2026-12-10T20:15Z",
+   "last_ok": "2026-12-10T19:44Z",
+   "latest": null
   },
   "FedEx": {
    "ok": true,
    "via": "page",
-   "at": "2026-12-10T19:10Z",
-   "last_ok": "2026-12-10T19:10Z",
+   "at": "2026-12-10T20:15Z",
+   "last_ok": "2026-12-10T20:15Z",
    "latest": "2026-12-07"
   },
   "diesel": {
