@@ -1,5 +1,126 @@
 [
  {
+  "title": "Austrian Post buys 90% of Seven Senders",
+  "buyer": "Austrian Post",
+  "target": "Seven Senders",
+  "value": "About €100 million",
+  "status": "Announced",
+  "ann": "2026-12-10",
+  "closed": null,
+  "ended": null,
+  "latest": "Agreement announced 10 Dec 2026; closing scheduled for Q1 2027, subject to approvals.",
+  "sum": "Austrian Post agreed to acquire 90% of Berlin-based Seven Senders GmbH for about €100 million. The founders keep 10% and continue to lead the company.",
+  "who": [
+   [
+    "Buyer",
+    "Austrian Post",
+    "Partly state-owned Austrian postal and logistics group (Österreichische Post AG) that has expanded its e-commerce business this year."
+   ],
+   [
+    "Target",
+    "Seven Senders",
+    "Berlin-based shipping platform that bundles online retailers' cross-border parcels and hands them to local delivery services in 22 countries."
+   ]
+  ],
+  "why": "Seven Senders expects revenue of more than €180 million for 2026, is profitable and has over 100 shipping customers. It is Austrian Post's third major e-commerce acquisition this year, after euShipments.com and FHB Group. Austrian Post said the virtual network is a step toward a pan-European cross-border and e-fulfillment business.",
+  "parties": [
+   {
+    "name": "Austrian Post",
+    "role": "Buyer",
+    "realm": "Postal operator",
+    "hq": null,
+    "founded": null,
+    "size": null,
+    "history": [
+     {
+      "y": "2026",
+      "t": "Took majority control of euShipments.com (Bulgaria) and FHB Group (Slovakia)."
+     }
+    ]
+   },
+   {
+    "name": "Seven Senders",
+    "role": "Target",
+    "realm": "Cross-border parcel platform",
+    "hq": "Berlin, Germany",
+    "founded": null,
+    "size": "Expected 2026 revenue over €180 million; about 180 employees",
+    "history": [
+     {
+      "y": "2017",
+      "t": "Raised €6.5 million in a Series A round led by btov."
+     },
+     {
+      "y": "2019",
+      "t": "Added another €16 million, including from Digital+ Partners."
+     }
+    ]
+   }
+  ],
+  "tree": {
+   "n": "Austrian Post",
+   "c": [
+    {
+     "n": "Seven Senders",
+     "nw": 1,
+     "c": []
+    },
+    {
+     "n": "euShipments.com",
+     "c": []
+    },
+    {
+     "n": "FHB Group",
+     "c": []
+    }
+   ]
+  },
+  "note": "Sellers are not named in the sources apart from the founders retaining 10%; earlier venture backers are said to get an exit.",
+  "ties": [
+   {
+    "d": "2026-12-10",
+    "t": "FedEx and Advent each hold 37% of InPost after buyout",
+    "story": "af49403c5a9cc"
+   },
+   {
+    "d": "2026-12-09",
+    "t": "EasyPost Guard adds standalone coverage for non-EasyPost labels",
+    "story": "abdaa9dede67a"
+   },
+   {
+    "d": "2026-11-30",
+    "t": "Consortium with FedEx completes InPost acquisition",
+    "story": "a12a0959065db"
+   },
+   {
+    "d": "2026-11-27",
+    "t": "Canada Post posts $451M Q3 loss as parcel revenue rises 31.3%",
+    "story": "ad8e5bccffb68"
+   }
+  ],
+  "d": "2026-12-10",
+  "story": "a97e2983c8518",
+  "url": "https://postandparcel.info/163526/news/e-commerce/austrian-post-strengthens-its-european-cross-border-e-commerce-network-with-major-acquisition/",
+  "srcs": [
+   {
+    "src": "Post & Parcel",
+    "url": "https://postandparcel.info/163526/news/e-commerce/austrian-post-strengthens-its-european-cross-border-e-commerce-network-with-major-acquisition/"
+   },
+   {
+    "src": "www.trendingtopics.eu",
+    "url": "https://www.trendingtopics.eu/post-seven-senders-100-million-euros/"
+   }
+  ],
+  "checked": "2026-12-10",
+  "updates": [
+   {
+    "d": "2026-12-10",
+    "t": "Austrian Post to buy 90% of Seven Senders for about €100M",
+    "story": "a97e2983c8518"
+   }
+  ]
+ },
+ {
   "title": "Investors fund Zoomlogi with $28M",
   "buyer": "Flare Capital Partners and General Catalyst",
   "target": "Zoomlogi",
@@ -351,6 +472,11 @@
     "d": "2026-11-30",
     "t": "Consortium with FedEx completes InPost acquisition",
     "story": "a12a0959065db"
+   },
+   {
+    "d": "2026-12-10",
+    "t": "FedEx and Advent each hold 37% of InPost after buyout",
+    "story": "af49403c5a9cc"
    }
   ],
   "srcs": [
@@ -385,12 +511,16 @@
    {
     "src": "Wisevoter",
     "url": "https://wisevoter.com/world/2026/11/30/consortium-completes-inpost-acquisition"
+   },
+   {
+    "src": "Leaders League",
+    "url": "https://www.leadersleague.com/fr/actualites/fedex-inpost-parcel-force"
    }
   ],
-  "checked": "2026-11-30",
-  "d": "2026-11-30",
+  "checked": "2026-12-10",
+  "d": "2026-12-10",
   "closed": "2026-09-30",
-  "latest": "Consortium completed the acquisition on Nov. 30, 2026; InPost has delisted from Euronext Amsterdam."
+  "latest": "Closed in November 2026 per earlier coverage; FedEx and Advent hold 37% each, Leaders League said Dec. 10, 2026."
  },
  {
   "title": "GLS Group and Geopost form German parcel joint venture",

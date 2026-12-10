@@ -4653,52 +4653,61 @@
    "id": "zoomlogi",
    "n": "Zoomlogi",
    "realm": "software",
-   "own": null,
+   "own": "private",
    "tk": null,
    "parent": null,
-   "hq": null,
-   "yr": null,
-   "s": "AI operating system for critical shipments, starting with healthcare and life sciences",
-   "al": [],
+   "hq": "San Francisco, CA, USA",
+   "yr": "2024",
+   "s": "Zoomlogi is a venture-backed software company whose AI platform tracks critical shipments (starting with healthcare and life sciences), predicts exceptions, and uses AI agents to resolve delays, invoice audits and claims across carriers.",
+   "al": [
+    "ZoomLogi"
+   ],
    "src": "https://www.prnewswire.com/news-releases/zoomlogi-emerges-from-stealth-with-28m-and-the-ai-operating-system-for-critical-shipments-302963306.html",
    "auto": true,
-   "pending": true,
+   "pending": false,
    "added": "2026-12-10",
-   "story": "ae4c5e300615e"
-  },
-  {
-   "id": "flarecapitalpa",
-   "n": "Flare Capital Partners",
-   "realm": "capital",
-   "own": null,
-   "tk": null,
-   "parent": null,
-   "hq": null,
-   "yr": null,
-   "s": "Healthcare technology venture capital firm that led the funding round",
-   "al": [],
-   "src": "https://www.prnewswire.com/news-releases/zoomlogi-emerges-from-stealth-with-28m-and-the-ai-operating-system-for-critical-shipments-302963306.html",
-   "auto": true,
-   "pending": true,
-   "added": "2026-12-10",
-   "story": "ae4c5e300615e"
+   "story": "ae4c5e300615e",
+   "site": "zoomlogi.com",
+   "geo": [
+    -122.419,
+    37.775
+   ],
+   "srcs": [
+    "https://www.prnewswire.com/news-releases/zoomlogi-emerges-from-stealth-with-28m-and-the-ai-operating-system-for-critical-shipments-302963306.html",
+    "https://www.zoomlogi.com/",
+    "https://www.axios.com/pro/health-tech-deals/2026/12/10/zoomlogi-series-a-28m"
+   ],
+   "enriched": "2026-12-10"
   },
   {
    "id": "generalcatalys",
    "n": "General Catalyst",
    "realm": "capital",
-   "own": null,
+   "own": "private",
    "tk": null,
    "parent": null,
-   "hq": null,
-   "yr": null,
-   "s": "Co-led Zoomlogi's Seed and Series A funding",
-   "al": [],
-   "src": "https://www.prnewswire.com/news-releases/zoomlogi-emerges-from-stealth-with-28m-and-the-ai-operating-system-for-critical-shipments-302963306.html",
+   "hq": "Cambridge, MA, USA",
+   "yr": "2000",
+   "s": "Venture capital firm that backs logistics and delivery startups, including leading Veho's $125M Series A and co-leading the Zoomlogi seed and Series A round for critical-shipment tracking.",
+   "al": [
+    "GC"
+   ],
+   "src": "https://en.wikipedia.org/wiki/General_Catalyst",
    "auto": true,
-   "pending": true,
+   "pending": false,
    "added": "2026-12-10",
-   "story": "ae4c5e300615e"
+   "story": "ae4c5e300615e",
+   "site": "generalcatalyst.com",
+   "geo": [
+    -71.11,
+    42.374
+   ],
+   "srcs": [
+    "https://en.wikipedia.org/wiki/General_Catalyst",
+    "https://multiples.vc/private-comps/veho",
+    "https://en.wikipedia.org/wiki/Veho_Tech"
+   ],
+   "enriched": "2026-12-10"
   },
   {
    "id": "cerberusventur",
@@ -4716,6 +4725,71 @@
    "pending": true,
    "added": "2026-12-10",
    "story": "ae4c5e300615e"
+  },
+  {
+   "id": "leap",
+   "n": "Leap",
+   "realm": "retail",
+   "own": null,
+   "tk": null,
+   "parent": null,
+   "hq": null,
+   "yr": null,
+   "s": "Retail-as-a-service platform that handles leasing, technology, staffing and day-to-day operations of physical stores for brands",
+   "al": [],
+   "src": "https://chainstoreage.com/physical-retail-platform-leap-teams-uber-eats",
+   "auto": true,
+   "pending": true,
+   "added": "2026-12-07",
+   "story": "ae167ee73341f"
+  },
+  {
+   "id": "ar",
+   "n": "A&R",
+   "realm": "capital",
+   "own": null,
+   "tk": null,
+   "parent": null,
+   "hq": null,
+   "yr": null,
+   "s": "Private equity / investor named in FedEx and Advent each hold 37% of InPost after buyout.",
+   "al": [],
+   "src": "https://www.leadersleague.com/fr/actualites/fedex-inpost-parcel-force",
+   "auto": true,
+   "added": "2026-12-10",
+   "story": "af49403c5a9cc"
+  },
+  {
+   "id": "austrianpost",
+   "n": "Austrian Post",
+   "realm": "national",
+   "own": null,
+   "tk": null,
+   "parent": null,
+   "hq": null,
+   "yr": null,
+   "s": "Partly state-owned Austrian postal and logistics group (Österreichische Post AG) that has expanded its e-commerce business this year.",
+   "al": [],
+   "src": "https://postandparcel.info/163526/news/e-commerce/austrian-post-strengthens-its-european-cross-border-e-commerce-network-with-major-acquisition/",
+   "auto": true,
+   "added": "2026-12-10",
+   "story": "a97e2983c8518"
+  },
+  {
+   "id": "sevensenders",
+   "n": "Seven Senders",
+   "realm": "global",
+   "own": null,
+   "tk": null,
+   "parent": null,
+   "hq": "Berlin, Germany",
+   "yr": null,
+   "s": "Berlin-based shipping platform that bundles online retailers' cross-border parcels and hands them to local delivery services in 22 countries.",
+   "al": [],
+   "src": "https://postandparcel.info/163526/news/e-commerce/austrian-post-strengthens-its-european-cross-border-e-commerce-network-with-major-acquisition/",
+   "auto": true,
+   "added": "2026-12-10",
+   "story": "a97e2983c8518"
   }
  ],
  "edges": [
@@ -8041,15 +8115,6 @@
    "story": null
   },
   {
-   "a": "flarecapitalpa",
-   "b": "zoomlogi",
-   "k": "invested",
-   "y": "2026",
-   "t": "Flare Capital Partners leads Zoomlogi's $28M Seed and Series A",
-   "url": "https://www.prnewswire.com/news-releases/zoomlogi-emerges-from-stealth-with-28m-and-the-ai-operating-system-for-critical-shipments-302963306.html",
-   "story": "ae4c5e300615e"
-  },
-  {
    "a": "generalcatalys",
    "b": "zoomlogi",
    "k": "invested",
@@ -8066,6 +8131,51 @@
    "t": "Cerberus Ventures joins Zoomlogi's funding round",
    "url": "https://www.prnewswire.com/news-releases/zoomlogi-emerges-from-stealth-with-28m-and-the-ai-operating-system-for-critical-shipments-302963306.html",
    "story": "ae4c5e300615e"
+  },
+  {
+   "a": "generalcatalys",
+   "b": "veho",
+   "k": "invested",
+   "y": "2021",
+   "t": "Led $125M Series A",
+   "url": "https://multiples.vc/private-comps/veho",
+   "story": "ae4c5e300615e"
+  },
+  {
+   "a": "uber",
+   "b": "leap",
+   "k": "partner",
+   "y": "2026",
+   "t": "Leap and Uber Eats partner to list Leap stores on the delivery app",
+   "url": "https://chainstoreage.com/physical-retail-platform-leap-teams-uber-eats",
+   "story": "ae167ee73341f"
+  },
+  {
+   "a": "ar",
+   "b": "fedex",
+   "k": "invested",
+   "y": null,
+   "t": "Backs FedEx and Advent (with A&R and PPF Group)",
+   "url": "https://www.leadersleague.com/fr/actualites/fedex-inpost-parcel-force",
+   "story": "af49403c5a9cc"
+  },
+  {
+   "a": "ar",
+   "b": "advent",
+   "k": "invested",
+   "y": null,
+   "t": "Backs FedEx and Advent (with A&R and PPF Group)",
+   "url": "https://www.leadersleague.com/fr/actualites/fedex-inpost-parcel-force",
+   "story": "af49403c5a9cc"
+  },
+  {
+   "a": "austrianpost",
+   "b": "sevensenders",
+   "k": "acquired",
+   "y": "2026",
+   "t": "Austrian Post buys 90% of Seven Senders",
+   "url": "https://postandparcel.info/163526/news/e-commerce/austrian-post-strengthens-its-european-cross-border-e-commerce-network-with-major-acquisition/",
+   "story": "a97e2983c8518"
   }
  ],
  "moves": [
@@ -8549,7 +8659,9 @@
   "rivr": "2026-12-09",
   "fanatics": "2026-12-09",
   "williamssonoma": "2026-12-09",
-  "newegg": "2026-12-09"
+  "newegg": "2026-12-09",
+  "zoomlogi": "2026-12-10",
+  "generalcatalys": "2026-12-10"
  },
  "facts": {
   "ups": {
