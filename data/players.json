@@ -4648,6 +4648,73 @@
    ],
    "enriched": "2026-12-09",
    "pending": false
+  },
+  {
+   "id": "ship4wd",
+   "n": "Ship4wd",
+   "realm": "software",
+   "own": null,
+   "tk": null,
+   "parent": null,
+   "hq": null,
+   "yr": null,
+   "s": "Freight forwarder that quotes, books and tracks ocean and air freight for small and midsize businesses.",
+   "al": [],
+   "src": "https://www.freightwaves.com/news/ship4wd-survey-surprise-shipping-surcharges",
+   "auto": true,
+   "pending": true,
+   "added": "2026-12-08",
+   "story": "ab0eff27c0753"
+  },
+  {
+   "id": "zim",
+   "n": "Zim",
+   "realm": "global",
+   "own": null,
+   "tk": null,
+   "parent": null,
+   "hq": null,
+   "yr": null,
+   "s": "Israeli container line that backs Ship4wd.",
+   "al": [],
+   "src": "https://www.freightwaves.com/news/ship4wd-survey-surprise-shipping-surcharges",
+   "auto": true,
+   "pending": true,
+   "added": "2026-12-08",
+   "story": "ab0eff27c0753"
+  },
+  {
+   "id": "hapaglloyd",
+   "n": "Hapag-Lloyd",
+   "realm": "global",
+   "own": null,
+   "tk": null,
+   "parent": null,
+   "hq": null,
+   "yr": null,
+   "s": "Container line that agreed in February to acquire Zim.",
+   "al": [],
+   "src": "https://www.freightwaves.com/news/ship4wd-survey-surprise-shipping-surcharges",
+   "auto": true,
+   "pending": true,
+   "added": "2026-12-08",
+   "story": "ab0eff27c0753"
+  },
+  {
+   "id": "smartwayslogis",
+   "n": "Smartways Logistics",
+   "realm": "cold",
+   "own": null,
+   "tk": null,
+   "parent": null,
+   "hq": null,
+   "yr": null,
+   "s": "Healthcare logistics provider serving Australia and New Zealand in life sciences, medical devices, clinical trials and radiopharmaceuticals.",
+   "al": [],
+   "src": "https://ti-insight.com/ups-announces-agreement-to-acquire-smartways-logistics/",
+   "auto": true,
+   "added": "2026-12-09",
+   "story": "acc1ae2417dd8"
   }
  ],
  "edges": [
@@ -7971,6 +8038,33 @@
    "t": "USPS is a parcel carrier for web orders and for APO/FPO and U.S. territories",
    "url": "https://www.williams-sonoma.com/customer-service/shipping-info.html/m/customer-service/reserve/",
    "story": null
+  },
+  {
+   "a": "zim",
+   "b": "ship4wd",
+   "k": "invested",
+   "y": "2026",
+   "t": "Zim backs freight forwarder Ship4wd",
+   "url": "https://www.freightwaves.com/news/ship4wd-survey-surprise-shipping-surcharges",
+   "story": "ab0eff27c0753"
+  },
+  {
+   "a": "hapaglloyd",
+   "b": "zim",
+   "k": "acquired",
+   "y": "2026",
+   "t": "Hapag-Lloyd agreed in February to acquire Zim",
+   "url": "https://www.freightwaves.com/news/ship4wd-survey-surprise-shipping-surcharges",
+   "story": "ab0eff27c0753"
+  },
+  {
+   "a": "ups",
+   "b": "smartwayslogis",
+   "k": "acquired",
+   "y": "2026",
+   "t": "UPS buys Smartways Logistics",
+   "url": "https://ti-insight.com/ups-announces-agreement-to-acquire-smartways-logistics/",
+   "story": "acc1ae2417dd8"
   }
  ],
  "moves": [
