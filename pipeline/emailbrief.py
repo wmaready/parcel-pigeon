@@ -1,4 +1,6 @@
-"""Email the weekly brief once a week, through OneSignal (the same account as the phone alerts).
+"""PARKED (Dec 2026): not run by the workflow and not linked from the app; kept to bring back later.
+
+Email the weekly brief once a week, through OneSignal (the same account as the phone alerts).
 
 Readers sign up in the app (Docs & alerts > Alerts > Weekly brief by email); OneSignal keeps the addresses privately as email
 subscriptions. OneSignal's email API has no attachment field, so the email carries a button to the week's PDF

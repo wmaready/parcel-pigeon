@@ -1,4 +1,6 @@
-"""The weekly parcel brief: one page, written to data/weekly-brief.pdf (https://wmaready.github.io/parcel-pigeon/data/weekly-brief.pdf).
+"""PARKED (Dec 2026): not run by the workflow and not linked from the app; kept to bring back later.
+
+The weekly parcel brief: one page, written to data/weekly-brief.pdf (https://wmaready.github.io/parcel-pigeon/data/weekly-brief.pdf).
 
 For executives who will open a file before they open an app: the next dated cost changes (the same rate clock the app and the
 calendar feed show), this week's fuel surcharges, and the three headlines from the morning brief. Rebuilt on every run from the
