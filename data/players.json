@@ -4710,70 +4710,36 @@
    "enriched": "2026-12-10"
   },
   {
-   "id": "cerberusventur",
-   "n": "Cerberus Ventures",
-   "realm": "capital",
-   "own": null,
-   "tk": null,
-   "parent": null,
-   "hq": null,
-   "yr": null,
-   "s": "Participated in Zoomlogi's funding round",
-   "al": [],
-   "src": "https://www.prnewswire.com/news-releases/zoomlogi-emerges-from-stealth-with-28m-and-the-ai-operating-system-for-critical-shipments-302963306.html",
-   "auto": true,
-   "pending": true,
-   "added": "2026-12-10",
-   "story": "ae4c5e300615e"
-  },
-  {
-   "id": "leap",
-   "n": "Leap",
-   "realm": "retail",
-   "own": null,
-   "tk": null,
-   "parent": null,
-   "hq": null,
-   "yr": null,
-   "s": "Retail-as-a-service platform that handles leasing, technology, staffing and day-to-day operations of physical stores for brands",
-   "al": [],
-   "src": "https://chainstoreage.com/physical-retail-platform-leap-teams-uber-eats",
-   "auto": true,
-   "pending": true,
-   "added": "2026-12-07",
-   "story": "ae167ee73341f"
-  },
-  {
-   "id": "ar",
-   "n": "A&R",
-   "realm": "capital",
-   "own": null,
-   "tk": null,
-   "parent": null,
-   "hq": null,
-   "yr": null,
-   "s": "Private equity / investor named in FedEx and Advent each hold 37% of InPost after buyout.",
-   "al": [],
-   "src": "https://www.leadersleague.com/fr/actualites/fedex-inpost-parcel-force",
-   "auto": true,
-   "added": "2026-12-10",
-   "story": "af49403c5a9cc"
-  },
-  {
    "id": "austrianpost",
-   "n": "Austrian Post",
+   "n": "Österreichische Post AG",
    "realm": "national",
-   "own": null,
-   "tk": null,
+   "own": "public",
+   "tk": "POST (Vienna Stock Exchange)",
    "parent": null,
-   "hq": null,
+   "hq": "Vienna, Austria",
    "yr": null,
-   "s": "Partly state-owned Austrian postal and logistics group (Österreichische Post AG) that has expanded its e-commerce business this year.",
-   "al": [],
+   "s": "Austria's national postal operator and its leading parcel and logistics provider. It runs parcel subsidiaries in Türkiye and Southeast/Eastern Europe, and agreed on Dec. 10, 2026 to buy 90% of the cross-border shipping platform Seven Senders.",
+   "al": [
+    "Austrian Post",
+    "Post AG",
+    "Österreichische Post Aktiengesellschaft"
+   ],
    "src": "https://postandparcel.info/163526/news/e-commerce/austrian-post-strengthens-its-european-cross-border-e-commerce-network-with-major-acquisition/",
    "auto": true,
    "added": "2026-12-10",
-   "story": "a97e2983c8518"
+   "story": "a97e2983c8518",
+   "site": "post.at",
+   "geo": [
+    16.374,
+    48.208
+   ],
+   "srcs": [
+    "https://postandparcel.info/163526/news/e-commerce/austrian-post-strengthens-its-european-cross-border-e-commerce-network-with-major-acquisition/",
+    "https://www.finanzwire.com/press-release/asterreichische-post-ag-etr-eqs-adhoc-osterreichische-post-ag-austrian-post-acquires-90-per-cent-stake-in-seven-senders-majority-acquisition-strengthens-european-cross-border-e-commerce-network-YlOdXlj7rR6",
+    "https://report.post.at/content/media/AustrianPost_Annual_Report_2025.pdf"
+   ],
+   "enriched": "2026-12-11",
+   "pending": false
   },
   {
    "id": "sevensenders",
@@ -8140,15 +8106,6 @@
    "story": "ae4c5e300615e"
   },
   {
-   "a": "cerberusventur",
-   "b": "zoomlogi",
-   "k": "invested",
-   "y": "2026",
-   "t": "Cerberus Ventures joins Zoomlogi's funding round",
-   "url": "https://www.prnewswire.com/news-releases/zoomlogi-emerges-from-stealth-with-28m-and-the-ai-operating-system-for-critical-shipments-302963306.html",
-   "story": "ae4c5e300615e"
-  },
-  {
    "a": "generalcatalys",
    "b": "veho",
    "k": "invested",
@@ -8158,33 +8115,6 @@
    "story": "ae4c5e300615e"
   },
   {
-   "a": "uber",
-   "b": "leap",
-   "k": "partner",
-   "y": "2026",
-   "t": "Leap and Uber Eats partner to list Leap stores on the delivery app",
-   "url": "https://chainstoreage.com/physical-retail-platform-leap-teams-uber-eats",
-   "story": "ae167ee73341f"
-  },
-  {
-   "a": "ar",
-   "b": "fedex",
-   "k": "invested",
-   "y": null,
-   "t": "Backs FedEx and Advent (with A&R and PPF Group)",
-   "url": "https://www.leadersleague.com/fr/actualites/fedex-inpost-parcel-force",
-   "story": "af49403c5a9cc"
-  },
-  {
-   "a": "ar",
-   "b": "advent",
-   "k": "invested",
-   "y": null,
-   "t": "Backs FedEx and Advent (with A&R and PPF Group)",
-   "url": "https://www.leadersleague.com/fr/actualites/fedex-inpost-parcel-force",
-   "story": "af49403c5a9cc"
-  },
-  {
    "a": "austrianpost",
    "b": "sevensenders",
    "k": "acquired",
@@ -8192,15 +8122,6 @@
    "t": "Austrian Post buys 90% of Seven Senders",
    "url": "https://postandparcel.info/163526/news/e-commerce/austrian-post-strengthens-its-european-cross-border-e-commerce-network-with-major-acquisition/",
    "story": "a97e2983c8518"
-  },
-  {
-   "a": "ar",
-   "b": "inpost",
-   "k": "owns",
-   "y": "2026",
-   "t": "Brzoska's A&R retains 16% of InPost",
-   "url": "https://www.leadersleague.com/en/news/fedex-inpost-parcel-force",
-   "story": "afff04b257f91"
   },
   {
    "a": "ppf",
@@ -8722,7 +8643,8 @@
   "williamssonoma": "2026-12-09",
   "newegg": "2026-12-09",
   "zoomlogi": "2026-12-10",
-  "generalcatalys": "2026-12-10"
+  "generalcatalys": "2026-12-10",
+  "austrianpost": "2026-12-11"
  },
  "facts": {
   "ups": {
