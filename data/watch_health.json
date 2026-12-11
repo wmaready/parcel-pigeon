@@ -67,11 +67,11 @@
  "https://developer.ups.com/": {
   "carrier": "UPS",
   "name": "Developer portal",
-  "fails": 1,
-  "thin": 419,
-  "err": "blocked by the carrier's site (block page after rendering; no proxy or archive copy)",
+  "fails": 0,
+  "thin": 420,
+  "err": null,
   "last_try": "2026-12-11",
-  "blocked": true,
+  "blocked": false,
   "chars": 247,
   "via": "archive",
   "copy_of": "2026-10-09",
@@ -95,7 +95,7 @@
  "https://www.fedex.com/en-us/shipping/rate-changes/additional-shipping-fees.html": {
   "carrier": "FedEx",
   "name": "Surcharges and fees",
-  "fails": 735,
+  "fails": 736,
   "thin": 0,
   "err": "blocked by the carrier's site (block page after rendering; no proxy or archive copy)",
   "last_try": "2026-12-11",
@@ -136,11 +136,11 @@
   "thin": 0,
   "err": null,
   "last_try": "2026-12-11",
-  "chars": 8441,
+  "chars": 7459,
   "last_ok": "2026-12-11",
   "blocked": false,
   "via": "archive",
-  "copy_of": "2026-12-11"
+  "copy_of": "2026-12-09"
  },
  "https://www.fedex.com/en-us/shipping/rate-changes.html": {
   "carrier": "FedEx",
