@@ -4803,6 +4803,102 @@
    ],
    "enriched": "2026-12-11",
    "pending": false
+  },
+  {
+   "id": "medspeed",
+   "n": "MedSpeed",
+   "realm": "national",
+   "own": "pe",
+   "tk": null,
+   "parent": null,
+   "hq": "Elmhurst, IL, USA",
+   "yr": null,
+   "s": "MedSpeed runs same-day logistics networks for healthcare organizations, moving lab specimens, pharmaceuticals and supplies between hospitals, labs, pharmacies, clinics and homes from hubs across 34 states.",
+   "al": [
+    "MedSpeed, LLC"
+   ],
+   "src": "https://www.medspeed.com/about-us/",
+   "auto": true,
+   "added": "2026-12-11",
+   "from": "discover",
+   "site": "medspeed.com",
+   "geo": [
+    -87.94,
+    41.9
+   ],
+   "srcs": [
+    "https://www.medspeed.com/about-us/",
+    "https://waterstreet.com/companies/medspeed",
+    "https://www.etxview.com/medspeed-celebrates-25-years-of-transforming-healthcare-logistics/article_f1737660-748e-5a0c-a8d8-d464a435933b.html"
+   ],
+   "enriched": "2026-12-11",
+   "pending": false
+  },
+  {
+   "id": "coldchaintechn",
+   "n": "Cold Chain Technologies",
+   "realm": "cold",
+   "own": "pe",
+   "tk": null,
+   "parent": null,
+   "hq": "Franklin, MA, USA",
+   "yr": "1967",
+   "s": "Makes single-use and reusable passive thermal packaging, plus digital monitoring, for shipping temperature-sensitive life-sciences products, including specialty pharmacy and direct-to-patient parcels.",
+   "al": [
+    "CCT",
+    "Cold Chain Technologies Inc.",
+    "Cold Chain Technologies, LLC",
+    "FDC Packaging"
+   ],
+   "src": "https://www.coldchaintech.com/news-item/aurora-capital-partners-acquires-cold-chain-technologies",
+   "auto": true,
+   "added": "2026-12-11",
+   "from": "discover",
+   "site": "coldchaintech.com",
+   "geo": [
+    -71.397,
+    42.083
+   ],
+   "srcs": [
+    "https://www.coldchaintech.com/news-item/aurora-capital-partners-acquires-cold-chain-technologies",
+    "https://www.packaging-gateway.com/news/aurora-capital-cold-chain-technologies/",
+    "https://www.fiercepharma.com/manufacturing/cold-chain-technologies-eliminate-82-jobs-hq-massachusetts"
+   ],
+   "enriched": "2026-12-11",
+   "pending": false
+  },
+  {
+   "id": "eutecma",
+   "n": "eutecma",
+   "realm": "cold",
+   "own": null,
+   "tk": null,
+   "parent": null,
+   "hq": null,
+   "yr": null,
+   "s": "German maker of reusable temperature-controlled pharma packaging that acquired North American parcel and last-mile thermal packager Tempaid in September 2026.",
+   "al": [],
+   "src": "https://www.fleetowner.com/refrigerated-transporter/cold-storage-logistics/news/55408159/eutecma-acquires-tempaid-to-expand-reusable-and-single-use-cold-chain-packaging",
+   "auto": true,
+   "added": "2026-12-11",
+   "from": "discover"
+  },
+  {
+   "id": "janieandjack",
+   "n": "Janie and Jack",
+   "realm": "retail",
+   "own": null,
+   "tk": null,
+   "parent": null,
+   "hq": null,
+   "yr": null,
+   "s": "Children's apparel retailer that moved outbound shipping to Cart Parcel",
+   "al": [],
+   "src": "https://wisevoter.com/world/us/2026/12/11/cart-com-launches-cart-parcel-shipping",
+   "auto": true,
+   "pending": true,
+   "added": "2026-12-11",
+   "story": "aefb118bc5416"
   }
  ],
  "edges": [
@@ -8198,6 +8294,33 @@
    "t": "To be integrated into Passport Global after closing",
    "url": "https://www.tipranks.com/news/the-fly/global-e-online-to-acquire-starlinks-global-for-gbp-52-7m-thefly-news",
    "story": "a197cffc2e37f"
+  },
+  {
+   "a": "veho",
+   "b": "sephora",
+   "k": "partner",
+   "y": "2026",
+   "t": "Veho delivers packages for Sephora",
+   "url": "https://www.cnbc.com/2026/12/11/why-retailers-are-turning-to-more-last-mile-delivery-companies.html",
+   "story": "abe12528e47e8"
+  },
+  {
+   "a": "gofo",
+   "b": "ebay",
+   "k": "partner",
+   "y": "2026",
+   "t": "eBay is a GOFO customer",
+   "url": "https://www.cnbc.com/2026/12/11/why-retailers-are-turning-to-more-last-mile-delivery-companies.html",
+   "story": "abe12528e47e8"
+  },
+  {
+   "a": "cartcom",
+   "b": "janieandjack",
+   "k": "partner",
+   "y": "2026",
+   "t": "Janie and Jack moves outbound shipping to Cart.com's Cart Parcel",
+   "url": "https://wisevoter.com/world/us/2026/12/11/cart-com-launches-cart-parcel-shipping",
+   "story": "aefb118bc5416"
   }
  ],
  "moves": [
@@ -8686,7 +8809,9 @@
   "generalcatalys": "2026-12-10",
   "austrianpost": "2026-12-11",
   "sevensenders": "2026-12-11",
-  "starlinksgloba": "2026-12-11"
+  "starlinksgloba": "2026-12-11",
+  "medspeed": "2026-12-11",
+  "coldchaintechn": "2026-12-11"
  },
  "facts": {
   "ups": {
