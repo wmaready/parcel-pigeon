@@ -4743,35 +4743,66 @@
   },
   {
    "id": "sevensenders",
-   "n": "Seven Senders",
-   "realm": "global",
-   "own": null,
+   "n": "Seven Senders GmbH",
+   "realm": "regional",
+   "own": "private",
    "tk": null,
    "parent": null,
    "hq": "Berlin, Germany",
-   "yr": null,
-   "s": "Berlin-based shipping platform that bundles online retailers' cross-border parcels and hands them to local delivery services in 22 countries.",
-   "al": [],
+   "yr": "2015",
+   "s": "Seven Senders runs a technology-based cross-border parcel shipping platform. It connects online retailers with more than 100 local European last-mile carriers through a single integration.",
+   "al": [
+    "7S",
+    "Seven Senders",
+    "Seven Senders GmbH"
+   ],
    "src": "https://postandparcel.info/163526/news/e-commerce/austrian-post-strengthens-its-european-cross-border-e-commerce-network-with-major-acquisition/",
    "auto": true,
    "added": "2026-12-10",
-   "story": "a97e2983c8518"
+   "story": "a97e2983c8518",
+   "site": "sevensenders.com",
+   "geo": [
+    13.405,
+    52.52
+   ],
+   "srcs": [
+    "https://postandparcel.info/163526/news/e-commerce/austrian-post-strengthens-its-european-cross-border-e-commerce-network-with-major-acquisition/",
+    "https://www.ots.at/presseaussendung/OTS_20261210_OTS0255/oesterreichische-post-uebernimmt-logistik-tech-plattform-seven-senders",
+    "https://sevensenders.com/about-us/"
+   ],
+   "enriched": "2026-12-11",
+   "pending": false
   },
   {
    "id": "starlinksgloba",
    "n": "Starlinks Global",
-   "realm": "global",
-   "own": null,
+   "realm": "3pl",
+   "own": "private",
    "tk": null,
    "parent": null,
-   "hq": "United Kingdom",
+   "hq": "Warrington, United Kingdom",
    "yr": "2022",
-   "s": "UK-based asset-light cross-border logistics provider founded in 2022, led by Beth Chapman.",
-   "al": [],
-   "src": "https://markets.businessinsider.com/news-release/2026/12/10/3419648/0/en/passport-global-a-global-e-company-extends-its-capabilities-and-footprint-to-the-uk-and-eu-with-acquisition-of-uk-based-cross-border-delivery-company-starlinks-global-7sjnlu",
+   "s": "UK-based asset-light cross-border parcel delivery and logistics provider that ships e-commerce orders from the UK to nearly 200 countries and handles customs, tracking and last-mile coordination.",
+   "al": [
+    "Starlinks Global Limited",
+    "Starlinks Global Solutions"
+   ],
+   "src": "https://finance.yahoo.com/small-business/articles/passport-global-global-e-company-212700614.html",
    "auto": true,
    "added": "2026-12-10",
-   "story": "a197cffc2e37f"
+   "story": "a197cffc2e37f",
+   "site": "starlinks-global.com",
+   "geo": [
+    -2.597,
+    53.39
+   ],
+   "srcs": [
+    "https://finance.yahoo.com/small-business/articles/passport-global-global-e-company-212700614.html",
+    "https://www.crunchbase.com/organization/starlinks-global",
+    "https://starlinks-global.com/about"
+   ],
+   "enriched": "2026-12-11",
+   "pending": false
   }
  ],
  "edges": [
@@ -8158,6 +8189,15 @@
    "t": "India Post and DHL launch Global Express international shipping service",
    "url": "https://retailnews.asia/india-post-and-dhl-launch-global-express-shipping-across-12-export-markets",
    "story": "a4e84b36e97a0"
+  },
+  {
+   "a": "passportglobal",
+   "b": "starlinksgloba",
+   "k": "merged",
+   "y": "2026",
+   "t": "To be integrated into Passport Global after closing",
+   "url": "https://www.tipranks.com/news/the-fly/global-e-online-to-acquire-starlinks-global-for-gbp-52-7m-thefly-news",
+   "story": "a197cffc2e37f"
   }
  ],
  "moves": [
@@ -8644,7 +8684,9 @@
   "newegg": "2026-12-09",
   "zoomlogi": "2026-12-10",
   "generalcatalys": "2026-12-10",
-  "austrianpost": "2026-12-11"
+  "austrianpost": "2026-12-11",
+  "sevensenders": "2026-12-11",
+  "starlinksgloba": "2026-12-11"
  },
  "facts": {
   "ups": {
