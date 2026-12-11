@@ -2856,6 +2856,10 @@ details.chg[open]>summary{border-bottom:1px solid var(--grid)}
 #tdFuelRows .up{color:#f0a35b}#tdFuelRows .dn{color:#4fd18b}#tdFuelRows .fl{color:var(--mut,#7f8b96)}
 .fcard.c-amz{border-top-color:var(--amz);color:var(--ink)}
 #briefPanel .bdone{margin:0;padding:var(--sp-3) var(--sp-4);font-size:14px}#briefPanel .bdone b{color:var(--ink)}
+
+.hrefresh{padding:0;width:32px;justify-content:center}.hrefresh svg{width:15px;height:15px}.hrefresh+.hshare{margin-left:0}.hrefresh svg{transition:transform .5s}.hrefresh.spin svg{animation:ppspin .8s linear infinite}@keyframes ppspin{to{transform:rotate(360deg)}}
+#ptr{position:fixed;left:50%;top:calc(env(safe-area-inset-top,0px) + 6px);z-index:9999;transform:translate(-50%,-70px);display:flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:var(--panel-2,#121820);border:1px solid var(--grid-strong,#2A3440);color:var(--ink);font:600 13px var(--font-ui);box-shadow:0 6px 18px rgba(0,0,0,.4);pointer-events:none;opacity:0;transition:opacity .15s}
+#ptr svg{width:16px;height:16px;transition:transform .15s}#ptr.go svg{transform:rotate(180deg)}#ptr.busy svg{animation:ppspin .8s linear infinite}
 </style>
 </head>
 <body>
@@ -2882,6 +2886,7 @@ details.chg[open]>summary{border-bottom:1px solid var(--grid)}
 <circle cx="148" cy="76" r="8.5" fill="#3A3F48"/><circle cx="148" cy="76" r="7" fill="url(#lgI)"/><circle cx="149" cy="76" r="3.2" fill="#120C08"/><circle cx="151" cy="73.6" r="1.1" fill="#FFF4D6"/>
 <path d="M139 66 Q148 62.5 157 66.5" fill="none" stroke="#6E7886" stroke-width="2.2" stroke-linecap="round"/></svg>
 <rect x="15" y="15" width="70" height="70" fill="none" stroke="#B23A2E" stroke-width="1.6"/></svg></button><a class="lstack" href="#today" data-tab="today" aria-label="Parcel Pigeon, home"><span class="lword">Parcel <em>Pigeon</em></span><span class="ltag">Small parcel news and resources, covering every carrier, deal and player.</span></span></a></span>
+  <button class="hshare hrefresh" id="refreshBtn" type="button" aria-label="Refresh for the latest news" title="Refresh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg></button>
   <button class="hshare" id="shareBtn" type="button" aria-haspopup="dialog" aria-label="Get the app or share Parcel Pigeon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3M7.5 7.5 12 3l4.5 4.5"/><path d="M5 11v8a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-8"/></svg><span>Get app</span></button>
   <div class="hcoop" id="hdrCoop" aria-label="Search"><span hidden id="hdrDate"></span><span hidden id="hdrUpd"></span></div>
 </div></header>
@@ -10656,6 +10661,36 @@ try{store.set('pw-present','')}catch(e){}   // presentation mode was removed: cl
     el.textContent='Offline — '+(oldest?'saved '+new Date(oldest).toLocaleString('en-US',{month:'short',day:'numeric',year:'numeric',hour:'numeric',minute:'2-digit'}):'showing saved copies');el.hidden=false});
     try{navigator.serviceWorker.startMessages()}catch(e){}}
   if('serviceWorker' in navigator){addEventListener('load',()=>{navigator.serviceWorker.register('sw.js').then(g=>{document.addEventListener('visibilitychange',()=>{if(!document.hidden)g.update().catch(()=>{})})}).catch(()=>{})})}
+})();
+
+/* ===== Refresh: the header button, pull-down in the installed app, and a quiet reload when you come back after a while.
+   A reload brings fresh stories and rates (the service worker fetches the network first); you land back on the same tab. ===== */
+(function(){
+  const KEY='pp-reload';
+  function ppRefresh(keep){try{if(keep!==false)sessionStorage.setItem(KEY,JSON.stringify({t:curTab(),y:window.scrollY}))}catch(e){}
+    const b=$('refreshBtn');if(b)b.classList.add('spin');setTimeout(()=>location.reload(),120)}
+  window.ppRefresh=ppRefresh;
+  addEventListener('load',()=>{let st=null;try{st=JSON.parse(sessionStorage.getItem(KEY)||'null');sessionStorage.removeItem(KEY)}catch(e){}
+    if(st&&st.t)setTimeout(()=>{try{if(st.t!==curTab())goTo(st.t);setTimeout(()=>window.scrollTo(0,st.y||0),250)}catch(e){}},400)});
+  document.addEventListener('click',e=>{if(e.target.closest&&e.target.closest('#refreshBtn'))ppRefresh()});
+  // back after 15 minutes or more: reload for fresh news (the app already starts that tab over at this point)
+  let hidAt=0;document.addEventListener('visibilitychange',()=>{if(document.hidden){hidAt=Date.now();return}
+    if(hidAt&&Date.now()-hidAt>15*60e3)ppRefresh(false);hidAt=0});
+  // pull down from the top of the page, only in the installed app (browsers have their own pull-to-refresh)
+  const standalone=(window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||navigator.standalone===true;
+  if(!standalone||!('ontouchstart' in window))return;
+  const ind=document.createElement('div');ind.id='ptr';ind.setAttribute('aria-hidden','true');
+  ind.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg><span>Pull to refresh</span>';
+  document.body.appendChild(ind);
+  const TH=80;let y0=null,dy=0,busy=false;
+  const blocked=t=>!!(t.closest&&t.closest('input,textarea,select,[contenteditable],#cmap,.wmap,.msheet,[role="dialog"]:not([hidden]),.fc,.ticker'));
+  addEventListener('touchstart',e=>{if(busy||e.touches.length!==1||window.scrollY>0||blocked(e.target)||document.body.classList.contains('msheet')){y0=null;return}y0=e.touches[0].clientY;dy=0},{passive:true});
+  addEventListener('touchmove',e=>{if(y0==null)return;dy=e.touches[0].clientY-y0;if(dy<=0||window.scrollY>0){ind.style.opacity=0;return}
+    const d=Math.min(dy*.5,TH+20);ind.style.opacity=Math.min(1,d/40);ind.style.transform=`translate(-50%,${d-50}px)`;
+    const go=dy*.5>=TH;ind.classList.toggle('go',go);ind.lastChild.textContent=go?'Release to refresh':'Pull to refresh'},{passive:true});
+  addEventListener('touchend',()=>{if(y0==null)return;const go=dy*.5>=TH;y0=null;
+    if(go){busy=true;ind.classList.remove('go');ind.classList.add('busy');ind.lastChild.textContent='Refreshing…';ind.style.transform='translate(-50%,40px)';ppRefresh()}
+    else{ind.style.opacity=0;ind.style.transform='translate(-50%,-70px)'}},{passive:true});
 })();
 // …/#alerts opens the alert settings
 if(/^#alerts?$/.test(location.hash))setTimeout(()=>goTo('docs','alerts'),300);
