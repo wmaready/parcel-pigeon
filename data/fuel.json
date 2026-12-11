@@ -16237,15 +16237,12 @@
   "UPS": "2026-12-07",
   "FedEx": "2026-12-07"
  },
- "updated": "2026-12-10T19:44Z",
+ "updated": "2026-12-11T03:37Z",
  "health": {
   "UPS": {
-   "ok": false,
-   "via": "page",
-   "why": "could not render the page: Page.goto: Download is starting",
-   "at": "2026-12-11T03:09Z",
-   "last_ok": "2026-12-10T19:44Z",
-   "latest": null
+   "ok": true,
+   "at": "2026-12-11T03:37Z",
+   "last_ok": "2026-12-11T03:37Z"
   },
   "FedEx": {
    "ok": true,
@@ -16256,8 +16253,8 @@
   },
   "diesel": {
    "ok": true,
-   "at": "2026-12-10T19:44Z",
-   "last_ok": "2026-12-10T19:44Z",
+   "at": "2026-12-11T03:37Z",
+   "last_ok": "2026-12-11T03:37Z",
    "latest": "2026-12-07"
   }
  },
@@ -16627,8 +16624,8 @@
   }
  },
  "oilprice_day": {
-  "UPS": "2026-12-10",
-  "FedEx fill": "2026-12-10"
+  "UPS": "2026-12-11",
+  "FedEx fill": "2026-12-11"
  },
  "usps": {
   "2026-04-26": [

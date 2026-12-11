@@ -1,5 +1,100 @@
 [
  {
+  "title": "Global-e's Passport Global buys Starlinks Global",
+  "buyer": "Global-e (Passport Global)",
+  "target": "Starlinks Global",
+  "value": "£52.7 million upfront cash",
+  "status": "Announced",
+  "ann": "2026-12-10",
+  "closed": null,
+  "ended": null,
+  "latest": "Definitive agreement announced Dec. 10, 2026; closing expected in early January 2027.",
+  "sum": "Global-e agreed to acquire UK-based Starlinks Global for upfront cash of £52.7 million, to be integrated into its Passport Global unit. Closing is expected in early January 2027.",
+  "who": [
+   [
+    "Buyer",
+    "Global-e",
+    "Nasdaq-listed platform powering global direct-to-consumer e-commerce, which owns Passport Global."
+   ],
+   [
+    "Target",
+    "Starlinks Global",
+    "UK-based asset-light cross-border logistics provider founded in 2022, led by Beth Chapman."
+   ]
+  ],
+  "why": "Starlinks Global is expected to generate over £45 million in revenue in calendar 2027, and Global-e said it will not have a material impact on its results. The deal adds UK-outbound capacity to Passport Global's UK and EU standard logistics. Global-e said the transaction was initiated by Passport Global and was in early stages when Global-e acquired Passport Global.",
+  "parties": [
+   {
+    "name": "Global-e",
+    "role": "Buyer",
+    "realm": "Cross-border parcel platform",
+    "hq": "Petah-Tikva, Israel",
+    "founded": null,
+    "size": "Over 1,500 brands and retailers",
+    "history": []
+   },
+   {
+    "name": "Starlinks Global",
+    "role": "Target",
+    "realm": "Cross-border parcel platform",
+    "hq": "United Kingdom",
+    "founded": "2022",
+    "size": "Expected revenue over £45 million in 2027",
+    "history": [
+     {
+      "y": "2022",
+      "t": "Founded by Beth Chapman."
+     }
+    ]
+   }
+  ],
+  "tree": {
+   "n": "Global-e",
+   "c": [
+    {
+     "n": "Passport Global",
+     "c": [
+      {
+       "n": "Starlinks Global",
+       "nw": 1,
+       "c": []
+      }
+     ]
+    }
+   ]
+  },
+  "note": "Closing subject to customary conditions.",
+  "ties": [
+   {
+    "d": "2024-08-08",
+    "t": "Pitney Bowes exits Global Ecommerce as unit files for Chapter 11",
+    "story": "h417"
+   },
+   {
+    "d": "2026-09-09",
+    "t": "FedEx launches Global Trade Navigator tools for international shipping",
+    "story": "nr67a5e2"
+   }
+  ],
+  "d": "2026-12-10",
+  "story": "a197cffc2e37f",
+  "url": "https://markets.businessinsider.com/news-release/2026/12/10/3419648/0/en/passport-global-a-global-e-company-extends-its-capabilities-and-footprint-to-the-uk-and-eu-with-acquisition-of-uk-based-cross-border-delivery-company-starlinks-global-7sjnlu",
+  "srcs": [
+   {
+    "src": "Business Insider",
+    "url": "https://markets.businessinsider.com/news-release/2026/12/10/3419648/0/en/passport-global-a-global-e-company-extends-its-capabilities-and-footprint-to-the-uk-and-eu-with-acquisition-of-uk-based-cross-border-delivery-company-starlinks-global-7sjnlu"
+   }
+  ],
+  "checked": "2026-12-10",
+  "updates": [
+   {
+    "d": "2026-12-10",
+    "t": "Global-e's Passport Global agrees to buy UK cross-border carrier Starlinks Global",
+    "story": "a197cffc2e37f"
+   }
+  ]
+ },
+ {
   "title": "Austrian Post buys 90% of Seven Senders",
   "buyer": "Austrian Post",
   "target": "Seven Senders",
@@ -477,6 +572,11 @@
     "d": "2026-12-10",
     "t": "FedEx and Advent each hold 37% of InPost after buyout",
     "story": "af49403c5a9cc"
+   },
+   {
+    "d": "2026-12-10",
+    "t": "FedEx and Advent each hold 37% of InPost after buyout",
+    "story": "af49403c5a9cc"
    }
   ],
   "srcs": [
@@ -515,12 +615,16 @@
    {
     "src": "Leaders League",
     "url": "https://www.leadersleague.com/fr/actualites/fedex-inpost-parcel-force"
+   },
+   {
+    "src": "Leaders League",
+    "url": "https://www.leadersleague.com/en/news/fedex-inpost-parcel-force"
    }
   ],
   "checked": "2026-12-10",
   "d": "2026-12-10",
   "closed": "2026-09-30",
-  "latest": "Closed in November 2026 per earlier coverage; FedEx and Advent hold 37% each, Leaders League said Dec. 10, 2026."
+  "latest": "Leaders League reported the deal closed with a 37%/37%/16%/10% ownership split on Dec. 10, 2026."
  },
  {
   "title": "GLS Group and Geopost form German parcel joint venture",

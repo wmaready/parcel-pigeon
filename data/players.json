@@ -4790,6 +4790,22 @@
    "auto": true,
    "added": "2026-12-10",
    "story": "a97e2983c8518"
+  },
+  {
+   "id": "starlinksgloba",
+   "n": "Starlinks Global",
+   "realm": "global",
+   "own": null,
+   "tk": null,
+   "parent": null,
+   "hq": "United Kingdom",
+   "yr": "2022",
+   "s": "UK-based asset-light cross-border logistics provider founded in 2022, led by Beth Chapman.",
+   "al": [],
+   "src": "https://markets.businessinsider.com/news-release/2026/12/10/3419648/0/en/passport-global-a-global-e-company-extends-its-capabilities-and-footprint-to-the-uk-and-eu-with-acquisition-of-uk-based-cross-border-delivery-company-starlinks-global-7sjnlu",
+   "auto": true,
+   "added": "2026-12-10",
+   "story": "a197cffc2e37f"
   }
  ],
  "edges": [
@@ -8176,6 +8192,51 @@
    "t": "Austrian Post buys 90% of Seven Senders",
    "url": "https://postandparcel.info/163526/news/e-commerce/austrian-post-strengthens-its-european-cross-border-e-commerce-network-with-major-acquisition/",
    "story": "a97e2983c8518"
+  },
+  {
+   "a": "ar",
+   "b": "inpost",
+   "k": "owns",
+   "y": "2026",
+   "t": "Brzoska's A&R retains 16% of InPost",
+   "url": "https://www.leadersleague.com/en/news/fedex-inpost-parcel-force",
+   "story": "afff04b257f91"
+  },
+  {
+   "a": "ppf",
+   "b": "inpost",
+   "k": "owns",
+   "y": "2026",
+   "t": "PPF Group keeps 10% of InPost after cutting its stake",
+   "url": "https://www.leadersleague.com/en/news/fedex-inpost-parcel-force",
+   "story": "afff04b257f91"
+  },
+  {
+   "a": "globaleonlinel",
+   "b": "passportglobal",
+   "k": "owns",
+   "y": "2026",
+   "t": "Global-e owns Passport Global",
+   "url": "https://markets.businessinsider.com/news-release/2026/12/10/3419648/0/en/passport-global-a-global-e-company-extends-its-capabilities-and-footprint-to-the-uk-and-eu-with-acquisition-of-uk-based-cross-border-delivery-company-starlinks-global-7sjnlu",
+   "story": "a197cffc2e37f"
+  },
+  {
+   "a": "globaleonlinel",
+   "b": "starlinksgloba",
+   "k": "acquired",
+   "y": "2026",
+   "t": "Global-e's Passport Global buys Starlinks Global",
+   "url": "https://markets.businessinsider.com/news-release/2026/12/10/3419648/0/en/passport-global-a-global-e-company-extends-its-capabilities-and-footprint-to-the-uk-and-eu-with-acquisition-of-uk-based-cross-border-delivery-company-starlinks-global-7sjnlu",
+   "story": "a197cffc2e37f"
+  },
+  {
+   "a": "indiapostdepar",
+   "b": "dhlexpress",
+   "k": "partner",
+   "y": "2026",
+   "t": "India Post and DHL launch Global Express international shipping service",
+   "url": "https://retailnews.asia/india-post-and-dhl-launch-global-express-shipping-across-12-export-markets",
+   "story": "a4e84b36e97a0"
   }
  ],
  "moves": [
