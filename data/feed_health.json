@@ -60,7 +60,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-11",
-  "entries": 97,
+  "entries": 95,
   "last_ok": "2026-12-11"
  },
  "Wire: Business Wire": {
@@ -73,16 +73,16 @@
  },
  "Wire: GlobeNewswire": {
   "direct": false,
-  "err": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aglobenewswire.com%20UPS%20OR%20",
-  "fails": 1,
+  "err": null,
+  "fails": 0,
   "last_try": "2026-12-11",
   "entries": 100,
   "last_ok": "2026-12-11"
  },
  "Newsroom: UPS": {
   "direct": false,
-  "err": null,
-  "fails": 0,
+  "err": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aabout.ups.com%20when%3A7d&hl=en",
+  "fails": 1,
   "last_try": "2026-12-11",
   "entries": 4,
   "last_ok": "2026-12-11"
