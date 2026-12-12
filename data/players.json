@@ -4897,6 +4897,117 @@
    ],
    "enriched": "2026-12-12",
    "pending": false
+  },
+  {
+   "id": "tempaidcorpora",
+   "n": "Tempaid Corporation",
+   "realm": "cold",
+   "own": "sub",
+   "tk": null,
+   "parent": "eutecma",
+   "hq": "Mississauga, ON, Canada",
+   "yr": null,
+   "s": "Tempaid develops and manufactures validated, pre-qualified temperature-controlled packaging for pharmaceutical, life sciences and healthcare shipments, including SpeedyPac mailers and SteadyPac thermal shippers for parcel and last-mile delivery.",
+   "al": [
+    "Temp Aid",
+    "TempAid",
+    "TempAid Cold Chain Packaging"
+   ],
+   "src": "https://eutecma.com/en/eutecma-acquires-tempaid-creating-a-cold-chain-packaging-business-that-spans-pallet-to-parcel-across-europe-north-america-and-asia/",
+   "auto": true,
+   "added": "2026-12-12",
+   "from": "discover",
+   "site": "tempaid.com",
+   "geo": [
+    -79.644,
+    43.589
+   ],
+   "srcs": [
+    "https://eutecma.com/en/eutecma-acquires-tempaid-creating-a-cold-chain-packaging-business-that-spans-pallet-to-parcel-across-europe-north-america-and-asia/",
+    "https://finance.yahoo.com/healthcare/articles/eutecma-acquires-tempaid-creating-cold-120000515.html",
+    "https://tempaid.com/about"
+   ],
+   "enriched": "2026-12-12",
+   "pending": false
+  },
+  {
+   "id": "tive",
+   "n": "Tive",
+   "realm": "cold",
+   "own": "private",
+   "tk": null,
+   "parent": null,
+   "hq": "Boston, MA, USA",
+   "yr": "2015",
+   "s": "Tive makes cellular multi-sensor trackers and a cloud platform that monitor the location and condition (temperature, humidity, shock, light) of in-transit shipments, with optional 24/7 live monitoring.",
+   "al": [
+    "Tive Inc",
+    "Tive, Inc."
+   ],
+   "src": "https://finance.yahoo.com/news/tive-secures-40-million-series-140000031.html",
+   "auto": true,
+   "added": "2026-12-12",
+   "from": "discover",
+   "site": "tive.com",
+   "geo": [
+    -71.059,
+    42.36
+   ],
+   "srcs": [
+    "https://finance.yahoo.com/news/tive-secures-40-million-series-140000031.html",
+    "https://www.benzinga.com/news/earnings/22/04/26567810/tive-raises-54-million-to-expand-shipment-tracker-sales-globally",
+    "https://pitchbook.com/profiles/company/168420-25"
+   ],
+   "enriched": "2026-12-12",
+   "pending": false
+  },
+  {
+   "id": "controlant",
+   "n": "Controlant",
+   "realm": "cold",
+   "own": "private",
+   "tk": null,
+   "parent": null,
+   "hq": "Kópavogur, Iceland",
+   "yr": "2007",
+   "s": "Controlant provides reusable IoT data loggers and a cloud platform for real-time temperature and location monitoring of pharmaceutical shipments, and sells it to pharma manufacturers and logistics providers.",
+   "al": [
+    "Controlant Global",
+    "Controlant hf."
+   ],
+   "src": "https://www.controlant.com/partnerships",
+   "auto": true,
+   "added": "2026-12-12",
+   "from": "discover",
+   "site": "controlant.com",
+   "geo": [
+    -21.913,
+    64.112
+   ],
+   "srcs": [
+    "https://www.controlant.com/partnerships",
+    "https://www.nextgov.com/emerging-tech/2020/12/army-issues-25m-sole-source-contract-monitor-covid-19-vaccine-temperatures/170708/",
+    "https://www.cbinsights.com/company/controlant"
+   ],
+   "enriched": "2026-12-12",
+   "pending": false
+  },
+  {
+   "id": "droneaware",
+   "n": "DroneAware",
+   "realm": "auto",
+   "own": null,
+   "tk": null,
+   "parent": null,
+   "hq": null,
+   "yr": null,
+   "s": "Volunteer network of Remote ID receivers that detects drone flights.",
+   "al": [],
+   "src": "https://dronexl.co/2026/12/12/faa-drone-noise-complaints-nearly-triple-amazon-prime-air/",
+   "auto": true,
+   "pending": true,
+   "added": "2026-12-12",
+   "story": "aec0145e40869"
   }
  ],
  "edges": [
@@ -8310,6 +8421,69 @@
    "t": "eBay is a GOFO customer",
    "url": "https://www.cnbc.com/2026/12/11/why-retailers-are-turning-to-more-last-mile-delivery-companies.html",
    "story": "abe12528e47e8"
+  },
+  {
+   "a": "eutecma",
+   "b": "tempaidcorpora",
+   "k": "acquired",
+   "y": "2026",
+   "t": "eutecma acquired Tempaid (terms undisclosed)",
+   "url": "https://eutecma.com/en/eutecma-acquires-tempaid-creating-a-cold-chain-packaging-business-that-spans-pallet-to-parcel-across-europe-north-america-and-asia/",
+   "story": null
+  },
+  {
+   "a": "tive",
+   "b": "project44",
+   "k": "partner",
+   "y": "2022",
+   "t": "Open Visibility Network data partnership",
+   "url": "https://www.benzinga.com/news/earnings/22/04/26567810/tive-raises-54-million-to-expand-shipment-tracker-sales-globally",
+   "story": null
+  },
+  {
+   "a": "controlant",
+   "b": "envirotainer",
+   "k": "partner",
+   "y": "2022",
+   "t": "CryoSure -70°C shipments with live monitoring",
+   "url": "https://www.envirotainer.com/about-us/about-envirotainer/press-releases/2022/controlant/",
+   "story": null
+  },
+  {
+   "a": "controlant",
+   "b": "cencora",
+   "k": "partner",
+   "y": null,
+   "t": "Logistics partner using Controlant monitoring",
+   "url": "https://www.controlant.com/partnerships",
+   "story": null
+  },
+  {
+   "a": "controlant",
+   "b": "worldcourier",
+   "k": "partner",
+   "y": null,
+   "t": "World Courier (a Cencora company) listed as logistics partner",
+   "url": "https://www.controlant.com/partnerships",
+   "story": null
+  },
+  {
+   "a": "controlant",
+   "b": "kn",
+   "k": "partner",
+   "y": null,
+   "t": "Logistics partner using Controlant monitoring",
+   "url": "https://www.controlant.com/partnerships",
+   "story": null
+  },
+  {
+   "a": "controlant",
+   "b": "nipponexpress",
+   "k": "partner",
+   "y": null,
+   "t": "NX listed as logistics partner",
+   "url": "https://www.controlant.com/partnerships",
+   "story": null
   }
  ],
  "moves": [
@@ -8801,7 +8975,10 @@
   "starlinksgloba": "2026-12-11",
   "medspeed": "2026-12-11",
   "coldchaintechn": "2026-12-11",
-  "eutecma": "2026-12-12"
+  "eutecma": "2026-12-12",
+  "tempaidcorpora": "2026-12-12",
+  "tive": "2026-12-12",
+  "controlant": "2026-12-12"
  },
  "facts": {
   "ups": {
