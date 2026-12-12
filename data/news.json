@@ -1,5 +1,55 @@
 [
  {
+  "id": "w1f4f3e2375db",
+  "date": "2026-12-12",
+  "c": [
+   "FedEx"
+  ],
+  "title": "FedEx adds G20 Summit Miami service alert with possible pickup and delivery delays",
+  "sum": "FedEx added a new active service alert for the G20 Leaders' Summit in Miami-Dade County, FL. Regional transportation impacts are expected December 10-16, 2026, with the summit itself on December 14-15. FedEx says pickups and deliveries may be temporarily delayed by heavy traffic, road closures and increased security. The Middle East service update is unchanged.",
+  "plain": "Shippers and recipients in ZIP codes near Trump National Doral Miami and other summit event locations in Miami-Dade County may see temporary pickup and delivery delays. FedEx describes the impact as limited and localized.",
+  "imp": "watch",
+  "lvl": 1,
+  "cat": "Network & operations",
+  "act": "2026-12-10",
+  "inferred": null,
+  "detected": "2026-12-12",
+  "changes": [
+   {
+    "what": "New service alert: G20 Leaders' Summit in Miami, FL, with possible temporary pickup and delivery delays",
+    "before": null,
+    "after": "Possible temporary pickup and delivery delays in Miami-Dade County, FL from December 10 through December 16, 2026, due to heavy traffic, road closures and increased security",
+    "effective": "2026-12-10",
+    "who": "Shipments picked up or delivered in ZIP/postal codes near Trump National Doral Miami and other G20 Summit event locations in Miami-Dade County, FL",
+    "impact": "Temporary delays; FedEx says impacts are expected to be limited and localized. No delay length is given."
+   }
+  ],
+  "verdict": "service change",
+  "unknowns": [
+   "Specific affected ZIP codes are not listed",
+   "The length of any delay is not stated",
+   "Older version not on file"
+  ],
+  "dates": [],
+  "kind": "Alert",
+  "src": "FedEx Service alerts (spotted by Parcel Pigeon)",
+  "url": "https://www.fedex.com/en-us/service-alerts.html",
+  "srcs": [
+   {
+    "src": "FedEx Service alerts",
+    "url": "https://www.fedex.com/en-us/service-alerts.html"
+   }
+  ],
+  "auto": true,
+  "audit": {
+   "verdicts": "service change",
+   "dropped": 0,
+   "compared": []
+  },
+  "exclusive": true,
+  "primary": true
+ },
+ {
   "id": "a1a94ac316f52",
   "date": "2026-12-11",
   "c": [
