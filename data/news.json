@@ -1,5 +1,49 @@
 [
  {
+  "id": "a4339bfbe5722",
+  "date": "2026-12-12",
+  "c": [
+   "UPS"
+  ],
+  "cat": "Labor",
+  "kind": "Analysis",
+  "title": "UPS and Teamsters stake out early positions ahead of 2028 contract expiry",
+  "sum": "Yahoo Finance reported that UPS faces early friction with the Teamsters ahead of the 2028 expiry of their labor contract. Union leaders are preparing members for a possible strike if concerns over non-union labor use, automation and benefits are not addressed.",
+  "imp": "watch",
+  "lvl": 1,
+  "plain": "No change to rates or service now. The article describes early bargaining positions ahead of the contract's 2028 expiry.",
+  "why": "UPS's agreement with the Teamsters runs through 2028, and the issues raised (non-union labor, automation, benefits) bear on UPS's network and costs.",
+  "score": 6,
+  "tie": "In December 2026, a JPMorgan analyst said early rhetoric pointed to a contentious 2028 round with the Teamsters, similar to 2023, according to Yahoo Finance and WWD.",
+  "act": null,
+  "dates": [],
+  "added": "2026-12-12T03:33:00Z",
+  "src": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/united-parcel-ups-heads-early-011614285.html",
+  "srcs": [
+   {
+    "src": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/united-parcel-ups-heads-early-011614285.html"
+   }
+  ],
+  "auto": true,
+  "thread": "theme-ups-teamsters",
+  "upd": 22,
+  "new": "The article adds the union's specific concerns (non-union labor, automation, benefits) and its preparation of members for a possible strike; nothing changes for shippers' rates or service now.",
+  "syn": "Yahoo Finance reported that UPS is heading into early talks with the International Brotherhood of Teamsters, ahead of the 2028 expiry of their labor contract. According to the article, union leaders are preparing members for a possible strike if concerns over non-union labor use, automation and benefits are not addressed. The article says management and the union are expected to outline initial bargaining priorities well before the current agreement ends. It frames the issue as a trade-off between UPS's automation plans and labor costs.",
+  "aff": [
+   {
+    "who": "UPS",
+    "what": "Faces union demands on non-union labor, automation and benefits ahead of the 2028 contract expiry, per Yahoo Finance."
+   },
+   {
+    "who": "Shippers",
+    "what": "No change to rates or service now; the current agreement runs through 2028."
+   }
+  ],
+  "exclusive": true
+ },
+ {
   "id": "w1f4f3e2375db",
   "date": "2026-12-12",
   "c": [
@@ -145,6 +189,102 @@
    }
   ],
   "edge": true
+ },
+ {
+  "id": "a3b1d687d430a",
+  "date": "2026-12-11",
+  "c": [
+   "Amazon"
+  ],
+  "cat": "Drones & robots",
+  "kind": "News",
+  "title": "Amazon plans second Tampa-area drone hub as Walmart, Wing launch",
+  "sum": "Amazon has identified a second Hillsborough County warehouse, at 8727 Harney Road near Temple Terrace, for drone deliveries, according to FAA records. Walmart began drone deliveries with Wing from three Tampa Bay stores on Wednesday. Amazon has not publicly confirmed a launch date for the Harney Road site.",
+  "imp": "watch",
+  "lvl": 1,
+  "plain": "No change to carrier rates or service. Amazon drone delivery could reach more Hillsborough County customers if the Harney Road site launches, with no date confirmed.",
+  "why": "Amazon and Walmart are both expanding drone delivery in the Tampa market, with Amazon's second site potentially reaching an area of more than 460,000 residents.",
+  "score": 4,
+  "tie": "Amazon's Prime Air expansion has also drawn local scrutiny in December 2026, including its withdrawal of the Winfield, Illinois zoning case on Dec. 10 and its Nampa, Idaho flight-path changes.",
+  "act": null,
+  "dates": [],
+  "added": "2026-12-12T03:34:03Z",
+  "src": "TBBW",
+  "url": "https://tbbwmag.com/2026/12/11/tampa-drone-delivery/",
+  "srcs": [
+   {
+    "src": "TBBW",
+    "url": "https://tbbwmag.com/2026/12/11/tampa-drone-delivery/"
+   }
+  ],
+  "auto": true,
+  "thread": "drone-delivery",
+  "upd": 40,
+  "new": "The new item covers Amazon's planned second Hillsborough County site and Walmart and Wing's Tampa Bay launch, rather than local objections; for shippers it means more drone delivery options in Tampa, with no rate change.",
+  "syn": "Amazon has identified a second Hillsborough County warehouse for drone deliveries, at 8727 Harney Road near Temple Terrace, according to federal aviation records. The site could reach an area with more than 460,000 residents, and Amazon has not publicly confirmed a launch date. Walmart, working with Alphabet-owned Wing, began drone deliveries Wednesday from three Tampa Bay stores and expects a fourth, in Tarpon Springs, in the coming weeks. The FAA completed its environmental review of Amazon's proposed operation on June 1.",
+  "aff": [
+   {
+    "who": "Temple Terrace-area customers",
+    "what": "Amazon's Harney Road site could reach an area with more than 460,000 residents; no launch date confirmed."
+   },
+   {
+    "who": "Amazon Prime members",
+    "what": "Drone delivery costs $2.99 on orders below $50 and is free on qualifying purchases of at least $50."
+   },
+   {
+    "who": "Walmart customers in Tampa Bay",
+    "what": "Drone delivery began Wednesday at three stores, in as little as 30 minutes; a fourth store is expected soon."
+   }
+  ],
+  "edge": true,
+  "exclusive": true
+ },
+ {
+  "id": "a51b59ce0f2b7",
+  "date": "2026-12-11",
+  "c": [
+   "Regional"
+  ],
+  "cat": "Drones & robots",
+  "kind": "News",
+  "title": "Serve Robotics to connect 1,700 delivery robots to T-Mobile network",
+  "sum": "Serve Robotics and T-Mobile announced a multi-year partnership on December 11, 2026, under which an initial 1,700 Serve delivery robots will connect to T-Mobile's network. The companies will also jointly develop and test physical AI capabilities, including remote operations and network-aware fleet management.",
+  "imp": "info",
+  "lvl": 1,
+  "plain": "No change to rates or service for parcel shippers. The partnership covers connectivity and AI development for Serve's sidewalk delivery robots.",
+  "why": "Serve's 1,700 robots serve DoorDash, Uber Eats and Grubhub deliveries, and the deal targets fewer human interventions and faster entry into new markets.",
+  "score": 4,
+  "tie": null,
+  "act": null,
+  "dates": [],
+  "added": "2026-12-12T03:34:14Z",
+  "src": "Unite.AI",
+  "url": "https://www.unite.ai/serve-robotics-to-connect-1-700-robots-to-t-mobiles-5g-network/",
+  "srcs": [
+   {
+    "src": "Unite.AI",
+    "url": "https://www.unite.ai/serve-robotics-to-connect-1-700-robots-to-t-mobiles-5g-network/"
+   }
+  ],
+  "auto": true,
+  "ann": "2026-12-11",
+  "syn": "Serve Robotics and T-Mobile announced a multi-year partnership on December 11, 2026. An initial 1,700 Serve autonomous delivery robots will connect to T-Mobile's network, supporting Serve's work with DoorDash, Uber Eats and Grubhub. The companies will jointly develop and test remote operations, AI-powered virtual supervision meant to reduce human intervention, and network-aware navigation and fleet management. Serve reported a 45% decrease in visual perception latency in testing with edge processing, with accuracy unchanged.",
+  "aff": [
+   {
+    "who": "Serve delivery platform partners",
+    "what": "1,700 Serve robots to connect to T-Mobile's network; the robots support DoorDash, Uber Eats and Grubhub."
+   },
+   {
+    "who": "Serve's merchant and platform partners",
+    "what": "The companies say the agreement can help them reach new markets faster and add conversational interactions at delivery."
+   },
+   {
+    "who": "Shippers",
+    "what": "No change to rates or service."
+   }
+  ],
+  "edge": true,
+  "exclusive": true
  },
  {
   "id": "a8430168ac684",
@@ -443,6 +583,58 @@
   ],
   "edge": true,
   "exclusive": true
+ },
+ {
+  "id": "a1c1e55187159",
+  "date": "2026-12-10",
+  "c": [
+   "Amazon"
+  ],
+  "cat": "Regulation & trade",
+  "kind": "News",
+  "title": "NYC reaches deal on Amazon delivery rules; Amazon warns of higher costs",
+  "sum": "ABC7 New York reported on Dec. 10, 2026 that New York City reached a deal on regulations for Amazon deliveries, and that Amazon warned of higher costs. The article gives no terms. Earlier coverage describes a revised Delivery Protection Act that the City Council has scheduled for a vote.",
+  "imp": "watch",
+  "lvl": 1,
+  "plain": "No rate or service change has taken effect. The City Council has scheduled a vote on the revised bill, and Amazon has warned of higher costs.",
+  "why": "The rules would govern how Amazon runs last-mile delivery in New York City, and Amazon has warned of higher costs.",
+  "score": 7,
+  "tie": "The report follows December 2026 coverage of a revised Delivery Protection Act that drops the requirement that Amazon hire drivers directly.",
+  "act": null,
+  "dates": [],
+  "added": "2026-12-12T03:32:17Z",
+  "src": "Seeking Alpha",
+  "url": "https://seekingalpha.com/news/4681043-mamdani-nyc-council-reach-deal-on-bill-to-regulate-amazon-delivery-services-report",
+  "srcs": [
+   {
+    "src": "Seeking Alpha",
+    "url": "https://seekingalpha.com/news/4681043-mamdani-nyc-council-reach-deal-on-bill-to-regulate-amazon-delivery-services-report"
+   },
+   {
+    "src": "ABC7 New York",
+    "url": "https://abc7ny.com/videoClip/20142414/?userab=abcn_article_nfy_v2-691*v2_model_enabled-3729%2Cotv_web_content_rec-539*variant_c_trending-2268%2Cotv_web_topic-580*variant_b_topic_redesign-2509%2Cfollow_abcnews_otv_on_google-654*variant_b_share_drop_down-3495%2Cotv_search_page_design_unification-546*variant_b_search_redesign-2300%2Cfollow_otv_on_google-683*variant_c_share_plus_google_button-3662%2Cotv_web_live-581*variant_b_live_redesign-2511%2Cotv_web_content_rec_v2-703*variant_b_content_recs-3789%2Cotvlink_abcnnav-576*variant_c_localnews-3316%2Cabcn_verts_article_entry-747*variant_a_control-3997%2Cabcn_verts_temporal_ctx-749*variant_a_control-4003%2Cabcn_verts_carousel_pos-746*variant_c_highest-4045%2Cabcn_verts_duration_badge-748*variant_a_control-4000"
+   }
+  ],
+  "auto": true,
+  "ann": "2026-12-10",
+  "thread": "last-mile-facility-legislation",
+  "upd": 22,
+  "new": "ABC7 reports the city reached a deal on Amazon delivery regulations while Amazon warns of higher costs; no terms are given and nothing yet changes for shippers.",
+  "syn": "New York City reached a deal on regulations for Amazon deliveries, ABC7 New York reported on Dec. 10, 2026. The report also said Amazon warned of higher costs. The article carries no terms, but earlier coverage says the revised Delivery Protection Act keeps a license requirement for large last-mile facility operators. According to FreightWaves, it drops the bans on independent contractors and the requirement to hire delivery workers. The City Council has scheduled a vote.",
+  "aff": [
+   {
+    "who": "Amazon last-mile operations in New York City",
+    "what": "Revised bill keeps a license requirement for large last-mile facility operators, per FreightWaves."
+   },
+   {
+    "who": "Delivery costs",
+    "what": "Amazon warned of higher costs; it has previously cited a surcharge of up to $5 per order."
+   },
+   {
+    "who": "Third-party couriers",
+    "what": "Revised bill drops the bans on independent contractors, per FreightWaves."
+   }
+  ]
  },
  {
   "id": "a2693884747bf",
@@ -807,6 +999,104 @@
   "exclusive": true
  },
  {
+  "id": "acc07113791c6",
+  "date": "2026-12-10",
+  "c": [
+   "Regional"
+  ],
+  "cat": "Drones & robots",
+  "kind": "News",
+  "title": "Hyprlabs unveils Roobot delivery robot, says no customer delivery fee",
+  "sum": "Hyprlabs, founded by former Zoox CEO Tim Kentley-Klay, showed its Roobot delivery robot at San Francisco's Ferry Building. The company said restaurants pay a flat 10% platform fee, customers pay no delivery fee, and each delivery costs it about 20 cents. A pilot in an undisclosed U.S. city is planned for next year.",
+  "imp": "info",
+  "lvl": 1,
+  "plain": "No change to rates or service now. Roobot is not yet on public roads, and a pilot in an undisclosed U.S. city is planned for next year.",
+  "why": "A new entrant in sidewalk and road delivery robots says it will charge customers no delivery fee, with restaurants paying a flat 10% platform fee.",
+  "score": 4,
+  "tie": null,
+  "act": null,
+  "dates": [],
+  "added": "2026-12-12T03:33:32Z",
+  "src": "TechCrunch",
+  "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+  "srcs": [
+   {
+    "src": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
+   }
+  ],
+  "auto": true,
+  "ann": "2026-12-10",
+  "syn": "Hyprlabs, the startup founded by former Zoox CEO and co-founder Tim Kentley-Klay, publicly showed Roobot, a delivery robot, at San Francisco's Ferry Building, according to TechCrunch. Hyprlabs said restaurants pay a flat 10% platform fee, customers pay no delivery fee, and each delivery costs the company about 20 cents. The company is assembling another 40 units in Cologne, Germany, for a pilot it plans to announce next year in a U.S. city it has not named.",
+  "aff": [
+   {
+    "who": "Restaurants",
+    "what": "Pay a flat 10% platform fee, according to Hyprlabs."
+   },
+   {
+    "who": "Customers",
+    "what": "Pay no delivery fee for Roobot deliveries, Hyprlabs said; tips go to restaurant staff."
+   },
+   {
+    "who": "Delivery robot market",
+    "what": "Roobot joins Serve Robotics, Starship and DoorDash; Hyprlabs plans a pilot next year with 40 more units."
+   }
+  ],
+  "edge": true,
+  "exclusive": true
+ },
+ {
+  "id": "ad9d49f56dc1b",
+  "date": "2026-12-10",
+  "c": [
+   "Amazon"
+  ],
+  "cat": "Network & operations",
+  "kind": "News",
+  "title": "Amazon plans to double India rail parcel volume over three years",
+  "sum": "Amazon said on Thursday it signed an MoU with Indian Railways to expand its rail-based logistics network from 100 cities to nearly 200, which it expects to double the volume of packages moved by rail over three years. It also set a target to facilitate 10% of India's annual textile and apparel retail exports by 2030 and partnered with NSDC to train 300,000 people.",
+  "imp": "info",
+  "lvl": 1,
+  "plain": "No change to rates or service is stated. Amazon plans to extend rail parcel transport to nearly 200 Indian cities over the next three years.",
+  "why": "Amazon's India rail network would grow from 100 to nearly 200 cities, adding capacity for e-commerce parcels in the Northeast and Jammu and Kashmir.",
+  "score": 5,
+  "tie": null,
+  "act": null,
+  "dates": [],
+  "added": "2026-12-12T03:33:22Z",
+  "src": "Business Standard",
+  "url": "https://www.business-standard.com/companies/news/amazon-to-skill-300-000-in-ai-double-rail-parcel-volumes-over-three-years-126121000687_1.html",
+  "srcs": [
+   {
+    "src": "Business Standard",
+    "url": "https://www.business-standard.com/companies/news/amazon-to-skill-300-000-in-ai-double-rail-parcel-volumes-over-three-years-126121000687_1.html"
+   }
+  ],
+  "auto": true,
+  "ann": "2026-12-10",
+  "syn": "Amazon said on Thursday that it signed a memorandum of understanding with Indian Railways to expand its rail logistics network from 100 cities to nearly 200, which it expects to double rail parcel volumes over three years. The network will add Jammu and Kashmir, Aizawl, Silchar and Agartala, and Amazon plans dedicated rail sort centres at select Amrit Bharat stations and along the Dedicated Freight Corridor. The company also set a target to facilitate 10% of India's annual textile and apparel retail exports by 2030 and said it will train 300,000 people with NSDC. The announcements follow its plan to invest $48 billion in India between 2026 and 2030.",
+  "aff": [
+   {
+    "who": "Amazon India rail network",
+    "what": "Expands from 100 cities to nearly 200, doubling rail parcel volume over three years."
+   },
+   {
+    "who": "Northeast and Jammu and Kashmir",
+    "what": "Jammu and Kashmir, Aizawl, Silchar and Agartala join the rail network."
+   },
+   {
+    "who": "Sellers on Amazon India",
+    "what": "Seller Assistant Workflows automate orders, price tracking and account health monitoring."
+   },
+   {
+    "who": "Indian textile and apparel exporters",
+    "what": "Amazon targets 10% of annual retail exports in the sector by 2030."
+   }
+  ],
+  "edge": true,
+  "exclusive": true
+ },
+ {
   "id": "ae41c2e4fc092",
   "date": "2026-12-10",
   "c": [
@@ -1000,7 +1290,7 @@
    }
   ],
   "exclusive": true,
-  "tried": "2026-12-11",
+  "tried": "2026-12-12",
   "unconf": true
  },
  {
@@ -1189,7 +1479,7 @@
    }
   ],
   "exclusive": true,
-  "tried": "2026-12-11",
+  "tried": "2026-12-12",
   "unconf": true
  },
  {
@@ -1439,7 +1729,7 @@
   ],
   "edge": true,
   "exclusive": true,
-  "tried": "2026-12-11",
+  "tried": "2026-12-12",
   "unconf": true
  },
  {
@@ -1487,7 +1777,7 @@
    }
   ],
   "exclusive": true,
-  "tried": "2026-12-11",
+  "tried": "2026-12-12",
   "unconf": true
  },
  {
@@ -2029,7 +2319,7 @@
   ],
   "edge": true,
   "exclusive": true,
-  "tried": "2026-12-11",
+  "tried": "2026-12-12",
   "unconf": true
  },
  {
@@ -5513,6 +5803,53 @@
    }
   ],
   "exclusive": true
+ },
+ {
+  "id": "a2741a84f91df",
+  "date": "2026-12-01",
+  "c": [
+   "Amazon"
+  ],
+  "cat": "Regulation & trade",
+  "kind": "News",
+  "title": "Westborough sets Jan. 7 town meeting vote on drone ban",
+  "sum": "Westborough, Massachusetts, voters will decide on Jan. 7, 2027, at a special town meeting whether to ban drones through the town's zoning, according to MassLive via Yahoo. The select board scheduled the meeting on Dec. 1 after Mass. Blue Skies collected over 300 signatures. Amazon dropped its Prime Air proposal for the town in October.",
+  "imp": "watch",
+  "lvl": 1,
+  "plain": "No change to rates or service. A town vote on Jan. 7, 2027 could bar drone operations in Westborough, where Amazon dropped its Prime Air proposal.",
+  "why": "A local zoning ban on drones would bar drone delivery in a town that Amazon had planned to serve from its Otis St. distribution center.",
+  "score": 4,
+  "tie": null,
+  "act": null,
+  "dates": [],
+  "added": "2026-12-12T03:34:25Z",
+  "src": "Yahoo",
+  "url": "https://www.yahoo.com/news/us/articles/westborough-residents-pushed-back-amazons-174559350.html",
+  "srcs": [
+   {
+    "src": "Yahoo",
+    "url": "https://www.yahoo.com/news/us/articles/westborough-residents-pushed-back-amazons-174559350.html"
+   }
+  ],
+  "auto": true,
+  "ann": "2026-12-01",
+  "thread": "drone-delivery",
+  "upd": 41,
+  "new": "Westborough voters will decide on Jan. 7, 2027 whether to ban drones outright, even after Amazon dropped its plan there; no change to shipper rates or service.",
+  "syn": "Westborough, Massachusetts, will hold a special town meeting on Jan. 7, 2027, to vote on banning drones through its zoning. The select board scheduled it on Dec. 1 after resident group Mass. Blue Skies gathered over 300 signatures. Amazon had planned to launch Prime Air drones from its distribution center at 64 Otis St. but dropped the proposal in October. The vote shows local opposition continuing after a drone delivery plan was withdrawn.",
+  "aff": [
+   {
+    "who": "Amazon Prime Air",
+    "what": "Drone operations could be barred in Westborough zoning if voters approve the article on Jan. 7, 2027."
+   },
+   {
+    "who": "Westborough residents",
+    "what": "Voters will decide on a ban or a permit-limited approach at the Jan. 7, 2027 special town meeting."
+   }
+  ],
+  "edge": true,
+  "exclusive": true,
+  "unconf": true
  },
  {
   "id": "a2ae19d99a61e",
@@ -13124,331 +13461,6 @@
    }
   ],
   "exclusive": true
- },
- {
-  "id": "a0ef7c3f1b1ff",
-  "date": "2026-11-12",
-  "c": [
-   "USPS"
-  ],
-  "cat": "Pricing & GRI",
-  "kind": "News",
-  "title": "USPS 11% fuel surcharge to replace 8% charge on Jan. 17, pending review",
-  "sum": "The Postal Service filed its 2027 shipping prices with the Postal Regulatory Commission on Nov. 12, according to CNY News. The 8% transportation charge that began in April would become a permanent 11% fuel surcharge from Jan. 17, 2027, alongside an average 5.9% base price increase on four domestic services.",
-  "imp": "up",
-  "lvl": 3,
-  "plain": "From Jan. 17, 2027, pending Postal Regulatory Commission review, domestic Priority Mail, Priority Mail Express, USPS Ground Advantage and Parcel Select shippers would pay an 11% fuel surcharge in place of the 8% charge, on base prices that rise an average of 5.9%.",
-  "why": "Domestic Priority Mail, Priority Mail Express, USPS Ground Advantage and Parcel Select shippers face a higher fuel charge and higher base prices from Jan. 17.",
-  "score": 6,
-  "tie": "USPS said in October 2026 it would add a fuel surcharge in January 2027, and the Nov. 12 filing set the surcharge at 11%.",
-  "act": "2027-01-17",
-  "dates": [
-   {
-    "d": "2027-01-17",
-    "w": "USPS 11% fuel surcharge replaces 8% charge on four services",
-    "imp": "up",
-    "fx": null
-   },
-   {
-    "d": "2027-01-17",
-    "w": "USPS base prices up avg 5.9% on four domestic services",
-    "imp": "up",
-    "fx": {
-     "t": "gri",
-     "car": "USPS",
-     "pct": 5.9
-    }
-   }
-  ],
-  "added": "2026-11-16T12:50:54Z",
-  "src": "CNY News",
-  "url": "https://cnynews.com/ixp/498/p/usps-fuel-surcharge-2027-new-york/",
-  "srcs": [
-   {
-    "src": "CNY News",
-    "url": "https://cnynews.com/ixp/498/p/usps-fuel-surcharge-2027-new-york/"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-12",
-  "new": "CNY News adds that the 11% replaces the 8% charge, that international rates rise an average of 7.9% without the surcharge, that USPS cited a $225 million rise in transportation costs and will revisit the 11% in July 2027, and that the October holiday prices run until Jan. 17.",
-  "syn": "CNY News reports that the Postal Service filed its 2027 shipping prices with the Postal Regulatory Commission on Nov. 12. The 8% transportation charge in place since April would become a permanent fuel surcharge of 11%, replacing the 8% rather than adding to it, from Jan. 17, 2027. Base prices for Priority Mail, Priority Mail Express, USPS Ground Advantage and Parcel Select would rise an average of 5.9%, and international rates an average of 7.9%. The Postal Service said higher fuel prices raised its transportation costs by $225 million in the 12 months ending Sept. 30.",
-  "aff": [
-   {
-    "who": "Priority Mail, Express, Ground Advantage and Parcel Select s",
-    "what": "Base prices up an average of 5.9% and fuel surcharge up from 8% to 11%, from Jan. 17, 2027, pending PRC review."
-   },
-   {
-    "who": "International shippers",
-    "what": "Rates rise an average of 7.9%; the fuel surcharge does not apply to international packages for now."
-   },
-   {
-    "who": "Holiday shipping prices",
-    "what": "Temporary prices that started in October remain in effect until Jan. 17."
-   },
-   {
-    "who": "Forever stamp users",
-    "what": "The filing covers shipping services only; the 82-cent Forever stamp is not going up in January."
-   }
-  ],
-  "exclusive": true,
-  "tried": "2026-11-21",
-  "unconf": true
- },
- {
-  "id": "a2f060c358424",
-  "date": "2026-11-12",
-  "c": [
-   "FedEx"
-  ],
-  "cat": "Fuel",
-  "kind": "News",
-  "title": "FedEx fuel surcharge at 30.5% as holiday shipping costs draw attention",
-  "sum": "TheStreet reported on Nov. 12, 2026 that FedEx's fuel surcharge stands at 30.5%. The outlet said a new shipping-cost calculation could still raise costs for American shoppers even though gasoline prices are falling.",
-  "imp": "info",
-  "lvl": 2,
-  "plain": "TheStreet reports a 30.5% FedEx fuel surcharge and a new shipping-cost calculation that could raise costs.",
-  "why": "A 30.5% FedEx fuel surcharge applies to shipping costs during the holiday season, per TheStreet.",
-  "score": 6,
-  "tie": null,
-  "act": null,
-  "dates": [],
-  "added": "2026-11-13T12:18:14Z",
-  "src": "TheStreet",
-  "url": "https://www.thestreet.com/economy/fedexs-30-5-fuel-surcharge-comes-with-a-holiday-surprise",
-  "srcs": [
-   {
-    "src": "TheStreet",
-    "url": "https://www.thestreet.com/economy/fedexs-30-5-fuel-surcharge-comes-with-a-holiday-surprise"
-   }
-  ],
-  "auto": true,
-  "thread": "fedex-fuel-surcharge",
-  "syn": "TheStreet reported on Nov. 12, 2026 that FedEx's fuel surcharge is 30.5%. It said a new shipping-cost calculation could still raise costs for American shoppers even as gasoline prices fall. The headline and description point to holiday-season shipping costs. The article text available does not set out the calculation, the services covered or any effective date.",
-  "aff": [
-   {
-    "who": "FedEx shippers",
-    "what": "TheStreet cites a 30.5% fuel surcharge; the text provided does not specify which services it applies to."
-   },
-   {
-    "who": "Holiday-season shoppers",
-    "what": "TheStreet says a new shipping-cost calculation could raise costs despite falling gasoline prices."
-   }
-  ],
-  "exclusive": true,
-  "tried": "2026-11-21",
-  "unconf": true
- },
- {
-  "id": "a30e480c050e5",
-  "date": "2026-11-12",
-  "c": [
-   "Regional"
-  ],
-  "cat": "Drones & robots",
-  "kind": "News",
-  "title": "Wing picks Fort Worth for drone plant, plans tens of thousands a year",
-  "sum": "Wing, a subsidiary of Alphabet, chose North Texas as a base for its nationwide drone delivery expansion, CoStar reported on Nov. 12, 2026. The company plans to produce tens of thousands of aircraft annually at a Fort Worth facility, and the headline puts the Texas investment at $125 million.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "No change to rates or service. Wing's planned drone production in Fort Worth relates to its nationwide delivery expansion, and the sources give no dates for new delivery service.",
-  "why": "Wing plans tens of thousands of drones a year as it works with retailers such as Walmart on a nationwide drone delivery expansion.",
-  "score": 5,
-  "tie": null,
-  "act": null,
-  "dates": [],
-  "added": "2026-11-12T12:49:56Z",
-  "src": "CoStar",
-  "url": "https://www.costar.com/article/1856515732/alphabets-wing-picks-fort-worth-to-build-tens-of-thousands-of-delivery-drones",
-  "srcs": [
-   {
-    "src": "CoStar",
-    "url": "https://www.costar.com/article/1856515732/alphabets-wing-picks-fort-worth-to-build-tens-of-thousands-of-delivery-drones"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-12",
-  "new": "Wing's plan to manufacture tens of thousands of drones a year in Fort Worth adds a manufacturing build-out to the expansion by Amazon and Zipline; the sources give no new delivery dates or fees for shippers.",
-  "syn": "Wing, the drone delivery subsidiary of Alphabet, picked North Texas as a base for its nationwide drone delivery expansion, according to CoStar. The company plans to produce tens of thousands of aircraft annually at a Fort Worth facility, and CoStar's subhead gives the Texas investment as $125 million. CoStar said Wing is partnering with major retailers such as Walmart. The full article is behind a subscriber paywall, so further detail on timing and delivery locations is not available in the sources.",
-  "aff": [
-   {
-    "who": "Wing drone delivery",
-    "what": "Plans to build tens of thousands of drones a year at a Fort Worth facility, per CoStar."
-   },
-   {
-    "who": "Retail delivery partners",
-    "what": "Wing is partnering with major retailers such as Walmart, according to CoStar."
-   }
-  ]
- },
- {
-  "id": "a360100dbfe5d",
-  "date": "2026-11-12",
-  "c": [
-   "Amazon"
-  ],
-  "cat": "Drones & robots",
-  "kind": "News",
-  "title": "Amazon cites FAA wildlife review for Nampa drone hub; FAA index lists none",
-  "sum": "Amazon told Idaho News 6 that every Prime Air operation goes through an FAA environmental review that looks at wildlife, after a biologist said frequent drone flights could push birds out of Nampa, Idaho, neighborhoods. DroneXL reported that the FAA's public index of drone environmental reviews, last updated Nov. 9, listed no Idaho document when it checked on Nov. 12. Amazon told KTVB it is evaluating options for Nampa, including flight path changes.",
-  "imp": "watch",
-  "lvl": 1,
-  "plain": "No change to rates or service for parcel shippers. Amazon said it is evaluating changes to flight paths in Nampa to reduce the concentration of flights over certain areas.",
-  "why": "Amazon's Nampa drone hub draws resident complaints about noise and wildlife, and its 7.5-mile delivery radius covers residential areas.",
-  "score": 5,
-  "tie": "Amazon held a ribbon-cutting for Prime Air drone delivery at its Markham, Illinois, center in November 2026, as part of the same scale-up of drone sites.",
-  "act": null,
-  "dates": [],
-  "added": "2026-11-13T01:16:59Z",
-  "src": "DroneXL",
-  "url": "https://dronexl.co/2026/11/12/amazon-nampa-drones-birds-faa-wildlife-review/",
-  "srcs": [
-   {
-    "src": "DroneXL",
-    "url": "https://dronexl.co/2026/11/12/amazon-nampa-drones-birds-faa-wildlife-review/"
-   }
-  ],
-  "auto": true,
-  "new": "Amazon cited an FAA wildlife review for Nampa, but DroneXL found none on the FAA's public index, and Amazon said it is weighing flight path changes; no change to shipper rates or service is stated.",
-  "exclusive": true
- },
- {
-  "id": "a531bcaf173d6",
-  "date": "2026-11-12",
-  "c": [
-   "USPS"
-  ],
-  "cat": "Regulation & trade",
-  "kind": "News",
-  "title": "USPS proposes rule change on postage advances by resetting companies",
-  "sum": "The Postal Service proposed amending its Postage Evidencing Systems regulations to address days when a resetting company's advances exceed the daily average funds advanced amount it keeps on deposit. Comments are due by December 14, 2026, according to the Federal Register notice.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "No change to postage rates or service is stated. The proposal concerns how resetting companies handle advances against the deposit they hold with USPS.",
-  "why": "The rule covers how postage meter resetting companies advance postage funds to customers, a mechanism tied to metered postage.",
-  "score": 4,
-  "tie": null,
-  "act": null,
-  "dates": [],
-  "added": "2026-11-11T09:21:45Z",
-  "src": "Federal Register: USPS",
-  "url": "https://www.federalregister.gov/documents/2026/11/12/2026-23064/authorization-to-manufacture-and-distribute-postage-evidencing-systems",
-  "srcs": [
-   {
-    "src": "Federal Register: USPS",
-    "url": "https://www.federalregister.gov/documents/2026/11/12/2026-23064/authorization-to-manufacture-and-distribute-postage-evidencing-systems"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-12",
-  "syn": "The Postal Service published a proposed rule amending its Postage Evidencing Systems regulations. It says the current rules assume the deposit always covers amounts advanced and do not let a resetting company advance more than the deposit. USPS says operational realities make excess advances necessary on some days, and it calls an average daily balance rule a practical and fair way to handle them. Comments must be received by December 14, 2026.",
-  "aff": [
-   {
-    "who": "Resetting companies",
-    "what": "Proposed rule addresses days when advances to customers exceed the daily average funds advanced amount on deposit with USPS."
-   },
-   {
-    "who": "Commenters",
-    "what": "Comments must be received on or before December 14, 2026."
-   },
-   {
-    "who": "Postage customers",
-    "what": "The notice states no change to rates or service."
-   }
-  ],
-  "edge": true,
-  "exclusive": true
- },
- {
-  "id": "a80bb45640b64",
-  "date": "2026-11-12",
-  "c": [
-   "Industry"
-  ],
-  "cat": "Drones & robots",
-  "kind": "News",
-  "title": "GXO signs LOI for up to 1,000 Apptronik humanoid robots",
-  "sum": "GXO and Apptronik signed a letter of intent that could lead to a global rollout of up to 1,000 Apollo humanoid robots over the next four years, DC Velocity reported. The initial North American deployment would start in late 2027, under a Robotics-as-a-Service model.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "No change to rates or service. The rollout depends on trials meeting agreed performance, safety and operational targets.",
-  "why": "GXO, a contract logistics provider, plans to scale humanoid robots across its warehouse network, from trials to up to 1,000 units over four years.",
-  "score": 4,
-  "tie": "GXO began a proof-of-concept test of Apptronik's robots in 2024 and expanded it in 2026 from a Georgia DC to sites in North Carolina and Tennessee.",
-  "act": null,
-  "dates": [],
-  "added": "2026-11-12T18:28:14Z",
-  "src": "Forbes",
-  "url": "https://www.forbes.com/sites/johnkoetsier/2026/11/12/gxo-doubles-down-on-humanoids-with-plan-for-up-to-1000-apptronik-robots/",
-  "srcs": [
-   {
-    "src": "Forbes",
-    "url": "https://www.forbes.com/sites/johnkoetsier/2026/11/12/gxo-doubles-down-on-humanoids-with-plan-for-up-to-1000-apptronik-robots/"
-   },
-   {
-    "src": "DC Velocity",
-    "url": "https://www.dcvelocity.com/material-handling/robotics/gxo-could-deploy-1000-apptronik-humanoid-robots-over-four-years"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-12",
-  "syn": "Contract logistics provider GXO and robot maker Apptronik signed a letter of intent that could expand their humanoid robot work to up to 1,000 Apollo robots globally over the next four years, according to DC Velocity. Trials begin in 2027 across warehouse workflows including picking, case and tote movement, packing and sortation. The initial North American deployment would start in late 2027, under a Robotics-as-a-Service model, subject to meeting agreed KPIs.",
-  "aff": [
-   {
-    "who": "GXO warehouse operations",
-    "what": "Joint trials of Apollo robots begin in 2027 across picking, packing, tote movement and sortation."
-   },
-   {
-    "who": "North American sites",
-    "what": "Initial deployment of the robots would start in late 2027, per the letter of intent."
-   },
-   {
-    "who": "Shippers",
-    "what": "No change to rates or service."
-   }
-  ],
-  "edge": true
- },
- {
-  "id": "a88e5da2464bb",
-  "date": "2026-11-12",
-  "c": [
-   "Industry"
-  ],
-  "cat": "Drones & robots",
-  "kind": "News",
-  "title": "Walmart more than doubles planned Zipline drone delivery sites",
-  "sum": "Walmart is expanding its drone delivery plans with operator Zipline, more than doubling the number of planned sites, Retail Dive reported on Nov. 12, 2026. The retailer aims to offer rapid air delivery to customers nationwide over the next several years. Shoppers will see drone delivery as an option in the Walmart app or website if their address is within delivery range.",
-  "imp": "watch",
-  "lvl": 1,
-  "plain": "Walmart customers within range of a drone site will see drone delivery as an option in the Walmart app or website. No price changes are stated, and the rollout is planned over several years.",
-  "why": "Walmart's expansion with Zipline would extend drone delivery toward nationwide reach over several years, widening a retailer-run delivery option.",
-  "score": 6,
-  "tie": "Walmart said in an earlier announcement covered in November 2026 that it was adding 300 Zipline drone delivery sites under a new multi-year agreement.",
-  "act": null,
-  "dates": [],
-  "added": "2026-11-13T01:15:33Z",
-  "src": "Retail Dive",
-  "url": "https://www.retaildive.com/news/walmart-more-than-doubles-planned-drone-delivery-sites-zipline/874378/",
-  "srcs": [
-   {
-    "src": "Retail Dive",
-    "url": "https://www.retaildive.com/news/walmart-more-than-doubles-planned-drone-delivery-sites-zipline/874378/"
-   }
-  ],
-  "auto": true,
-  "new": "Retail Dive reports Walmart has more than doubled its planned Zipline drone sites, aiming for nationwide reach over several years; no pricing or service dates for shippers are stated.",
-  "syn": "Walmart is expanding its drone delivery plans with Zipline and has more than doubled the number of planned sites, according to Retail Dive on Nov. 12, 2026. The retailer wants rapid air delivery available to customers nationwide over the next several years. Customers will see drone delivery as an option in the Walmart app or website if their address is within range. The expansion follows Walmart's earlier agreement to add 300 Zipline sites.",
-  "aff": [
-   {
-    "who": "Walmart customers",
-    "what": "Drone delivery appears as an option in the app or website where the address is within delivery range."
-   },
-   {
-    "who": "Drone delivery market",
-    "what": "Walmart plans nationwide rapid air delivery with Zipline over the next several years."
-   }
-  ]
  },
  {
   "id": "a51635acddd06",
