@@ -1,5 +1,5 @@
 {
- "cursor": 73,
+ "cursor": 88,
  "docs": {
   "https://m.media-amazon.com/images/G/01/amazonshipping/Guides/US_Service_Guide.pdf": {
    "hash": "2b6d3ac0bc55",
@@ -2412,14 +2412,14 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 110626 - Postage Statement Draft Redlines.zip": {
    "n": "January 2027 Postage Statements Redlines",
-   "fails": 313,
+   "fails": 314,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-12"
   },
   "https://pe.usps.com/resources/PriceChange/July 2026 - 062626 - Final Postage Statements.zip": {
    "n": "July 2026 Postage Statements",
-   "fails": 313,
+   "fails": 314,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-12"
@@ -2513,7 +2513,7 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 11122026 - SKU Price Files - Piped.zip": {
    "n": "January 2027 Price Change - SKU Price Files - Pipe-Delimited",
-   "fails": 231,
+   "fails": 232,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-12"
@@ -2525,7 +2525,7 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 11122026 - Notice 123.zip": {
    "n": "January 2027 Price Files - CSV",
-   "fails": 231,
+   "fails": 232,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-12"
@@ -2773,7 +2773,7 @@
   },
   "https://speedeedelivery.com/files/2027/Rates/SPDY2027.zip": {
    "n": "2027 Complete Rate Package",
-   "fails": 143,
+   "fails": 144,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-12"
@@ -2836,7 +2836,7 @@
   },
   "https://edge.prnewswire.com/c/link/?amp%3Bl=en&amp%3Bo=4841050-1&amp%3Bh=680321969&amp%3Bu=https%3A%2F%2Fwww.ups.com%2Fus%2Fen%2Fsupport%2Fshipping-support%2Fshipping-costs-rates&amp%3Ba=United+Parcel+Service": {
    "n": "UPS Shipping Costs & Rates",
-   "fails": 45,
+   "fails": 46,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-12"
@@ -2844,6 +2844,13 @@
   "https://edge.prnewswire.com/c/link/?amp%3Bl=en&amp%3Bo=4841050-1&amp%3Bh=2437990425&amp%3Bu=https%3A%2F%2Fabout.usps.com%2Fnewsroom%2Fnational-releases%2F2026%2F1112-usps-recommends-shipping-price-adjustments-for-2027.htm&amp%3Ba=United+States+Postal+Service": {
    "n": "USPS Recommends Shipping Price Adjustments for 2027",
    "fails": 5,
+   "err": "page is blank or blocked; snapshot kept as-is",
+   "blocked": false,
+   "last_try": "2026-12-12"
+  },
+  "https://www.federalregister.gov/documents/2026/12/14/2026-25393/pickup-on-demand-service-documentation": {
+   "n": "Pickup on Demand Service-Documentation (Proposed Rule, 91 FR 82166)",
+   "fails": 1,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-12"
