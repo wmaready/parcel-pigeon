@@ -4869,36 +4869,34 @@
   },
   {
    "id": "eutecma",
-   "n": "eutecma",
+   "n": "eutecma GmbH",
    "realm": "cold",
-   "own": null,
+   "own": "pe",
    "tk": null,
    "parent": null,
-   "hq": null,
-   "yr": null,
-   "s": "German maker of reusable temperature-controlled pharma packaging that acquired North American parcel and last-mile thermal packager Tempaid in September 2026.",
-   "al": [],
-   "src": "https://www.fleetowner.com/refrigerated-transporter/cold-storage-logistics/news/55408159/eutecma-acquires-tempaid-to-expand-reusable-and-single-use-cold-chain-packaging",
+   "hq": "Mannheim, Germany",
+   "yr": "2008",
+   "s": "eutecma designs and manufactures modular, reusable temperature-controlled packaging (ICECATCH cooling systems, PROTECT shipping systems, Thermal Covers) for pharmaceutical cold-chain shipments, and in September 2026 it acquired Tempaid, adding validated parcel and last-mile mailers and shippers.",
+   "al": [
+    "Eutecma",
+    "eutecma"
+   ],
+   "src": "https://www.financialcontent.com/article/bizwire-2026-9-28-eutecma-acquires-tempaid-creating-a-cold-chain-packaging-business-that-spans-pallet-to-parcel-across-europe-north-america-and-asia",
    "auto": true,
    "added": "2026-12-11",
-   "from": "discover"
-  },
-  {
-   "id": "janieandjack",
-   "n": "Janie and Jack",
-   "realm": "retail",
-   "own": null,
-   "tk": null,
-   "parent": null,
-   "hq": null,
-   "yr": null,
-   "s": "Children's apparel retailer that moved outbound shipping to Cart Parcel",
-   "al": [],
-   "src": "https://wisevoter.com/world/us/2026/12/11/cart-com-launches-cart-parcel-shipping",
-   "auto": true,
-   "pending": true,
-   "added": "2026-12-11",
-   "story": "aefb118bc5416"
+   "from": "discover",
+   "site": "eutecma.com",
+   "geo": [
+    8.466,
+    49.487
+   ],
+   "srcs": [
+    "https://www.financialcontent.com/article/bizwire-2026-9-28-eutecma-acquires-tempaid-creating-a-cold-chain-packaging-business-that-spans-pallet-to-parcel-across-europe-north-america-and-asia",
+    "https://www.citybiz.co/article/705620/great-point-partners-acquires-majority-stake-in-eutecma/",
+    "https://www.packaging-gateway.com/news/eutecma-buys-tempaid/"
+   ],
+   "enriched": "2026-12-12",
+   "pending": false
   }
  ],
  "edges": [
@@ -8312,15 +8310,6 @@
    "t": "eBay is a GOFO customer",
    "url": "https://www.cnbc.com/2026/12/11/why-retailers-are-turning-to-more-last-mile-delivery-companies.html",
    "story": "abe12528e47e8"
-  },
-  {
-   "a": "cartcom",
-   "b": "janieandjack",
-   "k": "partner",
-   "y": "2026",
-   "t": "Janie and Jack moves outbound shipping to Cart.com's Cart Parcel",
-   "url": "https://wisevoter.com/world/us/2026/12/11/cart-com-launches-cart-parcel-shipping",
-   "story": "aefb118bc5416"
   }
  ],
  "moves": [
@@ -8811,7 +8800,8 @@
   "sevensenders": "2026-12-11",
   "starlinksgloba": "2026-12-11",
   "medspeed": "2026-12-11",
-  "coldchaintechn": "2026-12-11"
+  "coldchaintechn": "2026-12-11",
+  "eutecma": "2026-12-12"
  },
  "facts": {
   "ups": {
