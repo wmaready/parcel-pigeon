@@ -5008,6 +5008,39 @@
    "pending": true,
    "added": "2026-12-12",
    "story": "aec0145e40869"
+  },
+  {
+   "id": "ghy",
+   "n": "GHY",
+   "realm": "software",
+   "own": null,
+   "tk": null,
+   "parent": null,
+   "hq": null,
+   "yr": null,
+   "s": "Customs broker that reported on the de minimis suspension.",
+   "al": [],
+   "src": "https://www.inc.com/dan-schawbel/fedex-had-to-hire-thousands-after-a-trade-rule-changed-its-ceo-says-small-businesses-face-a-new-reality/91448537",
+   "auto": true,
+   "pending": true,
+   "added": "2026-12-08",
+   "story": "adbf0e9589e02"
+  },
+  {
+   "id": "arinvestments",
+   "n": "A&R Investments",
+   "realm": "capital",
+   "own": null,
+   "tk": null,
+   "parent": null,
+   "hq": null,
+   "yr": null,
+   "s": "Investment vehicle of InPost founder Rafał Brzoska, which holds 16%.",
+   "al": [],
+   "src": "https://www.leadersleague.com/fr/actualites/fedex-inpost-parcel-force",
+   "auto": true,
+   "added": "2026-12-10",
+   "story": "af49403c5a9cc"
   }
  ],
  "edges": [
@@ -8484,6 +8517,42 @@
    "t": "NX listed as logistics partner",
    "url": "https://www.controlant.com/partnerships",
    "story": null
+  },
+  {
+   "a": "arinvestments",
+   "b": "fedex",
+   "k": "invested",
+   "y": null,
+   "t": "Backs FedEx, Advent International, A&R Investments and PPF Group consortium",
+   "url": "https://www.leadersleague.com/fr/actualites/fedex-inpost-parcel-force",
+   "story": "af49403c5a9cc"
+  },
+  {
+   "a": "arinvestments",
+   "b": "advent",
+   "k": "invested",
+   "y": null,
+   "t": "Backs FedEx, Advent International, A&R Investments and PPF Group consortium",
+   "url": "https://www.leadersleague.com/fr/actualites/fedex-inpost-parcel-force",
+   "story": "af49403c5a9cc"
+  },
+  {
+   "a": "ppf",
+   "b": "fedex",
+   "k": "invested",
+   "y": null,
+   "t": "Backs FedEx, Advent International, A&R Investments and PPF Group consortium",
+   "url": "https://www.leadersleague.com/fr/actualites/fedex-inpost-parcel-force",
+   "story": "af49403c5a9cc"
+  },
+  {
+   "a": "ppf",
+   "b": "advent",
+   "k": "invested",
+   "y": null,
+   "t": "Backs FedEx, Advent International, A&R Investments and PPF Group consortium",
+   "url": "https://www.leadersleague.com/fr/actualites/fedex-inpost-parcel-force",
+   "story": "af49403c5a9cc"
   }
  ],
  "moves": [

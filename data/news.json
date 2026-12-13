@@ -1410,18 +1410,18 @@
    "Regional"
   ],
   "cat": "M&A",
-  "kind": "Analysis",
+  "kind": "News",
   "title": "FedEx and Advent each hold 37% of InPost after buyout",
-  "sum": "FedEx and Advent each acquired 37% of InPost, Leaders League reported on Dec. 10, 2026. A&R, the investment vehicle of founder Rafał Brzoska, holds 16%, and PPF Group holds 10%, down from 28.75%. InPost keeps its name and Brzoska continues to lead it from Krakow.",
+  "sum": "FedEx and private equity firm Advent each acquired 37% of InPost, Leaders League reported on Dec. 10, 2026. Founder Rafał Brzoska's vehicle A&R holds 16% and PPF Group holds 10%, down from 28.75%. InPost keeps its name and Brzoska continues to lead it from Krakow.",
   "imp": "info",
   "lvl": 1,
-  "plain": "No change to rates or service has been announced. InPost keeps its brand and leadership.",
-  "why": "InPost runs over 70,000 lockers and close to 30,000 pick-up points in Europe, and FedEx is now a 37% co-owner.",
+  "plain": "No change to rates or service is stated. InPost keeps its name and its current leadership.",
+  "why": "FedEx gains a stake in a European network of over 70,000 lockers and close to 30,000 pick-up and drop-off points, per Leaders League.",
   "score": 4,
-  "tie": "Earlier coverage in November 2026 reported that the consortium including FedEx had completed the InPost acquisition.",
+  "tie": "Earlier coverage in November 2026 reported that a consortium including FedEx completed the InPost acquisition.",
   "act": null,
   "dates": [],
-  "added": "2026-12-10T19:49:55Z",
+  "added": "2026-12-13T02:10:44Z",
   "src": "Leaders League",
   "url": "https://www.leadersleague.com/fr/actualites/fedex-inpost-parcel-force",
   "srcs": [
@@ -1436,22 +1436,90 @@
   ],
   "auto": true,
   "thread": "fedex-inpost",
-  "upd": 3,
-  "new": "Leaders League gives the ownership split (FedEx 37%, Advent 37%, A&R 16%, PPF 10%), which earlier coverage said was undisclosed; no change to shipper rates or service was announced.",
-  "syn": "Leaders League reported on Dec. 10, 2026 the final ownership split of InPost after the buyout: FedEx 37%, private equity firm Advent 37%, A&R (Rafał Brzoska's vehicle) 16% and PPF Group 10%. PPF reduced its stake from 28.75%. FedEx first offered €15.60 per share in February, and Brussels viewed the two companies' activities as largely complementary. InPost operates in nine countries with over 70,000 automated parcel lockers. Gary Winter, a senior advisor at KernTerminal, said on a podcast in February that the deal helps FedEx address its weakness in home delivery. That is his view.",
+  "upd": 5,
+  "new": "Leaders League gives the ownership split, FedEx's €15.60 per share offer and Brussels' 'largely complementary' view, which earlier coverage did not give; it states no change to shipper rates or service.",
+  "syn": "FedEx and Advent each hold 37% of InPost following the buyout, Leaders League reported on Dec. 10, 2026. FedEx made its offer of €15.60 per share in February, and Brussels viewed the two companies' activities as largely complementary. InPost operates in nine countries with over 70,000 automated parcel lockers and close to 30,000 pick-up and drop-off points. Gary Winter of parcel-locker company KernTerminal said FedEx is weaker in home delivery to consumers.",
   "aff": [
    {
-    "who": "InPost customers",
-    "what": "InPost keeps its name and is still led by Rafał Brzoska from Krakow."
+    "who": "InPost",
+    "what": "Keeps its name; Rafał Brzoska continues to lead it from its Krakow headquarters."
    },
    {
-    "who": "Shippers",
-    "what": "No change to rates or service was announced."
+    "who": "InPost ownership",
+    "what": "FedEx 37%, Advent 37%, A&R 16%, PPF Group 10% (down from 28.75%)."
+   },
+   {
+    "who": "FedEx",
+    "what": "Gains a European locker and pick-up point network; Winter says it targets FedEx's gap in home delivery."
    }
   ],
+  "edge": true,
   "exclusive": true,
-  "tried": "2026-12-12",
+  "tried": "2026-12-13",
   "unconf": true
+ },
+ {
+  "id": "af59cedb8a938",
+  "date": "2026-12-10",
+  "c": [
+   "Amazon"
+  ],
+  "cat": "Regulation & trade",
+  "kind": "News",
+  "title": "NYC Council files revised Amazon delivery bill, vote set Dec. 17",
+  "sum": "The New York City Council on Thursday filed an updated Delivery Protection Act, with a vote scheduled for its Dec. 17 meeting, Gothamist reported. The revised bill would give companies that use third-party delivery partners, namely Amazon and FedEx, a menu of delivery options, and Amazon said it would likely move delivery operations outside the city if it passes.",
+  "imp": "watch",
+  "lvl": 2,
+  "plain": "No change takes effect yet; the Council votes Dec. 17. If passed, Amazon and FedEx would have to choose among direct hiring, established carriers, or independent contractors, and Amazon's last-mile sites would need a city license.",
+  "why": "The bill would cover Amazon and FedEx last-mile delivery in New York City, where Amazon says more than 40 delivery service partners employ about 5,000 workers.",
+  "score": 7,
+  "tie": null,
+  "act": null,
+  "dates": [
+   {
+    "d": "2026-12-17",
+    "w": "NYC Council votes on Delivery Protection Act",
+    "imp": "info",
+    "fx": null
+   }
+  ],
+  "added": "2026-12-13T02:08:12Z",
+  "src": "Seeking Alpha",
+  "url": "https://seekingalpha.com/news/4681043-mamdani-nyc-council-reach-deal-on-bill-to-regulate-amazon-delivery-services-report",
+  "srcs": [
+   {
+    "src": "Seeking Alpha",
+    "url": "https://seekingalpha.com/news/4681043-mamdani-nyc-council-reach-deal-on-bill-to-regulate-amazon-delivery-services-report"
+   },
+   {
+    "src": "Gothamist",
+    "url": "https://gothamist.com/news/nyc-council-advances-bill-to-regulate-amazon-drivers-bruising-opposition-campaign"
+   }
+  ],
+  "auto": true,
+  "ann": "2026-12-10",
+  "thread": "last-mile-facility-legislation",
+  "upd": 23,
+  "new": "Gothamist adds that the bill covers FedEx as well as Amazon, sets out three delivery options plus a Flex carve-out and a facility license, and reports Amazon's statement that it would likely move delivery operations outside the city.",
+  "syn": "The New York City Council on Thursday filed an updated version of the Delivery Protection Act, with a vote scheduled for Dec. 17, according to Gothamist. The revised bill gives companies using third-party delivery partners, namely Amazon and FedEx, three options: hire drivers directly, use established providers such as UPS or the U.S. Postal Service, or use truly independent contractors. It would bar direct control over contractors, such as setting routes or disciplining workers, allow Amazon's Flex program to continue, and require a city license for last-mile warehouses. Amazon said passage would likely lead it to move delivery operations outside the city.",
+  "aff": [
+   {
+    "who": "Amazon and FedEx last-mile delivery",
+    "what": "Must choose among direct hiring, established carriers such as UPS or USPS, or independent contractors."
+   },
+   {
+    "who": "Amazon delivery service partners",
+    "what": "Amazon says more than 40 such companies employ about 5,000 workers in the city."
+   },
+   {
+    "who": "Last-mile warehouses",
+    "what": "Would need a city Department of Consumer and Worker Protection license and safety certification."
+   },
+   {
+    "who": "Amazon customers",
+    "what": "Amazon has said the bill would raise delivery prices by $5 per order."
+   }
+  ]
  },
  {
   "id": "a03402b38754a",
@@ -1684,7 +1752,7 @@
    }
   ],
   "exclusive": true,
-  "tried": "2026-12-12",
+  "tried": "2026-12-13",
   "unconf": true
  },
  {
@@ -1934,7 +2002,7 @@
   ],
   "edge": true,
   "exclusive": true,
-  "tried": "2026-12-12",
+  "tried": "2026-12-13",
   "unconf": true
  },
  {
@@ -1982,7 +2050,7 @@
    }
   ],
   "exclusive": true,
-  "tried": "2026-12-12",
+  "tried": "2026-12-13",
   "unconf": true
  },
  {
@@ -2132,53 +2200,54 @@
   "exclusive": true
  },
  {
-  "id": "a738bb75e2bba",
+  "id": "a5f5de582089e",
   "date": "2026-12-08",
   "c": [
-   "Amazon"
+   "Industry"
   ],
-  "cat": "Drones & robots",
+  "cat": "Market reports",
   "kind": "News",
-  "title": "Amazon tests four-legged Rivr delivery robots in Austin",
-  "sum": "Amazon said in a blog post it is running a small-scale field test of Rivr delivery robots in Austin, Texas, with local delivery contractors. Amazon acquired the Swiss robotics company in March, and the robots carry packages from vehicles to doorsteps alongside delivery associates.",
+  "title": "IPC: Postal parcel volume growth slows to 2.2% in 2025",
+  "sum": "The International Post Corporation's annual report, based on 53 postal operators, found average parcel volume growth of 2.2% in 2025, down from 4.3% in 2024. Average parcel revenue growth was 0.6% versus 3.4% in 2024, while parcel division operating margins rose to 7.5%, according to the report.",
   "imp": "info",
   "lvl": 1,
-  "plain": "No change to rates or service. The test is small-scale in Austin, and customers can opt out of taking part.",
-  "why": "Amazon is testing whether robots can take on part of last-mile delivery, which one report cited by PYMNTS puts at over half of supply chain costs.",
-  "score": 5,
-  "tie": "Amazon acquired Rivr in March, and the Austin test uses robots from that company.",
+  "plain": "No change to rates or service. The report describes postal industry results for 2025.",
+  "why": "The report covers 53 postal operators and shows parcels taking a larger share of postal revenue as mail volumes decline.",
+  "score": 4,
+  "tie": null,
   "act": null,
   "dates": [],
-  "added": "2026-12-08T22:01:27Z",
-  "src": "CNBC",
-  "url": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
+  "added": "2026-12-13T02:11:30Z",
+  "src": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/small-business/articles/postal-services-rely-more-parcel-135657741.html",
   "srcs": [
    {
-    "src": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html"
-   },
-   {
-    "src": "PYMNTS.com",
-    "url": "https://www.pymnts.com/news/delivery/2026/amazon-deploys-robots-alongside-delivery-associates-in-austin/"
-   },
-   {
-    "src": "GeekWire",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQVlhUEQ2UTFOODBXZ1Jfb2F0UUJaRGRlQnF3ZkI2WkJjOF9qUTJHTE5fZEhDMjdDMTR6anBDY25fVEFxa1ZiSHJ6aUlDWGlLaDkyMFB2VGVuNThMWDYyR3JjNlZLMTFZREdDbGRMV21jblRabWxva1BjbjhJYUZlekxsQk9MelBsVm5Cc3oxNDBZNUdwaUhOTUVNTlNjQXlvOGJ1Z0ljcUhETE1PR0J5TV8xSjhhN3pJS2FTeGcyMG85R0tT?oc=5"
+    "src": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/small-business/articles/postal-services-rely-more-parcel-135657741.html"
    }
   ],
   "auto": true,
-  "ann": "2026-12-08",
-  "syn": "Amazon said it is piloting four-legged delivery robots from Rivr in Austin, Texas, in a small-scale field test with local delivery contractors. The robots carry packages from delivery vehicles to customer doorsteps, with Amazon Safety Ambassadors supervising. Amazon acquired Rivr in March. Amazon said the robots are meant to work alongside delivery associates, not replace them, and that it is taking its time. CNBC reported Amazon confirmed the pilot after Austin residents spotted the robots.",
+  "syn": "The International Post Corporation's annual report on 53 postal operators said parcel volume growth averaged 2.2% in 2025, compared with 4.3% in 2024 and 2.9% in 2023. Average parcel revenue growth was 0.6%, down from 3.4% in 2024, while parcel division margins rose to 7.5% from 5.5%, according to the report. Total postal industry revenue rose 1% and average EBIT margin was minus 1.7%. The report said parcel and express are a bigger part of the business mix as letter mail declines.",
   "aff": [
    {
-    "who": "Austin customers",
-    "what": "Some deliveries are part of the test; Amazon said customers can opt out of participating."
+    "who": "Postal operators",
+    "what": "Average parcel volume growth of 2.2% in 2025, down from 4.3% in 2024."
    },
    {
-    "who": "Delivery associates and DSPs",
-    "what": "Robots handle one drop-off while the associate handles another, or deliver to the door while the associate stays in the vehicle."
+    "who": "Postal parcel divisions",
+    "what": "Average operating margin rose to 7.5% from 5.5% in 2024; revenue growth averaged 0.6%."
+   },
+   {
+    "who": "U.S. Postal Service",
+    "what": "Lost $6.5 billion in fiscal year 2025, down from a $9.5 billion loss the previous year."
+   },
+   {
+    "who": "Cross-border e-commerce",
+    "what": "Sales rose to $506.5 billion in 2025 and are forecast to reach $779 billion by 2030."
    }
-  ]
+  ],
+  "edge": true,
+  "exclusive": true
  },
  {
   "id": "a797a7abdc1c1",
@@ -2378,6 +2447,60 @@
   ]
  },
  {
+  "id": "aa1da7f1bbf51",
+  "date": "2026-12-08",
+  "c": [
+   "Amazon"
+  ],
+  "cat": "Regulation & trade",
+  "kind": "News",
+  "title": "Amazon models NYC network changes as Council weighs delivery bill",
+  "sum": "Amazon has drawn up contingency plans for its New York City delivery network as the City Council weighs the Delivery Protection Act (Intro 518), Transportation and Logistics International reported on Dec. 8, 2026. An internal document called Project Onyx, obtained by Business Insider, outlines possible changes affecting at least 11 existing facilities and 2 planned delivery stations. Amazon spokesperson Steve Kelly said the scenarios are preliminary.",
+  "imp": "watch",
+  "lvl": 1,
+  "plain": "No rate or service change is in effect. Amazon estimates the bill could add up to $5 per order for New York customers, but the bill sets no per-order fee. A Council vote was reported as possible on Dec. 17.",
+  "why": "The bill would cover qualifying last-mile facilities in the largest US city; Amazon says it threatens 40+ delivery partners and 5000+ jobs.",
+  "score": 5,
+  "tie": "Amazon has warned New York customers since Nov. 19, 2026 that the bill could raise delivery costs by up to $5 per order, an estimate the article says is Amazon's own.",
+  "act": null,
+  "dates": [],
+  "added": "2026-12-13T02:09:14Z",
+  "src": "Transportation and Logistics International",
+  "url": "https://tlimagazine.com/news/what-amazons-project-onyx-reveals-about-nycs-delivery-bill/",
+  "srcs": [
+   {
+    "src": "Transportation and Logistics International",
+    "url": "https://tlimagazine.com/news/what-amazons-project-onyx-reveals-about-nycs-delivery-bill/"
+   }
+  ],
+  "auto": true,
+  "ann": "2026-12-08",
+  "thread": "last-mile-facility-legislation",
+  "upd": 24,
+  "new": "The article adds details of Amazon's Project Onyx contingency document (at least 11 facilities and 2 planned stations, 98% utilization) and Amazon's Nov. 19 warning of up to $5 per order in added costs; for shippers, no price or service change is in effect.",
+  "syn": "Amazon has drawn up contingency plans for its New York City delivery network while the City Council weighs the Delivery Protection Act (Intro 518), according to Transportation and Logistics International on Dec. 8, 2026. An August planning document called Project Onyx, obtained by Business Insider, outlines possible changes affecting at least 11 existing Amazon facilities and 2 planned stations in Queens and the Bronx, and models the city facilities at 98% utilization. The bill would require operators of certain last-mile facilities to obtain city licenses and bring core warehouse and delivery work onto their own payroll, subject to exceptions. Amazon's delivery drivers currently work for independent delivery service partners. Amazon spokesperson Steve Kelly said the scenarios are preliminary and subject to revision.",
+  "aff": [
+   {
+    "who": "Amazon delivery service partners",
+    "what": "Amazon says the bill threatens more than 40 such businesses and the more than 5000 New Yorkers they employ."
+   },
+   {
+    "who": "New York customers",
+    "what": "Amazon estimates delivery costs could rise by up to $5 per order; the bill itself sets no per-order fee."
+   },
+   {
+    "who": "Planned Amazon delivery stations",
+    "what": "The New York Post reported Amazon could scrap the 2 planned Queens and Bronx sites if the bill passes as written."
+   },
+   {
+    "who": "Other last-mile operators",
+    "what": "The bill covers qualifying last-mile facilities whoever operates them; the article notes FedEx also uses contracted service providers."
+   }
+  ],
+  "tried": "2026-12-13",
+  "unconf": true
+ },
+ {
   "id": "ab0eff27c0753",
   "date": "2026-12-08",
   "c": [
@@ -2425,6 +2548,101 @@
     "what": "12% have full real-time visibility into international shipments; 60.8% describe it as limited or worse."
    }
   ]
+ },
+ {
+  "id": "accb40ddaf1f3",
+  "date": "2026-12-08",
+  "c": [
+   "FedEx"
+  ],
+  "cat": "Network & operations",
+  "kind": "News",
+  "title": "FedEx to lay off 688 in Southern California, close facilities",
+  "sum": "FedEx plans to lay off about 688 workers at Southern California facilities and close shipping sites permanently in Los Angeles, Ventura, Santa Barbara and San Luis Obispo counties, according to a report from the Orange County Register. The layoffs take effect from Feb. 1 through March 1. FedEx spokesman David Westnick said employees were notified several months in advance, with some offered other roles.",
+  "imp": "info",
+  "lvl": 1,
+  "plain": "FedEx facilities in Los Angeles, Ventura, Santa Barbara and San Luis Obispo counties close permanently, with layoffs taking effect Feb. 1 through March 1. The sources do not describe changes to customer rates or service.",
+  "why": "The cuts add to over 1,035 Southern California workers hit by FedEx's Network 2.0 reorganization, which has closed more than 260 stations.",
+  "score": 6,
+  "tie": "In August, FedEx laid off 173 workers and closed hubs near Palm Springs International Airport, Victorville and San Diego, according to the report.",
+  "act": null,
+  "dates": [],
+  "added": "2026-12-13T02:08:29Z",
+  "src": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/small-business/articles/fedex-lay-off-nearly-700-183902989.html",
+  "srcs": [
+   {
+    "src": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/small-business/articles/fedex-lay-off-nearly-700-183902989.html"
+   }
+  ],
+  "auto": true,
+  "ann": "2026-12-08",
+  "thread": "fedex-network-2",
+  "upd": 9,
+  "new": "The report puts the Southern California total at about 688 layoffs across eight sites from Feb. 1 through March 1 and says more than 1,035 workers in the region have been affected; the sources state no change to shipper rates or service.",
+  "syn": "FedEx plans to lay off about 688 workers across Southern California and permanently close shipping facilities in Los Angeles, Ventura, Santa Barbara and San Luis Obispo counties, according to the Orange County Register. The layoffs take effect from Feb. 1 through March 1, after the holiday shipping season. FedEx described the moves as part of a multi-year plan to combine its air and ground operations into a single network. According to the OC Register, more than 1,035 Southern California workers have now been affected by the Network 2.0 initiative.",
+  "aff": [
+   {
+    "who": "FedEx Southern California employees",
+    "what": "About 688 workers affected, including couriers, shuttle drivers, warehouse workers and managers; layoffs run Feb. 1 through March 1."
+   },
+   {
+    "who": "Southern California FedEx facilities",
+    "what": "Sites in Los Angeles, Ventura, Santa Barbara and San Luis Obispo counties close permanently."
+   },
+   {
+    "who": "FedEx network",
+    "what": "More than 260 stations closed so far; more than 475 expected closed by the end of 2027, per Scott Ray."
+   }
+  ],
+  "exclusive": true
+ },
+ {
+  "id": "adbf0e9589e02",
+  "date": "2026-12-08",
+  "c": [
+   "FedEx"
+  ],
+  "cat": "International",
+  "kind": "Opinion",
+  "title": "FedEx CEO says end of de minimis required hiring thousands",
+  "sum": "FedEx CEO Raj Subramaniam said on HBR's IdeaCast that FedEx hired \"a couple of thousand\" people after the de minimis exemption ended in August, as more packages needed physical customs clearance. In an opinion column dated Dec. 8, 2026, Dan Schawbel of Inc.com wrote that FedEx absorbed the cost and built a generative AI tool to help shippers with classification codes.",
+  "imp": "info",
+  "lvl": 1,
+  "plain": "No change to FedEx rates or service is announced. Importers of low-value goods must file entries with a 10-digit HTS code, and FedEx said it absorbed its added clearance cost.",
+  "why": "Sellers shipping low-value goods into the U.S. now file entries with 10-digit tariff codes; FedEx handles about 18 million packages a day.",
+  "score": 5,
+  "tie": null,
+  "act": null,
+  "dates": [],
+  "added": "2026-12-13T02:09:26Z",
+  "src": "Inc.com",
+  "url": "https://www.inc.com/dan-schawbel/fedex-had-to-hire-thousands-after-a-trade-rule-changed-its-ceo-says-small-businesses-face-a-new-reality/91448537",
+  "srcs": [
+   {
+    "src": "Inc.com",
+    "url": "https://www.inc.com/dan-schawbel/fedex-had-to-hire-thousands-after-a-trade-rule-changed-its-ceo-says-small-businesses-face-a-new-reality/91448537"
+   }
+  ],
+  "auto": true,
+  "thread": "de-minimis-end",
+  "syn": "FedEx CEO Raj Subramaniam said on HBR's IdeaCast that the end of the de minimis exemption forced FedEx to hire a couple of thousand people \"almost instantaneously,\" as the number of packages needing physical border clearance rose multifold. He said FedEx chose to absorb the cost. Dan Schawbel, writing an opinion column for Inc.com on Dec. 8, 2026, cited customs broker GHY as reporting the exemption was suspended for all countries effective Aug. 29, 2025. Subramaniam said FedEx built a generative AI tool, drawing on its shipment history, to help shippers assign classification codes.",
+  "aff": [
+   {
+    "who": "Cross-border sellers",
+    "what": "Must file entries with a 10-digit HTS code per item; one seller needs about 200 codes, Subramaniam said."
+   },
+   {
+    "who": "FedEx customers",
+    "what": "FedEx said it absorbed the added clearance cost; it built a generative AI classification tool."
+   },
+   {
+    "who": "FedEx operations",
+    "what": "FedEx hired a couple of thousand people after the exemption ended, Subramaniam said."
+   }
+  ],
+  "exclusive": true
  },
  {
   "id": "adc8baed03cb9",
@@ -3280,6 +3498,10 @@
    {
     "src": "FOX 35 Orlando",
     "url": "https://www.fox35orlando.com/news/doordash-wing-bring-drone-deliveries-orlando-next-year"
+   },
+   {
+    "src": "Billy Penn at WHYY",
+    "url": "https://billypenn.com/2026/12/08/doordash-wing-drone-autonomous-delivery-expansion-philadelphia-robot-amazon-walmart/"
    }
   ],
   "auto": true,
@@ -3302,6 +3524,60 @@
     "what": "No change to rates or service."
    }
   ]
+ },
+ {
+  "id": "a6e5daaebf4ab",
+  "date": "2026-12-07",
+  "c": [
+   "Amazon"
+  ],
+  "cat": "Drones & robots",
+  "kind": "News",
+  "title": "Amazon tests four-legged delivery robots in Austin, Texas",
+  "sum": "Amazon is testing delivery robots that drop off packages at customers' homes in Austin, Texas, according to a December 7 company blog post cited by Ars Technica. The four-legged robots on wheels can climb some stairs and run under human supervision during testing. Amazon halted its earlier Amazon Scout robot program in 2022.",
+  "imp": "info",
+  "lvl": 1,
+  "plain": "No change to rates or service. Amazon is running small-scale robot delivery tests in Austin, Texas, and customers can opt out by contacting customer service.",
+  "why": "Amazon is again testing robot drop-offs at customers' homes, in small-scale trials in Austin, after ending its Scout program in 2022.",
+  "score": 5,
+  "tie": "Amazon previously tested the six-wheeled Amazon Scout robot, starting in 2019 in Washington state, and halted that program in 2022, according to the article.",
+  "act": null,
+  "dates": [],
+  "added": "2026-12-13T02:09:56Z",
+  "src": "Ars Technica",
+  "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+  "srcs": [
+   {
+    "src": "Ars Technica",
+    "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/"
+   },
+   {
+    "src": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html"
+   },
+   {
+    "src": "PYMNTS.com",
+    "url": "https://www.pymnts.com/news/delivery/2026/amazon-deploys-robots-alongside-delivery-associates-in-austin/"
+   },
+   {
+    "src": "GeekWire",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQVlhUEQ2UTFOODBXZ1Jfb2F0UUJaRGRlQnF3ZkI2WkJjOF9qUTJHTE5fZEhDMjdDMTR6anBDY25fVEFxa1ZiSHJ6aUlDWGlLaDkyMFB2VGVuNThMWDYyR3JjNlZLMTFZREdDbGRMV21jblRabWxva1BjbjhJYUZlekxsQk9MelBsVm5Cc3oxNDBZNUdwaUhOTUVNTlNjQXlvOGJ1Z0ljcUhETE1PR0J5TV8xSjhhN3pJS2FTeGcyMG85R0tT?oc=5"
+   }
+  ],
+  "auto": true,
+  "ann": "2026-12-07",
+  "syn": "Amazon has returned to testing delivery robots for home drop-offs, nearly four years after it abandoned its first attempt. The new robots are four-legged machines on wheels with some stair-climbing ability, and they are being tested in small-scale experiments in Austin, Texas, Amazon said in a December 7 blog post. Amazon envisions the robots working alongside human delivery workers to potentially make more drop-offs at once, and they operate under human supervision during testing. The robots use technology from RIVR, a Swiss robotics company Amazon acquired earlier this year.",
+  "aff": [
+   {
+    "who": "Austin, Texas customers",
+    "what": "Amazon is testing delivery robots in small-scale experiments; customers can opt out by contacting customer service."
+   },
+   {
+    "who": "Amazon delivery workers",
+    "what": "Amazon envisions robots working with human delivery workers to potentially perform more drop-offs simultaneously."
+   }
+  ],
+  "exclusive": true
  },
  {
   "id": "a99edd60133f3",
@@ -13019,177 +13295,6 @@
   ],
   "edge": true,
   "exclusive": true
- },
- {
-  "id": "a743e307cb77c",
-  "date": "2026-11-14",
-  "c": [
-   "Amazon"
-  ],
-  "cat": "Drones & robots",
-  "kind": "News",
-  "title": "Amazon starts Prime Air drone deliveries in Atlanta; no Georgia FAA file",
-  "sum": "Amazon made its first Prime Air drone deliveries in metro Atlanta on November 14 and 15, flying MK30 drones from a Gwinnett County facility to homes within 7.5 miles, according to DroneXL. DroneXL said the FAA's public drone environmental review index listed no Amazon document for Georgia on November 18, while it carries a full assessment for Wing's Atlanta network.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "Amazon drone delivery is available from the Stone Mountain facility to homes within 7.5 miles for packages under 5 pounds. Prime members pay nothing on orders of $50 or more and $2.99 below that; others pay $4.99.",
-  "why": "Amazon's Atlanta launch adds a drone delivery option in one metro, where Wing and Walmart have flown since December 2025.",
-  "score": 4,
-  "tie": null,
-  "act": null,
-  "dates": [],
-  "added": "2026-11-18T18:58:20Z",
-  "src": "DroneXL",
-  "url": "https://dronexl.co/2026/11/18/amazon-prime-air-atlanta-gwinnett-drone-delivery-launch/",
-  "srcs": [
-   {
-    "src": "DroneXL",
-    "url": "https://dronexl.co/2026/11/18/amazon-prime-air-atlanta-gwinnett-drone-delivery-launch/"
-   },
-   {
-    "src": "WRDW",
-    "url": "https://www.wrdw.com/2026/11/17/amazon-drone-delivery-begins-metro-atlanta/"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-14",
-  "thread": "drone-delivery",
-  "upd": 20,
-  "new": "Amazon's Atlanta launch adds a Georgia drone hub, and DroneXL reports no Georgia-specific FAA document on the public index for it; for shippers it adds a drone option within 7.5 miles of Stone Mountain.",
-  "syn": "Amazon made its first Prime Air drone deliveries in metro Atlanta the weekend of November 14 and 15, flying MK30 drones from a Gwinnett County facility to homes within 7.5 miles, according to DroneXL. Packages must weigh under 5 pounds and fit Amazon's box, and Prime Air's Jeff Cleland said delivery is offered in under an hour. DroneXL reported that the FAA's public environmental review index listed no Amazon document for Georgia on November 18, whereas it carries an assessment for Wing's network in the same metro. The outlet's author said a July 28 national FAA finding may explain the absence, but noted that it is not public whether the hub was checked against it.",
-  "aff": [
-   {
-    "who": "Atlanta-area residents near Stone Mountain",
-    "what": "Drone delivery within 7.5 miles of the Gwinnett County facility, in under an hour, for packages under 5 pounds."
-   },
-   {
-    "who": "Prime members",
-    "what": "Free drone delivery on orders of $50 or more and $2.99 below that, per an Amazon release carried by FOX 5 in August."
-   },
-   {
-    "who": "Non-Prime customers",
-    "what": "Drone delivery costs $4.99."
-   },
-   {
-    "who": "Delivery reliability",
-    "what": "Drones stay on the ground in heavy rain or strong winds."
-   }
-  ],
-  "exclusive": true
- },
- {
-  "id": "aabf6888dc29f",
-  "date": "2026-11-14",
-  "c": [
-   "UPS"
-  ],
-  "cat": "Network & operations",
-  "kind": "News",
-  "title": "Copa 737 and UPS 767 collide while taxiing at Miami airport",
-  "sum": "A Copa Airlines Boeing 737 and a UPS Boeing 767 cargo plane collided on a taxiway at Miami International Airport at about 9:15 pm local time on Saturday, according to theopenpress.in. Copa said two passengers received attention from paramedics for what appeared to be minor injuries. The UPS freighter was taxiing for departure to Bogota, Colombia.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "No change to rates or service has been announced. The report does not say whether the UPS flight to Bogota was delayed.",
-  "why": "The collision involved a UPS freighter at Miami, a day after a nationwide ground stop disrupted more than 20,000 US flights.",
-  "score": 5,
-  "tie": null,
-  "act": null,
-  "dates": [],
-  "added": "2026-11-15T12:02:28Z",
-  "src": "theopenpress.in",
-  "url": "https://theopenpress.in/article/two-planes-collide-tarmac-miami-airport-two-passengers-injured",
-  "srcs": [
-   {
-    "src": "theopenpress.in",
-    "url": "https://theopenpress.in/article/two-planes-collide-tarmac-miami-airport-two-passengers-injured"
-   },
-   {
-    "src": "Bloomberg.com",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-15/copa-ups-planes-collide-on-miami-airport-tarmac-while-taxiing"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-14",
-  "syn": "A Copa Airlines Boeing 737 and a UPS Boeing 767 cargo plane collided on a taxiway at Miami International Airport at about 9:15 pm local time on Saturday, theopenpress.in reported. The Copa wingtip struck the nose of the UPS freighter, which was taxiing for departure to Bogota, Colombia. Copa said two of the 166 passengers on its flight received attention from paramedics for what appeared to be minor injuries, and all 172 people on board disembarked safely. The FAA has opened an investigation, according to the report. The incident followed a nationwide ground stop on Friday that disrupted more than 20,000 flights.",
-  "aff": [
-   {
-    "who": "UPS flight to Bogota",
-    "what": "The Boeing 767 freighter was taxiing for departure when the collision happened; the report gives no information on delays."
-   },
-   {
-    "who": "Copa flight passengers",
-    "what": "Two of 166 passengers received attention from paramedics for what appeared to be minor injuries, Copa said."
-   },
-   {
-    "who": "Shippers",
-    "what": "No change to rates or service has been announced."
-   }
-  ],
-  "edge": true
- },
- {
-  "id": "wd4f8d600e36d",
-  "date": "2026-11-14",
-  "c": [
-   "UPS"
-  ],
-  "title": "UPS posts FAA ground stop alert: flight resumption, delays, no guarantee coverage",
-  "sum": "UPS added a service alert saying the FAA has restored flight operations after a nationwide U.S. ground stop, and UPS will begin resuming flights, though some shipments may be delayed. The alert states the UPS Service Guarantee or Money-Back Guarantee does not apply to shipments impacted by the ground stop. The existing Middle East and Quantum View Manage notices are unchanged; no effective date is given. The carrier's page doesn't state an effective date. This change was first seen on the carrier's own site on 2026-11-14, so it is treated as in effect from then.",
-  "plain": "Shippers with packages moving by air in the U.S. may see delays on affected shipments and cannot claim service-guarantee refunds for those packages. The number of affected shipments is not stated.",
-  "imp": "watch",
-  "lvl": 2,
-  "cat": "Network & operations",
-  "act": "2026-11-14",
-  "inferred": true,
-  "detected": "2026-11-14",
-  "changes": [
-   {
-    "what": "New service disruption notice: FAA nationwide ground stop, flights resuming, some shipments may be delayed",
-    "before": null,
-    "after": "UPS will begin resuming flights following the FAA's restoration of flight operations, but some shipments may experience delays.",
-    "effective": null,
-    "who": "Shipments moving by air in the U.S. affected by the ground stop",
-    "impact": "Delays possible; extent not stated"
-   },
-   {
-    "what": "Service Guarantee / Money-Back Guarantee exclusion for shipments hit by the FAA ground stop",
-    "before": null,
-    "after": "The UPS Service Guarantee or Money-Back Guarantee does not apply to shipments impacted by the FAA ground stop.",
-    "effective": null,
-    "who": "Shippers with guaranteed-service packages impacted by the ground stop",
-    "impact": "No guarantee refund eligibility for affected shipments"
-   },
-   {
-    "what": "Contingency plans and tracking guidance for ground stop",
-    "before": null,
-    "after": "Contingency plans are in place to minimize service impacts, and customers can track packages at ups.com for the latest delivery information.",
-    "effective": null,
-    "who": "All shippers and recipients with affected packages",
-    "impact": null
-   }
-  ],
-  "verdict": "service change",
-  "unknowns": [
-   "Date of the ground stop and how many shipments or service levels are affected are not stated",
-   "How long the alert will remain posted is not stated",
-   "Older version not on file"
-  ],
-  "dates": [],
-  "kind": "Alert",
-  "src": "UPS Service alerts (spotted by Parcel Pigeon)",
-  "url": "https://www.ups.com/us/en/service-alerts",
-  "srcs": [
-   {
-    "src": "UPS Service alerts",
-    "url": "https://www.ups.com/us/en/service-alerts"
-   }
-  ],
-  "auto": true,
-  "audit": {
-   "verdicts": "service change",
-   "dropped": 0,
-   "compared": []
-  }
  },
  {
   "id": "a51635acddd06",
