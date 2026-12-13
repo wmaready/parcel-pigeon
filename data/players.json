@@ -4991,6 +4991,68 @@
    ],
    "enriched": "2026-12-12",
    "pending": false
+  },
+  {
+   "id": "realcold",
+   "n": "RealCold",
+   "realm": "cold",
+   "own": "private",
+   "tk": null,
+   "parent": null,
+   "hq": "Lakeland, FL, USA",
+   "yr": "2022",
+   "s": "RealCold is a national U.S. cold-chain provider. It runs temperature-controlled storage and fulfillment facilities, offers DTC fulfillment and delivery for online brands, and added pharmaceutical cold-chain logistics by acquiring SCL Cold Chain in May 2026.",
+   "al": [
+    "Realcold Manager LLC"
+   ],
+   "src": "https://realcold.com/press-release/realcold-acquires-scl-cold-chain-expanding-into-pharmaceutical-logistics/",
+   "auto": true,
+   "added": "2026-12-13",
+   "from": "discover",
+   "site": "realcold.com",
+   "geo": [
+    -81.95,
+    28.04
+   ],
+   "srcs": [
+    "https://realcold.com/press-release/realcold-acquires-scl-cold-chain-expanding-into-pharmaceutical-logistics/",
+    "https://realcold.com/",
+    "https://dallasinnovates.com/irving-based-scl-cold-chain-acquired-by-floridas-realcold/"
+   ],
+   "enriched": "2026-12-13",
+   "pending": false
+  },
+  {
+   "id": "yourway",
+   "n": "Yourway",
+   "realm": "cold",
+   "own": "private",
+   "tk": null,
+   "parent": null,
+   "hq": "Allentown, PA, USA",
+   "yr": "1997",
+   "s": "Yourway is a biopharma supply-chain provider that combines premium time- and temperature-sensitive courier services with clinical packaging, storage and distribution, including direct-to-patient and direct-from-patient shipments for clinical trials.",
+   "al": [
+    "Yourway - The Biopharma Services Company",
+    "Yourway Transport",
+    "Yourway Transport, Inc."
+   ],
+   "src": "https://www.yourway.com/about/company-profile",
+   "auto": true,
+   "added": "2026-12-13",
+   "from": "discover",
+   "site": "yourway.com",
+   "geo": [
+    -75.49,
+    40.608
+   ],
+   "srcs": [
+    "https://www.yourway.com/about/company-profile",
+    "https://www.prnewswire.com/news-releases/yourway-breaks-ground-on-major-expansion-at-allentown-pa--including-phase-i-clinical-trials-unit-301303137.html",
+    "https://www.diligentpharma.com/resources/12-clinical-supply-logistics-companies-2026"
+   ],
+   "enriched": "2026-12-13",
+   "pending": false
   }
  ],
  "edges": [
@@ -8485,6 +8547,15 @@
    "t": "Backs FedEx, Advent International, A&R Investments and PPF Group consortium",
    "url": "https://www.leadersleague.com/fr/actualites/fedex-inpost-parcel-force",
    "story": "af49403c5a9cc"
+  },
+  {
+   "a": "rivr",
+   "b": "veho",
+   "k": "partner",
+   "y": "2026",
+   "t": "Rivr and Veho piloted a delivery robot in Austin",
+   "url": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
+   "story": "a738bb75e2bba"
   }
  ],
  "moves": [
@@ -8991,7 +9062,9 @@
   "eutecma": "2026-12-12",
   "tempaidcorpora": "2026-12-12",
   "tive": "2026-12-12",
-  "controlant": "2026-12-12"
+  "controlant": "2026-12-12",
+  "realcold": "2026-12-13",
+  "yourway": "2026-12-13"
  },
  "facts": {
   "ups": {
