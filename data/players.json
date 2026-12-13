@@ -4993,54 +4993,20 @@
    "pending": false
   },
   {
-   "id": "droneaware",
-   "n": "DroneAware",
-   "realm": "auto",
-   "own": null,
+   "id": "flipkartfinanc",
+   "n": "Flipkart Finance Private Limited",
+   "realm": "3pl",
+   "own": "sub",
    "tk": null,
    "parent": null,
    "hq": null,
    "yr": null,
-   "s": "Volunteer network of Remote ID receivers that detects drone flights.",
+   "s": "Flipkart's non-bank lending (NBFC) arm",
+   "role": "Flipkart's non-bank lending (NBFC) arm",
    "al": [],
-   "src": "https://dronexl.co/2026/12/12/faa-drone-noise-complaints-nearly-triple-amazon-prime-air/",
+   "src": "https://www.medianama.com/2026/12/223-phonepe-flipkart-finance-acquisition/",
    "auto": true,
-   "pending": true,
-   "added": "2026-12-12",
-   "story": "aec0145e40869"
-  },
-  {
-   "id": "ghy",
-   "n": "GHY",
-   "realm": "software",
-   "own": null,
-   "tk": null,
-   "parent": null,
-   "hq": null,
-   "yr": null,
-   "s": "Customs broker that reported on the de minimis suspension.",
-   "al": [],
-   "src": "https://www.inc.com/dan-schawbel/fedex-had-to-hire-thousands-after-a-trade-rule-changed-its-ceo-says-small-businesses-face-a-new-reality/91448537",
-   "auto": true,
-   "pending": true,
-   "added": "2026-12-08",
-   "story": "adbf0e9589e02"
-  },
-  {
-   "id": "arinvestments",
-   "n": "A&R Investments",
-   "realm": "capital",
-   "own": null,
-   "tk": null,
-   "parent": null,
-   "hq": null,
-   "yr": null,
-   "s": "Investment vehicle of InPost founder Rafał Brzoska, which holds 16%.",
-   "al": [],
-   "src": "https://www.leadersleague.com/fr/actualites/fedex-inpost-parcel-force",
-   "auto": true,
-   "added": "2026-12-10",
-   "story": "af49403c5a9cc"
+   "added": "2026-12-13"
   }
  ],
  "edges": [
@@ -8519,24 +8485,6 @@
    "story": null
   },
   {
-   "a": "arinvestments",
-   "b": "fedex",
-   "k": "invested",
-   "y": null,
-   "t": "Backs FedEx, Advent International, A&R Investments and PPF Group consortium",
-   "url": "https://www.leadersleague.com/fr/actualites/fedex-inpost-parcel-force",
-   "story": "af49403c5a9cc"
-  },
-  {
-   "a": "arinvestments",
-   "b": "advent",
-   "k": "invested",
-   "y": null,
-   "t": "Backs FedEx, Advent International, A&R Investments and PPF Group consortium",
-   "url": "https://www.leadersleague.com/fr/actualites/fedex-inpost-parcel-force",
-   "story": "af49403c5a9cc"
-  },
-  {
    "a": "ppf",
    "b": "fedex",
    "k": "invested",
@@ -8885,6 +8833,18 @@
    "url": "https://www.lapostegroupe.com/assets/media/le-groupe-laposte/7P5mtt8lVvBVQ63D_Planned_JointVenture_Germany_PRESSRELEASE_ENG.pdf",
    "t": "GLS Group and Geopost announced plans to merge their German parcel businesses into a joint venture under the GLS brand, with GLS as majority owner (reported as ",
    "role": "German domestic parcel delivery under the DPD brand"
+  },
+  {
+   "id": "flipkartfinanc",
+   "k": "pending",
+   "parent": null,
+   "from": null,
+   "pend": "walmart",
+   "into": null,
+   "d": "2026-12-09",
+   "url": "https://www.medianama.com/2026/12/223-phonepe-flipkart-finance-acquisition/",
+   "t": "An addendum to PhonePe's draft listing papers shows a share purchase agreement, signed Dec 3, for PhonePe to buy 100% of Flipkart Finance from Flipkart Internet",
+   "role": "Flipkart's non-bank lending (NBFC) arm"
   }
  ],
  "checks": {
