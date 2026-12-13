@@ -1,5 +1,5 @@
 {
- "cursor": 82,
+ "cursor": 97,
  "docs": {
   "https://m.media-amazon.com/images/G/01/amazonshipping/Guides/US_Service_Guide.pdf": {
    "hash": "2b6d3ac0bc55",
@@ -2415,14 +2415,14 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 110626 - Postage Statement Draft Redlines.zip": {
    "n": "January 2027 Postage Statements Redlines",
-   "fails": 347,
+   "fails": 348,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-13"
   },
   "https://pe.usps.com/resources/PriceChange/July 2026 - 062626 - Final Postage Statements.zip": {
    "n": "July 2026 Postage Statements",
-   "fails": 347,
+   "fails": 348,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-13"
@@ -2516,7 +2516,7 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 11122026 - SKU Price Files - Piped.zip": {
    "n": "January 2027 Price Change - SKU Price Files - Pipe-Delimited",
-   "fails": 265,
+   "fails": 266,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-13"
@@ -2528,7 +2528,7 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 11122026 - Notice 123.zip": {
    "n": "January 2027 Price Files - CSV",
-   "fails": 265,
+   "fails": 266,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-13"
@@ -2776,7 +2776,7 @@
   },
   "https://speedeedelivery.com/files/2027/Rates/SPDY2027.zip": {
    "n": "2027 Complete Rate Package",
-   "fails": 177,
+   "fails": 178,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-13"
@@ -2839,7 +2839,7 @@
   },
   "https://edge.prnewswire.com/c/link/?amp%3Bl=en&amp%3Bo=4841050-1&amp%3Bh=680321969&amp%3Bu=https%3A%2F%2Fwww.ups.com%2Fus%2Fen%2Fsupport%2Fshipping-support%2Fshipping-costs-rates&amp%3Ba=United+Parcel+Service": {
    "n": "UPS Shipping Costs & Rates",
-   "fails": 79,
+   "fails": 80,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-13"
@@ -2860,6 +2860,17 @@
     "d": "2026-12-12",
     "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25393.pdf",
     "txt": "data/snapshots/a9b11e97a7f0/2026-12-12.txt"
+   }
+  },
+  "https://www.federalregister.gov/documents/2026/12/14/2026-25365/new-postal-products": {
+   "hash": "734c13e51cbc",
+   "first": "2026-12-13",
+   "checked": "2026-12-13",
+   "n": "PRC notice: New Postal Products (91 FR 82292), 2026",
+   "snap": {
+    "d": "2026-12-13",
+    "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25365.pdf",
+    "txt": "data/snapshots/ff3e338eb5e9/2026-12-13.txt"
    }
   }
  }
