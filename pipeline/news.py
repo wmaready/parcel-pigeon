@@ -3,7 +3,7 @@
 Run: python pipeline/news.py
 Writes data/news.json (live stories) and data/review.json (things a person should check).
 """
-import datetime as dt, difflib, json, os, re, sys, urllib.parse
+import datetime as dt, difflib, email.utils, html, json, os, re, sys, urllib.parse
 import feedparser, requests, trafilatura, yaml
 from common import programs_for, program_brief, apply_benefit_rule
 from common import dedupe_live, record_deal, deal_tokens, deals_merged, DEAL_ENDED, ROOT, load, save, h, get, claude, parse_json, numbers_supported, MODEL_FAST, MODEL_WRITE, is_primary, primary_first, clock_worthy, tier, _words, not_a_source, cycle_of, kind_of
@@ -90,6 +90,10 @@ holiday-deadline reminders, a petty local crime. KEEP local items that are news 
 town (drone or robot delivery starting somewhere), a federal raid or fraud or theft ring, a facility closure under a named
 national program, a first-of-its-kind service. Those are fine as stories; they just don't start storylines (they may join
 a company's ACTIVE storyline when they are the next chapter of that company's saga).
+Recaps: a weekly recap, roundup, "week in review", stock or analyst note, earnings preview or company profile that MENTIONS a
+deal, price change or launch is not a report of it. Write a story from one only when the recap itself says the thing happened
+in the past seven days; set "event_date" to when it was announced when you know it, and otherwise DROP it. Never describe a
+deal as new because a recap listed it.
 Late reports: DROP an item from a smaller or local outlet that reports, as if new, an event that happened weeks earlier and
 that the major parcel and freight outlets already covered (check RECENT STORIES and the dates in the summary). DROP non-stories
 (a site adding its own guides or directories, listicles, SEO explainers, product promotions). A "not yet announced" item IS a
@@ -431,6 +435,40 @@ def merge_sagas(limit=4):
     if changed:
         save("threads.json", threads)
         save("news.json", live)
+
+_STOP = set("a an the to of for in on at by and or with as is its it at from into over after new says said agrees agreed buy buys acquire acquires deal billion million".split())
+
+
+def first_reported(title, get=None):
+    """When the news in a headline first broke: the earliest Google News result whose headline shares most of its key
+    words (company names and the like). None when nothing matches or the search fails. A recap or analyst note that mentions
+    a months-old deal as if it were new gets caught by this."""
+    words = {w for w in re.findall(r"[a-z][a-z'-]+", title.lower()) if w not in _STOP and len(w) > 2}
+    if len(words) < 2:
+        return None
+    q = " ".join(re.sub(r"[$€£]?\d[\d.,]*\s*(billion|million|%)?", " ", title).split()[:12])
+    try:
+        get = get or (lambda u: requests.get(u, headers=BROWSER, timeout=15).text)
+        xml = get("https://news.google.com/rss/search?q=" + urllib.parse.quote(q) + "&hl=en-US&gl=US&ceid=US:en")
+    except Exception:
+        return None
+    best = None
+    for item in re.findall(r"<item>(.*?)</item>", xml, re.S):
+        t = html.unescape(re.sub(r"<[^>]+>", "", (re.search(r"<title>(.*?)</title>", item, re.S) or [None, ""])[1]))
+        pd = (re.search(r"<pubDate>(.*?)</pubDate>", item) or [None, ""])[1]
+        tw = {w for w in re.findall(r"[a-z][a-z'-]+", t.lower()) if w not in _STOP and len(w) > 2}
+        if not pd or len(words & tw) < max(2, int(len(words) * 0.6 + 0.5)):
+            continue
+        try:
+            d = email.utils.parsedate_to_datetime(pd).date().isoformat()
+        except Exception:
+            continue
+        best = d if best is None or d < best else best
+    return best
+
+
+DEAL_WORDS = re.compile(r"\b(acquir\w*|acquisition|to buy|buys|merger|merge|takeover|agrees to|completes|closes deal|stake in|sells .* to)\b", re.I)
+
 
 def gnews(q):
     return "https://news.google.com/rss/search?q=" + urllib.parse.quote(q + " when:7d") + "&hl=en-US&gl=US&ceid=US:en"
@@ -1455,6 +1493,16 @@ def _screen_and_write(cfg, live, review, seen, threads, batch, primary_only, lan
             ev = str(s.get("event_date") or "")
             # a late report keeps the date the event happened, so it files in its place instead of topping the feed
             sdate = ev if re.match(r"^\d{4}-\d{2}-\d{2}$", ev) and ev < pub else pub
+            # a deal or announcement reported by a recap, roundup or analyst note: check when it first broke. If that was weeks
+            # earlier the story keeps the date it broke, and an old one is not published as new (Uber/Delivery Hero: a Dec. 14
+            # weekly recap of a July 16 deal)
+            if (s.get("category") == "M&A" or DEAL_WORDS.search(s.get("title") or "")) and sdate >= (dt.date.today() - dt.timedelta(days=21)).isoformat():
+                fr = first_reported(s["title"])
+                if fr and fr < (dt.date.fromisoformat(sdate) - dt.timedelta(days=10)).isoformat():
+                    print(f"  first reported {fr}, not {sdate}: {s['title'][:80]}")
+                    if fr < (dt.date.today() - dt.timedelta(days=OLD_NEWS_DAYS)).isoformat():
+                        print(f"  skipped (old news, first reported {fr}): {s['title'][:80]}"); continue
+                    sdate = fr
             if sdate < (dt.date.today() - dt.timedelta(days=OLD_NEWS_DAYS)).isoformat() and int(s.get("lvl", 1)) < 2:
                 # a minor item about something months old that a feed only now surfaced (a local July audit showing
                 # up in October): not news any more, so it stays off the feed
