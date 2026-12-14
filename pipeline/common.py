@@ -465,11 +465,19 @@ NOT_CLOCK = re.compile(r"\b(sentenc\w*|prison|jail|court|trial|hearing|arraign\w
                        r"expo|award)\b", re.I)
 
 
+# a dated line that is only a preview, a forecast or a volume milestone is not a cost change
+NOT_CLOCK_LINE = re.compile(r"\b(preview\w*|busiest|expects?|expected|forecast\w*|projected|predict\w*|record (volume|day|week)|peak (day|week) of)\b", re.I)
+
+
 def clock_worthy(story, d):
     """True if a story date belongs on the rate clock: a price, fee, surcharge, service or rule change taking effect,
     or a big event (lvl 3). Court dates, sentencing, conferences and the like never qualify."""
     text = f"{d.get('w', '')} {story.get('title', '')}" if isinstance(d, dict) else story.get("title", "")
     if NOT_CLOCK.search(text):
+        return False
+    if isinstance(d, dict) and NOT_CLOCK_LINE.search(str(d.get("w") or "")):
+        return False
+    if story.get("kind") in ("Opinion", "Analysis"):      # commentary, not an announcement
         return False
     imp = d.get("imp") if isinstance(d, dict) else story.get("imp")
     if int(story.get("lvl") or 1) >= 3:

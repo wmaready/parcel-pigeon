@@ -10051,7 +10051,8 @@ const foreign=(t,own)=>{const m=mentions(String(t||''));return m.length>0&&!m.so
 function cleanStory(n){if(!n||n._clean)return n;n._clean=1;const own=ownSet(n);if(!own.size)return n;
   n.dates=(n.dates||[]).map(d=>{if(!d||!d.w)return d;const keep=String(d.w).split(/\s*;\s*/).filter(c=>!foreign(c,own));return keep.length?Object.assign({},d,{w:keep.join('; ')}):null}).filter(Boolean);
   if(n.tie&&foreign(n.tie,own))n.tie=null;n._cos=n._cosT=null;return n}
-function clockWorthy(n,d){const t=(d&&d.w||'')+' '+(n.title||'');if(NOT_CLOCK.test(t))return false;const lvl=+n.lvl||1,imp=d&&d.imp||n.imp;
+const NOT_CLOCK_LINE=/\b(preview\w*|busiest|expects?|expected|forecast\w*|projected|predict\w*|record (volume|day|week)|peak (day|week) of)\b/i;   /* previews, forecasts, volume milestones: not cost changes (pipeline/common.py has the same) */
+function clockWorthy(n,d){const t=(d&&d.w||'')+' '+(n.title||'');if(NOT_CLOCK.test(t))return false;if(d&&NOT_CLOCK_LINE.test(d.w||''))return false;if(n.kind==='Opinion'||n.kind==='Analysis')return false;const lvl=+n.lvl||1,imp=d&&d.imp||n.imp;
   if(lvl>=3)return true;if(n.cat&&!CLOCK_CATS.has(n.cat))return false;return imp==='up'||imp==='down'||lvl>=2}
 
 /* ================= one of each: no repeated stories, rate clock entries or M&A cards =================

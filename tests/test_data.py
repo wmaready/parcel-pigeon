@@ -33,6 +33,9 @@ def test_patterns_figures_come_from_almanac():
     src = compact(json.loads((DATA / "almanac.json").read_text()))
     fuel = (DATA / "fuel.json").read_text()   # the diesel price is stored to three places and quoted to two
     src += " " + fuel + " " + " ".join(f"{float(x):.2f}" for x in re.findall(r"\b\d+\.\d{3}\b", fuel))
+    # the writer also sees recent price stories and storylines (themes.patterns), so their figures count as sourced too
+    src += " " + " ".join(f"{s.get('title', '')}. {s.get('sum', '')}" for s in json.loads((DATA / "news.json").read_text()))
+    src += " " + " ".join(f"{t.get('n', '')}: {t.get('s') or ''}" for t in json.loads((DATA / "threads.json").read_text()).values())
     for it in json.loads((DATA / "patterns.json").read_text()).get("items", []):
         assert not numbers_supported(it["t"] + " " + it["body"], src), it["t"]
 
