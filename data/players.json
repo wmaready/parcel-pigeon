@@ -5053,6 +5053,103 @@
    ],
    "enriched": "2026-12-13",
    "pending": false
+  },
+  {
+   "id": "waymo",
+   "n": "Waymo",
+   "realm": "auto",
+   "own": "sub",
+   "tk": null,
+   "parent": "alphabet",
+   "hq": "Mountain View, CA, USA",
+   "yr": "2009",
+   "s": "Alphabet's autonomous-driving company runs a robotaxi service and, in metro Phoenix, makes fully autonomous deliveries of DoorDash DashMart orders from its vehicles.",
+   "al": [
+    "Google Self-Driving Car Project",
+    "Waymo LLC",
+    "Waymo One"
+   ],
+   "src": "https://waymo.com/blog/shorts/waymo-delivery-is-live-on-doordash-in-phoenix/",
+   "auto": true,
+   "added": "2026-12-14",
+   "from": "discover",
+   "site": "waymo.com",
+   "geo": [
+    -122.084,
+    37.386
+   ],
+   "srcs": [
+    "https://waymo.com/blog/shorts/waymo-delivery-is-live-on-doordash-in-phoenix/",
+    "https://techcrunch.com/2026/06/29/waymo-and-uber-quietly-part-ways-in-phoenix/",
+    "https://ktar.com/arizona-news/waymo-doordash-deliver-metro-phoenix/5762243/"
+   ],
+   "enriched": "2026-12-14",
+   "pending": false
+  },
+  {
+   "id": "zoox",
+   "n": "Zoox",
+   "realm": "auto",
+   "own": null,
+   "tk": null,
+   "parent": null,
+   "hq": null,
+   "yr": null,
+   "s": "Amazon-owned autonomous vehicle company, now on the Uber app in Las Vegas, that also operates in the U.S. autonomous mobility and delivery space.",
+   "al": [],
+   "src": "https://techcrunch.com/2026/11/16/zoox-robotaxis-are-now-on-the-uber-app-in-las-vegas/",
+   "auto": true,
+   "added": "2026-12-14",
+   "from": "discover"
+  },
+  {
+   "id": "robotcomformer",
+   "n": "Robot.com (formerly Kiwibot)",
+   "realm": "auto",
+   "own": null,
+   "tk": null,
+   "parent": null,
+   "hq": null,
+   "yr": null,
+   "s": "Operates R-Kiwi sidewalk delivery robots on U.S. campuses and city sidewalks, with a seven-year Sodexo agreement for North American campuses.",
+   "al": [],
+   "src": "https://gismoland.com/2026/09/04/robot-com-r-kiwi-seven-years-of-campus-sidewalks-with-sodexo/",
+   "auto": true,
+   "added": "2026-12-14",
+   "from": "discover"
+  },
+  {
+   "id": "epostglobal",
+   "n": "ePost Global",
+   "realm": "global",
+   "own": null,
+   "tk": null,
+   "parent": null,
+   "hq": null,
+   "yr": null,
+   "s": "California-based international parcel shipping provider",
+   "al": [],
+   "src": "https://www.prnewswire.com/news-releases/epost-international-logistics-launches-the-arzoon-project-in-azerbaijan-after-completing-a-us50-million-funding-round-302963343.html",
+   "auto": true,
+   "pending": true,
+   "added": "2026-12-14",
+   "story": "a98e0f70737a7"
+  },
+  {
+   "id": "deliveryhero",
+   "n": "Delivery Hero",
+   "realm": "gig",
+   "own": null,
+   "tk": null,
+   "parent": null,
+   "hq": "Germany",
+   "yr": null,
+   "s": "Germany-based company; the recap gives no further description.",
+   "al": [],
+   "src": "https://www.tradingview.com/news/tradingview:5f70fcdc22e60:0-weekly-recap-uber-revenue-rises-net-income-falls-and-it-agrees-to-buy-delivery-hero/",
+   "auto": true,
+   "added": "2026-12-14",
+   "story": "a28cf55000a68"
   }
  ],
  "edges": [
@@ -8565,6 +8662,87 @@
    "t": "Zipline and Uber Eats partner on drone delivery in Houston",
    "url": "https://www.tucsonsentinel.com/local/report/120726_zipline_drones/faa-sets-xmas-eve-deadline-comments-tucson-drone-delivery-plan",
    "story": "aa26b87388c5e"
+  },
+  {
+   "a": "alphabet",
+   "b": "waymo",
+   "k": "owns",
+   "y": "2016",
+   "t": "Alphabet subsidiary, spun out of Google in 2016",
+   "url": "https://www.globaldata.com/company-profile/waymo-llc/",
+   "story": null
+  },
+  {
+   "a": "waymo",
+   "b": "doordash",
+   "k": "partner",
+   "y": "2025",
+   "t": "Autonomous delivery of DashMart orders in metro Phoenix",
+   "url": "https://waymo.com/blog/shorts/waymo-delivery-is-live-on-doordash-in-phoenix/",
+   "story": null
+  },
+  {
+   "a": "waymo",
+   "b": "uber",
+   "k": "partner",
+   "y": "2023",
+   "t": "Robotaxi partnership on Uber app in Phoenix, ended May 2026; Austin and Atlanta continue",
+   "url": "https://techcrunch.com/2026/06/29/waymo-and-uber-quietly-part-ways-in-phoenix/",
+   "story": null
+  },
+  {
+   "a": "waymo",
+   "b": "ubereats",
+   "k": "partner",
+   "y": "2024",
+   "t": "Autonomous food delivery partnership announced April 2024",
+   "url": "https://ktar.com/arizona-news/waymo-doordash-deliver-metro-phoenix/5762243/",
+   "story": null
+  },
+  {
+   "a": "waymo",
+   "b": "ups",
+   "k": "partner",
+   "y": null,
+   "t": "Delivery tests with UPS",
+   "url": "https://foodondemand.com/10212025/waymo-gets-into-food-delivery/",
+   "story": null
+  },
+  {
+   "a": "epostglobal",
+   "b": "shipwise",
+   "k": "partner",
+   "y": "2026",
+   "t": "ePost Global and ShipWise expand cross-border returns options",
+   "url": "https://www.prnewswire.com/news-releases/epost-international-logistics-launches-the-arzoon-project-in-azerbaijan-after-completing-a-us50-million-funding-round-302963343.html",
+   "story": "a98e0f70737a7"
+  },
+  {
+   "a": "amazon",
+   "b": "zoox",
+   "k": "acquired",
+   "y": "2026",
+   "t": "Amazon acquired Zoox in 2020 for about $1.2 billion",
+   "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+   "story": "acc07113791c6"
+  },
+  {
+   "a": "uber",
+   "b": "rivian",
+   "k": "invested",
+   "y": "2026",
+   "t": "Uber commits additional $250 million to Rivian",
+   "url": "https://www.tradingview.com/news/tradingview:5f70fcdc22e60:0-weekly-recap-uber-revenue-rises-net-income-falls-and-it-agrees-to-buy-delivery-hero/",
+   "story": "a28cf55000a68"
+  },
+  {
+   "a": "uber",
+   "b": "deliveryhero",
+   "k": "acquired",
+   "y": "2026",
+   "t": "Uber agrees to buy Delivery Hero",
+   "url": "https://www.tradingview.com/news/tradingview:5f70fcdc22e60:0-weekly-recap-uber-revenue-rises-net-income-falls-and-it-agrees-to-buy-delivery-hero/",
+   "story": "a28cf55000a68"
   }
  ],
  "moves": [
@@ -9073,7 +9251,8 @@
   "tive": "2026-12-12",
   "controlant": "2026-12-12",
   "realcold": "2026-12-13",
-  "yourway": "2026-12-13"
+  "yourway": "2026-12-13",
+  "waymo": "2026-12-14"
  },
  "facts": {
   "ups": {

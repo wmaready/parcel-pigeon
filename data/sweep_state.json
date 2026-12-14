@@ -15,9 +15,51 @@
   "12": "2026-11-20",
   "13": "2026-11-23",
   "14": "2026-12-07",
-  "15": "2026-12-11"
+  "15": "2026-12-11",
+  "16": "2026-12-14"
  },
- "day": "2026-12-11",
+ "day": "2026-12-14",
  "calls": 1,
- "queue": []
+ "queue": [
+  {
+   "n": "Kodiak AI",
+   "what": "Public autonomous trucking company hauling freight in Texas and running driverless trucks in the Permian Basin.",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001853138/000162828026039200/kdk-20260529.htm",
+   "realm": "auto",
+   "seg": 16,
+   "found": "2026-12-14"
+  },
+  {
+   "n": "Torc Robotics",
+   "what": "Daimler Truck subsidiary testing autonomous Class 8 trucks on Texas freight lanes such as Laredo to Dallas.",
+   "url": "https://robottraining.jobs/research/autonomous-trucking-operations/2026-10",
+   "realm": "auto",
+   "seg": 16,
+   "found": "2026-12-14"
+  },
+  {
+   "n": "Cartken",
+   "what": "Oakland-based maker and operator of sidewalk delivery robots used in the U.S. with partners including Grubhub and on campuses.",
+   "url": "https://roboticsandautomationnews.com/2025/04/12/top-20-autonomous-delivery-robot-companies-in-2025/89707/",
+   "realm": "auto",
+   "seg": 16,
+   "found": "2026-12-14"
+  },
+  {
+   "n": "DEXA (Drone Express, Inc.)",
+   "what": "Dayton, Ohio drone delivery operator holding an FAA Part 135 air carrier certificate and flying for Kroger, Papa Johns and Winsupply.",
+   "url": "https://www.faa.gov/uas/advanced_operations/package_delivery_drone",
+   "realm": "auto",
+   "seg": 16,
+   "found": "2026-12-14"
+  },
+  {
+   "n": "Arrive AI",
+   "what": "Nasdaq-listed company building a network of smart delivery points (Arrive Points) where drones, ground robots and couriers can hand off packages.",
+   "url": "https://www.arriveai.com/",
+   "realm": "auto",
+   "seg": 16,
+   "found": "2026-12-14"
+  }
+ ]
 }
