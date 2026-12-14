@@ -16220,7 +16220,7 @@
  },
  "current": {
   "OnTrac": {
-   "ground": 24.5
+   "ground": 24.0
   },
   "UPS": {
    "air": 29.25,
@@ -16238,19 +16238,16 @@
   }
  },
  "eff": {
-  "OnTrac": "2026-12-07",
+  "OnTrac": "2026-12-14",
   "UPS": "2026-12-07",
   "FedEx": "2026-12-14"
  },
- "updated": "2026-12-13T19:24Z",
+ "updated": "2026-12-14T02:00Z",
  "health": {
   "UPS": {
-   "ok": false,
-   "via": "page",
-   "why": "could not render the page: Page.goto: Download is starting",
-   "at": "2026-12-14T01:10Z",
-   "last_ok": "2026-12-13T19:24Z",
-   "latest": null
+   "ok": true,
+   "at": "2026-12-14T02:00Z",
+   "last_ok": "2026-12-14T02:00Z"
   },
   "FedEx": {
    "ok": true,
@@ -16261,8 +16258,8 @@
   },
   "diesel": {
    "ok": true,
-   "at": "2026-12-13T19:24Z",
-   "last_ok": "2026-12-13T19:24Z",
+   "at": "2026-12-14T02:00Z",
+   "last_ok": "2026-12-14T02:00Z",
    "latest": "2026-12-07"
   }
  },
@@ -16637,8 +16634,8 @@
   }
  },
  "oilprice_day": {
-  "UPS": "2026-12-13",
-  "FedEx fill": "2026-12-13"
+  "UPS": "2026-12-14",
+  "FedEx fill": "2026-12-14"
  },
  "usps": {
   "2026-04-26": [

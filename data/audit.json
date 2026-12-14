@@ -1,5 +1,5 @@
 {
- "run": "2026-12-14T01:22Z",
+ "run": "2026-12-14T02:07Z",
  "clock_add": [],
  "clock_link": [
   {
@@ -173,6 +173,15 @@
   {
    "sev": "high",
    "type": "no-primary",
+   "msg": "No carrier source for a price story; figures rest on press reports: \"Holiday shipping costs rise as fuel surcharges and free-shipping minimums climb\"",
+   "ids": [
+    "acd58f18a151b"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "high",
+   "type": "no-primary",
    "msg": "No carrier source for a price story; figures rest on press reports: \"Amazon Shipping to raise base rates and several fees from Jan. 5\"",
    "ids": [
     "a3f96b68455b0"
@@ -235,40 +244,10 @@
   {
    "sev": "med",
    "type": "duplicate",
-   "msg": "Possible duplicate stories: \"Amazon launches Prime Air drone delivery in metro Atlanta from Stone Mountain\" and \"Amazon starts Prime Air drone delivery in eastern Columbus, Ohio\"",
-   "ids": [
-    "a160909864fbc",
-    "a258cb77ab792"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"Amazon launches Prime Air drone delivery in metro Atlanta from Stone Mountain\" and \"Amazon launches Prime Air drone delivery in Toledo area from Rossford\"",
-   "ids": [
-    "a160909864fbc",
-    "a36d59d9b3c9f"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
    "msg": "Possible duplicate stories: \"Begich joins lawmakers urging USPS to restore air service for Alaska parcels\" and \"Lawmakers urge USPS to restore air transport for island Ground Advantage parcels\"",
    "ids": [
     "a0ed48c90aa12",
     "afeaf1126aec1"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"DOJ set to review DoorDash's $17bn Instacart deal, Reuters says\" and \"Justice Department to review DoorDash's $17B Instacart deal, sources say\"",
-   "ids": [
-    "a17c2b53e66e5",
-    "aee5be6ce4062"
    ],
    "fixed": false
   },
@@ -349,6 +328,16 @@
    "ids": [
     "a8d87d32b355f",
     "a9148100096c6"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"Senators urge Justice Department to review DoorDash-Instacart deal\" and \"Blumenthal urges DOJ to scrutinize DoorDash-Instacart deal\"",
+   "ids": [
+    "a0ed991f07a74",
+    "a4fac2155684e"
    ],
    "fixed": false
   },
@@ -464,6 +453,15 @@
   {
    "sev": "high",
    "type": "no-primary",
+   "msg": "No carrier source for a price story; figures rest on press reports: \"Holiday shipping costs rise as fuel surcharges and free-shipping minimums climb\"",
+   "ids": [
+    "acd58f18a151b"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "high",
+   "type": "no-primary",
    "msg": "No carrier source for a price story; figures rest on press reports: \"Amazon Shipping to raise base rates and several fees from Jan. 5\"",
    "ids": [
     "a3f96b68455b0"
@@ -517,40 +515,10 @@
   {
    "sev": "med",
    "type": "duplicate",
-   "msg": "Possible duplicate stories: \"Amazon launches Prime Air drone delivery in metro Atlanta from Stone Mountain\" and \"Amazon starts Prime Air drone delivery in eastern Columbus, Ohio\"",
-   "ids": [
-    "a160909864fbc",
-    "a258cb77ab792"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"Amazon launches Prime Air drone delivery in metro Atlanta from Stone Mountain\" and \"Amazon launches Prime Air drone delivery in Toledo area from Rossford\"",
-   "ids": [
-    "a160909864fbc",
-    "a36d59d9b3c9f"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
    "msg": "Possible duplicate stories: \"Begich joins lawmakers urging USPS to restore air service for Alaska parcels\" and \"Lawmakers urge USPS to restore air transport for island Ground Advantage parcels\"",
    "ids": [
     "a0ed48c90aa12",
     "afeaf1126aec1"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"DOJ set to review DoorDash's $17bn Instacart deal, Reuters says\" and \"Justice Department to review DoorDash's $17B Instacart deal, sources say\"",
-   "ids": [
-    "a17c2b53e66e5",
-    "aee5be6ce4062"
    ],
    "fixed": false
   },
@@ -631,6 +599,16 @@
    "ids": [
     "a8d87d32b355f",
     "a9148100096c6"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"Senators urge Justice Department to review DoorDash-Instacart deal\" and \"Blumenthal urges DOJ to scrutinize DoorDash-Instacart deal\"",
+   "ids": [
+    "a0ed991f07a74",
+    "a4fac2155684e"
    ],
    "fixed": false
   },
