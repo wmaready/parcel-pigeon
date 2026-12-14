@@ -8721,6 +8721,9 @@ function renderFuelNow(){
   const foot=(l,r)=>`<div class="fexp"><span>${l}</span>${r}</div>`;
   // the carriers: columns are the carrier's last three ground weeks plus the next one
   const gcols=gi=>{const past=FUELDB.filter(r=>r[0]<=TODAY&&r[gi]!=null).slice(-3),nx=fuelNext(gi);
+    const thisMon=addDays(nextMon,-7);
+    // this week's rate not posted yet: show the last weeks and a blank "This week" column, not a jump to next week
+    if(past.length&&past.at(-1)[0]<thisMon)return past.slice(-3).map(r=>({d:r[0],s:'past'})).concat([{d:thisMon,s:'now'}]);
     return past.map((r,k)=>({d:r[0],s:k===past.length-1?'now':'past'})).concat([{d:nx?nx[0]:nextMon,s:'next'}])};
   const card=(c,cls,gi,svcs,u,label)=>{const n=fuelNow(gi);if(!n)return'';const cols=gcols(gi),ago=fuelAt(gi,isoD(T0(n[0])-364*864e5));
     const rows=svcs.map(([l,i])=>({l,f:pp,v:cols.map(x=>typeof i==='function'?i(x.d):at(i,x.d))})),miss=rows.filter(r=>r.v.every(v=>v==null)).map(r=>r.l);
