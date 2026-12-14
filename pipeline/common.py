@@ -466,7 +466,7 @@ NOT_CLOCK = re.compile(r"\b(sentenc\w*|prison|jail|court|trial|hearing|arraign\w
 
 
 # a dated line that is only a preview, a forecast or a volume milestone is not a cost change
-NOT_CLOCK_LINE = re.compile(r"\b(preview\w*|busiest|expects?|expected|forecast\w*|projected|predict\w*|record (volume|day|week)|peak (day|week) of)\b", re.I)
+NOT_CLOCK_LINE = re.compile(r"\b(preview\w*|busiest|expects?|expected|forecast\w*|projected|predict\w*|record (volume|day|week)|peak (day|week) of)\b|(deliver|send|sent|issu|distribut|publish|post|mak)\w*\b[^.]{0,40}\brate cards?\b|\brate cards?\b[^.]{0,40}\b(deadline|deliver\w*|sent|available|issued|distributed|published|posted)", re.I)
 
 
 def clock_worthy(story, d):
