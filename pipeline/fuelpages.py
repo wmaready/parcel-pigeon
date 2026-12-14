@@ -10,7 +10,7 @@ air import, international ground.
 Nothing is stored unless every week passes its checks: a Monday start, a week-long span, percentages in 0.25 steps in a
 plausible range, and (UPS) no gaps in the weeks read. A page that can't be read is a loud health note, never a quiet skip, and the
 weeks already on file stay as they are."""
-import datetime as dt, re, sys
+import datetime as dt, os, re, sys, urllib.parse
 from common import load, save
 import filings
 
@@ -130,6 +130,37 @@ def fail(fuel, carrier, why):
     print(f"::warning title={carrier} fuel page::{str(why)[:200]}")
 
 
+def ups_proxy_due(fuel, today, now=None):
+    """ups.com blocks GitHub's servers, so UPS's page is read through the unblocking service in PP_FETCH_PROXY, but only
+    while this week's UPS rate is missing (the free plan has a monthly cap): at most 4 tries a day, 3 hours apart."""
+    if "{url}" not in os.environ.get("PP_FETCH_PROXY", ""):
+        return False
+    t = dt.date.fromisoformat(today)
+    monday = (t - dt.timedelta(days=t.weekday())).isoformat()
+    have = max((fuel.get("hist2", {}).get("UPS", {}).get("ground") or {"": 0}).keys())
+    if have >= monday:
+        return False
+    now = now or dt.datetime.now(dt.timezone.utc)
+    tr = fuel.get("ups_proxy") or {}
+    if tr.get("day") == today and (tr.get("n", 0) >= 4 or (tr.get("last") and (now - dt.datetime.fromisoformat(tr["last"])).total_seconds() < 3 * 3600)):
+        return False
+    return True
+
+
+def ups_via_proxy(fuel, today, get=None):
+    import requests
+    get = get or (lambda u: requests.get(u, timeout=120))
+    tr = fuel.get("ups_proxy") or {}
+    n = tr.get("n", 0) + 1 if tr.get("day") == today else 1
+    fuel["ups_proxy"] = {"day": today, "n": n, "last": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")}
+    r = get(os.environ["PP_FETCH_PROXY"].replace("{url}", urllib.parse.quote(UPS_URL, safe="")))
+    if r.status_code >= 400:
+        raise RuntimeError(f"the unblocking service answered {r.status_code}")
+    if "Access Denied" in r.text[:600]:
+        raise RuntimeError("ups.com refused the unblocking service too")
+    return ups_weeks(filings.to_text(r.text))
+
+
 def main(fetch_text=None, render_text=None):
     """fetch_text(url) -> page text; render_text(url) -> rendered page text (tests pass fakes)."""
     fuel, today = load("fuel.json", {}), dt.date.today().isoformat()
@@ -151,7 +182,14 @@ def main(fetch_text=None, render_text=None):
         merge(fuel, "UPS", ups_weeks(render_text(UPS_URL)), UPS_MAP, today)
         print("UPS fuel page: ok")
     except Exception as e:
-        fail(fuel, "UPS", e)
+        if ups_proxy_due(fuel, today):
+            try:
+                merge(fuel, "UPS", ups_via_proxy(fuel, today), UPS_MAP, today, via="proxy")
+                print("UPS fuel page: ok (through the unblocking service)")
+            except Exception as e2:
+                fail(fuel, "UPS", f"{e}; through the unblocking service: {e2}")
+        else:
+            fail(fuel, "UPS", e)
     save("fuel.json", fuel)
 
 

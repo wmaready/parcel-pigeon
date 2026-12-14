@@ -80,3 +80,26 @@ def test_fedex_rows_printed_without_a_comma_after_the_day_are_read():
     assert sorted(w) == ["2026-11-02", "2026-11-09", "2026-11-16", "2026-11-23"]
     assert w["2026-11-23"] == {"ground": 29.5, "air": 31.75, "intl": 42.0}
     assert w["2026-11-09"]["intl"] == 44.75
+
+
+def test_ups_goes_through_the_unblocking_service_only_while_this_weeks_rate_is_missing(monkeypatch):
+    import datetime as dt
+    import fuelpages as FP
+    monkeypatch.delenv("PP_FETCH_PROXY", raising=False)
+    fuel = {"hist2": {"UPS": {"ground": {"2026-12-07": 28.75}}}}
+    assert not FP.ups_proxy_due(fuel, "2026-12-14")                                   # no service set
+    monkeypatch.setenv("PP_FETCH_PROXY", "https://proxy.example/?url={url}")
+    assert FP.ups_proxy_due(fuel, "2026-12-14")                                       # Dec 14 missing
+    assert not FP.ups_proxy_due({"hist2": {"UPS": {"ground": {"2026-12-14": 28.75}}}}, "2026-12-15")   # have this week
+    now = dt.datetime(2026, 12, 14, 18, tzinfo=dt.timezone.utc)
+    fuel["ups_proxy"] = {"day": "2026-12-14", "n": 1, "last": (now - dt.timedelta(hours=1)).isoformat()}
+    assert not FP.ups_proxy_due(fuel, "2026-12-14", now)                              # tried an hour ago
+    fuel["ups_proxy"] = {"day": "2026-12-14", "n": 4, "last": (now - dt.timedelta(hours=5)).isoformat()}
+    assert not FP.ups_proxy_due(fuel, "2026-12-14", now)                              # four tries today
+
+    class R:
+        status_code = 200
+        text = "<html>Access Denied</html>"
+    import pytest
+    with pytest.raises(RuntimeError):
+        FP.ups_via_proxy({}, "2026-12-14", get=lambda u: R())

@@ -34,6 +34,22 @@ for u in ("https://www.ups.com/assets/resources/fuel-surcharge/us.json",):
     except Exception as e:
         print("   failed:", e)
 
+import os, urllib.parse
+tpl = os.environ.get("PP_FETCH_PROXY", "")
+if "{url}" in tpl:
+    print("== 0. through the unblocking service (PP_FETCH_PROXY)")
+    try:
+        r = requests.get(tpl.replace("{url}", urllib.parse.quote(URL, safe="")), timeout=120)
+        print("   status", r.status_code)
+        show("proxy", r.text, r.headers.get("content-type"))
+        import filings, fuelpages
+        w = fuelpages.ups_weeks(filings.to_text(r.text))
+        print("   READ OK:", len(w), "weeks; newest", max(w), w[max(w)])
+    except Exception as e:
+        print("   proxy read failed:", e)
+else:
+    print("== 0. PP_FETCH_PROXY is not set")
+
 from playwright.sync_api import sync_playwright
 
 with sync_playwright() as p:

@@ -15,4 +15,6 @@ jobs:
       - run: python -m playwright install --with-deps chromium
       - name: Check how ups.com answers
         working-directory: pipeline
+        env:
+          PP_FETCH_PROXY: ${{ secrets.PP_FETCH_PROXY }}
         run: python upsdiag.py
