@@ -369,7 +369,7 @@ def _research(limit, searches=6, stop=lambda: False):
 FAMILY_ROOTS = ["ups", "fedex", "amazon", "usps", "dhl", "walmart", "uber", "doordash", "instacart", "pitneybowes", "ontrac",
                 "canadapost", "purolator", "ids", "laposte", "japanpost", "maersk", "cmacgm", "dsv", "xpo", "gxo", "rxo",
                 "stord", "fdxfreight", "target", "shopify", "ryder", "jbhunt", "forwardair"]
-FAMILY_DAYS = 7                       # each family is re-checked about once a week, one family per run
+FAMILY_DAYS = 30                      # each family is re-checked about once a month, one family per run (weekly cost ~$16/month)
 
 FAMILY_Q = """You keep the corporate family tree of a parcel and logistics company current for Parcel Pigeon's market map.
 Use web search. Report ONLY ownership changes that happened (or were officially announced) AFTER the date given:

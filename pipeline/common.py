@@ -1,5 +1,5 @@
 """Shared helpers for the Parcel Pigeon pipeline."""
-import datetime as dt, hashlib, json, os, re, time
+import datetime as dt, hashlib, json, os, re, sys, time
 from pathlib import Path
 import requests
 
@@ -193,7 +193,8 @@ class unpaced:
 def _usage_report():
     if USAGE["calls"]:
         today, month, _ = spent()
-        print(f"claude usage this step: {USAGE['calls']} calls, {USAGE['in'] + USAGE['cached'] + USAGE['written']} input tokens "
+        name = " ".join([os.path.basename(sys.argv[0])] + [a for a in sys.argv[1:] if a.startswith("--")])
+        print(f"claude usage this step [{name}]: {USAGE['calls']} calls, {USAGE['in'] + USAGE['cached'] + USAGE['written']} input tokens "
               f"({USAGE['cached']} read from cache), {USAGE['out']} output tokens, ${USAGE['usd']:.3f} "
               f"(today ${today:.2f} of ${allowance():.2f}; month ${month:.2f} of ${MONTHLY:.0f})")
         led = load(LEDGER, {})
