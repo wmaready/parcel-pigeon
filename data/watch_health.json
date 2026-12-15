@@ -68,7 +68,7 @@
   "carrier": "UPS",
   "name": "Developer portal",
   "fails": 0,
-  "thin": 490,
+  "thin": 491,
   "err": null,
   "last_try": "2026-12-15",
   "blocked": false,
@@ -82,7 +82,7 @@
  "https://www.fedex.com/en-us/service-guide.html": {
   "carrier": "FedEx",
   "name": "Service Guide",
-  "fails": 82,
+  "fails": 83,
   "thin": 0,
   "err": "blocked by the carrier's site (block page after rendering; no proxy or archive copy)",
   "last_try": "2026-12-15",
@@ -95,7 +95,7 @@
  "https://www.fedex.com/en-us/shipping/rate-changes/additional-shipping-fees.html": {
   "carrier": "FedEx",
   "name": "Surcharges and fees",
-  "fails": 821,
+  "fails": 822,
   "thin": 0,
   "err": "blocked by the carrier's site (block page after rendering; no proxy or archive copy)",
   "last_try": "2026-12-15",
@@ -106,13 +106,13 @@
  "https://www.fedex.com/en-us/shipping/rate-changes/demand-surcharges.html": {
   "carrier": "FedEx",
   "name": "Demand surcharges",
-  "fails": 1,
+  "fails": 0,
   "thin": 0,
-  "err": "blocked by the carrier's site (block page after rendering; no proxy or archive copy)",
+  "err": null,
   "last_try": "2026-12-15",
   "chars": 7668,
   "last_ok": "2026-12-15",
-  "blocked": true,
+  "blocked": false,
   "via": "archive",
   "copy_of": "2026-12-07"
  },
@@ -448,7 +448,7 @@
   "err": null,
   "blocked": false,
   "last_try": "2026-12-15",
-  "chars": 2323,
+  "chars": 2356,
   "via": "direct",
   "copy_of": null,
   "last_ok": "2026-12-15"
