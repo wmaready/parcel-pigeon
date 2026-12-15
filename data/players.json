@@ -5116,6 +5116,36 @@
     "https://finance.yahoo.com/news/epost-global-announces-strategic-partnership-133000902.html"
    ],
    "enriched": "2026-12-15"
+  },
+  {
+   "id": "bostondynamics",
+   "n": "Boston Dynamics",
+   "realm": "auto",
+   "own": "sub",
+   "tk": null,
+   "parent": null,
+   "hq": "Waltham, MA, USA",
+   "yr": "1992",
+   "s": "Boston Dynamics is a mobile-robotics maker whose Spot robot is being integrated into Veho's U.S. parcel network to carry packages from the delivery vehicle to the doorstep, and it also tested Spot for last-mile delivery with Evri in the UK.",
+   "al": [
+    "Boston Dynamics, Inc."
+   ],
+   "src": "https://finance.yahoo.com/technology/ai/articles/boston-dynamics-veho-partner-bring-143200591.html",
+   "auto": true,
+   "pending": false,
+   "added": "2026-12-15",
+   "story": "aa45e74ee1f50",
+   "site": "bostondynamics.com",
+   "geo": [
+    -71.236,
+    42.377
+   ],
+   "srcs": [
+    "https://finance.yahoo.com/technology/ai/articles/boston-dynamics-veho-partner-bring-143200591.html",
+    "https://bostondynamics.com/blog/bridging-the-porch-gap/",
+    "https://en.wikipedia.org/wiki/Boston_Dynamics"
+   ],
+   "enriched": "2026-12-15"
   }
  ],
  "edges": [
@@ -8709,6 +8739,24 @@
    "t": "Link Your Own Carrier integration",
    "url": "https://www.businesswire.com/news/home/20260428142338/en/ePost-Global-and-Easyship-Launch-Link-Your-Own-Carrier-Integration-to-Expand-Cross-Border-Shipping-Services-and-Flexibility",
    "story": "a98e0f70737a7"
+  },
+  {
+   "a": "bostondynamics",
+   "b": "veho",
+   "k": "partner",
+   "y": "2026",
+   "t": "Boston Dynamics and Veho partner on Spot robot parcel delivery",
+   "url": "https://www.businesswire.com/news/home/20261215660823/en/Boston-Dynamics-and-Veho-Partner-to-Bring-Advanced-Robotics-to-Parcel-Delivery",
+   "story": "aa45e74ee1f50"
+  },
+  {
+   "a": "alphabet",
+   "b": "bostondynamics",
+   "k": "sold",
+   "y": "2017",
+   "t": "Alphabet (Google) sold Boston Dynamics to SoftBank",
+   "url": "https://startupfortune.com/hyundai-takes-full-control-of-boston-dynamics-as-softbank-exits-for-325-million/",
+   "story": "aa45e74ee1f50"
   }
  ],
  "moves": [
@@ -9219,7 +9267,8 @@
   "realcold": "2026-12-13",
   "yourway": "2026-12-13",
   "waymo": "2026-12-14",
-  "epostglobal": "2026-12-15"
+  "epostglobal": "2026-12-15",
+  "bostondynamics": "2026-12-15"
  },
  "facts": {
   "ups": {
