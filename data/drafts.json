@@ -1,5 +1,65 @@
 [
  {
+  "status": "published",
+  "story": {
+   "id": "wee0305505f86",
+   "date": "2026-12-15",
+   "c": [
+    "FedEx"
+   ],
+   "title": "FedEx adds ZIP list of G20 Miami summit pickup and delivery impacts",
+   "sum": "FedEx updated its G20 Leaders' Summit alert for Miami-Dade County, FL. The alert now says impact levels vary by service and ZIP Code and offers a downloadable list of ZIP Codes with potentially impacted pickup and delivery services. The expected impact window is unchanged, Dec 10-16, 2026, with the summit on Dec 14-15. The alert's last-updated date moved from Dec 10 to Dec 14, 2026.",
+   "plain": "Shippers and recipients in Miami-Dade County, FL can now check whether their ZIP Code and service are on the potentially impacted list. FedEx still describes the overall impact as limited and localized.",
+   "imp": "watch",
+   "lvl": 2,
+   "cat": "Network & operations",
+   "act": "2026-12-14",
+   "inferred": null,
+   "detected": "2026-12-15",
+   "changes": [
+    {
+     "what": "Service-by-ZIP impact statement and downloadable list of potentially impacted ZIP Codes added",
+     "before": "Alert said impacts would be limited and localized, affecting ZIP/postal Codes near Trump National Doral Miami and other event locations; no service-level or ZIP list was offered",
+     "after": "Alert says impact may differ by selected service and ZIP Code, and links to a downloadable list of ZIP Codes with potentially impacted pickup and delivery services",
+     "effective": "2026-12-14",
+     "who": "Pickups and deliveries in Miami-Dade County, FL ZIP Codes near the summit venues, Dec 10-16, 2026",
+     "impact": null
+    },
+    {
+     "what": "Alert's last-updated date changed (the details were reformatted under a new \"What to Expect\" heading)",
+     "before": "Last updated December 10, 2026",
+     "after": "Last updated December 14, 2026",
+     "effective": null,
+     "who": "All readers of the alert",
+     "impact": null
+    }
+   ],
+   "verdict": "service change",
+   "unknowns": [
+    "Which ZIP Codes and services are on the downloadable list; its contents are not shown on the page",
+    "How much delay each listed ZIP Code or service should expect"
+   ],
+   "dates": [],
+   "kind": "Alert",
+   "src": "FedEx Service alerts (spotted by Parcel Pigeon)",
+   "url": "https://www.fedex.com/en-us/service-alerts.html",
+   "srcs": [
+    {
+     "src": "FedEx Service alerts",
+     "url": "https://www.fedex.com/en-us/service-alerts.html"
+    }
+   ],
+   "auto": true,
+   "audit": {
+    "verdicts": "service change",
+    "dropped": 0,
+    "compared": []
+   },
+   "exclusive": true,
+   "primary": true
+  }
+ },
+ {
   "status": "not material",
   "date": "2026-12-12",
   "page": "https://www.fedex.com/en-us/shipping/fuel-surcharge.html",

@@ -148,6 +148,63 @@
   "exclusive": true
  },
  {
+  "id": "wee0305505f86",
+  "date": "2026-12-15",
+  "c": [
+   "FedEx"
+  ],
+  "title": "FedEx adds ZIP list of G20 Miami summit pickup and delivery impacts",
+  "sum": "FedEx updated its G20 Leaders' Summit alert for Miami-Dade County, FL. The alert now says impact levels vary by service and ZIP Code and offers a downloadable list of ZIP Codes with potentially impacted pickup and delivery services. The expected impact window is unchanged, Dec 10-16, 2026, with the summit on Dec 14-15. The alert's last-updated date moved from Dec 10 to Dec 14, 2026.",
+  "plain": "Shippers and recipients in Miami-Dade County, FL can now check whether their ZIP Code and service are on the potentially impacted list. FedEx still describes the overall impact as limited and localized.",
+  "imp": "watch",
+  "lvl": 2,
+  "cat": "Network & operations",
+  "act": "2026-12-14",
+  "inferred": null,
+  "detected": "2026-12-15",
+  "changes": [
+   {
+    "what": "Service-by-ZIP impact statement and downloadable list of potentially impacted ZIP Codes added",
+    "before": "Alert said impacts would be limited and localized, affecting ZIP/postal Codes near Trump National Doral Miami and other event locations; no service-level or ZIP list was offered",
+    "after": "Alert says impact may differ by selected service and ZIP Code, and links to a downloadable list of ZIP Codes with potentially impacted pickup and delivery services",
+    "effective": "2026-12-14",
+    "who": "Pickups and deliveries in Miami-Dade County, FL ZIP Codes near the summit venues, Dec 10-16, 2026",
+    "impact": null
+   },
+   {
+    "what": "Alert's last-updated date changed (the details were reformatted under a new \"What to Expect\" heading)",
+    "before": "Last updated December 10, 2026",
+    "after": "Last updated December 14, 2026",
+    "effective": null,
+    "who": "All readers of the alert",
+    "impact": null
+   }
+  ],
+  "verdict": "service change",
+  "unknowns": [
+   "Which ZIP Codes and services are on the downloadable list; its contents are not shown on the page",
+   "How much delay each listed ZIP Code or service should expect"
+  ],
+  "dates": [],
+  "kind": "Alert",
+  "src": "FedEx Service alerts (spotted by Parcel Pigeon)",
+  "url": "https://www.fedex.com/en-us/service-alerts.html",
+  "srcs": [
+   {
+    "src": "FedEx Service alerts",
+    "url": "https://www.fedex.com/en-us/service-alerts.html"
+   }
+  ],
+  "auto": true,
+  "audit": {
+   "verdicts": "service change",
+   "dropped": 0,
+   "compared": []
+  },
+  "exclusive": true,
+  "primary": true
+ },
+ {
   "id": "a005b317e621d",
   "date": "2026-12-14",
   "c": [
@@ -13429,62 +13486,6 @@
    {
     "who": "Holiday shippers to Alaska",
     "what": "USPS lists Dec. 18 for Priority Mail and Dec. 19 for Priority Mail Express; no single Ground Advantage date."
-   }
-  ],
-  "edge": true,
-  "exclusive": true
- },
- {
-  "id": "a0f5a0053e33b",
-  "date": "2026-11-16",
-  "c": [
-   "Amazon"
-  ],
-  "cat": "Amazon",
-  "kind": "News",
-  "title": "Amazon opens first Caribbean delivery station in Dorado, Puerto Rico",
-  "sum": "Amazon opened a 100,000-square-foot delivery station in Dorado, Puerto Rico, its first operations site in the Caribbean, according to a Nov. 16 press release. The site has made deliveries since August, and orders that took up to two weeks can now arrive in about two days, per the release.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "Amazon orders for San Juan metro customers can now arrive in about two days, down from as long as two weeks, according to Amazon. No change to carrier rates is stated.",
-  "why": "Amazon says its first Puerto Rico station cuts delivery to about two days from up to two weeks for San Juan metro customers.",
-  "score": 4,
-  "tie": null,
-  "act": null,
-  "dates": [],
-  "added": "2026-11-23T22:13:28Z",
-  "src": "About Amazon",
-  "url": "https://www.aboutamazon.com/news/company-news/amazon-puerto-rico-delivery-station-dorado",
-  "srcs": [
-   {
-    "src": "About Amazon",
-    "url": "https://www.aboutamazon.com/news/company-news/amazon-puerto-rico-delivery-station-dorado"
-   },
-   {
-    "src": "Chain Store Age",
-    "url": "https://chainstoreage.com/amazon-opens-first-operations-facility-puerto-rico"
-   },
-   {
-    "src": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/small-business/articles/amazon-first-puerto-rico-delivery-173500632.html"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-16",
-  "new": "Amazon opened its first Caribbean delivery station in Dorado, Puerto Rico on Nov. 16, cutting some delivery times to about two days from up to two weeks, a local service gain rather than a stated change to shipper rates.",
-  "syn": "Amazon opened a 100,000-square-foot delivery station in Dorado, Puerto Rico, its first operations site in the Caribbean, according to a Nov. 16 press release. The facility has been making deliveries since August and serves the San Juan metro area. Packages can now be sorted and sent locally, and orders that took as long as two weeks can arrive in about two days, per the release. Supply Chain Dive reported the details.",
-  "aff": [
-   {
-    "who": "San Juan metro customers",
-    "what": "Orders that took as long as two weeks can now arrive in about two days, per Amazon."
-   },
-   {
-    "who": "Delivery service partners",
-    "what": "Six delivery service partners use the site, which supports about 300 drivers in total."
-   },
-   {
-    "who": "Amazon workforce",
-    "what": "The station employs more than 100 people, according to the release."
    }
   ],
   "edge": true,
