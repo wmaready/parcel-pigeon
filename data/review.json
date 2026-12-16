@@ -1,28 +1,30 @@
 [
  {
-  "type": "page-picture",
-  "title": "FedEx: FedEx historical fuel surcharges",
-  "url": "https://www.fedex.com/en-us/shipping/historical-fuel-surcharge.html",
-  "date": "2026-12-16",
-  "note": "Doc watch didn't save a picture of this page (page text under 500 characters). The previous picture is kept. Check the page by hand."
- },
- {
   "type": "headline-only",
-  "title": "Forget waiting days for supplies — Lowe's new rush delivery gets your order in 2 hours for $5",
-  "url": "https://www.syracuse.com/us-news/2026/12/the-surprising-reason-lowes-is-rolling-out-its-fastest-delivery-service-ever-nationwide-for-just-5.html",
-  "src": "Syracuse.com",
-  "date": "2026-12-15",
+  "title": "Jason Murray - Co-founder and CEO, Shipium",
+  "url": "https://yespress.io/jason-murray",
+  "src": "yespress.io",
+  "date": "2026-12-11",
   "retried": false,
   "note": "Couldn't read the article automatically. Write it up by hand or delete this entry."
  },
  {
   "type": "headline-only",
-  "title": "The Hidden Economics of Peak Season Surcharges and General Rate Increases in Parcel Contracts",
-  "url": "https://www.supplychainbrain.com/whitepapers/whitepaper/16581359/transimpact-the-hidden-economics-of-peak-season-surcharges-and-general-rate-increases-in-parcel-contracts",
-  "src": "SupplyChainBrain",
-  "date": "2026-12-15",
+  "title": "New Haven residents weigh in on Amazon delivery program as company awaits FAA approval",
+  "url": "https://www.wtnh.com/video/new-haven-residents-weigh-in-on-amazon-delivery-program-as-company-awaits-faa-approval/12449774/",
+  "src": "WTNH.com",
+  "date": "2026-12-12",
   "retried": false,
   "note": "Couldn't read the article automatically. Write it up by hand or delete this entry."
+ },
+ {
+  "type": "content-mismatch",
+  "title": "Shipping air: rising costs and PPWR squeeze oversized e-commerce packaging",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbU5hSFB4ZldKeGZSYm5MVUt5Ri1wM1Bzd2JOa2xqSnpKNzRabmUyNjdDYWxweGdPakJQVUgtWEJHNFJ6dGUyWmRRVURJZnh6U2RzSE1uVEJ2YTk4aHprQk1GR3psSFFTZnBHeTBsaHNVLTZXUHptbTVrWklQaFhMQ3NtclVaUS1kS0E?oc=5",
+  "src": "Packaging Insights",
+  "date": "2026-12-15",
+  "content_verified": false,
+  "note": "Kept out of the feed: content_verified:false: https://www.packaginginsights.com/news/ecommerce-packaging-right-sizing-costs.html ('Rising shipping costs harm oversized e-commerce packaging') doesn't name Shipping, PPWR Find the page that really carries this story, or delete this entry."
  },
  {
   "type": "headline-only",
@@ -30,24 +32,24 @@
   "url": "https://www.aircargonews.net/technology/2026/12/ups-continues-to-roll-out-rfid-tech-for-parcel-tracking/",
   "src": "Air Cargo News",
   "date": "2026-12-15",
-  "retried": false,
+  "retried": true,
   "note": "Couldn't read the article automatically. Write it up by hand or delete this entry."
  },
  {
   "type": "headline-only",
-  "title": "Amazon’s NYC Driver Hiring Mandate Scrapped in Revised Bill",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-10/amazon-s-nyc-driver-hiring-mandate-scrapped-in-revised-bill",
-  "src": "Bloomberg",
-  "date": "2026-12-10",
-  "retried": false,
-  "note": "Couldn't read the article automatically. Write it up by hand or delete this entry."
- },
- {
-  "type": "headline-only",
-  "title": "Exclusive | DoorDash Merger Attracts Scrutiny From Congressional Democrats",
-  "url": "https://www.wsj.com/business/doordash-merger-attracts-scrutiny-from-congressional-democrats-5dd085bf",
-  "src": "WSJ",
+  "title": "Forget waiting days for supplies — Lowe's new rush delivery gets your order in 2 hours for $5",
+  "url": "https://www.syracuse.com/us-news/2026/12/the-surprising-reason-lowes-is-rolling-out-its-fastest-delivery-service-ever-nationwide-for-just-5.html",
+  "src": "Syracuse.com",
   "date": "2026-12-15",
+  "retried": true,
+  "note": "Couldn't read the article automatically. Write it up by hand or delete this entry."
+ },
+ {
+  "type": "headline-only",
+  "title": "The Hidden Economics of Peak Season Surcharges and General Rate Increases in Parcel Contracts",
+  "url": "https://www.supplychainbrain.com/logistics/parcel-express/article/16542154/transimpact-the-hidden-economics-of-peak-season-surcharges-and-general-rate-increases-in-parcel-contracts",
+  "src": "SupplyChainBrain",
+  "date": "2026-12-14",
   "retried": false,
   "note": "Couldn't read the article automatically. Write it up by hand or delete this entry."
  },
@@ -57,8 +59,24 @@
   "url": "https://www.reuters.com/world/amazon-face-new-labor-complaint-over-chicago-area-delivery-drivers-emails-show-2026-12-15/",
   "src": "Reuters",
   "date": "2026-12-15",
-  "retried": false,
+  "retried": true,
   "note": "Couldn't read the article automatically. Write it up by hand or delete this entry."
+ },
+ {
+  "type": "headline-only",
+  "title": "Exclusive | DoorDash Merger Attracts Scrutiny From Congressional Democrats",
+  "url": "https://www.wsj.com/business/doordash-merger-attracts-scrutiny-from-congressional-democrats-5dd085bf",
+  "src": "WSJ",
+  "date": "2026-12-15",
+  "retried": true,
+  "note": "Couldn't read the article automatically. Write it up by hand or delete this entry."
+ },
+ {
+  "type": "page-picture",
+  "title": "FedEx: FedEx historical fuel surcharges",
+  "url": "https://www.fedex.com/en-us/shipping/historical-fuel-surcharge.html",
+  "date": "2026-12-16",
+  "note": "Doc watch didn't save a picture of this page (page text under 500 characters). The previous picture is kept. Check the page by hand."
  },
  {
   "type": "page-picture",
@@ -1569,24 +1587,6 @@
   "title": "Skydio, Zipline, DoorDash expand Bay Area drone production - San Francisco Business Times",
   "url": "https://www.bizjournals.com/sanfrancisco/news/2026/11/05/drone-manufacturing-zipline-skydio-doordash-elroy.html",
   "src": "The Business Journals",
-  "date": "2026-11-05",
-  "retried": true,
-  "note": "Couldn't read the article automatically. Write it up by hand or delete this entry."
- },
- {
-  "type": "headline-only",
-  "title": "Zipline moves into a larger headquarters as it prepares massive drone-delivery expansion",
-  "url": "https://www.bizjournals.com/sanfrancisco/news/2026/11/04/zipline-new-headquarters-south-city-healthpeak.html",
-  "src": "The Business Journals",
-  "date": "2026-11-04",
-  "retried": true,
-  "note": "Couldn't read the article automatically. Write it up by hand or delete this entry."
- },
- {
-  "type": "headline-only",
-  "title": "One year later, fatal UPS crash leaves pilots searching for answers | Exclusive",
-  "url": "https://www.kentucky.com/news/state/kentucky/article317937050.html",
-  "src": "Lexington Herald Leader",
   "date": "2026-11-05",
   "retried": true,
   "note": "Couldn't read the article automatically. Write it up by hand or delete this entry."
