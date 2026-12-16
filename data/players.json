@@ -5149,54 +5149,68 @@
   },
   {
    "id": "shipmatrix",
-   "n": "ShipMatrix",
-   "realm": "software",
-   "own": null,
+   "n": "ShipMatrix, Inc.",
+   "realm": "consultancy",
+   "own": "sub",
    "tk": null,
    "parent": null,
-   "hq": null,
-   "yr": null,
-   "s": "Source of the report on parcel carriers' Cyber Week 2026 on-time performance",
-   "al": [],
-   "src": "https://about.ups.com/us/en/our-stories/customer-first/ups-delivers-industry-leading-on-time-performance-during-cyber-w.html",
+   "hq": "Warrendale, PA, USA",
+   "yr": "2000",
+   "s": "ShipMatrix provides parcel consulting, shipment analytics, invoice auditing and tracking software for shippers, and publishes industry on-time performance and volume data for UPS, FedEx and USPS.",
+   "al": [
+    "SMx",
+    "Ship Matrix Inc",
+    "ShipMatrix",
+    "ShipMatrix, Inc. / SJ Consulting Group, Inc."
+   ],
+   "src": "https://shipmatrix.com/",
    "auto": true,
-   "pending": true,
+   "pending": false,
    "added": "2026-12-15",
-   "story": "a520512ed55f6"
+   "story": "a520512ed55f6",
+   "site": "shipmatrix.com",
+   "geo": [
+    -80.096,
+    40.653
+   ],
+   "srcs": [
+    "https://shipmatrix.com/",
+    "https://www.linkedin.com/company/sj-consulting-group-inc.",
+    "https://www.logisticsmgmt.com/article/parcel_peak_season_performance_posts_solid_gains_reports_shipmatrix"
+   ],
+   "enriched": "2026-12-16"
   },
   {
    "id": "netzerologisti",
    "n": "Net Zero Logistics",
    "realm": "regional",
-   "own": null,
+   "own": "private",
    "tk": null,
    "parent": null,
-   "hq": null,
-   "yr": null,
-   "s": "Amazon delivery contractor in New York City",
-   "al": [],
-   "src": "https://finance.yahoo.com/small-business/articles/amazon-weighs-lawsuit-against-nyc-183550796.html",
+   "hq": "New York, NY, USA",
+   "yr": "2022",
+   "s": "Net Zero Logistics is a New York City last-mile delivery company that delivers e-commerce parcels by van, electric cargo bike and foot courier. It serves NY, NJ, CT and MA, and it is a founding partner in NYC DOT's microhub pilot.",
+   "al": [
+    "Cornucopia Logistics (affiliate)",
+    "Net Zero Logistics & Affiliates",
+    "Net Zero Logistics, LLC"
+   ],
+   "src": "https://www.netzerolog.com/contact",
    "auto": true,
-   "pending": true,
+   "pending": false,
    "added": "2026-12-15",
-   "story": "af3fb06ad6a6e"
-  },
-  {
-   "id": "aithomedeliver",
-   "n": "AIT Home Delivery",
-   "realm": "regional",
-   "own": null,
-   "tk": null,
-   "parent": null,
-   "hq": null,
-   "yr": null,
-   "s": "Provider of premium next day, two-person delivery that partnered with Scurri",
-   "al": [],
-   "src": "https://retailtimes.co.uk/scurri-challenges-the-economics-of-us-parcel-delivery-with-launch-of-agentic-ai-delivery-orchestration-technology/",
-   "auto": true,
-   "pending": true,
-   "added": "2026-12-15",
-   "story": "a17c02fcb45ea"
+   "story": "af3fb06ad6a6e",
+   "site": "netzerolog.com",
+   "geo": [
+    -74.006,
+    40.713
+   ],
+   "srcs": [
+    "https://www.netzerolog.com/contact",
+    "https://www.nyc.gov/html/dot/html/pr2026/microhubs-reduced-truck-trips.shtml",
+    "https://www.peopleforbikes.org/news/electric-cargo-bikes-deliver-big"
+   ],
+   "enriched": "2026-12-16"
   },
   {
    "id": "dominionenergy",
@@ -8911,6 +8925,15 @@
    "t": "Perry Ellis International and DoorDash launch on-demand delivery from 51 stores",
    "url": "https://about.doordash.com/en-us/news/doordash-partners-with-perry-ellis",
    "story": "a8dd4ef8375de"
+  },
+  {
+   "a": "netzerologisti",
+   "b": "amazon",
+   "k": "partner",
+   "y": null,
+   "t": "Last-mile delivery contractor for Amazon; both are NYC DOT microhub pilot partners",
+   "url": "https://www.peopleforbikes.org/news/electric-cargo-bikes-deliver-big",
+   "story": "af3fb06ad6a6e"
   }
  ],
  "moves": [
@@ -9422,7 +9445,9 @@
   "yourway": "2026-12-13",
   "waymo": "2026-12-14",
   "epostglobal": "2026-12-15",
-  "bostondynamics": "2026-12-15"
+  "bostondynamics": "2026-12-15",
+  "shipmatrix": "2026-12-16",
+  "netzerologisti": "2026-12-16"
  },
  "facts": {
   "ups": {
