@@ -735,6 +735,65 @@
   "edge": true
  },
  {
+  "id": "a38d4b5dc897c",
+  "date": "2026-12-15",
+  "c": [
+   "USPS"
+  ],
+  "cat": "Regulation & trade",
+  "kind": "News",
+  "title": "USPS proposes manifest requirement for Returns service labels",
+  "sum": "The Postal Service proposed in the Federal Register on Dec. 15, 2026 to require mailers to transmit a manifest of USPS Returns service labels when they are generated. Comments are due by Jan. 14, 2027, and USPS proposes an effective date of April 1, 2027.",
+  "imp": "watch",
+  "lvl": 2,
+  "plain": "If adopted, mailers using USPS Returns service would have to electronically send a manifest of each label when it is generated, starting April 1, 2027. Payment rules do not change.",
+  "why": "The proposal would add a label-reporting step for mailers using USPS Returns service, aimed at postage fraud, with a proposed start of April 1, 2027.",
+  "score": 5,
+  "tie": null,
+  "act": "2027-04-01",
+  "dates": [
+   {
+    "d": "2027-01-14",
+    "w": "USPS comment deadline on Returns label manifest proposal",
+    "imp": "info",
+    "fx": null
+   },
+   {
+    "d": "2027-04-01",
+    "w": "Proposed start of USPS Returns label manifest requirement",
+    "imp": "info",
+    "fx": null
+   }
+  ],
+  "added": "2026-12-16T16:16:43Z",
+  "src": "Federal Register: USPS",
+  "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25538/manifest-for-usps-returns-service-labels",
+  "srcs": [
+   {
+    "src": "Federal Register: USPS",
+    "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25538/manifest-for-usps-returns-service-labels"
+   }
+  ],
+  "auto": true,
+  "ann": "2026-12-15",
+  "syn": "The Postal Service proposed amending the Domestic Mail Manual to require mailers to electronically transmit a manifest of USPS Returns service labels upon generation. Once generated, labels are considered active and must be reported through a Shipping Partner Event File within the Shipping Services File. USPS said the aim is to combat postage fraud by letting mail processing systems identify and intercept packages with unauthorized labels. USPS proposes an April 1, 2027 effective date and is taking comments until Jan. 14, 2027.",
+  "aff": [
+   {
+    "who": "USPS Returns service mailers",
+    "what": "Must transmit a manifest of active labels via SPEF within the SSF upon generation, proposed from April 1, 2027."
+   },
+   {
+    "who": "New Returns service applicants",
+    "what": "Must request a new MID via the BCG, select manifested returns as product type and choose applicable STCs."
+   },
+   {
+    "who": "Billing",
+    "what": "No change: accounts are charged under existing returns program enrollment rules in PTR."
+   }
+  ],
+  "exclusive": true
+ },
+ {
   "id": "a46009a093852",
   "date": "2026-12-15",
   "c": [
@@ -13411,57 +13470,6 @@
   "exclusive": true,
   "tried": "2026-11-28",
   "unconf": true
- },
- {
-  "id": "ac74c5f299a21",
-  "date": "2026-11-18",
-  "c": [
-   "Amazon"
-  ],
-  "cat": "Drones & robots",
-  "kind": "News",
-  "title": "Idaho paramotor pilot says Amazon drone passed over his wing on landing",
-  "sum": "An Idaho paramotor pilot, Mike Cunningham, told Idaho News 6 that an Amazon Prime Air drone passed over his wing when he was about 30 feet off the ground, according to a report published November 18. Amazon told the station its drones detect and avoid other aircraft on their own, including paragliders without transponders. The report gives no date, place or distance for the encounter, according to DroneXL.",
-  "imp": "watch",
-  "lvl": 1,
-  "plain": "No change to rates or service for shippers. The pilot's account is unverified, and the report does not say whether Cunningham reported it to Amazon or the FAA.",
-  "why": "Amazon flies MK30 drones across a 170-square-mile Nampa delivery area, where crewed aircraft without transponders share low-altitude airspace.",
-  "score": 4,
-  "tie": "Amazon made its first Prime Air drone deliveries in metro Atlanta on November 14 and 15, according to earlier DroneXL coverage in November 2026.",
-  "act": null,
-  "dates": [],
-  "added": "2026-11-19T19:07:39Z",
-  "src": "DroneXL",
-  "url": "https://dronexl.co/2026/11/19/amazon-drone-paramotor-wing-nampa-idaho-pilot-no-fly-zone/",
-  "srcs": [
-   {
-    "src": "DroneXL",
-    "url": "https://dronexl.co/2026/11/19/amazon-drone-paramotor-wing-nampa-idaho-pilot-no-fly-zone/"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-18",
-  "new": "A pilot's account of a close pass by an Amazon drone in Canyon County, Idaho, adds a safety question to Amazon's expansion, with no stated change to shipper rates or service.",
-  "syn": "An Idaho paramotor pilot, Mike Cunningham, told Idaho News 6 that an Amazon Prime Air drone went over the top of his wing while he was about 30 feet up and about to land, according to a report published November 18. Amazon told the station its drones can detect and avoid other aircraft, including paragliders that carry no transponder. DroneXL said the report gives no date, place or distance, and that it has not interviewed Cunningham or asked Amazon about the flight. Amazon has flown MK30 drones from its Nampa fulfillment center since October 30, and its FAA exemption requires a report to the FAA within 24 hours when a drone comes within 100 feet vertically and 500 feet horizontally of a manned aircraft.",
-  "aff": [
-   {
-    "who": "Amazon Prime Air in Nampa",
-    "what": "MK30 drones have flown from the Nampa hub since October 30 within a 7.5-mile delivery radius."
-   },
-   {
-    "who": "Paramotor and ultralight pilots",
-    "what": "Ultralights under Part 103 need no registration or certificate, so they have no tail number for Amazon to collect."
-   },
-   {
-    "who": "Nampa Municipal Airport area",
-    "what": "Permit findings set a no-fly zone 1 nautical mile from each side of Runway 11/29 and 2.5 nautical miles past each end."
-   },
-   {
-    "who": "Shippers",
-    "what": "No change to rates or service."
-   }
-  ],
-  "exclusive": true
  },
  {
   "id": "af554b135ab19",

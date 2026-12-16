@@ -60,7 +60,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-16",
-  "entries": 100,
+  "entries": 99,
   "last_ok": "2026-12-16"
  },
  "Wire: Business Wire": {
@@ -68,7 +68,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-16",
-  "entries": 69,
+  "entries": 62,
   "last_ok": "2026-12-16"
  },
  "Wire: GlobeNewswire": {
@@ -89,8 +89,8 @@
  },
  "Newsroom: FedEx": {
   "direct": false,
-  "err": null,
-  "fails": 0,
+  "err": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Anewsroom.fedex.com%20when%3A7d&",
+  "fails": 1,
   "last_try": "2026-12-16",
   "entries": 5,
   "last_ok": "2026-12-16"
@@ -100,7 +100,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-16",
-  "entries": 14,
+  "entries": 13,
   "last_ok": "2026-12-16"
  },
  "Newsroom: Amazon": {
