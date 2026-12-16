@@ -1,5 +1,5 @@
 {
- "run": "2026-12-16T00:19Z",
+ "run": "2026-12-16T00:33Z",
  "clock_add": [],
  "clock_link": [],
  "clock_unlink": [],
@@ -170,6 +170,15 @@
    "fixed": false
   },
   {
+   "sev": "low",
+   "type": "primary-not-first",
+   "msg": "Carrier source Business Wire moved ahead of press coverage on \"Boston Dynamics tests Spot robot delivery with Veho in Boston\"",
+   "ids": [
+    "a2e29ede8da5c"
+   ],
+   "fixed": true
+  },
+  {
    "sev": "high",
    "type": "no-primary",
    "msg": "No carrier source for a price story; figures rest on press reports: \"Holiday shipping costs rise as fuel surcharges and free-shipping minimums climb\"",
@@ -247,16 +256,6 @@
    "ids": [
     "a16f218767654",
     "a1ec24ff9702c"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"NY Post editorial opposes NYC Delivery Protection Act\" and \"Amazon runs in-app notices opposing NYC Delivery Protection Act\"",
-   "ids": [
-    "a748343696456",
-    "a88ad1820dfba"
    ],
    "fixed": false
   },
@@ -383,30 +382,30 @@
   {
    "sev": "high",
    "type": "superseded",
-   "msg": "\"Aurora grants permits for Walmart drone pads at two stores\" may be out of date: newer story \"Boston Dynamics, Veho partner to put Spot robots in parcel delivery\"",
+   "msg": "\"Aurora grants permits for Walmart drone pads at two stores\" may be out of date: newer story \"Boston Dynamics tests Spot robot delivery with Veho in Boston\"",
    "ids": [
     "a2efffcde93af",
-    "aa45e74ee1f50"
+    "a2e29ede8da5c"
    ],
    "fixed": false
   },
   {
    "sev": "high",
    "type": "superseded",
-   "msg": "\"Amazon holds NYC warehouse expansion pending Delivery Protection Act vote\" may be out of date: newer story \"Teamsters to rally at NYC City Hall before Delivery Protection Act vote\"",
+   "msg": "\"Amazon holds NYC warehouse expansion pending Delivery Protection Act vote\" may be out of date: newer story \"Amazon says 5,000 jobs would be lost if NYC Delivery Protection Act passes\"",
    "ids": [
     "ab4a3968db947",
-    "ab9d4bc78734b"
+    "a1351ec456393"
    ],
    "fixed": false
   },
   {
    "sev": "high",
    "type": "superseded",
-   "msg": "\"Amazon Prime Air prepares drone delivery launch in Australia\" may be out of date: newer story \"Amazon opens Prime Air drone delivery center in Matteson, Illinois\"",
+   "msg": "\"Amazon Prime Air prepares drone delivery launch in Australia\" may be out of date: newer story \"Amazon brings Prime Air drone delivery to Fort Wayne, its first Indiana site\"",
    "ids": [
     "aff6a32292653",
-    "a0aef95e011f1"
+    "a5ba476452236"
    ],
    "fixed": false
   },
@@ -423,20 +422,20 @@
   {
    "sev": "high",
    "type": "superseded",
-   "msg": "\"Amazon weighs scrapping Queens, Bronx sites over NYC delivery bill\" may be out of date: newer story \"Teamsters to rally at NYC City Hall before Delivery Protection Act vote\"",
+   "msg": "\"Amazon weighs scrapping Queens, Bronx sites over NYC delivery bill\" may be out of date: newer story \"Amazon says 5,000 jobs would be lost if NYC Delivery Protection Act passes\"",
    "ids": [
     "a8c1fe913b570",
-    "ab9d4bc78734b"
+    "a1351ec456393"
    ],
    "fixed": false
   },
   {
    "sev": "high",
    "type": "superseded",
-   "msg": "\"Zipline plans Phoenix drone delivery launch for early 2027, FAA documents show\" may be out of date: newer story \"Boston Dynamics, Veho partner to put Spot robots in parcel delivery\"",
+   "msg": "\"Zipline plans Phoenix drone delivery launch for early 2027, FAA documents show\" may be out of date: newer story \"Boston Dynamics tests Spot robot delivery with Veho in Boston\"",
    "ids": [
     "a6058d4f53b74",
-    "aa45e74ee1f50"
+    "a2e29ede8da5c"
    ],
    "fixed": false
   }
@@ -553,16 +552,6 @@
   {
    "sev": "med",
    "type": "duplicate",
-   "msg": "Possible duplicate stories: \"NY Post editorial opposes NYC Delivery Protection Act\" and \"Amazon runs in-app notices opposing NYC Delivery Protection Act\"",
-   "ids": [
-    "a748343696456",
-    "a88ad1820dfba"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
    "msg": "Possible duplicate stories: \"Amazon starts Prime Air drone delivery in eastern Columbus, Ohio\" and \"Amazon Prime Air to launch drone delivery in Suffolk, Virginia\"",
    "ids": [
     "a258cb77ab792",
@@ -683,30 +672,30 @@
   {
    "sev": "high",
    "type": "superseded",
-   "msg": "\"Aurora grants permits for Walmart drone pads at two stores\" may be out of date: newer story \"Boston Dynamics, Veho partner to put Spot robots in parcel delivery\"",
+   "msg": "\"Aurora grants permits for Walmart drone pads at two stores\" may be out of date: newer story \"Boston Dynamics tests Spot robot delivery with Veho in Boston\"",
    "ids": [
     "a2efffcde93af",
-    "aa45e74ee1f50"
+    "a2e29ede8da5c"
    ],
    "fixed": false
   },
   {
    "sev": "high",
    "type": "superseded",
-   "msg": "\"Amazon holds NYC warehouse expansion pending Delivery Protection Act vote\" may be out of date: newer story \"Teamsters to rally at NYC City Hall before Delivery Protection Act vote\"",
+   "msg": "\"Amazon holds NYC warehouse expansion pending Delivery Protection Act vote\" may be out of date: newer story \"Amazon says 5,000 jobs would be lost if NYC Delivery Protection Act passes\"",
    "ids": [
     "ab4a3968db947",
-    "ab9d4bc78734b"
+    "a1351ec456393"
    ],
    "fixed": false
   },
   {
    "sev": "high",
    "type": "superseded",
-   "msg": "\"Amazon Prime Air prepares drone delivery launch in Australia\" may be out of date: newer story \"Amazon opens Prime Air drone delivery center in Matteson, Illinois\"",
+   "msg": "\"Amazon Prime Air prepares drone delivery launch in Australia\" may be out of date: newer story \"Amazon brings Prime Air drone delivery to Fort Wayne, its first Indiana site\"",
    "ids": [
     "aff6a32292653",
-    "a0aef95e011f1"
+    "a5ba476452236"
    ],
    "fixed": false
   },
@@ -723,20 +712,20 @@
   {
    "sev": "high",
    "type": "superseded",
-   "msg": "\"Amazon weighs scrapping Queens, Bronx sites over NYC delivery bill\" may be out of date: newer story \"Teamsters to rally at NYC City Hall before Delivery Protection Act vote\"",
+   "msg": "\"Amazon weighs scrapping Queens, Bronx sites over NYC delivery bill\" may be out of date: newer story \"Amazon says 5,000 jobs would be lost if NYC Delivery Protection Act passes\"",
    "ids": [
     "a8c1fe913b570",
-    "ab9d4bc78734b"
+    "a1351ec456393"
    ],
    "fixed": false
   },
   {
    "sev": "high",
    "type": "superseded",
-   "msg": "\"Zipline plans Phoenix drone delivery launch for early 2027, FAA documents show\" may be out of date: newer story \"Boston Dynamics, Veho partner to put Spot robots in parcel delivery\"",
+   "msg": "\"Zipline plans Phoenix drone delivery launch for early 2027, FAA documents show\" may be out of date: newer story \"Boston Dynamics tests Spot robot delivery with Veho in Boston\"",
    "ids": [
     "a6058d4f53b74",
-    "aa45e74ee1f50"
+    "a2e29ede8da5c"
    ],
    "fixed": false
   }
