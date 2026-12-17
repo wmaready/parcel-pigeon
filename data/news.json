@@ -1,5 +1,119 @@
 [
  {
+  "id": "w134affbeef98",
+  "date": "2026-12-17",
+  "c": [
+   "USPS"
+  ],
+  "title": "USPS posts domestic zone chart effective December 1, 2026",
+  "sum": "USPS posted a domestic zone chart page with an effective date of December 1, 2026. Zones are set by the first 3 digits of the destination ZIP Code, and inbound APO/FPO/DPO shipments use the 'Get Zone for ZIP Code Pair' tab. The ZIP-to-zone assignments are not listed, so no zone moves can be confirmed.",
+  "plain": "Shippers of USPS domestic parcels use this chart to find the zone, and therefore the price, for each destination. How many ZIP Codes change zones, if any, cannot be determined from what is shown.",
+  "imp": "watch",
+  "lvl": 2,
+  "cat": "Guide changes",
+  "act": "2026-12-01",
+  "inferred": null,
+  "detected": "2026-12-17",
+  "changes": [
+   {
+    "what": "Effective date of the domestic zone chart",
+    "before": null,
+    "after": "Zone chart effective December 1, 2026",
+    "effective": "2026-12-01",
+    "who": "All shippers using USPS domestic zones to price parcels",
+    "impact": null
+   },
+   {
+    "what": "Rule for determining the zone",
+    "before": null,
+    "after": "The first 3 digits of the destination ZIP Code determine the zone",
+    "effective": "2026-12-01",
+    "who": "Domestic shippers looking up zones by destination ZIP Code",
+    "impact": null
+   },
+   {
+    "what": "Zone lookup for inbound military and diplomatic mail",
+    "before": null,
+    "after": "Inbound APO/FPO/DPO shipments use the 'Get Zone for ZIP Code Pair' tab",
+    "effective": "2026-12-01",
+    "who": "Shippers sending to APO/FPO/DPO addresses",
+    "impact": null
+   },
+   {
+    "what": "Marker for ZIP Code ranges within the origin's NDC",
+    "before": null,
+    "after": "An asterisk marks a ZIP Code range within the same NDC as the origin ZIP Code",
+    "effective": "2026-12-01",
+    "who": "Shippers checking zones for destinations near their origin",
+    "impact": null
+   },
+   {
+    "what": "Marker for ZIP Code ranges with 5-digit exceptions",
+    "before": null,
+    "after": "A plus sign marks a ZIP Code range that has 5-digit exceptions, which are listed separately",
+    "effective": "2026-12-01",
+    "who": "Shippers to ZIP Codes where the 3-digit rule does not apply",
+    "impact": null
+   }
+  ],
+  "verdict": "new document",
+  "unknowns": [
+   "The ZIP-to-zone assignments and the 5-digit exceptions are not shown, so it cannot be confirmed whether any destination changed zones",
+   "Whether this chart replaces an earlier zone chart or only adds to it",
+   "Older version not on file"
+  ],
+  "dates": [
+   {
+    "d": "2026-12-01",
+    "w": "USPS: Effective date of the domestic zone chart",
+    "imp": "info",
+    "fees": [
+     [
+      "USPS",
+      "Rule for determining the zone",
+      "The first 3 digits of the destination ZIP Code determine the zone"
+     ],
+     [
+      "USPS",
+      "Zone lookup for inbound military and diplomatic mail",
+      "Inbound APO/FPO/DPO shipments use the 'Get Zone for ZIP Code Pair' tab"
+     ],
+     [
+      "USPS",
+      "Marker for ZIP Code ranges within the origin's NDC",
+      "An asterisk marks a ZIP Code range within the same NDC as the origin ZIP Code"
+     ],
+     [
+      "USPS",
+      "Marker for ZIP Code ranges with 5-digit exceptions",
+      "A plus sign marks a ZIP Code range that has 5-digit exceptions, which are listed separately"
+     ]
+    ]
+   }
+  ],
+  "kind": "Alert",
+  "exclusive": true,
+  "src": "USPS",
+  "url": "https://postcalc.usps.com/DomesticZoneChart",
+  "srcs": [
+   {
+    "src": "USPS: Zone Charts",
+    "url": "https://postcalc.usps.com/DomesticZoneChart"
+   }
+  ],
+  "auto": true,
+  "audit": {
+   "verdicts": "new document",
+   "dropped": 0,
+   "compared": [
+    {
+     "new": "https://postcalc.usps.com/DomesticZoneChart",
+     "old": "https://postcalc.usps.com/DomesticZoneChart (previous version)"
+    }
+   ]
+  }
+ },
+ {
   "id": "a55e54695b7fd",
   "date": "2026-12-17",
   "c": [
