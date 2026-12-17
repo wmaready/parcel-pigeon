@@ -1,5 +1,12 @@
 [
  {
+  "type": "page-picture",
+  "title": "FedEx: FedEx Fiscal Q4 2026 (Mar–May 2026) 10-Q filing",
+  "url": "https://www.sec.gov/Archives/edgar/data/0001048911/000104891126000105/fdx-20260531.htm",
+  "date": "2026-12-17",
+  "note": "Doc watch didn't save a picture of this page (status 403). The previous picture is kept. Check the page by hand."
+ },
+ {
   "type": "headline-only",
   "title": "DoorDash’s $131.5 million settlement to delivery workers hits an unexpected snag",
   "url": "https://www.thestreet.com/retail/doordashs-131-5-million-settlement-to-delivery-workers-hits-an-unexpected-snag",
@@ -1586,32 +1593,5 @@
   "date": "2026-11-06",
   "content_verified": null,
   "note": "Kept out of the feed: old article: https://www.supplychain247.com/article/usps_reports_2.5_billion_fiscal_third_quarter_net_loss/retail was published 2026-08-10, 88 days before it was found (2026-11-06) Publish it by hand only as a clearly labeled Reminder or Background item."
- },
- {
-  "type": "content-mismatch",
-  "title": "Top 50 3PLs: Stability returns, but the bar keeps rising Photo",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTHlrY0xpYV9QMHN0cU1NSGNrMENQMWNJMHlxRDBHR1lLYU9hazNmaHpxeFBJUGVOR3BWTlpPV3pOM1RPYS1kd2ZfbVhQdmRYOUVTTzdjTHJRZkdTQmE4cnJyTGdVOWRvUWx3bTNuSW9pbkJFc3FCOGd2ZUtJYlp1ZldTSTFqbGVwMVZoMS04UGU2MFdHVk1RMnNmR1A0UF9FTkpzUg?oc=5",
-  "src": "Supply Chain 24/7",
-  "date": "2026-11-06",
-  "content_verified": false,
-  "note": "Kept out of the feed: content_verified:false: https://www.supplychain247.com/photo/top_50_3pls_stability_returns_but_the_bar_keeps_rising/0/3pl_news ('Top 50 3PLs: Stability returns, but the bar keeps rising') doesn't name Top, PLs, Stability, Photo Find the page that really carries this story, or delete this entry."
- },
- {
-  "type": "earnings-missing",
-  "key": "earnings-new|FedEx Freight|Jun–Sep 2026 transition period|missing",
-  "company": "FedEx Freight",
-  "q": "Jun–Sep 2026 transition period",
-  "d": "2026-10-29",
-  "ir": "https://ir.fedexfreight.com/financial-information/quarterly-results",
-  "note": "The release wasn't found automatically. Add this quarter by hand from the company's release: revenue, adjusted EPS, then packages a day, operating days and revenue per piece from the 10-Q."
- },
- {
-  "type": "earnings-missing",
-  "key": "earnings-new|USPS|FY26 Q4|missing",
-  "company": "USPS",
-  "q": "FY26 Q4",
-  "d": "2026-11-14",
-  "ir": "https://about.usps.com/what/financials/",
-  "note": "USPS FY26 Q4 results were expected around 2026-11-14 and aren't in the history. Add the quarter by hand from USPS's results release (total operating revenue and Shipping and Packages pieces, this year and last), then set the next expected date."
  }
 ]
