@@ -1,5 +1,5 @@
 {
- "run": "2026-12-17T21:21Z",
+ "run": "2026-12-17T22:18Z",
  "clock_add": [],
  "clock_link": [],
  "clock_unlink": [],
@@ -236,13 +236,6 @@
   {
    "sev": "high",
    "type": "watch-blocked",
-   "msg": "Carrier site is turning our reader away (bot protection), so changes on this page are not being seen: FedEx Demand surcharges https://www.fedex.com/en-us/shipping/rate-changes/demand-surcharges.html. Fix: add an unblocking proxy as the PP_FETCH_PROXY secret (see pipeline/fetch.py).",
-   "ids": [],
-   "fixed": false
-  },
-  {
-   "sev": "high",
-   "type": "watch-blocked",
    "msg": "Carrier site is turning our reader away (bot protection), so changes on this page are not being seen: FedEx Service alerts https://www.fedex.com/en-us/service-alerts.html. Fix: add an unblocking proxy as the PP_FETCH_PROXY secret (see pipeline/fetch.py).",
    "ids": [],
    "fixed": false
@@ -348,6 +341,16 @@
    "ids": [
     "w1f4f3e2375db",
     "wee0305505f86"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"USPS posts domestic zone chart effective December 1, 2026\" and \"USPS posts Notice 123 Price List effective October 4, 2026\"",
+   "ids": [
+    "w134affbeef98",
+    "w99f91fe3bb4a"
    ],
    "fixed": false
   },
@@ -492,13 +495,6 @@
   {
    "sev": "high",
    "type": "watch-blocked",
-   "msg": "Carrier site is turning our reader away (bot protection), so changes on this page are not being seen: FedEx Demand surcharges https://www.fedex.com/en-us/shipping/rate-changes/demand-surcharges.html. Fix: add an unblocking proxy as the PP_FETCH_PROXY secret (see pipeline/fetch.py).",
-   "ids": [],
-   "fixed": false
-  },
-  {
-   "sev": "high",
-   "type": "watch-blocked",
    "msg": "Carrier site is turning our reader away (bot protection), so changes on this page are not being seen: FedEx Service alerts https://www.fedex.com/en-us/service-alerts.html. Fix: add an unblocking proxy as the PP_FETCH_PROXY secret (see pipeline/fetch.py).",
    "ids": [],
    "fixed": false
@@ -604,6 +600,16 @@
    "ids": [
     "w1f4f3e2375db",
     "wee0305505f86"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"USPS posts domestic zone chart effective December 1, 2026\" and \"USPS posts Notice 123 Price List effective October 4, 2026\"",
+   "ids": [
+    "w134affbeef98",
+    "w99f91fe3bb4a"
    ],
    "fixed": false
   },
