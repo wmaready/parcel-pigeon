@@ -1067,6 +1067,29 @@
   "auto": true
  },
  {
+  "carrier": "FedEx",
+  "year": 2026,
+  "kind": "surcharge",
+  "announced": "2026-12-17",
+  "effective": "2026-12-04",
+  "pct": null,
+  "headline": "FedEx moves start of international Demand Surcharge increase up to Dec. 4, 2026",
+  "details": [
+   "Increase to the Demand Surcharge for certain U.S. international services now begins Dec. 4, 2026",
+   "Previously stated start date was Dec. 14, 2026",
+   "Start date is 10 days earlier than previously stated",
+   "Size of the increase is in linked export and import documents, not on the page",
+   "U.S. domestic peak-week schedule shown is unchanged"
+  ],
+  "id": "fedex-2026-surcharge-2026-12-04",
+  "sources": [
+   "https://www.fedex.com/en-us/shipping/rate-changes/demand-surcharges.html"
+  ],
+  "story": "w7239b853b403",
+  "conf": "confirmed",
+  "auto": true
+ },
+ {
   "carrier": "Industry",
   "year": 2026,
   "kind": "policy",
@@ -1823,6 +1846,31 @@
   "conf": "partial",
   "note": "pct applies to Ground Advantage Commercial only. Priority Mail change not confirmed from USPS (Stamps.com cites ~6.6%, which matches the January figure and may be a mislabel; ship.com says base rates unchanged). Negotiated-rate customers reportedly unaffected by the ounce-tier change.",
   "id": "usps-2026-price-change-2026-07-12"
+ },
+ {
+  "carrier": "USPS",
+  "year": 2026,
+  "kind": "price_change",
+  "announced": "2026-10-04",
+  "effective": "2026-10-04",
+  "pct": null,
+  "headline": "USPS posts Notice 123 Price List effective October 4, 2026",
+  "details": [
+   "USPS posted its Price List (Notice 123) with an effective date of October 4, 2026",
+   "Covers domestic and international retail and commercial prices, extra services and fees",
+   "Flat Rate Priority Mail Express envelopes priced at $38.25 to $39.25",
+   "Flat Rate Priority Mail envelopes priced at $13.90 to $15.00",
+   "Any shipper using USPS domestic or international services prices against this list from October 4, 2026",
+   "No earlier price list is on file, so the size of any increase or decrease cannot be measured",
+   "Story dates the posting both 2026-12-17 and 2026-10-04; the announced date above uses 2026-10-04"
+  ],
+  "id": "usps-2026-price-change-2026-10-04",
+  "sources": [
+   "https://postcalc.usps.com/ServiceCommitments"
+  ],
+  "story": "w99f91fe3bb4a",
+  "conf": "confirmed",
+  "auto": true
  },
  {
   "carrier": "FedEx",
