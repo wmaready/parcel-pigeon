@@ -2860,6 +2860,11 @@ details.chg[open]>summary{border-bottom:1px solid var(--grid)}
 .top .hrefresh{padding:0;width:32px;justify-content:center}.top .hrefresh svg{width:16px!important;height:16px!important;flex:none}@media (max-width:620px){.top .hrefresh{display:none}}body.standalone .top .hshare{height:34px;width:34px}@media (pointer:coarse) and (max-width:620px){body.standalone .top .hshare{width:44px;height:44px}}.hrefresh svg{width:15px;height:15px}.hrefresh+.hshare{margin-left:0}.hrefresh svg{transition:transform .5s}.hrefresh.spin svg{animation:ppspin .8s linear infinite}@keyframes ppspin{to{transform:rotate(360deg)}}
 #ptr{position:fixed;left:50%;top:calc(env(safe-area-inset-top,0px) + 6px);z-index:9999;transform:translate(-50%,-70px);display:flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:var(--panel-2,#121820);border:1px solid var(--grid-strong,#2A3440);color:var(--ink);font:600 13px var(--font-ui);box-shadow:0 6px 18px rgba(0,0,0,.4);pointer-events:none;opacity:0;transition:opacity .15s}
 #ptr svg{width:16px;height:16px;transition:transform .15s}#ptr.go svg{transform:rotate(180deg)}#ptr.busy svg{animation:ppspin .8s linear infinite}
+
+.fcseg{display:inline-flex;border:1px solid var(--grid-strong);border-radius:999px;padding:2px;gap:2px;margin-right:6px}
+.fcseg-b{border:0;background:transparent;color:var(--ink-2);font:600 13px var(--font-ui);padding:7px 14px;border-radius:999px;cursor:pointer;min-height:34px}
+.fcseg-b[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
+.fcseg-b:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
 </style>
 </head>
 <body>
@@ -8647,9 +8652,12 @@ const oilWk=k=>{const a=OILDB[k],n=a.at(-1),p=a.at(-2);return p&&T0(n[0])-T0(p[0
 const oilYago=k=>{const a=OILDB[k],t=T0(a.at(-1)[0])-364*864e5;let b=null;a.forEach(r=>{const d=Math.abs(T0(r[0])-t);if(d<=20*864e5&&(!b||d<b[0]))b=[d,r[1]]});return b?a.at(-1)[1]-b[1]:null};
 let fc={range:'y1',on:['ups-g','fdx-g'],dsl:true,jet:false};
 const FC_MORE=['ups-a','fdx-a','ups-i','fdx-i','jet'];
-const fcMoreOpen=()=>fc.more===undefined?(FC_MORE.some(k=>k==='jet'?fc.jet:fc.on.includes(k))):!!fc.more;
-try{const s=JSON.parse(store.get('pw-fuelchart2','null'));if(s&&s.range)fc=Object.assign(fc,s)}catch(e){}
-const fcSave=()=>store.set('pw-fuelchart2',JSON.stringify(fc));
+const fcMoreOpen=()=>!!fc.more;
+/* one click between the two views: Ground (UPS and FedEx Ground with diesel) and Air (UPS and FedEx Air with jet fuel) */
+const FC_PRESET={ground:{on:['ups-g','fdx-g'],dsl:true,jet:false},air:{on:['ups-a','fdx-a'],dsl:false,jet:true}};
+const fcPreset=()=>Object.keys(FC_PRESET).find(k=>{const p=FC_PRESET[k];return p.dsl===!!fc.dsl&&p.jet===!!fc.jet&&p.on.length===fc.on.length&&p.on.every(x=>fc.on.includes(x))})||'';
+try{const s=JSON.parse(store.get('pw-fuelchart3','null'));if(s&&s.range)fc=Object.assign(fc,s)}catch(e){}
+const fcSave=()=>store.set('pw-fuelchart3',JSON.stringify(fc));
 const T0=d=>Date.parse(d+'T00:00:00Z'),isoD=t=>new Date(t).toISOString().slice(0,10);
 const pts1=v=>(v>0?'+':v<0?'−':'')+Math.abs(v).toFixed(2);
 /* World events behind the big moves (data/fuel_events.json): a numbered dot on the chart, the reason and its source on
@@ -8772,9 +8780,10 @@ function niceStep(span,n=5){const t=span/n,m=Math.pow(10,Math.floor(Math.log10(t
 function renderFuelChart(){
   document.querySelectorAll('#fcRange button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.r===fc.range));
   {const mo=fcMoreOpen(),chip=s=>`<button class="chip" data-s="${s.k}" aria-pressed="${s.k==='jet'?fc.jet:s.k==='dsl'?fc.dsl:fc.on.includes(s.k)}">${swatch(s)}${s.l}</button>`;
-   $('fcSeries').innerHTML=FSER.filter(s=>!FC_MORE.includes(s.k)).map(chip).join('')+chip(DSL_SER)+
-    (mo?FSER.filter(s=>FC_MORE.includes(s.k)).map(chip).join('')+chip(JET_SER):'')+
-    `<button class="chip fcmore" data-s="more" aria-expanded="${mo}">${mo?'Fewer lines':'More lines'}</button>`}
+   const pr=fcPreset(),seg=(k,l)=>`<button class="fcseg-b" data-s="p-${k}" aria-pressed="${pr===k}">${l}</button>`;
+   $('fcSeries').innerHTML=`<span class="fcseg" role="group" aria-label="Ground or air">${seg('ground','Ground + diesel')}${seg('air','Air + jet fuel')}</span>`+
+    (mo?FSER.map(chip).join('')+chip(DSL_SER)+chip(JET_SER):'')+
+    `<button class="chip fcmore" data-s="more" aria-expanded="${mo}">${mo?'Done':'Customize'}</button>`}
   const [s0,s1]=fcWin(),rows=FUELDB.filter(r=>r[0]>=s0&&r[0]<=s1);
   // the two dates always show the window on the chart, however it was set (a preset, the strip, or typing here)
   {const f=$('fcFrom'),t=$('fcTo');[f,t].forEach(i=>{i.min=FUELDB[0][0];i.max=FUEL.eff});
@@ -8872,7 +8881,8 @@ function fcBrush(s0,s1){const el=$('fcBrush');if(!el)return;const lo=FUELDB[0][0
   el.addEventListener('keydown',e=>{if(!e.target.closest('svg')||!/^Arrow(Left|Right)$/.test(e.key))return;e.preventDefault();const [s0,s1]=fcWin(),d=(e.key==='ArrowLeft'?-7:7)*864e5;
     if(e.shiftKey)fcSetWin(s0,isoD(Math.max(T0(s0)+FC_MIN*864e5,T0(s1)+d)));else fcSetWin(isoD(T0(s0)+d),isoD(T0(s1)+d));fcSave();renderFuelChart();el.querySelector('svg').focus()})})();
 $('fcSeries').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(!b)return;const k=b.dataset.s;
-  if(k==='more')fc.more=!fcMoreOpen();else if(k==='dsl')fc.dsl=!fc.dsl;else if(k==='jet')fc.jet=!fc.jet;else fc.on=fc.on.includes(k)?fc.on.filter(x=>x!==k):[...fc.on,k];
+  if(k.startsWith('p-')){const p=FC_PRESET[k.slice(2)];fc.on=[...p.on];fc.dsl=p.dsl;fc.jet=p.jet}
+  else if(k==='more')fc.more=!fcMoreOpen();else if(k==='dsl')fc.dsl=!fc.dsl;else if(k==='jet')fc.jet=!fc.jet;else fc.on=fc.on.includes(k)?fc.on.filter(x=>x!==k):[...fc.on,k];
   fcSave();renderFuelChart()});
 window.addEventListener('resize',()=>{clearTimeout(window._rz);window._rz=setTimeout(renderFuelChart,200)});
 // "The fuel bill on one package": the fuel surcharge on a $12 UPS Ground charge, built up year by year
