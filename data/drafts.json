@@ -2,6 +2,74 @@
  {
   "status": "published",
   "story": {
+   "id": "w7239b853b403",
+   "date": "2026-12-17",
+   "c": [
+    "FedEx"
+   ],
+   "title": "FedEx moves up start of international Demand Surcharge increase to Dec. 4",
+   "sum": "FedEx now says the increase to the Demand Surcharge for certain U.S. international services begins Dec. 4, 2026. It previously said Dec. 14, 2026. The U.S. domestic peak-week schedule shown is unchanged.",
+   "plain": "Shippers sending or receiving affected international services pay the higher Demand Surcharge 10 days earlier than previously stated. The size of the increase is in the linked export and import documents, not on this page.",
+   "imp": "up",
+   "lvl": 2,
+   "cat": "Peak season",
+   "act": "2026-12-04",
+   "inferred": null,
+   "detected": "2026-12-17",
+   "changes": [
+    {
+     "what": "Start date of the Demand Surcharge increase for certain U.S. international services",
+     "before": "Increase begins Dec. 14, 2026",
+     "after": "Increase begins Dec. 4, 2026",
+     "effective": "2026-12-04",
+     "who": "Shippers using the affected U.S. export and import international services",
+     "impact": "Increase starts 10 days earlier (Dec. 14 -> Dec. 4, 2026)"
+    },
+    {
+     "what": "Page update date",
+     "before": "Updated Dec. 11, 2026",
+     "after": "Updated Dec. 3, 2026",
+     "effective": null,
+     "who": "All readers of the page",
+     "impact": null
+    }
+   ],
+   "verdict": "price change",
+   "unknowns": [
+    "Dollar or percentage amount of the international Demand Surcharge increase",
+    "Which international services are covered by 'certain international services'",
+    "Why the page's update date is earlier than before",
+    "Whether the linked export and import documents were also revised"
+   ],
+   "dates": [
+    {
+     "d": "2026-12-04",
+     "w": "FedEx: Start date of the Demand Surcharge increase for certain U.S. international services",
+     "imp": "up"
+    }
+   ],
+   "kind": "Alert",
+   "src": "FedEx Demand surcharges (spotted by Parcel Pigeon)",
+   "url": "https://www.fedex.com/en-us/shipping/rate-changes/demand-surcharges.html",
+   "srcs": [
+    {
+     "src": "FedEx Demand surcharges",
+     "url": "https://www.fedex.com/en-us/shipping/rate-changes/demand-surcharges.html"
+    }
+   ],
+   "auto": true,
+   "audit": {
+    "verdicts": "relisting (11-6-26_US-Export-Demand-Surcharges.pdf), price change",
+    "dropped": 0,
+    "compared": []
+   },
+   "exclusive": true,
+   "primary": true
+  }
+ },
+ {
+  "status": "published",
+  "story": {
    "id": "w2b3bc87cf38d",
    "date": "2026-12-17",
    "c": [

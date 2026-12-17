@@ -156,6 +156,71 @@
   "primary": true
  },
  {
+  "id": "w7239b853b403",
+  "date": "2026-12-17",
+  "c": [
+   "FedEx"
+  ],
+  "title": "FedEx moves up start of international Demand Surcharge increase to Dec. 4",
+  "sum": "FedEx now says the increase to the Demand Surcharge for certain U.S. international services begins Dec. 4, 2026. It previously said Dec. 14, 2026. The U.S. domestic peak-week schedule shown is unchanged.",
+  "plain": "Shippers sending or receiving affected international services pay the higher Demand Surcharge 10 days earlier than previously stated. The size of the increase is in the linked export and import documents, not on this page.",
+  "imp": "up",
+  "lvl": 2,
+  "cat": "Peak season",
+  "act": "2026-12-04",
+  "inferred": null,
+  "detected": "2026-12-17",
+  "changes": [
+   {
+    "what": "Start date of the Demand Surcharge increase for certain U.S. international services",
+    "before": "Increase begins Dec. 14, 2026",
+    "after": "Increase begins Dec. 4, 2026",
+    "effective": "2026-12-04",
+    "who": "Shippers using the affected U.S. export and import international services",
+    "impact": "Increase starts 10 days earlier (Dec. 14 -> Dec. 4, 2026)"
+   },
+   {
+    "what": "Page update date",
+    "before": "Updated Dec. 11, 2026",
+    "after": "Updated Dec. 3, 2026",
+    "effective": null,
+    "who": "All readers of the page",
+    "impact": null
+   }
+  ],
+  "verdict": "price change",
+  "unknowns": [
+   "Dollar or percentage amount of the international Demand Surcharge increase",
+   "Which international services are covered by 'certain international services'",
+   "Why the page's update date is earlier than before",
+   "Whether the linked export and import documents were also revised"
+  ],
+  "dates": [
+   {
+    "d": "2026-12-04",
+    "w": "FedEx: Start date of the Demand Surcharge increase for certain U.S. international services",
+    "imp": "up"
+   }
+  ],
+  "kind": "Alert",
+  "src": "FedEx Demand surcharges (spotted by Parcel Pigeon)",
+  "url": "https://www.fedex.com/en-us/shipping/rate-changes/demand-surcharges.html",
+  "srcs": [
+   {
+    "src": "FedEx Demand surcharges",
+    "url": "https://www.fedex.com/en-us/shipping/rate-changes/demand-surcharges.html"
+   }
+  ],
+  "auto": true,
+  "audit": {
+   "verdicts": "relisting (11-6-26_US-Export-Demand-Surcharges.pdf), price change",
+   "dropped": 0,
+   "compared": []
+  },
+  "exclusive": true,
+  "primary": true
+ },
+ {
   "id": "a0919f011df2f",
   "date": "2026-12-16",
   "c": [
@@ -13224,50 +13289,6 @@
   "edge": true,
   "tried": "2026-11-29",
   "unconf": true
- },
- {
-  "id": "abe32fb4690c9",
-  "date": "2026-11-19",
-  "c": [
-   "UPS",
-   "FedEx"
-  ],
-  "cat": "Pricing & GRI",
-  "kind": "Analysis",
-  "title": "UPS, FedEx raise Ground minimum charge to $12.70, analysis says",
-  "sum": "UPS raises its Ground minimum charge 5.92% from $11.99 to $12.70 on Dec. 21, 2026, and FedEx raises its minimums on Jan. 4, 2027, according to an industry analysis. The analysis says a fixed-dollar minimum reduction loses value with each general rate increase (GRI), so net minimums rise faster than published ones.",
-  "imp": "up",
-  "lvl": 2,
-  "plain": "UPS minimum charges rise with the 2027 UPS Daily Rates on Dec. 21, 2026, and FedEx minimums rise on Jan. 4, 2027. Both carriers set the Ground minimum at $12.70, which can keep lightweight packages at or near list price.",
-  "why": "An industry analysis says minimums affect up to 40% of its clients' packages, limiting the discount on lightweight parcels.",
-  "score": 3,
-  "tie": null,
-  "act": "2026-12-21",
-  "dates": [
-   {
-    "d": "2026-12-21",
-    "w": "UPS minimums rise with 2027 Daily Rates; Ground to $12.70",
-    "imp": "up",
-    "fx": null
-   },
-   {
-    "d": "2027-01-04",
-    "w": "FedEx raises minimum charges; Ground to $12.70",
-    "imp": "up",
-    "fx": null
-   }
-  ],
-  "added": "2026-11-20T01:55:01Z",
-  "src": "TransImpact",
-  "url": "https://transimpact.com/blog/the-clause-that-cancels-your-discounts-minimum-net-charges-on-lightweight-packages",
-  "srcs": [
-   {
-    "src": "TransImpact",
-    "url": "https://transimpact.com/blog/the-clause-that-cancels-your-discounts-minimum-net-charges-on-lightweight-packages"
-   }
-  ],
-  "auto": true,
-  "exclusive": true
  },
  {
   "id": "a384a457a054b",
