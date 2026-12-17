@@ -2861,7 +2861,7 @@ details.chg[open]>summary{border-bottom:1px solid var(--grid)}
 #ptr{position:fixed;left:50%;top:calc(env(safe-area-inset-top,0px) + 6px);z-index:9999;transform:translate(-50%,-70px);display:flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:var(--panel-2,#121820);border:1px solid var(--grid-strong,#2A3440);color:var(--ink);font:600 13px var(--font-ui);box-shadow:0 6px 18px rgba(0,0,0,.4);pointer-events:none;opacity:0;transition:opacity .15s}
 #ptr svg{width:16px;height:16px;transition:transform .15s}#ptr.go svg{transform:rotate(180deg)}#ptr.busy svg{animation:ppspin .8s linear infinite}
 
-#fcMode{margin-right:var(--sp-2)}
+.chip.fcquick{font-weight:600}.chip.fcquick[aria-pressed="true"]{border-color:var(--accent);color:var(--accent)}
 #fcSeries{justify-content:flex-start!important;align-self:flex-start!important;margin-left:0!important}
 </style>
 </head>
@@ -3001,7 +3001,6 @@ details.chg[open]>summary{border-bottom:1px solid var(--grid)}
       <details class="about pb"><summary>Sources and how to read this</summary><div id="fuelSrcs"></div><p>Fuel surcharges are a percentage of transportation charges. Changes are in percentage points (diesel in dollars). Each card shows the last three weeks, with this week lit and the week already posted ahead after the dashed line. Red means fuel costs went up, green means they went down. "—" means no published rate for that week.</p></details></div>
     <div class="panel"><div class="ph"><h2 id="fcTitle">Fuel surcharge over time</h2></div>
       <div class="pb fctl">
-        <div class="seg fcmode" id="fcMode" role="group" aria-label="Ground or air"></div>
         <div class="seg" id="fcRange" role="group" aria-label="Time range"><button data-r="w12">12 wks</button><button data-r="ytd">This year</button><button data-r="y1">1 year</button><button data-r="all">Since 2017</button><button data-r="custom">Custom</button></div>
         <div class="fccust" id="fcCustom"><label>From <input type="date" id="fcFrom" aria-label="Chart start date"></label><label>To <input type="date" id="fcTo" aria-label="Chart end date"></label><span class="lbl fcspan" id="fcSpan"></span></div>
         <div class="chips wrap" id="fcSeries" role="group" aria-label="Lines to show"></div>
@@ -8779,10 +8778,9 @@ function niceStep(span,n=5){const t=span/n,m=Math.pow(10,Math.floor(Math.log10(t
 function renderFuelChart(){
   document.querySelectorAll('#fcRange button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.r===fc.range));
   {const mo=fcMoreOpen(),chip=s=>`<button class="chip" data-s="${s.k}" aria-pressed="${s.k==='jet'?fc.jet:s.k==='dsl'?fc.dsl:fc.on.includes(s.k)}">${swatch(s)}${s.l}</button>`;
-   const pr=fcPreset(),seg=(k,l)=>`<button type="button" data-s="p-${k}" aria-pressed="${pr===k}">${l}</button>`;
-   $('fcMode').innerHTML=seg('ground','Ground + diesel')+seg('air','Air + jet fuel');
+   const pr=fcPreset(),quick=(k,l)=>`<button class="chip fcquick" data-s="p-${k}" aria-pressed="${pr===k}">${l}</button>`;
    const main=k=>['ups-g','fdx-g','ups-a','fdx-a'].includes(k),ser=k=>FSER.find(x=>x.k===k);
-   $('fcSeries').innerHTML=chip(ser('ups-g'))+chip(ser('fdx-g'))+chip(DSL_SER)+chip(ser('ups-a'))+chip(ser('fdx-a'))+chip(JET_SER)+
+   $('fcSeries').innerHTML=quick('ground','All Ground')+quick('air','All Air')+chip(ser('ups-g'))+chip(ser('fdx-g'))+chip(DSL_SER)+chip(ser('ups-a'))+chip(ser('fdx-a'))+chip(JET_SER)+
     (mo?FSER.filter(x=>!main(x.k)).map(chip).join(''):'')+
     `<button class="chip fcmore" data-s="more" aria-expanded="${mo}">${mo?'Fewer lines':'More lines'}</button>`}
   const [s0,s1]=fcWin(),rows=FUELDB.filter(r=>r[0]>=s0&&r[0]<=s1);
@@ -8881,7 +8879,6 @@ function fcBrush(s0,s1){const el=$('fcBrush');if(!el)return;const lo=FUELDB[0][0
   const end=()=>{if(drag){drag=null;fcSave()}};el.addEventListener('pointerup',end);el.addEventListener('pointercancel',end);
   el.addEventListener('keydown',e=>{if(!e.target.closest('svg')||!/^Arrow(Left|Right)$/.test(e.key))return;e.preventDefault();const [s0,s1]=fcWin(),d=(e.key==='ArrowLeft'?-7:7)*864e5;
     if(e.shiftKey)fcSetWin(s0,isoD(Math.max(T0(s0)+FC_MIN*864e5,T0(s1)+d)));else fcSetWin(isoD(T0(s0)+d),isoD(T0(s1)+d));fcSave();renderFuelChart();el.querySelector('svg').focus()})})();
-$('fcMode').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(!b)return;const p=FC_PRESET[b.dataset.s.slice(2)];fc.on=[...p.on];fc.dsl=p.dsl;fc.jet=p.jet;fcSave();renderFuelChart()});
 $('fcSeries').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(!b)return;const k=b.dataset.s;
   if(k.startsWith('p-')){const p=FC_PRESET[k.slice(2)];fc.on=[...p.on];fc.dsl=p.dsl;fc.jet=p.jet}
   else if(k==='more')fc.more=!fcMoreOpen();else if(k==='dsl')fc.dsl=!fc.dsl;else if(k==='jet')fc.jet=!fc.jet;else fc.on=fc.on.includes(k)?fc.on.filter(x=>x!==k):[...fc.on,k];
