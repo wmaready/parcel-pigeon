@@ -8781,9 +8781,10 @@ function renderFuelChart(){
   {const mo=fcMoreOpen(),chip=s=>`<button class="chip" data-s="${s.k}" aria-pressed="${s.k==='jet'?fc.jet:s.k==='dsl'?fc.dsl:fc.on.includes(s.k)}">${swatch(s)}${s.l}</button>`;
    const pr=fcPreset(),seg=(k,l)=>`<button type="button" data-s="p-${k}" aria-pressed="${pr===k}">${l}</button>`;
    $('fcMode').innerHTML=seg('ground','Ground + diesel')+seg('air','Air + jet fuel');
-   $('fcSeries').innerHTML=
-    (mo?FSER.map(chip).join('')+chip(DSL_SER)+chip(JET_SER):'')+
-    `<button class="chip fcmore" data-s="more" aria-expanded="${mo}">${mo?'Done':'Customize'}</button>`}
+   const main=k=>['ups-g','fdx-g','ups-a','fdx-a'].includes(k),ser=k=>FSER.find(x=>x.k===k);
+   $('fcSeries').innerHTML=chip(ser('ups-g'))+chip(ser('fdx-g'))+chip(DSL_SER)+chip(ser('ups-a'))+chip(ser('fdx-a'))+chip(JET_SER)+
+    (mo?FSER.filter(x=>!main(x.k)).map(chip).join(''):'')+
+    `<button class="chip fcmore" data-s="more" aria-expanded="${mo}">${mo?'Fewer lines':'More lines'}</button>`}
   const [s0,s1]=fcWin(),rows=FUELDB.filter(r=>r[0]>=s0&&r[0]<=s1);
   // the two dates always show the window on the chart, however it was set (a preset, the strip, or typing here)
   {const f=$('fcFrom'),t=$('fcTo');[f,t].forEach(i=>{i.min=FUELDB[0][0];i.max=FUEL.eff});
