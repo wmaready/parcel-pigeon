@@ -1464,45 +1464,54 @@
   ],
   "cat": "Regulation & trade",
   "kind": "News",
-  "title": "Amazon holds NYC exit threat ahead of Delivery Protection Act vote",
-  "sum": "Amazon said in a statement on Tuesday that changes to New York City's Delivery Protection Act (Intro 518) have not altered its plan to serve the city from surrounding areas if the bill passes. The City Council votes on Thursday on a revised bill that keeps a licensing requirement but drops the independent contractor ban, according to FreightWaves.",
+  "title": "Amazon keeps NYC exit plan as Council nears Delivery Protection Act vote",
+  "sum": "Amazon said in a statement released Tuesday that changes to New York City's Delivery Protection Act (Intro 518) have not altered its plan to serve the city from surrounding areas if the bill passes, FreightWaves reported. The City Council votes on the revised bill on Thursday. The revision keeps a licensing requirement but drops the independent contractor ban.",
   "imp": "watch",
-  "lvl": 2,
-  "plain": "Nothing has changed yet for shippers. If the bill passes, Amazon says it would serve New York City from outside the city, with higher costs and slower deliveries.",
-  "why": "The bill covers facility operators including Amazon and FedEx, and Amazon says it would move operations outside the five boroughs and raise costs for New York deliveries.",
-  "score": 6,
-  "tie": "Amazon said earlier in December 2026 that it would serve the city from surrounding areas and would likely add a per-order fee of up to about $5.",
+  "lvl": 1,
+  "plain": "No rates or service have changed yet. If the bill passes, Amazon said it would serve New York City from outside the city and that service would be more expensive for New Yorkers.",
+  "why": "The bill would license delivery facility operators in New York City, and Amazon says it would move operations outside the five boroughs, affecting service and costs.",
+  "score": 4,
+  "tie": "Amazon said in a December 2026 blog post that 5,000 employees would lose their jobs if the bill becomes law and that it would likely add a per-order fee of up to about $5.",
   "act": null,
   "dates": [],
-  "added": "2026-12-17T11:02:23Z",
+  "added": "2026-12-17T16:46:08Z",
   "src": "FreightWaves",
   "url": "https://www.freightwaves.com/news/amazon-showdown-in-nyc-online-retailer-sticks-to-exit-threat",
   "srcs": [
    {
     "src": "FreightWaves",
     "url": "https://www.freightwaves.com/news/amazon-showdown-in-nyc-online-retailer-sticks-to-exit-threat"
+   },
+   {
+    "src": "Seeking Alpha",
+    "url": "https://seekingalpha.com/article/4978593-nyc-vs-amazon-the-last-mile-showdown"
    }
   ],
   "auto": true,
   "ann": "2026-12-15",
   "thread": "last-mile-facility-legislation",
-  "upd": 35,
-  "new": "Amazon's Tuesday statement says the revised bill, which drops the independent contractor ban but keeps licensing, does not change its plan to serve the city from outside; shippers see no change unless the bill passes.",
-  "syn": "Amazon said in a statement released Tuesday that the revised Delivery Protection Act (Intro 518) has not changed its plan to serve New York City from surrounding areas if the law passes. The City Council votes on the bill Thursday. The revised version keeps the requirement that facility operators be licensed by the Department of Consumer and Worker Protection, but drops the ban on hiring independent contractors and the rehiring mandate tied to it. Amazon said service would become more expensive and deliveries slower, while the bill's supporters, including the Teamsters, have reacted positively to the revision.",
+  "upd": 39,
+  "new": "FreightWaves adds detail on the revised text, including limits on instructing or monitoring contractors, enforcement by the city's Department of Consumer and Worker Protection, and FedEx's inclusion in the facility operator definition, while Amazon's stance on moving outside the city is unchanged.",
+  "syn": "Amazon said in a statement released Tuesday that changes to New York City's Delivery Protection Act (Intro 518) have not changed its plan to serve the city from surrounding areas if the bill passes, according to FreightWaves. The City Council votes on the revised bill Thursday. The revised text keeps the licensing requirement, enforced by the city's Department of Consumer and Worker Protection, but no longer bars independent contractors or includes the related rehiring mandate. Amazon said service would cost more and deliveries would slow, while the bill's supporters, including the Teamsters, have reacted mostly positively to the revision.",
   "aff": [
    {
-    "who": "Amazon delivery operations in NYC",
-    "what": "Amazon says it would serve the city from surrounding areas and leave city facilities if the bill passes."
+    "who": "Amazon deliveries in New York City",
+    "what": "Amazon said it would serve the city from surrounding areas if the bill passes, with longer driver routes and new leases."
    },
    {
-    "who": "NYC deliveries",
-    "what": "Amazon says service would cost more and slow down; it earlier said it would likely add a per-order fee of up to about $5."
+    "who": "Facility operators",
+    "what": "The bill requires a license; its definition of facility operator would include FedEx as well as Amazon, per FreightWaves."
    },
    {
-    "who": "Facility operators incl. FedEx",
-    "what": "Per FreightWaves, the bill's definition would cover FedEx, which also uses non-employee drivers; all would need a city license."
+    "who": "Delivery service partners (DSPs)",
+    "what": "The revised bill drops the independent contractor ban but limits how operators instruct or monitor contractors."
+   },
+   {
+    "who": "New York customers",
+    "what": "Amazon said service would be more expensive; earlier coverage cited a possible per-order fee of up to about $5."
    }
-  ]
+  ],
+  "edge": true
  },
  {
   "id": "wee0305505f86",
@@ -1785,6 +1794,55 @@
     "what": "Could receive alcohol by mail, subject to state and local shipping regulations."
    }
   ]
+ },
+ {
+  "id": "a755fd69f8ab8",
+  "date": "2026-12-14",
+  "c": [
+   "Regional"
+  ],
+  "cat": "Drones & robots",
+  "kind": "News",
+  "title": "Wing reports nearly 300,000 Atlanta drone deliveries in first year",
+  "sum": "Wing, the Alphabet-owned drone company, said it has delivered to nearly 300,000 homes from 16 delivery sites in metro Atlanta for DoorDash and Walmart since launching on Dec. 10 last year. Company data cited by Urbanize Atlanta put driving saved at more than 1.7 million miles. Wing said the service is free via its app and for Walmart shoppers.",
+  "imp": "info",
+  "lvl": 1,
+  "plain": "No change to rates or service. Wing's drone delivery in Atlanta suburbs is currently free via the Wing app and for Walmart shoppers, per company reps.",
+  "why": "Wing's first-year Atlanta figures show scale for drone delivery, which Wing and DoorDash plan to extend to 50 communities in 10 metros in 2027.",
+  "score": 4,
+  "tie": null,
+  "act": null,
+  "dates": [],
+  "added": "2026-12-17T16:46:41Z",
+  "src": "Urbanize Atlanta",
+  "url": "https://atlanta.urbanize.city/post/wing-drone-delivery-service-helping-atl-traffic-one-year-later",
+  "srcs": [
+   {
+    "src": "Urbanize Atlanta",
+    "url": "https://atlanta.urbanize.city/post/wing-drone-delivery-service-helping-atl-traffic-one-year-later"
+   }
+  ],
+  "auto": true,
+  "thread": "wing-walmart-drone",
+  "upd": 8,
+  "new": "Wing's first-year Atlanta data gives volume and distance figures for the service, which the earlier coverage of new-market expansions did not include; nothing changes in shipper prices or service.",
+  "syn": "Wing said it has made hundreds of thousands of deliveries in metro Atlanta in the year since launching on Dec. 10 last year, reaching nearly 300,000 homes from 16 delivery sites for DoorDash and Walmart. The company's data shows more than 1.7 million miles of driving saved, equal to more than 26,500 trips around the I-285 Perimeter. Wing's drones carry packages up to five pounds for up to 12 miles roundtrip, and the service operates in 12 Atlanta suburban markets.",
+  "aff": [
+   {
+    "who": "Metro Atlanta suburban customers",
+    "what": "Drone delivery from DoorDash and Walmart is free via the Wing app and for Walmart shoppers, per company reps."
+   },
+   {
+    "who": "Drone delivery parcels",
+    "what": "Packages up to five pounds, up to 12 miles roundtrip, at around 60 miles per hour."
+   },
+   {
+    "who": "Service area",
+    "what": "Wing operates only in Atlanta suburbs, including Conyers, Dallas, Newnan and Woodstock."
+   }
+  ],
+  "edge": true,
+  "exclusive": true
  },
  {
   "id": "a7c3c25a9604a",
@@ -2391,6 +2449,58 @@
   "unconf": true
  },
  {
+  "id": "ad327dffea523",
+  "date": "2026-12-13",
+  "c": [
+   "Amazon"
+  ],
+  "cat": "Regulation & trade",
+  "kind": "News",
+  "title": "NYC Council disputes Amazon's $5-per-order claim on delivery bill",
+  "sum": "The New York City Council issued a consumer alert on Dec. 13 saying Amazon's claim that the Delivery Protection Act (Intro 518-A) would add $5 per order is unsupported. The Council said an Amazon-funded study published in June found 15 cents per order to be the most realistic cost. The full Council votes on Dec. 17.",
+  "imp": "watch",
+  "lvl": 1,
+  "plain": "No rate change has taken effect. The Council says the bill would add about 15 cents per order, while Amazon cites $5. The Council votes on Dec. 17.",
+  "why": "The Council and Amazon disagree on a per-order cost, $5 versus 15 cents, for a bill that would regulate last-mile delivery in New York City.",
+  "score": 6,
+  "tie": "Amazon had warned customers of a $5 per-package charge before the Dec. 17 vote, The City Reporter reported in December 2026.",
+  "act": null,
+  "dates": [],
+  "added": "2026-12-17T16:45:30Z",
+  "src": "NepYork",
+  "url": "https://nepyork.com/2026/12/13/nyc-council-accuses-amazon-of-misleading-consumers-over-delivery-bill-disputes-5-price-hike-claim/",
+  "srcs": [
+   {
+    "src": "NepYork",
+    "url": "https://nepyork.com/2026/12/13/nyc-council-accuses-amazon-of-misleading-consumers-over-delivery-bill-disputes-5-price-hike-claim/"
+   },
+   {
+    "src": "The American Bazaar",
+    "url": "https://americanbazaaronline.com/2026/12/17/amazon-warns-of-5-delivery-fee-as-mamdani-backs-nyc-bill-494792/"
+   }
+  ],
+  "auto": true,
+  "ann": "2026-12-13",
+  "thread": "last-mile-facility-legislation",
+  "upd": 37,
+  "new": "The Council's Dec. 13 consumer alert disputes Amazon's $5-per-order figure, citing an Amazon-funded June study that found 15 cents per order; no fee has taken effect for shippers or consumers.",
+  "syn": "The New York City Council issued a consumer alert on Dec. 13 challenging Amazon's claim that the Delivery Protection Act (Intro 518-A) would raise prices by $5 per order. The Council said a study Amazon funded, published in June, identified 15 cents per order as the most realistic cost, and that the study predates amendments to the bill. Under the amended bill, companies could hire delivery workers directly or give delivery businesses more operational independence. The full Council is scheduled to vote on Dec. 17.",
+  "aff": [
+   {
+    "who": "Amazon customers in NYC",
+    "what": "The Council cites a 15-cent per-order cost estimate; Amazon has cited $5. No fee is in effect."
+   },
+   {
+    "who": "Last-mile delivery companies",
+    "what": "Intro 518-A would set new requirements; they could hire workers directly or give delivery businesses more independence."
+   },
+   {
+    "who": "Delivery workers",
+    "what": "The Council says the bill would strengthen worker protections and street safety."
+   }
+  ]
+ },
+ {
   "id": "a2a57e5f18739",
   "date": "2026-12-12",
   "c": [
@@ -2948,19 +3058,30 @@
   "c": [
    "Regional"
   ],
-  "cat": "Peak season",
+  "cat": "Network & operations",
   "kind": "News",
-  "title": "Gofo restricts heavier package entry amid peak volume surge",
+  "title": "Gofo restricts heavier package entry into network during peak surge",
   "sum": "Gofo is restricting entry of heavier packages into its network during a peak season volume surge, Supply Chain Dive reported on Dec. 11, 2026. A customer communication told shippers to \"make every effort to route\" affected parcels to other carriers over the holiday stretch.",
   "imp": "watch",
   "lvl": 2,
-  "plain": "Heavier packages face restricted entry into Gofo's network during the holiday stretch, and shippers are asked to route them to other carriers. The available text gives no weight thresholds or end date.",
-  "why": "Shippers sending heavier parcels with Gofo are told to use other carriers during the holiday stretch.",
+  "plain": "Gofo is restricting entry of heavier packages into its network during the peak season surge. According to a customer communication, affected parcels should go to other carriers over the holidays.",
+  "why": "Shippers sending heavier parcels with Gofo are asked to use other carriers during the holiday stretch, according to a customer communication.",
   "score": 6,
-  "tie": "Gofo said on Nov. 30, 2026 that it had completed automation upgrades at its Los Angeles and New Jersey Super Hubs, and on Dec. 1 announced a 5.2% average rate increase effective Jan. 4, 2027.",
+  "tie": "Gofo said on Nov. 30, 2026 that it had completed automation upgrades at its Los Angeles and New Jersey Super Hubs, and on Dec. 1, 2026 it announced a 5.2% average increase for U.S. shipments effective Jan. 4, 2027.",
   "act": null,
-  "dates": [],
-  "added": "2026-12-11T21:02:10Z",
+  "dates": [
+   {
+    "d": "2027-01-04",
+    "w": "Gofo 5.2% average U.S. general rate increase takes effect",
+    "imp": "up",
+    "fx": {
+     "t": "gri",
+     "car": "GOFO",
+     "pct": 5.2
+    }
+   }
+  ],
+  "added": "2026-12-17T16:45:06Z",
   "src": "Supply Chain Dive",
   "url": "https://www.supplychaindive.com/news/gofo-restricts-heavier-package-entry-amid-peak-season-volume-surge/877065/",
   "srcs": [
@@ -2971,12 +3092,12 @@
   ],
   "auto": true,
   "thread": "gofo-us-expansion",
-  "upd": 7,
-  "new": "Gofo is now restricting heavier packages and asking shippers to route them to other carriers during the holidays, a service limit not mentioned in the earlier coverage.",
-  "syn": "Gofo is restricting entry of heavier packages into its network amid a peak season volume surge, according to Supply Chain Dive on Dec. 11, 2026. The report cites a customer communication that asks shippers to \"make every effort to route\" affected parcels to other carriers during the holiday stretch. The available text does not state the weight limits or how long the restriction lasts. Shippers with heavier Gofo volume are affected during peak.",
+  "upd": 8,
+  "new": "Gofo is now limiting heavier packages entering its network during peak, and shippers are told to route affected parcels to other carriers, where earlier coverage covered hub upgrades, a rate increase and a software integration.",
+  "syn": "Gofo is restricting the entry of heavier packages into its network during a peak season volume surge, Supply Chain Dive reported on Dec. 11, 2026. A customer communication told shippers to \"make every effort to route\" affected parcels to other carriers during the holiday stretch. The available text does not give weight thresholds or an end date for the restriction.",
   "aff": [
    {
-    "who": "Shippers with heavier Gofo parcels",
+    "who": "Shippers of heavier packages on Gofo",
     "what": "Asked to route affected parcels to other carriers during the holiday stretch, per a customer communication."
    }
   ]
@@ -3303,6 +3424,52 @@
   ],
   "edge": true,
   "exclusive": true
+ },
+ {
+  "id": "a5f2ae5c96def",
+  "date": "2026-12-10",
+  "c": [
+   "Industry"
+  ],
+  "cat": "M&A",
+  "kind": "News",
+  "title": "Global-e to buy UK shipper Starlinks Global, place it under Passport Global",
+  "sum": "Global-e Online said Thursday it has agreed to acquire UK-based Starlinks Global and will place it under Passport Global, the California e-commerce logistics provider it bought in July. The deal is expected to close in early January, subject to customary conditions. Terms were not disclosed.",
+  "imp": "info",
+  "lvl": 1,
+  "plain": "No change to rates or service has been announced. Once the deal closes, Starlinks will be integrated into Passport Global, which is expected in early January.",
+  "why": "Adds UK and Europe delivery capacity to Passport Global, which serves cross-border e-commerce merchants; Global-e has more than 1,500 customers.",
+  "score": 4,
+  "tie": "Global-e acquired Passport Global in July, and Passport Global had begun talks with Starlinks before that purchase.",
+  "act": null,
+  "dates": [],
+  "added": "2026-12-17T16:46:29Z",
+  "src": "FreightWaves",
+  "url": "https://www.freightwaves.com/news/passport-global-to-acquire-uk-e-commerce-shipper-with-parent-company-help",
+  "srcs": [
+   {
+    "src": "FreightWaves",
+    "url": "https://www.freightwaves.com/news/passport-global-to-acquire-uk-e-commerce-shipper-with-parent-company-help"
+   }
+  ],
+  "auto": true,
+  "ann": "2026-12-10",
+  "syn": "Global-e Online, an Israel-based cross-border e-commerce platform, announced Thursday that it will acquire UK-based Starlinks Global and place it under Passport Global, which it bought in July. Passport Global began talks with Starlinks before Global-e acquired it. After the deal closes, expected in early January, Starlinks will be integrated into Passport Global to expand its UK and Europe delivery network and value-added services for merchants. FreightWaves said the deal reflects growing M&A activity in international parcel shipping.",
+  "aff": [
+   {
+    "who": "Starlinks Global customers",
+    "what": "Starlinks will be integrated into Passport Global once the deal closes, expected in early January."
+   },
+   {
+    "who": "Passport Global merchants",
+    "what": "Gain a wider delivery network in the UK and Europe plus more value-added services."
+   },
+   {
+    "who": "Import and export shipments",
+    "what": "Starlinks will be able to support them under the Passport Global brand."
+   }
+  ],
+  "edge": true
  },
  {
   "id": "a65dd5edb3e1e",
@@ -4464,6 +4631,22 @@
    {
     "src": "Gothamist",
     "url": "https://gothamist.com/news/nyc-council-advances-bill-to-regulate-amazon-drivers-bruising-opposition-campaign"
+   },
+   {
+    "src": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html"
+   },
+   {
+    "src": "Reuters",
+    "url": "https://www.reuters.com/business/retail-consumer/new-york-set-pass-amazon-delivery-worker-bill-2026-12-10/"
+   },
+   {
+    "src": "WSJ",
+    "url": "https://www.wsj.com/logistics-report/new-york-advances-bill-to-regulate-amazon-deliveries-20992346"
+   },
+   {
+    "src": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/17/nyregion/amazon-delivery-mamdani-nyc-regulations.html"
    }
   ],
   "auto": true,
@@ -6763,7 +6946,7 @@
   "edge": true,
   "exclusive": true,
   "unconf": true,
-  "tried": "2026-12-16"
+  "tried": "2026-12-17"
  },
  {
   "id": "ade22606003a3",
@@ -13085,151 +13268,6 @@
   ],
   "auto": true,
   "exclusive": true
- },
- {
-  "id": "ac3a182b6b020",
-  "date": "2026-11-19",
-  "c": [
-   "Industry"
-  ],
-  "cat": "Peak season",
-  "kind": "News",
-  "title": "ConsumerAffairs says higher rates, surcharges raise 2026 holiday shipping bills",
-  "sum": "ConsumerAffairs reported on Nov. 19, 2026 that shipping gifts will cost more this holiday season because of higher base rates, transportation charges and seasonal surcharges. The article says consumers face higher delivery expenses and cites surveys showing strong resistance to paying shipping fees. The available text gives no carrier names or figures.",
-  "imp": "up",
-  "lvl": 1,
-  "plain": "According to ConsumerAffairs, delivery bills for holiday gifts are higher this season because of base rates, transportation charges and seasonal surcharges. The available text gives no carrier-specific amounts or effective dates.",
-  "why": "The report ties higher base rates and seasonal surcharges to consumer purchase and gift decisions, which bears on retail demand for shipped goods this holiday season.",
-  "score": 5,
-  "tie": null,
-  "act": null,
-  "dates": [],
-  "added": "2026-11-21T01:39:03Z",
-  "src": "ConsumerAffairs",
-  "url": "https://www.consumeraffairs.com/news/higher-shipping-costs-could-reshape-holiday-gift-shopping-111926.html",
-  "srcs": [
-   {
-    "src": "ConsumerAffairs",
-    "url": "https://www.consumeraffairs.com/news/higher-shipping-costs-could-reshape-holiday-gift-shopping-111926.html"
-   }
-  ],
-  "auto": true,
-  "new": "ConsumerAffairs reports on Nov. 19 that higher base rates and seasonal surcharges are raising holiday shipping costs for consumers, with surveys showing resistance to shipping fees; it adds no new carrier rates or dates.",
-  "syn": "ConsumerAffairs reported on Nov. 19, 2026 that shipping gifts will cost more this holiday season. It attributes the increase to higher base rates, transportation charges and seasonal surcharges added to delivery bills. The article says surveys show strong consumer resistance to paying shipping fees, and that higher costs could influence purchase and gift choices. The text available does not name carriers or give figures.",
-  "aff": [
-   {
-    "who": "Holiday gift shoppers",
-    "what": "ConsumerAffairs says delivery bills are higher this season because of base rates, transportation charges and surcharges."
-   },
-   {
-    "who": "Retailers offering shipping",
-    "what": "Surveys cited by ConsumerAffairs show strong resistance to paying shipping fees."
-   },
-   {
-    "who": "Bulky gifts",
-    "what": "The article's description flags bulky presents as affected by the higher shipping costs."
-   }
-  ],
-  "exclusive": true,
-  "tried": "2026-11-29",
-  "unconf": true
- },
- {
-  "id": "ac9087097e0b5",
-  "date": "2026-11-19",
-  "c": [
-   "Amazon"
-  ],
-  "cat": "Drones & robots",
-  "kind": "News",
-  "title": "Amazon confirms Prime Air drone delivery for Jacksonville; pad approved",
-  "sum": "Amazon confirmed on November 19 that it is working to start Prime Air drone delivery in Jacksonville, Florida, in the coming months, according to DroneXL citing the Jax Daily Record. The city's Planning Commission approved a launch pad at 7489 Commonwealth Avenue the same day, including a cut in the required boundary setback from 500 feet to 29 feet.",
-  "imp": "watch",
-  "lvl": 1,
-  "plain": "Amazon says Prime Air drone delivery is coming to Jacksonville in the coming months, with most customers within 7.5 miles of the site eligible. No start date has been given, and flights need FAA authorization and state licensing first.",
-  "why": "Prime Air adds a Florida metro; Amazon told the paper most customers within 7.5 miles of the Commonwealth Avenue site would be eligible.",
-  "score": 4,
-  "tie": "Amazon made its first Prime Air deliveries in metro Atlanta on November 14 and 15, according to DroneXL's November 2026 reporting.",
-  "act": null,
-  "dates": [],
-  "added": "2026-11-21T01:39:18Z",
-  "src": "DroneXL",
-  "url": "https://dronexl.co/2026/11/20/amazon-jacksonville-drone-pad-setback-500-feet-29-planning-commission/",
-  "srcs": [
-   {
-    "src": "DroneXL",
-    "url": "https://dronexl.co/2026/11/20/amazon-jacksonville-drone-pad-setback-500-feet-29-planning-commission/"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-19",
-  "new": "Amazon confirmed Jacksonville as a Prime Air market on November 19 after a local approval, following its Atlanta and Columbus launches, but no start date or FAA authorization has been published.",
-  "syn": "Amazon confirmed on November 19 that it is working with the FAA and local officials to start Prime Air drone delivery in Jacksonville, Florida, in the coming months, the Jax Daily Record reported. The same day, the city's Planning Commission approved an exception and a deviation for a launch pad at 7489 Commonwealth Avenue, cutting the required setback from 500 feet to 29 feet, the paper reported. DroneXL said the agenda does not name Amazon and that the results agenda was not yet posted on November 20, so any conditions are not public. Amazon told the paper Prime Air operates from 20 sites in 11 states, and DroneXL said Amazon's Prime Air site did not list Jacksonville on November 20.",
-  "aff": [
-   {
-    "who": "Jacksonville-area Amazon customers",
-    "what": "Most within 7.5 miles of the Commonwealth Avenue building would be eligible, Amazon told the Jax Daily Record; start in coming months."
-   },
-   {
-    "who": "7489 Commonwealth Avenue pad",
-    "what": "Commission approved a landing-site exception and a setback cut from 500 feet to 29 feet on November 19."
-   },
-   {
-    "who": "Start of flights",
-    "what": "Section 656.418 bars flights until FAA airspace authorization and state licensing requirements are met, DroneXL said."
-   }
-  ],
-  "exclusive": true
- },
- {
-  "id": "aeb070829cd1b",
-  "date": "2026-11-19",
-  "c": [
-   "DHL"
-  ],
-  "cat": "Market reports",
-  "kind": "Analysis",
-  "title": "DHL eCommerce survey: shipping options cause cart abandonment for one in three Black Friday shoppers",
-  "sum": "DHL eCommerce's 2026 E-Commerce Trends Report, based on a survey of 29,000 online shoppers and 5,800 e-commerce businesses across 29 countries, was published in November 2026. It found that one in three Black Friday shoppers are most likely to abandon a purchase at the shipping-option stage, and that nearly nine in ten have used or plan to use AI to compare prices.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "No change to rates or service. The report is survey research on Black Friday shopping behavior.",
-  "why": "The survey covers 29,000 shoppers and 5,800 businesses and ties Black Friday purchase completion to delivery and returns options.",
-  "score": 4,
-  "tie": null,
-  "act": null,
-  "dates": [],
-  "added": "2026-11-19T13:19:09Z",
-  "src": "Post & Parcel",
-  "url": "https://postandparcel.info/163384/news/e-commerce/dhl-ai-cant-replace-the-trust-that-wins-the-customer/",
-  "srcs": [
-   {
-    "src": "Post & Parcel",
-    "url": "https://postandparcel.info/163384/news/e-commerce/dhl-ai-cant-replace-the-trust-that-wins-the-customer/"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-19",
-  "syn": "DHL eCommerce's 2026 E-Commerce Trends Report surveyed 29,000 online shoppers and 5,800 e-commerce businesses across 29 countries. It found that one in three Black Friday shoppers are most likely to abandon a purchase at the shipping-option stage, and 77% would abandon a purchase if they did not trust the delivery or returns provider. Nine in ten prioritize fast, free delivery and easy returns, and more than half want same-day or faster services. The survey also found nearly nine in ten Black Friday shoppers have used AI to compare prices or plan to.",
-  "aff": [
-   {
-    "who": "Black Friday shoppers",
-    "what": "One in three are most likely to abandon a purchase at the shipping-option stage, per the survey."
-   },
-   {
-    "who": "Delivery and returns providers",
-    "what": "77% of shoppers would abandon a purchase if they did not trust the provider."
-   },
-   {
-    "who": "Retailers",
-    "what": "Over eight in ten run Black Friday or Cyber Monday promotions; about four in ten shoppers buy during them."
-   },
-   {
-    "who": "Same-day delivery demand",
-    "what": "More than half of shoppers want same-day or faster services."
-   }
-  ],
-  "edge": true
  },
  {
   "id": "a384a457a054b",

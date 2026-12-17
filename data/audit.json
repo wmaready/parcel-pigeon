@@ -1,5 +1,5 @@
 {
- "run": "2026-12-17T16:17Z",
+ "run": "2026-12-17T16:47Z",
  "clock_add": [],
  "clock_link": [],
  "clock_unlink": [],
@@ -160,15 +160,6 @@
   },
   {
    "sev": "high",
-   "type": "price-no-date",
-   "msg": "Price increase has no effective date, so it is not on the rate clock: \"ConsumerAffairs says higher rates, surcharges raise 2026 holiday shipping bills\"",
-   "ids": [
-    "ac3a182b6b020"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "high",
    "type": "no-primary",
    "msg": "No carrier source for a price story; figures rest on press reports: \"FedEx reclassifies 239 ZIP codes into higher delivery area tiers and adds EU inbound fee\"",
    "ids": [
@@ -209,15 +200,6 @@
    "msg": "No carrier source for a price story; figures rest on press reports: \"Amazon Shipping to raise base rates and several fees from Jan. 5\"",
    "ids": [
     "a3f96b68455b0"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "high",
-   "type": "no-primary",
-   "msg": "No carrier source for a price story; figures rest on press reports: \"ConsumerAffairs says higher rates, surcharges raise 2026 holiday shipping bills\"",
-   "ids": [
-    "ac3a182b6b020"
    ],
    "fixed": false
   },
@@ -335,6 +317,16 @@
   {
    "sev": "med",
    "type": "duplicate",
+   "msg": "Possible duplicate stories: \"Amazon models NYC network changes as Council weighs delivery bill\" and \"Amazon keeps NYC exit plan as Council nears Delivery Protection Act vote\"",
+   "ids": [
+    "aa1da7f1bbf51",
+    "adfcb173e704e"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
    "msg": "Possible duplicate stories: \"Sen. Merkley reintroduces bill to let USPS ship alcohol\" and \"Lawmakers reintroduce bill to let USPS ship alcohol\"",
    "ids": [
     "ad4359ddf5789",
@@ -349,16 +341,6 @@
    "ids": [
     "w1f4f3e2375db",
     "wee0305505f86"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"Teamsters to rally at NYC City Hall before Delivery Protection Act vote\" and \"Amazon holds NYC exit threat ahead of Delivery Protection Act vote\"",
-   "ids": [
-    "ab9d4bc78734b",
-    "adfcb173e704e"
    ],
    "fixed": false
   },
@@ -444,15 +426,6 @@
   },
   {
    "sev": "high",
-   "type": "price-no-date",
-   "msg": "Price increase has no effective date, so it is not on the rate clock: \"ConsumerAffairs says higher rates, surcharges raise 2026 holiday shipping bills\"",
-   "ids": [
-    "ac3a182b6b020"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "high",
    "type": "no-primary",
    "msg": "No carrier source for a price story; figures rest on press reports: \"FedEx reclassifies 239 ZIP codes into higher delivery area tiers and adds EU inbound fee\"",
    "ids": [
@@ -475,15 +448,6 @@
    "msg": "No carrier source for a price story; figures rest on press reports: \"Amazon Shipping to raise base rates and several fees from Jan. 5\"",
    "ids": [
     "a3f96b68455b0"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "high",
-   "type": "no-primary",
-   "msg": "No carrier source for a price story; figures rest on press reports: \"ConsumerAffairs says higher rates, surcharges raise 2026 holiday shipping bills\"",
-   "ids": [
-    "ac3a182b6b020"
    ],
    "fixed": false
   },
@@ -592,6 +556,16 @@
   {
    "sev": "med",
    "type": "duplicate",
+   "msg": "Possible duplicate stories: \"Amazon models NYC network changes as Council weighs delivery bill\" and \"Amazon keeps NYC exit plan as Council nears Delivery Protection Act vote\"",
+   "ids": [
+    "aa1da7f1bbf51",
+    "adfcb173e704e"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
    "msg": "Possible duplicate stories: \"Sen. Merkley reintroduces bill to let USPS ship alcohol\" and \"Lawmakers reintroduce bill to let USPS ship alcohol\"",
    "ids": [
     "ad4359ddf5789",
@@ -606,16 +580,6 @@
    "ids": [
     "w1f4f3e2375db",
     "wee0305505f86"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"Teamsters to rally at NYC City Hall before Delivery Protection Act vote\" and \"Amazon holds NYC exit threat ahead of Delivery Protection Act vote\"",
-   "ids": [
-    "ab9d4bc78734b",
-    "adfcb173e704e"
    ],
    "fixed": false
   },
