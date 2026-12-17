@@ -315,6 +315,58 @@
   "exclusive": true
  },
  {
+  "id": "ab1cce58429c7",
+  "date": "2026-12-16",
+  "c": [
+   "Regional"
+  ],
+  "cat": "Regional & alternative",
+  "kind": "News",
+  "title": "UniUni halts US parcel pickups until further notice",
+  "sum": "UniUni told customers on Wednesday, Dec. 16, 2026, that it has placed an embargo on inbound US shipments while it works through a network backlog. Canadian pickups and deliveries continue as usual. The suspension stays in place until further notice.",
+  "imp": "watch",
+  "lvl": 2,
+  "plain": "UniUni is not accepting new US shipments until further notice. Shippers with UniUni parcels already tendered but not processed may see them returned where feasible; Canadian service is unchanged.",
+  "why": "Retailers sending US volume with UniUni must find other carriers at peak; alternative carriers are handling 4.5 million parcels a day, per an industry analysis.",
+  "score": 7,
+  "tie": "The pause follows a December 2026 lawsuit by investor Oakmount Holdings alleging UniUni planned to cut US operations, which UniUni denied, and the SPAC's October exit from the planned public listing.",
+  "act": null,
+  "dates": [],
+  "added": "2026-12-17T01:31:03Z",
+  "src": "Supply Chain Dive",
+  "url": "https://www.supplychaindive.com/news/uniuni-halts-us-pickups-in-thick-of-peak-season/886110/",
+  "srcs": [
+   {
+    "src": "Supply Chain Dive",
+    "url": "https://www.supplychaindive.com/news/uniuni-halts-us-pickups-in-thick-of-peak-season/886110/"
+   },
+   {
+    "src": "FreightWaves",
+    "url": "https://www.freightwaves.com/news/uniuni-halts-us-parcel-pickups-as-christmas-delivery-deadline-looms"
+   }
+  ],
+  "auto": true,
+  "ann": "2026-12-16",
+  "thread": "uniuni",
+  "upd": 9,
+  "new": "UniUni has now halted US inbound shipments, so shippers using it must move volume to other carriers, whereas earlier coverage covered its financing, SPAC breach notice and the Oakmount lawsuit.",
+  "syn": "UniUni, a Canadian low-cost parcel carrier, said in a Dec. 16, 2026 customer notice that it has embargoed inbound US shipments to clear chronic backlogs, with no end date given. It said it is working with its delivery service partners on delivering parcels already in its US network and is assessing options, including returns, for parcels tendered but not processed. Online retailers are looking for replacement carriers at peak, when carriers are stretched, according to FreightWaves.",
+  "aff": [
+   {
+    "who": "US shippers using UniUni",
+    "what": "UniUni has stopped accepting inbound US shipments until further notice, per its Dec. 16 customer notice."
+   },
+   {
+    "who": "Parcels tendered but not yet processed",
+    "what": "UniUni said it is assessing options, including returns where feasible."
+   },
+   {
+    "who": "Canadian shipments",
+    "what": "Pickups and deliveries continue as usual, UniUni said."
+   }
+  ]
+ },
+ {
   "id": "ac5718f56026c",
   "date": "2026-12-16",
   "c": [
@@ -412,6 +464,47 @@
   "exclusive": true
  },
  {
+  "id": "aece6f725a894",
+  "date": "2026-12-16",
+  "c": [
+   "USPS"
+  ],
+  "cat": "Legal",
+  "kind": "News",
+  "title": "Florida broker gets 33 months for billing USPS for no-show hauls",
+  "sum": "The U.S. Department of Justice said Khayyam Arif Oglu Farajov, 40, was sentenced to 33 months in federal prison for defrauding the U.S. Postal Service of nearly $1 million by billing for trucking assignments he did not perform. He was ordered to pay $994,000 in restitution and forfeit brokerage accounts valued at more than $2.3 million.",
+  "imp": "info",
+  "lvl": 1,
+  "plain": "No change to rates or service. The case concerns fraud against USPS's Freight Auction transportation program, not shipper prices.",
+  "why": "The case involved USPS's Freight Auction program for bulk mail transport, in which hundreds of contracts were awarded over about seven months.",
+  "score": 4,
+  "tie": null,
+  "act": null,
+  "dates": [],
+  "added": "2026-12-17T01:32:34Z",
+  "src": "FreightWaves",
+  "url": "https://www.freightwaves.com/news/florida-truck-broker-sentenced-to-prison-for-1m-no-show-usps-jobs",
+  "srcs": [
+   {
+    "src": "FreightWaves",
+    "url": "https://www.freightwaves.com/news/florida-truck-broker-sentenced-to-prison-for-1m-no-show-usps-jobs"
+   }
+  ],
+  "auto": true,
+  "syn": "Farajov, an Azerbaijani national who owned Talishco LLC, a trucking and freight brokerage company in Orlando, Florida, was sentenced to 33 months in federal prison, the Justice Department said. Prosecutors said he won hundreds of USPS Freight Auction contracts between June 2022 and January 2023, did not send trucks, and falsely marked loads as delivered to trigger payment. He was ordered to pay $994,000 in restitution and forfeit the contents of two brokerage accounts valued above $2.3 million. The U.S. Postal Service's Office of Inspector General investigated.",
+  "aff": [
+   {
+    "who": "USPS",
+    "what": "Awarded $994,000 in restitution after payments for loads that were not carried."
+   },
+   {
+    "who": "USPS Freight Auction participants",
+    "what": "Case involved bids on bulk-mail contracts; USPS reassigned the work to other carriers when trucks did not show."
+   }
+  ],
+  "edge": true
+ },
+ {
   "id": "afb848c35a7fd",
   "date": "2026-12-16",
   "c": [
@@ -457,7 +550,7 @@
   ],
   "edge": true,
   "exclusive": true,
-  "tried": "2026-12-16",
+  "tried": "2026-12-17",
   "unconf": true
  },
  {
@@ -492,6 +585,10 @@
    {
     "src": "Business Insider",
     "url": "https://www.businessinsider.com/amazon-5-000-people-lose-jobs-mamdani-backed-bill-passes-2026-12"
+   },
+   {
+    "src": "FreightWaves",
+    "url": "https://www.freightwaves.com/news/amazon-showdown-in-nyc-online-retailer-sticks-to-exit-threat"
    }
   ],
   "auto": true,
@@ -663,7 +760,7 @@
     "what": "Amazon said the bill puts more than 40 small businesses and more than 5,000 local jobs at risk."
    }
   ],
-  "tried": "2026-12-16",
+  "tried": "2026-12-17",
   "unconf": true
  },
  {
@@ -1638,7 +1735,7 @@
    }
   ],
   "edge": true,
-  "tried": "2026-12-16",
+  "tried": "2026-12-17",
   "unconf": true
  },
  {
@@ -2037,7 +2134,7 @@
   ],
   "edge": true,
   "exclusive": true,
-  "tried": "2026-12-16",
+  "tried": "2026-12-17",
   "unconf": true
  },
  {
@@ -3253,6 +3350,54 @@
   "edge": true
  },
  {
+  "id": "a941348803017",
+  "date": "2026-12-10",
+  "c": [
+   "Regional"
+  ],
+  "cat": "Drones & robots",
+  "kind": "News",
+  "title": "DoorDash plans Wing drone delivery in Philadelphia in 2027",
+  "sum": "DoorDash said it is partnering with Wing to bring drone delivery to the Philadelphia area in 2027 as it expands the service to 10 metro areas. Wing currently delivers from more than 600 restaurants and stores in Dallas–Fort Worth, Atlanta and Charlotte, according to a Patch report. No launch date, participating businesses or neighborhoods have been announced.",
+  "imp": "info",
+  "lvl": 1,
+  "plain": "No change to rates or service now. Drone delivery from DoorDash and Wing is planned for the Philadelphia area in 2027, with no launch date set.",
+  "why": "DoorDash's Wing drone service is expanding to 10 metro areas, adding Philadelphia in 2027, where Walmart and Amazon also plan drone delivery.",
+  "score": 5,
+  "tie": null,
+  "act": null,
+  "dates": [],
+  "added": "2026-12-17T01:31:56Z",
+  "src": "102.9 WMGK",
+  "url": "https://wmgk.com/2026/12/10/doordash-plans-philadelphia-drone-deliveries-in-2027/",
+  "srcs": [
+   {
+    "src": "102.9 WMGK",
+    "url": "https://wmgk.com/2026/12/10/doordash-plans-philadelphia-drone-deliveries-in-2027/"
+   }
+  ],
+  "auto": true,
+  "ann": "2026-12-10",
+  "thread": "wing-doordash-expansion",
+  "upd": 10,
+  "new": "DoorDash said Philadelphia is part of its expansion to 10 metro areas in 2027, adding to Cincinnati, with no launch date or participating businesses named.",
+  "syn": "DoorDash announced it is partnering with Wing to bring drone delivery to the Philadelphia area in 2027, as it expands the service to 10 metro areas. Wing currently delivers from more than 600 restaurants and stores across Dallas–Fort Worth, Atlanta and Charlotte, according to Patch. The companies have not named a launch date, participating businesses or neighborhoods, or said whether service will extend beyond the city. Walmart, also with Wing, and Amazon have separately announced drone plans for the region, according to the reports.",
+  "aff": [
+   {
+    "who": "Philadelphia-area customers",
+    "what": "Drone delivery through the DoorDash app is planned for 2027; no launch date announced."
+   },
+   {
+    "who": "Participating businesses",
+    "what": "Not yet named; it is unclear how many Philadelphia-area businesses will take part, according to Patch."
+   },
+   {
+    "who": "Drone orders",
+    "what": "Daylight hours generally, subject to weather, DoorDash said."
+   }
+  ]
+ },
+ {
   "id": "a97e2983c8518",
   "date": "2026-12-10",
   "c": [
@@ -3707,7 +3852,7 @@
   ],
   "edge": true,
   "exclusive": true,
-  "tried": "2026-12-16",
+  "tried": "2026-12-17",
   "unconf": true
  },
  {
@@ -4045,6 +4190,49 @@
   "exclusive": true,
   "tried": "2026-12-16",
   "unconf": true
+ },
+ {
+  "id": "a5db63290733e",
+  "date": "2026-12-09",
+  "c": [
+   "FedEx"
+  ],
+  "cat": "Network & operations",
+  "kind": "News",
+  "title": "FedEx buys Manhattan West Side Highway facility for $317.1M",
+  "sum": "FedEx acquired its Hell's Kitchen distribution facility in Manhattan for $317.1M on Dec. 9, according to a deed posted in city records, Bisnow reported. A FedEx spokesperson said the property was formerly leased and operations there will continue unchanged.",
+  "imp": "info",
+  "lvl": 1,
+  "plain": "No change to rates or service. FedEx said operations at the Manhattan facility will continue unchanged.",
+  "why": "The purchase gives FedEx ownership of a New York City hub, while it plans to cut its real estate footprint by 30% by the end of 2027.",
+  "score": 4,
+  "tie": "FedEx spent $248M in 2024 to acquire an industrial development in Brooklyn's Sunset Park, according to Bisnow.",
+  "act": null,
+  "dates": [],
+  "added": "2026-12-17T01:32:46Z",
+  "src": "Bisnow",
+  "url": "https://www.bisnow.com/news/new-york/industrial/fedex-pays-317m-for-hells-kitchen-distribution-facility",
+  "srcs": [
+   {
+    "src": "Bisnow",
+    "url": "https://www.bisnow.com/news/new-york/industrial/fedex-pays-317m-for-hells-kitchen-distribution-facility"
+   }
+  ],
+  "auto": true,
+  "ann": "2026-12-09",
+  "syn": "FedEx bought its distribution facility on Manhattan's West Side Highway for $317.1M on Dec. 9, according to a deed posted in city records and reported by Bisnow. The facility was formerly leased from TF Cornerstone, which developed it in 2001. A FedEx spokesperson said operations will continue unchanged. Bisnow noted the purchase comes as FedEx plans to reduce its real estate footprint by 30% by the end of 2027.",
+  "aff": [
+   {
+    "who": "Shippers",
+    "what": "No change to rates or service; FedEx said operations at the facility continue unchanged."
+   },
+   {
+    "who": "FedEx landlords",
+    "what": "FedEx plans to cut its real estate footprint by 30% by the end of 2027, per Bisnow."
+   }
+  ],
+  "edge": true,
+  "exclusive": true
  },
  {
   "id": "a6566ef899952",
@@ -13296,52 +13484,6 @@
   "exclusive": true
  },
  {
-  "id": "a258cb77ab792",
-  "date": "2026-11-18",
-  "c": [
-   "Amazon"
-  ],
-  "cat": "Drones & robots",
-  "kind": "News",
-  "title": "Amazon starts Prime Air drone delivery in eastern Columbus, Ohio",
-  "sum": "Amazon has begun Prime Air drone delivery in eastern Columbus, Ohio, from its CMH1 fulfillment center in Etna, according to Hoodline citing Spectrum News. Customers within 7.5 miles are eligible, and Prime members spending $50 or more get free delivery. It is Ohio's second drone delivery community after North Randall near Cleveland.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "Eligible customers within 7.5 miles of the Etna facility in eastern Columbus can now order by Amazon drone. Prime members spending $50 or more get free delivery, per Spectrum News.",
-  "why": "Amazon says it plans drone delivery in nearly 500 cities and towns by end-2026, up from 11 sites in 10 metros, so more shippers' customers may be covered.",
-  "score": 4,
-  "tie": "Amazon made its first Prime Air drone deliveries in metro Atlanta on November 14 and 15, 2026, according to earlier coverage citing DroneXL.",
-  "act": null,
-  "dates": [],
-  "added": "2026-11-19T13:18:36Z",
-  "src": "Hoodline",
-  "url": "https://hoodline.com/2026/11/amazon-drones-start-buzzing-over-eastern-columbus-for-30-minute-deliveries/",
-  "srcs": [
-   {
-    "src": "Hoodline",
-    "url": "https://hoodline.com/2026/11/amazon-drones-start-buzzing-over-eastern-columbus-for-30-minute-deliveries/"
-   }
-  ],
-  "auto": true,
-  "new": "Amazon added eastern Columbus as Ohio's second Prime Air community, with a 7.5-mile radius and free delivery for Prime members on orders of $50 or more, widening drone coverage for customers in the area.",
-  "syn": "Amazon has switched on Prime Air drone delivery in eastern Columbus, Ohio, flying from its CMH1 fulfillment center at 11999 National Road in Etna, according to Hoodline citing Spectrum News. Customers within 7.5 miles are eligible, orders can arrive in as little as 30 minutes, and Prime members spending $50 or more get free delivery. It is Ohio's second drone hub after North Randall near Cleveland, which launched September 24. Amazon says it offers drone delivery from 11 sites across 10 U.S. metro areas and plans to reach nearly 500 cities and towns by the end of 2026.",
-  "aff": [
-   {
-    "who": "Eastern Columbus customers",
-    "what": "Drone delivery from the Etna CMH1 center is available within 7.5 miles, with orders arriving in as little as 30 minutes."
-   },
-   {
-    "who": "Prime members",
-    "what": "Free drone delivery on orders of $50 or more, according to Spectrum News."
-   },
-   {
-    "who": "North Randall, Ohio customers",
-    "what": "Launch pricing was $2.99 for Prime members and $4.99 for non-Prime customers; Amazon cited more than 20 drones making hundreds of deliveries a day by Nov. 12."
-   }
-  ],
-  "exclusive": true
- },
- {
   "id": "a384a457a054b",
   "date": "2026-11-18",
   "c": [
@@ -13393,66 +13535,6 @@
    }
   ],
   "edge": true
- },
- {
-  "id": "a50bdae886ef4",
-  "date": "2026-11-18",
-  "c": [
-   "Regional"
-  ],
-  "cat": "Pricing & GRI",
-  "kind": "News",
-  "title": "SpeedX sets 5% average rate increase for Jan. 16, 2027",
-  "sum": "SpeedX announced on Nov. 18, 2026 a general rate increase averaging 5% on base transportation rates, effective for shipments tendered on or after Jan. 16, 2027. The company said the impact for each shipper will vary by weight, dimensions and destination zones.",
-  "imp": "up",
-  "lvl": 3,
-  "plain": "SpeedX shippers face an average 5% increase in base transportation rates on shipments tendered on or after Jan. 16, 2027. Account managers will provide updated rate cards by Dec. 15, 2026.",
-  "why": "SpeedX says it handles about 2 million packages per day; its base rates rise an average 5% for shipments from Jan. 16, 2027.",
-  "score": 5,
-  "tie": null,
-  "act": "2027-01-16",
-  "dates": [
-   {
-    "d": "2027-01-16",
-    "w": "SpeedX 5% average GRI takes effect",
-    "imp": "up",
-    "fx": {
-     "t": "gri",
-     "car": "SpeedX",
-     "pct": 5
-    }
-   }
-  ],
-  "added": "2026-11-18T18:57:07Z",
-  "src": "PR Newswire",
-  "url": "https://www.prnewswire.com/news-releases/speedx-announces-2027-general-rate-increase-continues-network-investment-302942941.html",
-  "srcs": [
-   {
-    "src": "PR Newswire",
-    "url": "https://www.prnewswire.com/news-releases/speedx-announces-2027-general-rate-increase-continues-network-investment-302942941.html"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-18",
-  "thread": "carrier-gri",
-  "upd": 4,
-  "new": "SpeedX adds an average 5% base rate increase effective Jan. 16, 2027, so shippers using the alternative carrier face an increase after the national carriers' announcements.",
-  "syn": "SpeedX announced on Nov. 18, 2026 a general rate increase averaging 5% on base transportation rates, effective for shipments tendered on or after Jan. 16, 2027. The company said the actual impact will vary by package weight, dimensions and destination zones. SpeedX said the increase funds network investment: it handles about 2 million packages per day and is being built for capacity of 10 million, and it expects its drop-off network to reach 60,000 locations in 2027. Account managers will give clients an updated 2027 rate card by Dec. 15, 2026.",
-  "aff": [
-   {
-    "who": "SpeedX shippers",
-    "what": "Base transportation rates rise an average 5% for shipments tendered on or after Jan. 16, 2027."
-   },
-   {
-    "who": "SpeedX clients",
-    "what": "Updated 2027 rate cards due from account managers no later than Dec. 15, 2026."
-   },
-   {
-    "who": "Drop-off access",
-    "what": "SpeedX expects its pickup and drop-off network to reach 60,000 locations in 2027."
-   }
-  ],
-  "exclusive": true
  },
  {
   "id": "af554b135ab19",
