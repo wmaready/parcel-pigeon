@@ -473,6 +473,85 @@
   }
  },
  {
+  "id": "w9649af7a4f0b",
+  "date": "2026-12-18",
+  "c": [
+   "FedEx"
+  ],
+  "title": "FedEx 2026 Retail Rates: some rates rise up to $11.95, others fall up to $59.25",
+  "sum": "The 2026 FedEx Retail Rates PDF shows different rate columns moving in different directions. One set of eight rates rises by $4.15 to $11.95 per package. FedEx 2Day figures and a third set of eight rates fall by $7.40 to $59.25. No effective date is stated. The carrier's page doesn't state an effective date. This change was first seen on the carrier's own site on 2026-12-18, so it is treated as in effect from then.",
+  "plain": "Retail-rate shippers will see higher or lower prices depending on the service and weight they use. The largest increase is $11.95 per package and the largest decrease is $59.25. The affected services and weights can't be matched to the figures with confidence.",
+  "imp": "watch",
+  "lvl": 2,
+  "cat": "Guide changes",
+  "act": "2026-12-18",
+  "inferred": true,
+  "detected": "2026-12-18",
+  "changes": [
+   {
+    "what": "First rate column (listed ahead of the FedEx Envelope / Extra Small Box / Pak rows), eight values",
+    "before": "$41.55, $50.30, $70.60, $77.05, $81.30, $97.90, $132.65, $132.65",
+    "after": "$45.70, $55.25, $77.65, $84.75, $89.55, $107.65, $144.60, $144.60",
+    "effective": null,
+    "who": "Retail shippers using the service and weight tiers in this column",
+    "impact": "Increases of +$4.15, +$4.95, +$7.05, +$7.70, +$8.25, +$9.75, +$11.95 and +$11.95 per package"
+   },
+   {
+    "what": "FedEx 2Day retail rates, first listed values",
+    "before": "$53.95, $56.85, $63.70, $73.60, $93.00",
+    "after": "$43.35, $49.45, $63.70, $73.60, $81.20",
+    "effective": null,
+    "who": "Retail shippers using FedEx 2Day",
+    "impact": "$53.95 -> $43.35 (-$10.60); $56.85 -> $49.45 (-$7.40); $93.00 -> $81.20 (-$11.80); $63.70 and $73.60 unchanged"
+   },
+   {
+    "what": "Higher-weight rates in the 2Day / 2Day A.M. section",
+    "before": "$116.50, $168.60, $168.60",
+    "after": "$99.15, $134.60, $134.60",
+    "effective": null,
+    "who": "Retail shippers sending heavier packages by FedEx 2Day or 2Day A.M.",
+    "impact": "$116.50 -> $99.15 (-$17.35); $168.60 -> $134.60 (-$34.00) for each of the last two values"
+   },
+   {
+    "what": "Third rate column (listed ahead of a second set of FedEx Envelope / Extra Small Box / Pak rows), eight values",
+    "before": "$55.60, $66.30, $91.30, $101.75, $105.80, $146.70, $203.85, $203.85",
+    "after": "$45.70, $55.25, $77.65, $84.75, $89.55, $107.65, $144.60, $144.60",
+    "effective": null,
+    "who": "Retail shippers using the service and weight tiers in this column",
+    "impact": "Decreases of -$9.90, -$11.05, -$13.65, -$17.00, -$16.25, -$39.05, -$59.25 and -$59.25 per package"
+   }
+  ],
+  "verdict": "price change",
+  "unknowns": [
+   "Effective date is not stated",
+   "Service names and weight breaks for the first and third rate columns cannot be confirmed",
+   "Zone or destination for each rate cannot be confirmed",
+   "Some unchanged rates in the sections are not shown, so the full scope of the update is unknown"
+  ],
+  "dates": [],
+  "kind": "Alert",
+  "exclusive": true,
+  "src": "FedEx",
+  "url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/FedEx_Retail_Rates_2026.pdf",
+  "srcs": [
+   {
+    "src": "FedEx: 2026 FedEx Retail Rates (PDF)",
+    "url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/FedEx_Retail_Rates_2026.pdf"
+   }
+  ],
+  "auto": true,
+  "audit": {
+   "verdicts": "price change",
+   "dropped": 0,
+   "compared": [
+    {
+     "new": "https://www.fedex.com/content/dam/fedex/us-united-states/services/FedEx_Retail_Rates_2026.pdf",
+     "old": "https://www.fedex.com/content/dam/fedex/us-united-states/services/FedEx_Retail_Rates_2026.pdf (previous version)"
+    }
+   ]
+  }
+ },
+ {
   "id": "wdb965f43806e",
   "date": "2026-12-18",
   "c": [
@@ -13750,48 +13829,6 @@
   "exclusive": true,
   "tried": "2026-11-30",
   "unconf": true
- },
- {
-  "id": "aa25d28809c2c",
-  "date": "2026-11-20",
-  "c": [
-   "Amazon"
-  ],
-  "cat": "Labor",
-  "kind": "News",
-  "title": "Union leaders from 19 countries urge governments to end Amazon contracts",
-  "sum": "More than 30 labor union leaders from 19 countries are calling on governments to stop awarding public contracts to Amazon and Amazon Web Services, according to SupplyChainBrain on Nov. 20, 2026. The source text available gives no further detail on the demands.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "No change to rates or service. The call is aimed at governments' public contracts with Amazon and Amazon Web Services.",
-  "why": "The call targets Amazon's public-sector contracts, not its parcel rates or delivery service, and adds to the labor scrutiny around its delivery operations.",
-  "score": 5,
-  "tie": "In early November 2026, the Teamsters said they had organized Amazon drivers in Indiana, which Amazon disputed.",
-  "act": null,
-  "dates": [],
-  "added": "2026-11-21T12:44:20Z",
-  "src": "SupplyChainBrain",
-  "url": "https://www.supplychainbrain.com/general-scm/hr-labor-management/article/16542232/global-unions-target-amazons-poor-labor-history",
-  "srcs": [
-   {
-    "src": "SupplyChainBrain",
-    "url": "https://www.supplychainbrain.com/general-scm/hr-labor-management/article/16542232/global-unions-target-amazons-poor-labor-history"
-   }
-  ],
-  "auto": true,
-  "new": "Union leaders from 19 countries now call on governments to stop awarding public contracts to Amazon and AWS; this does not change shipper rates or service.",
-  "syn": "More than 30 labor union leaders from 19 countries are calling on governments to stop awarding public contracts to Amazon and Amazon Web Services, SupplyChainBrain reported on Nov. 20, 2026. The call widens labor pressure on Amazon beyond U.S. driver organizing. It does not alter Amazon's shipping rates or delivery service.",
-  "aff": [
-   {
-    "who": "Shippers",
-    "what": "No change to rates or service."
-   },
-   {
-    "who": "Government contracts with Amazon and AWS",
-    "what": "Union leaders from 19 countries ask governments to stop awarding them."
-   }
-  ],
-  "exclusive": true
  },
  {
   "id": "ac4e823ba2952",

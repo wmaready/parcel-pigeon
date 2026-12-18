@@ -1,7 +1,12 @@
 {
- "run": "2026-12-18T19:20Z",
+ "run": "2026-12-18T21:13Z",
  "clock_add": [],
- "clock_link": [],
+ "clock_link": [
+  {
+   "clock": "xab26e3872315f0",
+   "story": "w9649af7a4f0b"
+  }
+ ],
  "clock_unlink": [],
  "link_cursor": 332,
  "doc_cursor": 291,
@@ -169,6 +174,15 @@
    "fixed": false
   },
   {
+   "sev": "med",
+   "type": "date-not-on-clock",
+   "msg": "Linked \"FedEx 2026 Retail Rates: some rates rise up to $11.95, others fall up to $59.25\" to rate clock entry 2026-12-21 \"UPS 5.9% average rate increase takes effect\"",
+   "ids": [
+    "w9649af7a4f0b"
+   ],
+   "fixed": true
+  },
+  {
    "sev": "high",
    "type": "no-primary",
    "msg": "No carrier source for a price story; figures rest on press reports: \"FedEx reclassifies 239 ZIP codes into higher delivery area tiers and adds EU inbound fee\"",
@@ -270,6 +284,13 @@
    "sev": "med",
    "type": "feed-dead",
    "msg": "5 news feeds failing or empty: SEC: UPS 8-K; SEC: FedEx 8-K; SEC: Amazon 8-K; SEC: Pitney Bowes 8-K; Federal Register: de minimis and postal imports",
+   "ids": [],
+   "fixed": false
+  },
+  {
+   "sev": "high",
+   "type": "docs-blocked",
+   "msg": "1 watched carrier documents can't be read (bot protection): GLS US fuel surcharge matrix",
    "ids": [],
    "fixed": false
   },
@@ -578,6 +599,13 @@
    "sev": "med",
    "type": "feed-dead",
    "msg": "5 news feeds failing or empty: SEC: UPS 8-K; SEC: FedEx 8-K; SEC: Amazon 8-K; SEC: Pitney Bowes 8-K; Federal Register: de minimis and postal imports",
+   "ids": [],
+   "fixed": false
+  },
+  {
+   "sev": "high",
+   "type": "docs-blocked",
+   "msg": "1 watched carrier documents can't be read (bot protection): GLS US fuel surcharge matrix",
    "ids": [],
    "fixed": false
   },

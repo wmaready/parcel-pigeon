@@ -1,5 +1,5 @@
 {
- "cursor": 82,
+ "cursor": 97,
  "docs": {
   "https://m.media-amazon.com/images/G/01/amazonshipping/Guides/US_Service_Guide.pdf": {
    "hash": "2b6d3ac0bc55",
@@ -453,17 +453,17 @@
    "changed": "2026-12-05"
   },
   "https://www.fedex.com/content/dam/fedex/us-united-states/services/FedEx_Retail_Rates_2026.pdf": {
-   "hash": "0833ed292a6a",
+   "hash": "d5511770bf39",
    "first": "2026-10-21",
    "checked": "2026-12-18",
    "n": "2026 FedEx Retail Rates (PDF)",
    "snap": {
-    "d": "2026-12-05",
+    "d": "2026-12-18",
     "pdf": "https://www.fedex.com/content/dam/fedex/us-united-states/services/FedEx_Retail_Rates_2026.pdf",
-    "txt": "data/snapshots/3baad68751ad/2026-12-05.txt",
-    "prev_d": "2026-12-04"
+    "txt": "data/snapshots/3baad68751ad/2026-12-18.txt",
+    "prev_d": "2026-12-05"
    },
-   "changed": "2026-12-05"
+   "changed": "2026-12-18"
   },
   "https://www.fedex.com/content/dam/fedex/us-united-states/services/Service_Guide_2026.pdf": {
    "hash": "7b225ab50ae2",
@@ -1357,12 +1357,12 @@
    "changed": "2026-12-05"
   },
   "https://www.fedex.com/en-us/shipping/historical-fuel-surcharge.html": {
-   "hash": "21fb4f73caf5",
+   "hash": "11132a841194",
    "first": "2026-10-26",
    "checked": "2026-12-18",
    "n": "FedEx historical fuel surcharges",
    "pic_try": "2026-12-18",
-   "changed": "2026-12-12"
+   "changed": "2026-12-18"
   },
   "https://gls-group.eu/US/downloads/GLSUSFuelSurchargeMatrix.pdf": {
    "hash": "d95e3ea3de42",
@@ -1375,8 +1375,8 @@
     "txt": "data/snapshots/d902c14c35e6/2026-10-26.txt"
    },
    "last_try": "2026-12-18",
-   "fails": 2,
-   "err": "blocked by the carrier's site (plain: block page; impersonate: block page; browser: refused; proxy: refused; archive: refused)",
+   "fails": 3,
+   "err": "blocked by the carrier's site (plain: block page; impersonate: block page; browser: refused; proxy: refused; archive: ConnectionError)",
    "blocked": true
   },
   "https://www.lso.com/lso-fuel-surcharge": {
@@ -2428,14 +2428,14 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 110626 - Postage Statement Draft Redlines.zip": {
    "n": "January 2027 Postage Statements Redlines",
-   "fails": 471,
+   "fails": 472,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-18"
   },
   "https://pe.usps.com/resources/PriceChange/July 2026 - 062626 - Final Postage Statements.zip": {
    "n": "July 2026 Postage Statements",
-   "fails": 471,
+   "fails": 472,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-18"
@@ -2531,7 +2531,7 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 11122026 - SKU Price Files - Piped.zip": {
    "n": "January 2027 Price Change - SKU Price Files - Pipe-Delimited",
-   "fails": 389,
+   "fails": 390,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-18"
@@ -2543,7 +2543,7 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 11122026 - Notice 123.zip": {
    "n": "January 2027 Price Files - CSV",
-   "fails": 389,
+   "fails": 390,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-18"
@@ -2791,7 +2791,7 @@
   },
   "https://speedeedelivery.com/files/2027/Rates/SPDY2027.zip": {
    "n": "2027 Complete Rate Package",
-   "fails": 301,
+   "fails": 302,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-18"
@@ -2857,7 +2857,7 @@
   },
   "https://edge.prnewswire.com/c/link/?amp%3Bl=en&amp%3Bo=4841050-1&amp%3Bh=680321969&amp%3Bu=https%3A%2F%2Fwww.ups.com%2Fus%2Fen%2Fsupport%2Fshipping-support%2Fshipping-costs-rates&amp%3Ba=United+Parcel+Service": {
    "n": "UPS Shipping Costs & Rates",
-   "fails": 203,
+   "fails": 204,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-18"
