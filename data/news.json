@@ -1,5 +1,158 @@
 [
  {
+  "id": "w25bbf6b13f8c",
+  "date": "2026-12-18",
+  "c": [
+   "FedEx"
+  ],
+  "title": "FedEx raises 2027 One Rate prices across all services, effective Jan. 18, 2027",
+  "sum": "FedEx's retail One Rate table now shows higher prices for every service in the Local, Regional and National zones. Examples: Express Saver's first listed price goes from $12.75 to $13.75, and its top price from $42.75 to $47.00. The rates carry the note \"Rates effective as of Jan. 18, 2027\". The 2Day and Standard Overnight delivery commitments also move later.",
+  "plain": "Shippers using FedEx One Rate flat-rate packaging face increases on every service. Entry-level prices rise about $1 to $6.45, and the highest listed prices rise up to $26.55 per package. Standard Overnight and 2Day shippers also get a later delivery-by time.",
+  "imp": "up",
+  "lvl": 3,
+  "cat": "Guide changes",
+  "act": "2027-01-18",
+  "inferred": null,
+  "detected": "2026-12-18",
+  "changes": [
+   {
+    "what": "FedEx Express Saver One Rate prices (identical in Local, Regional and National zones)",
+    "before": "First listed price $12.75; top price $42.75",
+    "after": "First listed price $13.75; top price $47.00",
+    "effective": "2027-01-18",
+    "who": "FedEx One Rate Express Saver shipments in all zones",
+    "impact": "$12.75 -> $13.75, +$1.00 on the first listed price; $42.75 -> $47.00, +$4.25 on the top price"
+   },
+   {
+    "what": "FedEx 2Day One Rate prices",
+    "before": "First listed price: Local $36.15, Regional $39.50, National $43.35. Top price: Local $58.30, Regional $74.60, National $134.60",
+    "after": "First listed price: Local $39.00, Regional $42.60, National $46.75. Top price: Local $64.05, Regional $82.00, National $147.95",
+    "effective": "2027-01-18",
+    "who": "FedEx One Rate 2Day shipments",
+    "impact": "First listed price +$2.85 Local, +$3.10 Regional, +$3.40 National; top price +$5.75 Local, +$7.40 Regional, +$13.35 National"
+   },
+   {
+    "what": "FedEx Priority Overnight One Rate prices",
+    "before": "First listed price: Local $49.50, Regional $66.05, National $81.95. Top price: Local $93.95, Regional $182.60, National $268.05",
+    "after": "First listed price: Local $53.40, Regional $71.25, National $88.40. Top price: Local $103.25, Regional $200.70, National $294.60",
+    "effective": "2027-01-18",
+    "who": "FedEx One Rate Priority Overnight shipments",
+    "impact": "First listed price +$3.90 Local, +$5.20 Regional, +$6.45 National; top price +$9.30 Local, +$18.10 Regional, +$26.55 National"
+   },
+   {
+    "what": "FedEx First Overnight One Rate prices",
+    "before": "First listed price: Local $103.50, Regional $120.05, National $135.95",
+    "after": "First listed price: Local $107.40, Regional $125.25, National $142.40",
+    "effective": "2027-01-18",
+    "who": "FedEx One Rate First Overnight shipments",
+    "impact": "+$3.90 Local, +$5.20 Regional, +$6.45 National on the first listed price"
+   },
+   {
+    "what": "FedEx Standard Overnight One Rate prices",
+    "before": "First listed price: Local $39.90, Regional $45.70, National $45.70. Top price: Local $81.30, Regional $144.60, National $144.60",
+    "after": "First listed price: Local $43.05, Regional $49.30, National $49.30. Top price: Local $89.35, Regional $158.90, National $158.90",
+    "effective": "2027-01-18",
+    "who": "FedEx One Rate Standard Overnight shipments",
+    "impact": "First listed price +$3.15 Local, +$3.60 Regional and National; top price +$8.05 Local, +$14.30 Regional and National"
+   },
+   {
+    "what": "Standard Overnight delivery commitment",
+    "before": "Next day by 3 p.m.",
+    "after": "Next day by 5 p.m.",
+    "effective": "2027-01-18",
+    "who": "FedEx One Rate Standard Overnight shipments",
+    "impact": "Delivery-by time moves 2 hours later"
+   },
+   {
+    "what": "2Day delivery commitment",
+    "before": "2nd day by 4:30 p.m. (3rd day by 4:30 p.m. in the other 2Day column)",
+    "after": "2nd day by 5 p.m. (3rd day by 5 p.m. in the other 2Day column)",
+    "effective": "2027-01-18",
+    "who": "FedEx One Rate 2Day and 2Day A.M. shipments",
+    "impact": "Delivery-by time moves 30 minutes later"
+   },
+   {
+    "what": "Effective date and preview note",
+    "before": "2027 rates for FedEx One Rate will be available for preview on Dec. 18, 2026.",
+    "after": "Rates effective as of Jan. 18, 2027.",
+    "effective": "2027-01-18",
+    "who": "All FedEx One Rate shippers",
+    "impact": null
+   }
+  ],
+  "verdict": "price change",
+  "unknowns": [
+   "Which packaging type (Envelope, Pak, Extra Small Box through Extra Large Box, Tube) each price column corresponds to is not clear from the table layout, so increases are given for the first and top listed prices in each row.",
+   "The effective date of the previous rates is not stated in the older version.",
+   "Not every row's full set of eight prices could be compared, so increases for middle columns are not itemized."
+  ],
+  "dates": [
+   {
+    "d": "2027-01-18",
+    "w": "FedEx: FedEx Express Saver One Rate prices (identical in Local, Regional and National zones)",
+    "imp": "up",
+    "fees": [
+     [
+      "FedEx",
+      "FedEx 2Day One Rate prices",
+      "First listed price +$2.85 Local, +$3.10 Regional, +$3.40 National; top price +$5.75 Local, +$7.40 Regional, +$13.35 National"
+     ],
+     [
+      "FedEx",
+      "FedEx Priority Overnight One Rate prices",
+      "First listed price +$3.90 Local, +$5.20 Regional, +$6.45 National; top price +$9.30 Local, +$18.10 Regional, +$26.55 National"
+     ],
+     [
+      "FedEx",
+      "FedEx First Overnight One Rate prices",
+      "+$3.90 Local, +$5.20 Regional, +$6.45 National on the first listed price"
+     ],
+     [
+      "FedEx",
+      "FedEx Standard Overnight One Rate prices",
+      "First listed price +$3.15 Local, +$3.60 Regional and National; top price +$8.05 Local, +$14.30 Regional and National"
+     ],
+     [
+      "FedEx",
+      "Standard Overnight delivery commitment",
+      "Delivery-by time moves 2 hours later"
+     ],
+     [
+      "FedEx",
+      "2Day delivery commitment",
+      "Delivery-by time moves 30 minutes later"
+     ],
+     [
+      "FedEx",
+      "Effective date and preview note",
+      "Rates effective as of Jan. 18, 2027."
+     ]
+    ]
+   }
+  ],
+  "kind": "Alert",
+  "exclusive": true,
+  "src": "FedEx",
+  "url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/FedEx_Retail_Rates_2027.pdf",
+  "srcs": [
+   {
+    "src": "FedEx: FedEx Retail Rates 2027",
+    "url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/FedEx_Retail_Rates_2027.pdf"
+   }
+  ],
+  "auto": true,
+  "audit": {
+   "verdicts": "price change",
+   "dropped": 0,
+   "compared": [
+    {
+     "new": "https://www.fedex.com/content/dam/fedex/us-united-states/services/FedEx_Retail_Rates_2027.pdf",
+     "old": "https://www.fedex.com/content/dam/fedex/us-united-states/services/FedEx_Retail_Rates_2027.pdf (previous version)"
+    }
+   ]
+  }
+ },
+ {
   "id": "a52b21c7294e5",
   "date": "2026-12-18",
   "c": [
