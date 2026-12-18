@@ -478,9 +478,9 @@
   "c": [
    "FedEx"
   ],
-  "title": "FedEx 2026 Retail Rates: some prices cut, 2Day and other rows raised",
-  "sum": "The 2026 FedEx Retail Rates PDF shows mixed price moves. One row of figures drops from $45.70-$144.60 to $41.55-$132.65. FedEx 2Day and 2Day A.M. rows rise in most places, and another row rises from $45.70-$144.60 to $55.60-$203.85. No effective date is given. The carrier's page doesn't state an effective date. This change was first seen on the carrier's own site on 2026-12-18, so it is treated as in effect from then.",
-  "plain": "Retail-rate shippers see decreases or increases depending on service and weight. The largest increases are +$59.25 and +$34.00 on the heaviest columns, and the largest decrease is -$11.95.",
+  "title": "FedEx 2026 Retail Rates: some listed rates rise, others fall sharply",
+  "sum": "The 2026 FedEx Retail Rates PDF has revised rate figures in at least three places. One column rises, for example $41.55 -> $45.70 (+$4.15) at the first step and $132.65 -> $144.60 (+$11.95) at the last. A FedEx 2Day column and another column fall, with some cuts of more than $50. No effective date appears in the changed sections. The carrier's page doesn't state an effective date. This change was first seen on the carrier's own site on 2026-12-18, so it is treated as in effect from then.",
+  "plain": "Retail-rate shippers could see higher or lower costs depending on service, zone and weight. Increases in the first column run about $4 to $12 per package. Decreases run from about $7 to $59 per package.",
   "imp": "watch",
   "lvl": 2,
   "cat": "Guide changes",
@@ -489,44 +489,35 @@
   "detected": "2026-12-18",
   "changes": [
    {
-    "what": "First row of retail rates (listed with the FedEx Envelope / Extra Small Box / Pak labels) lowered across all eight price points",
-    "before": "$45.70, 55.25, 77.65, 84.75, 89.55, 107.65, 144.60, 144.60",
-    "after": "$41.55, 50.30, 70.60, 77.05, 81.30, 97.90, 132.65, 132.65",
+    "what": "Rate column raised across all steps (service, zone and weight not identifiable)",
+    "before": "$41.55, 50.30, 70.60, 77.05, 81.30, 97.90, 132.65, 132.65",
+    "after": "$45.70, 55.25, 77.65, 84.75, 89.55, 107.65, 144.60, 144.60",
     "effective": null,
-    "who": "Retail shippers using the services and weights in this row",
-    "impact": "-$4.15 on the first figure, rising to -$11.95 on the last two (about -$7.05 to -$9.75 in the middle)"
+    "who": "Shippers using the rates in this column of the retail rate table",
+    "impact": "+$4.15, +$4.95, +$7.05, +$7.70, +$8.25, +$9.75, +$11.95, +$11.95 per package, step by step"
    },
    {
-    "what": "FedEx 2Day rates raised on the first, second and fifth figures; the third and fourth are unchanged",
-    "before": "$43.35, 49.45, 63.70, 73.60, 81.20",
-    "after": "$53.95, 56.85, 63.70, 73.60, 93.00",
+    "what": "FedEx 2Day rates lowered at most steps; two steps unchanged",
+    "before": "$53.95, 56.85, 63.70, 73.60, 93.00, 116.50, 168.60, 168.60",
+    "after": "$43.35, 49.45, 63.70, 73.60, 81.20, 99.15, 134.60, 134.60",
     "effective": null,
-    "who": "Retail shippers using FedEx 2Day",
-    "impact": "+$10.60, +$7.40, $0.00, $0.00, +$11.80 respectively"
+    "who": "Shippers using FedEx 2Day at retail rates",
+    "impact": "Cuts of $10.60, $7.40, $11.80, $17.35 and $34.00 per package at the affected steps; $63.70 and $73.60 unchanged"
    },
    {
-    "what": "FedEx 2Day A.M. rates raised on most figures; the second and third are unchanged",
-    "before": "49.45, 63.70, 73.60, 81.20, 99.15, 134.60, 134.60",
-    "after": "56.85, 63.70, 73.60, 93.00, 116.50, 168.60, 168.60",
+    "what": "A further rate column lowered at every step (service, zone and weight not identifiable)",
+    "before": "$55.60, 66.30, 91.30, 101.75, 105.80, 146.70, 203.85, 203.85",
+    "after": "$45.70, 55.25, 77.65, 84.75, 89.55, 107.65, 144.60, 144.60",
     "effective": null,
-    "who": "Retail shippers using FedEx 2Day A.M.",
-    "impact": "+$7.40 on the first figure, +$11.80 on the fourth, +$17.35 on the fifth, and +$34.00 on each of the last two"
-   },
-   {
-    "what": "Another row of retail rates (also listed with the FedEx Envelope / Extra Small Box / Pak labels) raised across all eight price points",
-    "before": "$45.70, 55.25, 77.65, 84.75, 89.55, 107.65, 144.60, 144.60",
-    "after": "$55.60, 66.30, 91.30, 101.75, 105.80, 146.70, 203.85, 203.85",
-    "effective": null,
-    "who": "Retail shippers using the services and weights in this row",
-    "impact": "+$9.90 on the first figure, rising to +$59.25 on the last two (+$11.05, +$13.65, +$17.00, +$16.25, +$39.05 in between)"
+    "who": "Shippers using the rates in this column of the retail rate table",
+    "impact": "-$9.90, -$11.05, -$13.65, -$17.00, -$16.25, -$39.05, -$59.25, -$59.25 per package, step by step"
    }
   ],
   "verdict": "price change",
   "unknowns": [
-   "Effective date of the 2026 retail rates is not stated",
-   "Which service, zone and weight each row of figures belongs to can't be confirmed",
-   "Whether the first and last rows of figures are different services or different zones can't be confirmed",
-   "Only the changed portions of the rate tables are available, so other rates may also have changed"
+   "Effective date of the new retail rates is not stated in the changed sections",
+   "The service, zone and weight break for each rate column cannot be confirmed because the table layout is broken up",
+   "Older version not on file"
   ],
   "dates": [],
   "kind": "Alert",
