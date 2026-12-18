@@ -1,5 +1,145 @@
 [
  {
+  "id": "wdb965f43806e",
+  "date": "2026-12-18",
+  "c": [
+   "USPS"
+  ],
+  "title": "USPS posts Price List Notice 123 with Priority Mail Express and flat rate prices",
+  "sum": "USPS posted Price List Notice 123, effective October 4, 2026. It lists domestic retail prices, including Priority Mail Express flat rate envelopes from $38.25, Priority Mail flat rate envelopes from $13.90, and Priority Mail Express zone prices by weight. The earlier version at this link was a zone chart with no prices, so no price-by-price comparison is possible.",
+  "plain": "Shippers using USPS retail Priority Mail and Priority Mail Express will use these prices from October 4, 2026. The size of any increase or decrease cannot be measured against the earlier page.",
+  "imp": "info",
+  "lvl": 2,
+  "cat": "Guide changes",
+  "act": "2026-10-04",
+  "inferred": null,
+  "detected": "2026-12-18",
+  "changes": [
+   {
+    "what": "Price List Notice 123 posted with an effective date",
+    "before": null,
+    "after": "Notice 123, effective October 4, 2026, covering domestic and international prices and fees",
+    "effective": "2026-10-04",
+    "who": "All USPS domestic and international mailers and shippers",
+    "impact": null
+   },
+   {
+    "what": "Priority Mail Express flat rate envelope price",
+    "before": null,
+    "after": "$38.25 (legal $38.55, padded $39.25)",
+    "effective": "2026-10-04",
+    "who": "Retail Priority Mail Express flat rate shippers",
+    "impact": null
+   },
+   {
+    "what": "Priority Mail Express 0.5 lb zone prices",
+    "before": null,
+    "after": "$37.05 in Zone 1 up to $72.70 in Zone 9",
+    "effective": "2026-10-04",
+    "who": "Retail Priority Mail Express shippers of packages up to 0.5 lb",
+    "impact": null
+   },
+   {
+    "what": "Priority Mail Express 40 lb zone prices",
+    "before": null,
+    "after": "$161.65 in Zone 1 up to $523.20 in Zone 9",
+    "effective": "2026-10-04",
+    "who": "Retail Priority Mail Express shippers of packages up to 40 lb",
+    "impact": null
+   },
+   {
+    "what": "Priority Mail flat rate envelope price",
+    "before": null,
+    "after": "$13.90 for the standard flat rate envelope",
+    "effective": "2026-10-04",
+    "who": "Retail Priority Mail flat rate shippers",
+    "impact": null
+   },
+   {
+    "what": "Priority Mail legal flat rate envelope price",
+    "before": null,
+    "after": "$14.25",
+    "effective": "2026-10-04",
+    "who": "Retail Priority Mail flat rate shippers",
+    "impact": null
+   },
+   {
+    "what": "Priority Mail padded flat rate envelope price",
+    "before": null,
+    "after": "$15.00",
+    "effective": "2026-10-04",
+    "who": "Retail Priority Mail flat rate shippers",
+    "impact": null
+   }
+  ],
+  "verdict": "new document",
+  "unknowns": [
+   "The earlier zone chart showed an effective date of December 1, 2026, later than this price list's October 4, 2026 date; how the two relate is not confirmed.",
+   "The Priority Mail Express weight table is cut off after 68 lb, and prices for other services such as Ground Advantage and Media Mail are not shown, so those could not be confirmed.",
+   "Older version not on file"
+  ],
+  "dates": [
+   {
+    "d": "2026-10-04",
+    "w": "USPS: Price List Notice 123 posted with an effective date",
+    "imp": "info",
+    "fees": [
+     [
+      "USPS",
+      "Priority Mail Express flat rate envelope price",
+      "$38.25 (legal $38.55, padded $39.25)"
+     ],
+     [
+      "USPS",
+      "Priority Mail Express 0.5 lb zone prices",
+      "$37.05 in Zone 1 up to $72.70 in Zone 9"
+     ],
+     [
+      "USPS",
+      "Priority Mail Express 40 lb zone prices",
+      "$161.65 in Zone 1 up to $523.20 in Zone 9"
+     ],
+     [
+      "USPS",
+      "Priority Mail flat rate envelope price",
+      "$13.90 for the standard flat rate envelope"
+     ],
+     [
+      "USPS",
+      "Priority Mail legal flat rate envelope price",
+      "$14.25"
+     ],
+     [
+      "USPS",
+      "Priority Mail padded flat rate envelope price",
+      "$15.00"
+     ]
+    ]
+   }
+  ],
+  "kind": "Alert",
+  "exclusive": true,
+  "src": "USPS",
+  "url": "https://postcalc.usps.com/DomesticZoneChart",
+  "srcs": [
+   {
+    "src": "USPS: Zone Charts",
+    "url": "https://postcalc.usps.com/DomesticZoneChart"
+   }
+  ],
+  "auto": true,
+  "audit": {
+   "verdicts": "new document",
+   "dropped": 0,
+   "compared": [
+    {
+     "new": "https://postcalc.usps.com/DomesticZoneChart",
+     "old": "https://postcalc.usps.com/DomesticZoneChart (previous version)"
+    }
+   ]
+  }
+ },
+ {
   "id": "a52b21c7294e5",
   "date": "2026-12-18",
   "c": [
