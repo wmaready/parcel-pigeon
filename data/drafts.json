@@ -1,5 +1,71 @@
 [
  {
+  "status": "same as published",
+  "story": {
+   "id": "w6a0f0922d158",
+   "date": "2026-12-18",
+   "c": [
+    "FedEx"
+   ],
+   "title": "FedEx moves international Demand Surcharge increase start from Dec. 4 to Dec. 14, 2026",
+   "sum": "FedEx's rate changes page now says the Demand Surcharge increase for certain international services begins Dec. 14, 2026, instead of Dec. 4, 2026. The page's update date also moved from Dec. 4 to Dec. 11, 2026. The 5.9% average list rate increase and the Sept. 21 surcharge changes are worded the same as before.",
+   "plain": "Shippers using the affected FedEx international services pay the higher Demand Surcharge ten days later than the earlier date indicated. The size of the surcharge increase is not given on this page.",
+   "imp": "down",
+   "lvl": 1,
+   "cat": "Peak season",
+   "act": "2026-12-14",
+   "inferred": null,
+   "detected": "2026-12-18",
+   "changes": [
+    {
+     "what": "Start date of the increased Demand Surcharge for certain international services",
+     "before": "Dec. 4, 2026",
+     "after": "Dec. 14, 2026",
+     "effective": "2026-12-14",
+     "who": "Shipments on the FedEx international services subject to the Demand Surcharge (excludes FedEx International Ground for the Sept. 21 changes)",
+     "impact": "Start delayed by 10 days"
+    },
+    {
+     "what": "Page update date",
+     "before": "Dec. 4, 2026",
+     "after": "Dec. 11, 2026",
+     "effective": null,
+     "who": "All readers of the page",
+     "impact": null
+    }
+   ],
+   "verdict": "price change",
+   "unknowns": [
+    "The amount of the international Demand Surcharge increase is not stated on this page",
+    "Which international services are covered by 'certain international services' is not listed here",
+    "Whether the Demand Surcharge level itself changed is not confirmed"
+   ],
+   "dates": [
+    {
+     "d": "2026-12-14",
+     "w": "FedEx: Start date of the increased Demand Surcharge for certain international services",
+     "imp": "down"
+    }
+   ],
+   "kind": "Alert",
+   "src": "FedEx Rate changes hub (spotted by Parcel Pigeon)",
+   "url": "https://www.fedex.com/en-us/shipping/rate-changes.html",
+   "srcs": [
+    {
+     "src": "FedEx Rate changes hub",
+     "url": "https://www.fedex.com/en-us/shipping/rate-changes.html"
+    }
+   ],
+   "auto": true,
+   "audit": {
+    "verdicts": "price change",
+    "dropped": 0,
+    "compared": []
+   }
+  },
+  "twin": "w2b3bc87cf38d"
+ },
+ {
   "status": "published",
   "story": {
    "id": "w7239b853b403",
