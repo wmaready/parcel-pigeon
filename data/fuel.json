@@ -16259,15 +16259,18 @@
  "updated": "2026-12-18T10:35Z",
  "health": {
   "UPS": {
-   "ok": true,
-   "at": "2026-12-18T10:35Z",
-   "last_ok": "2026-12-18T10:35Z"
+   "ok": false,
+   "via": "page",
+   "why": "UPS history table: the column headings aren't the expected five, in order",
+   "at": "2026-12-18T11:09Z",
+   "last_ok": "2026-12-18T10:35Z",
+   "latest": null
   },
   "FedEx": {
    "ok": true,
    "via": "page",
-   "at": "2026-12-18T10:09Z",
-   "last_ok": "2026-12-18T10:09Z",
+   "at": "2026-12-18T11:09Z",
+   "last_ok": "2026-12-18T11:09Z",
    "latest": "2026-12-14"
   },
   "diesel": {

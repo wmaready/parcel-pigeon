@@ -1,5 +1,5 @@
 {
- "run": "2026-12-18T10:40Z",
+ "run": "2026-12-18T11:16Z",
  "clock_add": [],
  "clock_link": [],
  "clock_unlink": [],
@@ -224,8 +224,8 @@
   },
   {
    "sev": "med",
-   "type": "watch-stale",
-   "msg": "Carrier page not read in over a day: UPS Developer portal (blocked by the carrier's site (block page after rendering; no proxy or archive copy)) https://developer.ups.com/",
+   "type": "watch-thin",
+   "msg": "Carrier page reads back almost empty (probably hidden behind scripts or drop-downs): UPS Developer portal https://developer.ups.com/. Server said: HTTP 403, text/html, 371 bytes, starts: '<HTML><HEAD>\\n<TITLE>Access Denied</TITLE>\\n</HEAD><BODY>\\n<H1>Access Denied</H1>\\n \\nYou don\\'t have permission to access \"http&#58;&#47;&#47;dev'",
    "ids": [],
    "fixed": false
   },
@@ -472,36 +472,6 @@
     "a6058d4f53b74",
     "a71265db10f7e"
    ],
-   "fixed": false
-  },
-  {
-   "sev": "low",
-   "type": "link-broken",
-   "msg": "Source link failed (404 Client Error: Not Found for url: https://www.ajc.com/news/2026/08/a-surprise-credit-after-an-overseas-purchase-the-tariff-refunds-now-flowing-through-shippers/): https://www.ajc.com/news/2026/08/a-surprise-credit-after-an-overseas-purchase-the-tariff-refunds-now-flowing-through-shippers/",
-   "ids": [
-    "g31"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "brief-stale",
-   "msg": "Brief line 1: The stories do not mention Amazon mapping its own delivery to 95% of ZIP codes, or the 'Project Aurelian' contingency plan, the 39,400 ZIP codes, or the 99.9% demand target.",
-   "ids": [],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "brief-stale",
-   "msg": "Brief line 2: The stories do not mention UPS Protected Delivery, its $10.70 PIN requirement, FedEx Authenticated Delivery, or its $20 QR-code requirement.",
-   "ids": [],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "brief-stale",
-   "msg": "Brief line 3: The stories do not mention DoorDash's $7.99 courier returns, participation by Macy's, Anthropologie or VF brands, or DoorDash's self-designed drones.",
-   "ids": [],
    "fixed": false
   }
  ],
@@ -553,8 +523,8 @@
   },
   {
    "sev": "med",
-   "type": "watch-stale",
-   "msg": "Carrier page not read in over a day: UPS Developer portal (blocked by the carrier's site (block page after rendering; no proxy or archive copy)) https://developer.ups.com/",
+   "type": "watch-thin",
+   "msg": "Carrier page reads back almost empty (probably hidden behind scripts or drop-downs): UPS Developer portal https://developer.ups.com/. Server said: HTTP 403, text/html, 371 bytes, starts: '<HTML><HEAD>\\n<TITLE>Access Denied</TITLE>\\n</HEAD><BODY>\\n<H1>Access Denied</H1>\\n \\nYou don\\'t have permission to access \"http&#58;&#47;&#47;dev'",
    "ids": [],
    "fixed": false
   },
@@ -801,36 +771,6 @@
     "a6058d4f53b74",
     "a71265db10f7e"
    ],
-   "fixed": false
-  },
-  {
-   "sev": "low",
-   "type": "link-broken",
-   "msg": "Source link failed (404 Client Error: Not Found for url: https://www.ajc.com/news/2026/08/a-surprise-credit-after-an-overseas-purchase-the-tariff-refunds-now-flowing-through-shippers/): https://www.ajc.com/news/2026/08/a-surprise-credit-after-an-overseas-purchase-the-tariff-refunds-now-flowing-through-shippers/",
-   "ids": [
-    "g31"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "brief-stale",
-   "msg": "Brief line 1: The stories do not mention Amazon mapping its own delivery to 95% of ZIP codes, or the 'Project Aurelian' contingency plan, the 39,400 ZIP codes, or the 99.9% demand target.",
-   "ids": [],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "brief-stale",
-   "msg": "Brief line 2: The stories do not mention UPS Protected Delivery, its $10.70 PIN requirement, FedEx Authenticated Delivery, or its $20 QR-code requirement.",
-   "ids": [],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "brief-stale",
-   "msg": "Brief line 3: The stories do not mention DoorDash's $7.99 courier returns, participation by Macy's, Anthropologie or VF brands, or DoorDash's self-designed drones.",
-   "ids": [],
    "fixed": false
   }
  ]

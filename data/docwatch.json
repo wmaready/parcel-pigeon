@@ -1,5 +1,5 @@
 {
- "cursor": 104,
+ "cursor": 119,
  "docs": {
   "https://m.media-amazon.com/images/G/01/amazonshipping/Guides/US_Service_Guide.pdf": {
    "hash": "2b6d3ac0bc55",
@@ -542,7 +542,11 @@
     "pdf": "https://assets.ups.com/adobe/assets/urn:aaid:aem:2c542692-de10-4fa3-b507-3b4f181e0953/original/as/demand-surcharges-us-en.pdf",
     "txt": "data/snapshots/45730186d708/2026-11-19.txt",
     "prev_d": "2026-11-01"
-   }
+   },
+   "fails": 1,
+   "err": "blocked by the carrier's site (plain: refused; impersonate: refused; browser: block page; proxy: refused; archive: refused)",
+   "blocked": true,
+   "last_try": "2026-12-18"
   },
   "https://www.shipveho.com/service-guide/last-mile-delivery": {
    "n": "Veho service guide: last-mile delivery",
@@ -1491,7 +1495,7 @@
   "https://public-inspection.federalregister.gov/2026-17656.pdf": {
    "hash": "d032e4e6bd31",
    "first": "2026-10-26",
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "n": "PRC Order 9703, Docket CP2026-10 (2026 holiday prices)",
    "snap": {
     "d": "2026-10-26",
@@ -1656,7 +1660,7 @@
   },
   "https://events.q4inc.com/attendee/622711393": {
    "n": "FedEx Fiscal Q1 2026 (Jun–Aug 2025) earnings call",
-   "fails": 64,
+   "fails": 65,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-18"
@@ -2319,7 +2323,7 @@
   "https://www.federalregister.gov/documents/2026/11/03/2026-22409/new-postal-products": {
    "hash": "c52c3f46992b",
    "first": "2026-11-03",
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "n": "Postal Regulatory Commission notice: New Postal Products (91 FR 69281)",
    "snap": {
     "d": "2026-11-18",
@@ -2424,14 +2428,14 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 110626 - Postage Statement Draft Redlines.zip": {
    "n": "January 2027 Postage Statements Redlines",
-   "fails": 461,
+   "fails": 462,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-18"
   },
   "https://pe.usps.com/resources/PriceChange/July 2026 - 062626 - Final Postage Statements.zip": {
    "n": "July 2026 Postage Statements",
-   "fails": 461,
+   "fails": 462,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-18"
@@ -2490,7 +2494,7 @@
   "https://www.federalregister.gov/documents/2026/11/12/2026-22963/product-change-priority-mail-express-priority-mail-and-usps-ground-advantage-negotiated-service": {
    "hash": "a1fa6ece4680",
    "first": "2026-11-11",
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "n": "Product Change: Priority Mail Express, Priority Mail, and USPS Ground Advantage Negotiated Service Agreement (2026)",
    "snap": {
     "d": "2026-11-18",
@@ -2527,7 +2531,7 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 11122026 - SKU Price Files - Piped.zip": {
    "n": "January 2027 Price Change - SKU Price Files - Pipe-Delimited",
-   "fails": 379,
+   "fails": 380,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-18"
@@ -2539,7 +2543,7 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 11122026 - Notice 123.zip": {
    "n": "January 2027 Price Files - CSV",
-   "fails": 379,
+   "fails": 380,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-18"
@@ -2614,7 +2618,7 @@
   "https://www.federalregister.gov/documents/2026/11/17/2026-23363/periodic-reporting": {
    "hash": "dc4bfd81a01f",
    "first": "2026-11-20",
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "n": "Periodic Reporting, Notice of proposed rulemaking (Docket No. RM2027-3), 91 FR 73729",
    "snap": {
     "d": "2026-11-20",
@@ -2654,7 +2658,7 @@
   "https://www.federalregister.gov/documents/2026/11/23/2026-23737/product-change-priority-mail-and-usps-ground-advantage-negotiated-service-agreements-priority-mail": {
    "hash": "27c014e59dce",
    "first": "2026-11-21",
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "n": "Product Change: Priority Mail and USPS Ground Advantage Negotiated Service Agreements (2026)",
    "snap": {
     "d": "2026-11-21",
@@ -2787,7 +2791,7 @@
   },
   "https://speedeedelivery.com/files/2027/Rates/SPDY2027.zip": {
    "n": "2027 Complete Rate Package",
-   "fails": 291,
+   "fails": 292,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-18"
@@ -2850,7 +2854,7 @@
   },
   "https://edge.prnewswire.com/c/link/?amp%3Bl=en&amp%3Bo=4841050-1&amp%3Bh=680321969&amp%3Bu=https%3A%2F%2Fwww.ups.com%2Fus%2Fen%2Fsupport%2Fshipping-support%2Fshipping-costs-rates&amp%3Ba=United+Parcel+Service": {
    "n": "UPS Shipping Costs & Rates",
-   "fails": 193,
+   "fails": 194,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-18"
@@ -2865,7 +2869,7 @@
   "https://www.federalregister.gov/documents/2026/12/14/2026-25393/pickup-on-demand-service-documentation": {
    "hash": "30b1166a8147",
    "first": "2026-12-12",
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "n": "Pickup on Demand Service-Documentation (Proposed Rule, 91 FR 82166)",
    "snap": {
     "d": "2026-12-12",
@@ -2876,7 +2880,7 @@
   "https://www.federalregister.gov/documents/2026/12/14/2026-25365/new-postal-products": {
    "hash": "734c13e51cbc",
    "first": "2026-12-13",
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "n": "PRC notice: New Postal Products (91 FR 82292), 2026",
    "snap": {
     "d": "2026-12-13",
