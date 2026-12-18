@@ -2,6 +2,152 @@
  {
   "status": "same as published",
   "story": {
+   "id": "w9c8f95f1f3d2",
+   "date": "2026-12-18",
+   "c": [
+    "FedEx"
+   ],
+   "title": "FedEx pushes international Demand Surcharge increase start from Dec. 4 to Dec. 14",
+   "sum": "FedEx moved the start of its Demand Surcharge increase for certain U.S. international services from Dec. 4, 2026 to Dec. 14, 2026. The page's update date changed from Dec. 3 to Dec. 11, 2026. The U.S. domestic holiday demand surcharge schedule rows shown are unchanged.",
+   "plain": "Shippers using the affected international services pay the higher Demand Surcharge 10 days later than previously stated. The size of the increase is not given on this page; it is in the linked export and import Demand Surcharge documents.",
+   "imp": "watch",
+   "lvl": 1,
+   "cat": "Peak season",
+   "act": "2026-12-14",
+   "inferred": null,
+   "detected": "2026-12-18",
+   "changes": [
+    {
+     "what": "Start date of the Demand Surcharge increase for certain U.S. international services",
+     "before": "Increase begins Dec. 4, 2026",
+     "after": "Increase begins Dec. 14, 2026",
+     "effective": "2026-12-14",
+     "who": "Shippers using the affected U.S. international services (export and import)",
+     "impact": "Start date delayed by 10 days; increase amount not stated on the page"
+    }
+   ],
+   "verdict": "price change",
+   "unknowns": [
+    "The size of the international Demand Surcharge increase is in the linked export and import documents, which are not shown here",
+    "Which international services count as 'certain' is not specified on this page"
+   ],
+   "dates": [],
+   "kind": "Alert",
+   "src": "FedEx Demand surcharges (spotted by Parcel Pigeon)",
+   "url": "https://www.fedex.com/en-us/shipping/rate-changes/demand-surcharges.html",
+   "srcs": [
+    {
+     "src": "FedEx Demand surcharges",
+     "url": "https://www.fedex.com/en-us/shipping/rate-changes/demand-surcharges.html"
+    }
+   ],
+   "auto": true,
+   "audit": {
+    "verdicts": "price change (12-14-26_US-Export-Demand-Surcharges.pdf), price change",
+    "dropped": 0,
+    "compared": []
+   }
+  },
+  "twin": "w2b3bc87cf38d"
+ },
+ {
+  "status": "asked",
+  "issue": "https://github.com/wmaready/parcel-pigeon/issues/411",
+  "story": {
+   "id": "w97388d9fed93",
+   "date": "2026-12-18",
+   "c": [
+    "FedEx"
+   ],
+   "title": "FedEx raises U.S. export Demand Surcharge to $0.40/lb for Canada, LAC, Australia, NZ",
+   "sum": "FedEx raised the per-pound Demand Surcharge on U.S. export parcels and freight to Canada, Latin America and the Caribbean, Australia and New Zealand from $0.30 to $0.40, effective Dec. 14, 2026 until further notice. Europe is now listed on its own line and stays at $0.30 per lb. The $1 parcel and $50 freight minimums and the other lane rates are unchanged.",
+   "plain": "Shippers sending parcels or freight from the U.S. to Canada, LAC, Australia or New Zealand pay $0.10 more per lb. For example, a 10 lb package costs $1.00 more. Europe-bound shipments are not affected.",
+   "imp": "up",
+   "lvl": 2,
+   "cat": "Pricing & GRI",
+   "act": "2026-12-14",
+   "inferred": null,
+   "detected": "2026-12-18",
+   "changes": [
+    {
+     "what": "Demand Surcharge per lb. for U.S. exports to Canada, Latin America and the Caribbean, Australia and New Zealand",
+     "before": "$0.30 per lb. (Canada, LAC, Europe, Australia and New Zealand shared one rate), effective Sept. 21, 2026 until further notice",
+     "after": "$0.40 per lb., effective Dec. 14, 2026 until further notice (the $0.30 rate now ends Dec. 13, 2026)",
+     "effective": "2026-12-14",
+     "who": "U.S. export parcel and freight shipments to Canada, LAC, Australia and New Zealand",
+     "impact": "$0.30 -> $0.40, +$0.10 per lb. (about +33%)"
+    },
+    {
+     "what": "Europe moved to its own Demand Surcharge line; rate unchanged",
+     "before": "$0.30 per lb. as part of the combined Canada/LAC/Europe/Australia/New Zealand line",
+     "after": "$0.30 per lb. on a separate Europe line, effective Sept. 21, 2026 until further notice",
+     "effective": "2026-09-21",
+     "who": "U.S. export parcel and freight shipments to Europe",
+     "impact": "No change in rate ($0.30 per lb.)"
+    },
+    {
+     "what": "Effective-date line added to close out the earlier $0.30 rate for the affected lanes",
+     "before": "Effective Sept. 21, 2026 until further notice",
+     "after": "Effective Sept. 21, 2026–Dec. 13, 2026, followed by Effective Dec. 14, 2026 until further notice",
+     "effective": "2026-12-14",
+     "who": "U.S. export shipments to Canada, LAC, Australia and New Zealand",
+     "impact": null
+    }
+   ],
+   "verdict": "price change",
+   "unknowns": [
+    "The document's layout does not visibly tie each effective-date line to its rate; the mapping of $0.40 to Dec. 14, 2026 is inferred from the order of the rate blocks and date lines."
+   ],
+   "dates": [
+    {
+     "d": "2026-09-21",
+     "w": "FedEx: Europe moved to its own Demand Surcharge line; rate unchanged",
+     "imp": "up"
+    },
+    {
+     "d": "2026-12-14",
+     "w": "FedEx: Demand Surcharge per lb. for U.S. exports to Canada, Latin America and the Caribbean, Australia and New Zealand",
+     "imp": "up",
+     "fees": [
+      [
+       "FedEx",
+       "Effective-date line added to close out the earlier $0.30 rate for the affected lanes",
+       "Effective Sept. 21, 2026–Dec. 13, 2026, followed by Effective Dec. 14, 2026 until further notice"
+      ]
+     ]
+    }
+   ],
+   "kind": "Alert",
+   "src": "FedEx Demand surcharges (spotted by Parcel Pigeon)",
+   "url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/12-14-26_US-Export-Demand-Surcharges.pdf",
+   "srcs": [
+    {
+     "src": "FedEx Demand surcharges",
+     "url": "https://www.fedex.com/en-us/shipping/rate-changes/demand-surcharges.html"
+    },
+    {
+     "src": "FedEx: 12-14-26_US-Export-Demand-Surcharges.pdf",
+     "url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/12-14-26_US-Export-Demand-Surcharges.pdf"
+    }
+   ],
+   "auto": true,
+   "audit": {
+    "verdicts": "price change (12-14-26_US-Export-Demand-Surcharges.pdf), price change",
+    "dropped": 0,
+    "compared": [
+     {
+      "new": "https://www.fedex.com/content/dam/fedex/us-united-states/services/12-14-26_US-Export-Demand-Surcharges.pdf",
+      "old": "https://www.fedex.com/content/dam/fedex/us-united-states/services/11-6-26_US-Export-Demand-Surcharges.pdf"
+     }
+    ]
+   },
+   "exclusive": true,
+   "primary": true
+  }
+ },
+ {
+  "status": "same as published",
+  "story": {
    "id": "w6a0f0922d158",
    "date": "2026-12-18",
    "c": [
