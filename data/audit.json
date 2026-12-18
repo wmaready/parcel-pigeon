@@ -1,5 +1,5 @@
 {
- "run": "2026-12-18T01:17Z",
+ "run": "2026-12-18T01:40Z",
  "clock_add": [],
  "clock_link": [],
  "clock_unlink": [],
@@ -266,6 +266,16 @@
   {
    "sev": "med",
    "type": "duplicate",
+   "msg": "Possible duplicate stories: \"Advent, FedEx, A&R and PPF complete InPost acquisition\" and \"FedEx-backed consortium completes InPost acquisition\"",
+   "ids": [
+    "a318dc3f022f7",
+    "ae64a0aa88828"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
    "msg": "Possible duplicate stories: \"Amazon Prime Air offers same-hour drone delivery in Tampa area\" and \"Amazon Prime Air prepares drone delivery launch in Australia\"",
    "ids": [
     "a8b0d5163a4b0",
@@ -326,9 +336,29 @@
   {
    "sev": "med",
    "type": "duplicate",
-   "msg": "Possible duplicate stories: \"Amazon models NYC network changes as Council weighs delivery bill\" and \"Amazon keeps NYC exit plan as Council nears Delivery Protection Act vote\"",
+   "msg": "Possible duplicate stories: \"Amazon models NYC network changes as Council weighs delivery bill\" and \"Amazon holds NYC exit plan ahead of Council vote on delivery bill\"",
    "ids": [
     "aa1da7f1bbf51",
+    "adfcb173e704e"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"Ossoff cosponsors bill barring USPS leader bonuses over on-time mail\" and \"Senate bill would bar USPS leader bonuses if on-time mail falls short of 95%\"",
+   "ids": [
+    "a31a464b8ccee",
+    "af1100e49851a"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"NYC mayor, Council agree on Amazon delivery bill ahead of Dec. 17 vote\" and \"Amazon holds NYC exit plan ahead of Council vote on delivery bill\"",
+   "ids": [
+    "a64ae6a6dd5df",
     "adfcb173e704e"
    ],
    "fixed": false
@@ -525,6 +555,16 @@
   {
    "sev": "med",
    "type": "duplicate",
+   "msg": "Possible duplicate stories: \"Advent, FedEx, A&R and PPF complete InPost acquisition\" and \"FedEx-backed consortium completes InPost acquisition\"",
+   "ids": [
+    "a318dc3f022f7",
+    "ae64a0aa88828"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
    "msg": "Possible duplicate stories: \"Amazon Prime Air offers same-hour drone delivery in Tampa area\" and \"Amazon Prime Air prepares drone delivery launch in Australia\"",
    "ids": [
     "a8b0d5163a4b0",
@@ -585,9 +625,29 @@
   {
    "sev": "med",
    "type": "duplicate",
-   "msg": "Possible duplicate stories: \"Amazon models NYC network changes as Council weighs delivery bill\" and \"Amazon keeps NYC exit plan as Council nears Delivery Protection Act vote\"",
+   "msg": "Possible duplicate stories: \"Amazon models NYC network changes as Council weighs delivery bill\" and \"Amazon holds NYC exit plan ahead of Council vote on delivery bill\"",
    "ids": [
     "aa1da7f1bbf51",
+    "adfcb173e704e"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"Ossoff cosponsors bill barring USPS leader bonuses over on-time mail\" and \"Senate bill would bar USPS leader bonuses if on-time mail falls short of 95%\"",
+   "ids": [
+    "a31a464b8ccee",
+    "af1100e49851a"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"NYC mayor, Council agree on Amazon delivery bill ahead of Dec. 17 vote\" and \"Amazon holds NYC exit plan ahead of Council vote on delivery bill\"",
+   "ids": [
+    "a64ae6a6dd5df",
     "adfcb173e704e"
    ],
    "fixed": false

@@ -5245,6 +5245,39 @@
    "pending": true,
    "added": "2026-12-10",
    "story": "aec6feb0f6680"
+  },
+  {
+   "id": "arinvestments",
+   "n": "A&R Investments",
+   "realm": "capital",
+   "own": null,
+   "tk": null,
+   "parent": null,
+   "hq": null,
+   "yr": null,
+   "s": "Vehicle that fully rolled over its InPost holdings and holds 16%.",
+   "al": [],
+   "src": "https://ti-insight.com/consortium-of-advent-fedex-ar-and-ppf-completes-acquisition-of-inpost/",
+   "auto": true,
+   "added": "2026-11-20",
+   "story": "ae64a0aa88828"
+  },
+  {
+   "id": "logisticsxpres",
+   "n": "Logistics Xpress",
+   "realm": "regional",
+   "own": null,
+   "tk": null,
+   "parent": null,
+   "hq": null,
+   "yr": null,
+   "s": "Bronx-based Amazon Delivery Service Partner",
+   "al": [],
+   "src": "https://www.businessinsider.com/new-york-city-small-businesses-react-to-new-delivery-legislation-2026-12",
+   "auto": true,
+   "pending": true,
+   "added": "2026-12-17",
+   "story": "a202b68e4a376"
   }
  ],
  "edges": [
@@ -8901,6 +8934,33 @@
    "t": "Event Horizon Capital leads $60M Slip Robotics round",
    "url": "https://www.freightwaves.com/news/slip-robotics-60m-series-c-trailer-loading",
    "story": "aec6feb0f6680"
+  },
+  {
+   "a": "arinvestments",
+   "b": "fedex",
+   "k": "invested",
+   "y": null,
+   "t": "Backs Consortium of Advent International, FedEx (FCWB LLC), A&R Investments and PPF Group",
+   "url": "https://ti-insight.com/consortium-of-advent-fedex-ar-and-ppf-completes-acquisition-of-inpost/",
+   "story": "ae64a0aa88828"
+  },
+  {
+   "a": "arinvestments",
+   "b": "advent",
+   "k": "invested",
+   "y": null,
+   "t": "Backs Consortium of Advent International, FedEx (FCWB LLC), A&R Investments and PPF Group",
+   "url": "https://ti-insight.com/consortium-of-advent-fedex-ar-and-ppf-completes-acquisition-of-inpost/",
+   "story": "ae64a0aa88828"
+  },
+  {
+   "a": "arinvestments",
+   "b": "ppf",
+   "k": "invested",
+   "y": null,
+   "t": "Backs Consortium of Advent International, FedEx (FCWB LLC), A&R Investments and PPF Group",
+   "url": "https://ti-insight.com/consortium-of-advent-fedex-ar-and-ppf-completes-acquisition-of-inpost/",
+   "story": "ae64a0aa88828"
   }
  ],
  "moves": [

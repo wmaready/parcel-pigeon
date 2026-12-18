@@ -1,5 +1,55 @@
 [
  {
+  "id": "a52b21c7294e5",
+  "date": "2026-12-18",
+  "c": [
+   "Amazon"
+  ],
+  "cat": "Same-day & gig delivery",
+  "kind": "Analysis",
+  "title": "Amazon and Walmart push faster delivery with different models",
+  "sum": "A BBC feature compares how Amazon and Walmart are expanding fast delivery. Amazon uses same-day fulfilment sites, while Walmart fulfils from about 4,600 stores. Amazon announced one-hour and three-hour delivery in March, and both announced 30-minute delivery in May.",
+  "imp": "info",
+  "lvl": 1,
+  "plain": "Both retailers promote faster delivery windows on more products, subject to location and slot availability. The article says Amazon charges an extra fee for three-hour delivery and that both invite tips on some of the fastest deliveries.",
+  "why": "Amazon and Walmart hold estimated 40% and 9% of US online retail, and both are widening fast-delivery options beyond groceries.",
+  "score": 4,
+  "tie": "The article says Amazon announced one-hour delivery in hundreds of US cities and three-hour delivery in more than 2,000 in March 2026, and that Business Insider reported a possible same-day network expansion in September 2026.",
+  "act": null,
+  "dates": [],
+  "added": "2026-12-18T01:39:52Z",
+  "src": "BBC",
+  "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o",
+  "srcs": [
+   {
+    "src": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o"
+   }
+  ],
+  "auto": true,
+  "syn": "The BBC compares how Amazon and Walmart are pursuing faster delivery, in a feature quoting academics. In March Amazon announced one-hour delivery in hundreds of US cities and towns and three-hour delivery in more than 2,000. In May both retailers announced delivery in 30 minutes or less. Walmart relies on about 4,600 stores, from which its chief executive said more than 80% of US online orders are fulfilled, while Amazon uses same-day fulfilment sites, micro-fulfilment centres and Flex gig drivers. Business Insider reported in September that Amazon was considering growing its same-day network from around 85 facilities to more than 1000 by 2031, which Amazon said is preliminary.",
+  "aff": [
+   {
+    "who": "Amazon customers",
+    "what": "One-hour delivery in hundreds of US cities and towns and three-hour in more than 2,000, per Amazon's March announcement."
+   },
+   {
+    "who": "Walmart customers",
+    "what": "Walmart's CEO said it reaches 96% of US households in under three hours and 60% in under 30 minutes."
+   },
+   {
+    "who": "Amazon same-day network",
+    "what": "Business Insider reported a possible rise from around 85 facilities to more than 1000 by 2031; Amazon calls the figures preliminary."
+   },
+   {
+    "who": "Gig delivery drivers",
+    "what": "Both retailers hand fast orders to gig-economy drivers using their own vehicles, according to the article."
+   }
+  ],
+  "edge": true,
+  "exclusive": true
+ },
+ {
   "id": "a55e54695b7fd",
   "date": "2026-12-17",
   "c": [
@@ -1131,7 +1181,7 @@
   ],
   "edge": true,
   "exclusive": true,
-  "tried": "2026-12-17",
+  "tried": "2026-12-18",
   "unconf": true
  },
  {
@@ -1186,6 +1236,10 @@
    {
     "src": "PR Newswire",
     "url": "https://www.prnewswire.com/news-releases/teamsters-backed-delivery-protection-act-passes-in-new-york-city-council-302971282.html"
+   },
+   {
+    "src": "Business Insider",
+    "url": "https://www.businessinsider.com/new-york-city-small-businesses-react-to-new-delivery-legislation-2026-12"
    }
   ],
   "auto": true,
@@ -1357,7 +1411,7 @@
     "what": "Amazon said the bill puts more than 40 small businesses and more than 5,000 local jobs at risk."
    }
   ],
-  "tried": "2026-12-17",
+  "tried": "2026-12-18",
   "unconf": true
  },
  {
@@ -1905,17 +1959,17 @@
   ],
   "cat": "Regulation & trade",
   "kind": "News",
-  "title": "Amazon keeps NYC exit plan as Council nears Delivery Protection Act vote",
-  "sum": "Amazon said in a statement released Tuesday that changes to New York City's Delivery Protection Act (Intro 518) have not altered its plan to serve the city from surrounding areas if the bill passes, FreightWaves reported. The City Council votes on the revised bill on Thursday. The revision keeps a licensing requirement but drops the independent contractor ban.",
+  "title": "Amazon holds NYC exit plan ahead of Council vote on delivery bill",
+  "sum": "Amazon said in a statement released Tuesday that changes to New York City's Delivery Protection Act (Intro 518) have not changed its plan to serve the city from surrounding areas if the bill passes. The City Council votes on the revised bill Thursday, according to FreightWaves and Seeking Alpha. The revision keeps a licensing requirement but drops the independent contractor rule.",
   "imp": "watch",
   "lvl": 1,
-  "plain": "No rates or service have changed yet. If the bill passes, Amazon said it would serve New York City from outside the city and that service would be more expensive for New Yorkers.",
-  "why": "The bill would license delivery facility operators in New York City, and Amazon says it would move operations outside the five boroughs, affecting service and costs.",
+  "plain": "No rate or service change takes effect yet. If the bill passes, Amazon says it would serve New York City from surrounding areas, and it has said it may add a fee of up to $5 per order.",
+  "why": "The bill would license delivery facility operators in New York City, and Amazon says it would move deliveries outside the five boroughs and could add a per-order fee.",
   "score": 4,
-  "tie": "Amazon said in a December 2026 blog post that 5,000 employees would lose their jobs if the bill becomes law and that it would likely add a per-order fee of up to about $5.",
+  "tie": "In December 2026 the City Council said Amazon's claim that the bill would add $5 per order was unsupported, and Amazon had earlier warned customers of a $5 per-package charge.",
   "act": null,
   "dates": [],
-  "added": "2026-12-17T16:46:08Z",
+  "added": "2026-12-18T01:39:05Z",
   "src": "FreightWaves",
   "url": "https://www.freightwaves.com/news/amazon-showdown-in-nyc-online-retailer-sticks-to-exit-threat",
   "srcs": [
@@ -1925,31 +1979,35 @@
    },
    {
     "src": "Seeking Alpha",
+    "url": "https://seekingalpha.com/article/4978593-nyc-vs-amazon-the-last-mile-showdown?source=generic_rss"
+   },
+   {
+    "src": "Seeking Alpha",
     "url": "https://seekingalpha.com/article/4978593-nyc-vs-amazon-the-last-mile-showdown"
    }
   ],
   "auto": true,
   "ann": "2026-12-15",
   "thread": "last-mile-facility-legislation",
-  "upd": 39,
-  "new": "FreightWaves adds detail on the revised text, including limits on instructing or monitoring contractors, enforcement by the city's Department of Consumer and Worker Protection, and FedEx's inclusion in the facility operator definition, while Amazon's stance on moving outside the city is unchanged.",
-  "syn": "Amazon said in a statement released Tuesday that changes to New York City's Delivery Protection Act (Intro 518) have not changed its plan to serve the city from surrounding areas if the bill passes, according to FreightWaves. The City Council votes on the revised bill Thursday. The revised text keeps the licensing requirement, enforced by the city's Department of Consumer and Worker Protection, but no longer bars independent contractors or includes the related rehiring mandate. Amazon said service would cost more and deliveries would slow, while the bill's supporters, including the Teamsters, have reacted mostly positively to the revision.",
+  "upd": 43,
+  "new": "The coverage adds that the revised bill keeps licensing but drops the independent contractor rule, Amazon cites about 5,000 jobs at risk, and Chicago has drafted a similar bill; no rates or service have changed for shippers yet.",
+  "syn": "Amazon said in a statement released Tuesday that changes to New York City's Delivery Protection Act (Intro 518) have not altered its plan to serve the city from surrounding areas if the bill passes. The City Council votes on the revised bill Thursday. The revision keeps the licensing requirement for \"facility operators\", administered by the Department of Consumer and Worker Protection, but drops the independent contractor rule and the employment mandate that depended on it. Amazon has said it would likely add a surcharge of up to $5 per order and that roughly 5,000 local jobs are at risk, according to Seeking Alpha.",
   "aff": [
    {
-    "who": "Amazon deliveries in New York City",
-    "what": "Amazon said it would serve the city from surrounding areas if the bill passes, with longer driver routes and new leases."
+    "who": "Amazon NYC deliveries",
+    "what": "Amazon says it would serve the city from surrounding areas if the bill passes, citing economic, practical and safety grounds."
    },
    {
-    "who": "Facility operators",
-    "what": "The bill requires a license; its definition of facility operator would include FedEx as well as Amazon, per FreightWaves."
-   },
-   {
-    "who": "Delivery service partners (DSPs)",
-    "what": "The revised bill drops the independent contractor ban but limits how operators instruct or monitor contractors."
+    "who": "Amazon delivery service partners",
+    "what": "The independent contractor ban was removed from the revised bill; the licensing requirement remains."
    },
    {
     "who": "New York customers",
-    "what": "Amazon said service would be more expensive; earlier coverage cited a possible per-order fee of up to about $5."
+    "what": "Amazon says it could add a surcharge of up to $5 per order and that deliveries would slow."
+   },
+   {
+    "who": "FedEx",
+    "what": "FreightWaves says the bill's definition of facility operator would include FedEx, which also uses non-employee drivers."
    }
   ],
   "edge": true
@@ -2487,7 +2545,7 @@
    }
   ],
   "edge": true,
-  "tried": "2026-12-17",
+  "tried": "2026-12-18",
   "unconf": true
  },
  {
@@ -2783,6 +2841,57 @@
   "exclusive": true
  },
  {
+  "id": "af1100e49851a",
+  "date": "2026-12-14",
+  "c": [
+   "USPS"
+  ],
+  "cat": "Regulation & trade",
+  "kind": "News",
+  "title": "Senate bill would bar USPS leader bonuses if on-time mail falls short of 95%",
+  "sum": "Sen. Jon Ossoff is backing the bipartisan No Bonuses for Bad Service Act, introduced by Sens. Josh Hawley and Richard Blumenthal, WSB-TV reported. It would bar bonuses for the Postmaster General and Deputy Postmaster General if USPS misses a proposed 95% on-time target for first-class mail.",
+  "imp": "watch",
+  "lvl": 1,
+  "plain": "No change to rates or service. The bill is proposed legislation and has not become law.",
+  "why": "The bill would set a 95% on-time first-class target, against USPS's current 87% goal, and tie it to pay for the Postal Service's two top officials.",
+  "score": 5,
+  "tie": null,
+  "act": null,
+  "dates": [],
+  "added": "2026-12-18T01:38:41Z",
+  "src": "WSB-TV",
+  "url": "https://www.wsbtv.com/news/local/bipartisan-senate-bill-hold-usps-leaders-accountable-mail-delays/KDYZX4QYD5COXHZJKCSFLYGRFY/",
+  "srcs": [
+   {
+    "src": "WSB-TV",
+    "url": "https://www.wsbtv.com/news/local/bipartisan-senate-bill-hold-usps-leaders-accountable-mail-delays/KDYZX4QYD5COXHZJKCSFLYGRFY/"
+   }
+  ],
+  "auto": true,
+  "thread": "usps-leadership",
+  "upd": 6,
+  "new": "WSB-TV reports Ossoff's backing of the bill and adds Georgia's 84.8% fourth-quarter 2026 on-time rate against the 87% target; nothing changes yet for shippers because the bill is not law.",
+  "syn": "Sen. Jon Ossoff is backing the bipartisan No Bonuses for Bad Service Act, introduced by Sens. Josh Hawley (R-Missouri) and Richard Blumenthal (D-Connecticut), WSB-TV reported. The bill would prohibit bonuses for the Postmaster General and Deputy Postmaster General if USPS fails to meet a proposed 95% on-time delivery target for first-class mail. It would also require USPS to submit its annual delivery report to the Postal Regulatory Commission. Ossoff's office cited Georgia's first-class on-time rate of 84.8% in the fourth quarter of 2026, below USPS's current 87% target.",
+  "aff": [
+   {
+    "who": "Postmaster General and Deputy Postmaster General",
+    "what": "Bonuses barred if USPS misses a proposed 95% on-time target for first-class mail."
+   },
+   {
+    "who": "USPS reporting",
+    "what": "Annual delivery report would have to go to the Postal Regulatory Commission."
+   },
+   {
+    "who": "Shippers",
+    "what": "No change to rates or service."
+   }
+  ],
+  "edge": true,
+  "exclusive": true,
+  "tried": "2026-12-18",
+  "unconf": true
+ },
+ {
   "id": "afe6788edc154",
   "date": "2026-12-14",
   "c": [
@@ -2853,9 +2962,13 @@
    }
   ],
   "added": "2026-12-14T02:05:25Z",
-  "src": "ABC13 Houston",
-  "url": "https://abc13.com/story/holiday-delivery-costs-rise-due-fuel-surcharges-steeper-free-shipping-thresholds/20157355/",
+  "src": "AP News",
+  "url": "https://apnews.com/article/holiday-shopping-fuel-shipping-c1207b1fd0b1f7f706486f9d905cf434",
   "srcs": [
+   {
+    "src": "AP News",
+    "url": "https://apnews.com/article/holiday-shopping-fuel-shipping-c1207b1fd0b1f7f706486f9d905cf434"
+   },
    {
     "src": "ABC13 Houston",
     "url": "https://abc13.com/story/holiday-delivery-costs-rise-due-fuel-surcharges-steeper-free-shipping-thresholds/20157355/"
@@ -2886,8 +2999,8 @@
   ],
   "edge": true,
   "exclusive": true,
-  "tried": "2026-12-17",
-  "unconf": true
+  "tried": "2026-12-18",
+  "updated": "2026-12-13"
  },
  {
   "id": "ad327dffea523",
@@ -3819,6 +3932,68 @@
    }
   ],
   "exclusive": true
+ },
+ {
+  "id": "a2743c3e61f19",
+  "date": "2026-12-10",
+  "c": [
+   "Amazon"
+  ],
+  "cat": "Regulation & trade",
+  "kind": "News",
+  "title": "NYC Council passes Delivery Protection Act targeting Amazon's subcontractors",
+  "sum": "The New York City Council passed the Delivery Protection Act on Thursday, Dec. 17, a bill to regulate large package delivery operators such as Amazon and their use of subcontractors. Mayor Zohran Mamdani backed the bill. Amazon has opposed it, saying compliance would slow deliveries, raise costs and could prompt it to move operations out of the city.",
+  "imp": "watch",
+  "lvl": 1,
+  "plain": "Amazon and similar delivery operators in New York City must choose among set options for staffing deliveries. The sources do not give an effective date.",
+  "why": "The first U.S. law of its kind covers Amazon's subcontracted last-mile network in New York City, and Fox Business reports other cities or states could copy it.",
+  "score": 4,
+  "tie": "In November 2026, Amazon used its website and app to warn New York customers the bill could add up to $5 per order, according to CNBC.",
+  "act": null,
+  "dates": [],
+  "added": "2026-12-18T01:40:20Z",
+  "src": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html",
+  "srcs": [
+   {
+    "src": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html"
+   },
+   {
+    "src": "WSJ",
+    "url": "https://www.wsj.com/politics/policy/mamdani-and-nyc-council-agree-on-bill-set-to-upend-amazon-delivery-business-12eed28b"
+   },
+   {
+    "src": "Reuters",
+    "url": "https://www.reuters.com/business/retail-consumer/new-york-set-pass-amazon-delivery-worker-bill-2026-12-10/"
+   },
+   {
+    "src": "Fox Business",
+    "url": "https://www.foxbusiness.com/politics/how-nycs-delivery-regulation-bill-targeting-amazon-could-become-national-blueprint"
+   },
+   {
+    "src": "CNN",
+    "url": "https://www.cnn.com/2026/12/17/economy/amazon-delivery-new-york"
+   },
+   {
+    "src": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html"
+   },
+   {
+    "src": "Bloomberg.com",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-17/new-york-city-passes-bill-targeting-amazon-s-delivery-model"
+   },
+   {
+    "src": "Seeking Alpha",
+    "url": "https://seekingalpha.com/news/4684139-new-york-city-approves-a-first-of-its-kind-bill-to-regulate-amazons-delivery-practices"
+   }
+  ],
+  "auto": true,
+  "ann": "2026-12-17",
+  "thread": "last-mile-facility-legislation",
+  "upd": 43,
+  "new": "The Council passed the bill on Dec. 17, after earlier coverage of a scheduled vote, so the rules are now adopted though the sources give no start date and Amazon maintains it would raise costs and could move operations out of the city.",
+  "edge": true
  },
  {
   "id": "a42c0997b5896",
@@ -6505,6 +6680,10 @@
    {
     "src": "FedEx: FedEx_Retail_Rates_2027.pdf",
     "url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/FedEx_Retail_Rates_2027.pdf"
+   },
+   {
+    "src": "Digital Boom",
+    "url": "https://adigitalboom.com/news/fedex-price-increase-2027/"
    }
   ],
   "auto": true,
@@ -10567,63 +10746,6 @@
   "unconf": true
  },
  {
-  "id": "a12a0959065db",
-  "date": "2026-11-30",
-  "c": [
-   "FedEx",
-   "Regional"
-  ],
-  "cat": "M&A",
-  "kind": "News",
-  "title": "Consortium with FedEx completes InPost acquisition",
-  "sum": "A consortium of Advent, FedEx, A&R Investments and PPF Group completed its acquisition of Polish parcel operator InPost on Nov. 30, 2026, according to Wisevoter. InPost is no longer listed on Euronext Amsterdam and keeps its brand, with Rafał Brzoska remaining CEO. The price and ownership stakes were not disclosed.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "No change to InPost's brand or service model has been announced. Wisevoter said changes to pricing, app features or delivery options for FedEx merchants have not been announced.",
-  "why": "InPost runs more than 100,000 out-of-home locations in Europe, and FedEx is now one of four owners of the network.",
-  "score": 6,
-  "tie": "A Loadstar comment in November 2026 linked the FedEx-backed InPost deal to last-mile labor costs.",
-  "act": null,
-  "dates": [],
-  "added": "2026-12-06T18:49:32Z",
-  "src": "Logistics Manager",
-  "url": "https://www.logisticsmanager.com/inpost-acquisition-completes-consortium-targets-european-growth/",
-  "srcs": [
-   {
-    "src": "Logistics Manager",
-    "url": "https://www.logisticsmanager.com/inpost-acquisition-completes-consortium-targets-european-growth/"
-   },
-   {
-    "src": "Wisevoter",
-    "url": "https://wisevoter.com/world/2026/11/30/consortium-completes-inpost-acquisition"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-30",
-  "thread": "fedex-inpost",
-  "upd": 2,
-  "new": "Wisevoter dates completion to Nov. 30, 2026, where the earlier Loadstar comment placed it a day after Nov. 19; it adds the delisting and says InPost's brand and CEO continue, with no pricing or service changes announced for shippers.",
-  "syn": "Advent, FedEx, A&R Investments and PPF Group completed their acquisition of InPost on Nov. 30, 2026, Wisevoter reported, citing Supplychaindigital. InPost has delisted from Euronext Amsterdam, continues under its existing brand and keeps Rafał Brzoska as CEO. It operates more than 100,000 out-of-home locations, including over 70,000 automated lockers and close to 30,000 pick-up and drop-off points. The report said InPost and FedEx have arm's-length commercial agreements that let designated recipients use InPost's last-mile solutions across Europe. The price and the consortium's stakes were not disclosed.",
-  "aff": [
-   {
-    "who": "InPost locker and pick-up point users",
-    "what": "Same brand and service model continue under the new ownership, per Wisevoter."
-   },
-   {
-    "who": "FedEx merchants",
-    "what": "No changes to pricing, app features or delivery options have been announced."
-   },
-   {
-    "who": "Designated FedEx recipients in Europe",
-    "what": "Can use InPost's last-mile solutions under arm's-length commercial agreements between InPost and FedEx."
-   }
-  ],
-  "edge": true,
-  "exclusive": true,
-  "tried": "2026-12-06",
-  "updated": "2026-11-20"
- },
- {
   "id": "a1878b4b6800f",
   "date": "2026-11-30",
   "c": [
@@ -12988,6 +13110,63 @@
   ]
  },
  {
+  "id": "ae64a0aa88828",
+  "date": "2026-11-20",
+  "c": [
+   "FedEx",
+   "Regional"
+  ],
+  "cat": "M&A",
+  "kind": "News",
+  "title": "FedEx-backed consortium completes InPost acquisition",
+  "sum": "A consortium of Advent International, FedEx's subsidiary FCWB LLC, A&R Investments and PPF Group completed its acquisition of InPost, according to a FedEx-sourced announcement. InPost is now wholly owned by the consortium and has delisted from Euronext Amsterdam. After completion, Advent and FedEx each hold 37%, A&R 16% and PPF 10%.",
+  "imp": "info",
+  "lvl": 1,
+  "plain": "No change to rates or service is announced. InPost and FedEx have entered commercial agreements letting selected recipients use InPost's last-mile network in Europe.",
+  "why": "InPost runs over 100,000 out-of-home locations in Europe; FedEx now holds 37% and is exploring access to them for its merchants.",
+  "score": 8,
+  "tie": "Earlier reports in November and December 2026 covered the consortium's completion of the InPost deal, including the 37% stakes held by FedEx and Advent.",
+  "act": null,
+  "dates": [],
+  "added": "2026-12-18T01:37:58Z",
+  "src": "Transport Intelligence",
+  "url": "https://ti-insight.com/consortium-of-advent-fedex-ar-and-ppf-completes-acquisition-of-inpost/",
+  "srcs": [
+   {
+    "src": "Transport Intelligence",
+    "url": "https://ti-insight.com/consortium-of-advent-fedex-ar-and-ppf-completes-acquisition-of-inpost/"
+   },
+   {
+    "src": "Logistics Manager",
+    "url": "https://www.logisticsmanager.com/inpost-acquisition-completes-consortium-targets-european-growth/"
+   },
+   {
+    "src": "Wisevoter",
+    "url": "https://wisevoter.com/world/2026/11/30/consortium-completes-inpost-acquisition"
+   }
+  ],
+  "auto": true,
+  "thread": "fedex-inpost",
+  "upd": 5,
+  "new": "The consortium's own announcement confirms the 37/37/16/10 stakes and discloses commercial agreements for selected recipients to use InPost's last-mile network in Europe, with no stated change to shipper rates.",
+  "syn": "Advent International, FedEx subsidiary FCWB LLC, A&R Investments and PPF Group completed their acquisition of InPost, the consortium said in an announcement. InPost has delisted from Euronext Amsterdam and stays a standalone company under its brand, headquartered in Poland, with founder Rafał Brzoska as CEO. The stakes are Advent 37%, FedEx 37%, A&R 16% and PPF 10%. InPost and FedEx have entered arm's-length commercial agreements for selected recipients to use InPost's European last-mile and out-of-home infrastructure, and are exploring wider opportunities for FedEx merchants.",
+  "aff": [
+   {
+    "who": "FedEx merchants and recipients",
+    "what": "InPost and FedEx are exploring merchant access to InPost's B2C capabilities; selected recipients can already use its European last-mile network."
+   },
+   {
+    "who": "InPost merchants and consumers",
+    "what": "InPost remains standalone under its brand; the consortium plans more investment in technology and its app."
+   },
+   {
+    "who": "European out-of-home delivery",
+    "what": "InPost has over 100,000 locations, including more than 70,000 parcel lockers, and plans expansion beyond Poland."
+   }
+  ],
+  "exclusive": true
+ },
+ {
   "id": "ae6bb259f8581",
   "date": "2026-11-20",
   "c": [
@@ -13313,101 +13492,6 @@
   "upd": 9,
   "new": "Amazon is now telling New York City customers directly that Intro 518 could add up to $5 per order and slow delivery, a cost claim not in earlier coverage; the bill has not passed and no rates have changed.",
   "exclusive": true
- },
- {
-  "id": "a6a62bc872a6e",
-  "date": "2026-11-19",
-  "c": [
-   "Industry"
-  ],
-  "cat": "Regulation & trade",
-  "kind": "News",
-  "title": "Zipline resumes in-house federal lobbying, filing shows",
-  "sum": "Zipline International Inc. has resumed in-house federal lobbying, according to a registration amendment signed Nov. 19. The filing lists eight policy areas tied to drone delivery and names one lobbyist, Katherine Crowley. Zipline ended its previous in-house registration effective Dec. 31, 2023, and still retains outside firms.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "No change to rates or service. The filing concerns Zipline's federal lobbying and discloses no expenditures or specific bills.",
-  "why": "Zipline is seeking FAA approval for drone delivery in seven metro areas, and the filing shows the company adding in-house lobbying alongside its outside firms.",
-  "score": 5,
-  "tie": "The filing says Zipline had terminated its earlier in-house lobbying registration effective Dec. 31, 2023.",
-  "act": null,
-  "dates": [],
-  "added": "2026-12-06T18:50:10Z",
-  "src": "Legis1",
-  "url": "https://legis1.com/news/zipline-lobbying-returns-to-in-house-on-drone",
-  "srcs": [
-   {
-    "src": "Legis1",
-    "url": "https://legis1.com/news/zipline-lobbying-returns-to-in-house-on-drone"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-19",
-  "thread": "drone-delivery",
-  "upd": 26,
-  "new": "Zipline has resumed in-house federal lobbying on drone delivery, a Nov. 19 filing shows, while the FAA reviews its Texas and Arizona plans; the Arizona Daily Star later reported the comment deadline moved from Dec. 7 to Dec. 24, and nothing changes for shippers' rates or service.",
-  "syn": "Zipline International Inc. has resumed in-house federal lobbying on drone delivery, according to a registration amendment signed Nov. 19. The filing lists eight policy areas: aerospace, aviation, budget and appropriations, homeland security, manufacturing, science and technology, telecommunications and transportation. It names Katherine Crowley, Zipline's director of U.S. government and regulatory affairs, as the one lobbyist, and it discloses no expenditures or specific bills. Zipline ended its prior in-house registration effective Dec. 31, 2023, and continues to retain outside firms while the FAA reviews its proposed delivery operations in Texas and Arizona.",
-  "aff": [
-   {
-    "who": "Zipline drone delivery plans",
-    "what": "The FAA is reviewing proposed operations in five Texas metro areas and the Phoenix and Tucson areas of Arizona."
-   },
-   {
-    "who": "Arizona proposal",
-    "what": "It would allow up to 65,000 deliveries per day in each metro area, with public comments due Dec. 9 according to the article."
-   },
-   {
-    "who": "Zipline outside lobbying firms",
-    "what": "Miller Strategies reported $150,000 and Cassidy & Associates $50,000 in third-quarter income from Zipline."
-   }
-  ],
-  "exclusive": true,
-  "unconf": true
- },
- {
-  "id": "a76a20586ecac",
-  "date": "2026-11-19",
-  "c": [
-   "Industry"
-  ],
-  "cat": "Market reports",
-  "kind": "News",
-  "title": "project44 survey: 54% of shoppers would pay more for on-time holiday delivery",
-  "sum": "project44 released its annual State of Consumer Holiday Shopping Report on Nov. 19, 2026. It said 54% of the 2,470 consumers surveyed worldwide would pay higher prices to guarantee gifts arrive in time for the holidays. The company also said 39% of shoppers had not planned to start holiday shopping until mid-November or later.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "No change to rates or service. The survey reports shopper attitudes toward holiday delivery, not carrier pricing.",
-  "why": "The survey of 2,470 consumers gives retailers and shippers a measure of how much shoppers value delivery-date certainty over speed during peak.",
-  "score": 4,
-  "tie": null,
-  "act": null,
-  "dates": [],
-  "added": "2026-11-19T19:07:22Z",
-  "src": "markets.businessinsider.com",
-  "url": "https://markets.businessinsider.com/news/stocks/project44-survey-54-of-shoppers-would-pay-more-to-guarantee-on-time-holiday-delivery-1036783772",
-  "srcs": [
-   {
-    "src": "markets.businessinsider.com",
-    "url": "https://markets.businessinsider.com/news/stocks/project44-survey-54-of-shoppers-would-pay-more-to-guarantee-on-time-holiday-delivery-1036783772"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-19",
-  "syn": "project44 released its annual State of Consumer Holiday Shopping Report on Nov. 19, 2026. According to the company, 54% of the 2,470 consumers surveyed worldwide said they would pay higher prices to guarantee gifts arrive in time for the holidays. It said shoppers care more about when a package arrives than how fast it moves, and that 39% had not planned to begin holiday shopping until mid-November or later. The survey closed on Nov. 3, 2026, and was run through SurveyMonkey among adults aged 18 and older.",
-  "aff": [
-   {
-    "who": "Holiday shoppers",
-    "what": "54% of 2,470 surveyed said they would pay higher prices to guarantee on-time holiday arrival."
-   },
-   {
-    "who": "Retailers",
-    "what": "project44 said shoppers link late delivery to lost repeat business."
-   },
-   {
-    "who": "Late-starting shoppers",
-    "what": "39% had not planned to start holiday shopping until mid-November or later."
-   }
-  ]
  },
  {
   "id": "a384a457a054b",
