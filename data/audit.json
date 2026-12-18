@@ -1,5 +1,5 @@
 {
- "run": "2026-12-18T16:18Z",
+ "run": "2026-12-18T16:30Z",
  "clock_add": [],
  "clock_link": [],
  "clock_unlink": [],
@@ -161,6 +161,15 @@
   },
   {
    "sev": "high",
+   "type": "price-no-date",
+   "msg": "Price increase has no effective date, so it is not on the rate clock: \"Holiday parcel costs rise on fuel surcharges, higher free-shipping minimums\"",
+   "ids": [
+    "a4a5451b27d3c"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "high",
    "type": "no-primary",
    "msg": "No carrier source for a price story; figures rest on press reports: \"FedEx reclassifies 239 ZIP codes into higher delivery area tiers and adds EU inbound fee\"",
    "ids": [
@@ -198,9 +207,9 @@
   {
    "sev": "high",
    "type": "no-primary",
-   "msg": "No carrier source for a price story; figures rest on press reports: \"Holiday shipping costs rise as fuel surcharges and free-shipping minimums climb\"",
+   "msg": "No carrier source for a price story; figures rest on press reports: \"Holiday parcel costs rise on fuel surcharges, higher free-shipping minimums\"",
    "ids": [
-    "acd58f18a151b"
+    "a4a5451b27d3c"
    ],
    "fixed": false
   },
@@ -437,10 +446,10 @@
   {
    "sev": "high",
    "type": "superseded",
-   "msg": "\"Amazon Prime Air prepares drone delivery launch in Australia\" may be out of date: newer story \"Amazon brings Prime Air drone delivery to Fort Wayne, its first Indiana site\"",
+   "msg": "\"Amazon Prime Air prepares drone delivery launch in Australia\" may be out of date: newer story \"Amazon says Baton Rouge drone flights over Broadmoor down 70%; residents split\"",
    "ids": [
     "aff6a32292653",
-    "a5ba476452236"
+    "a0b77fc2d7551"
    ],
    "fixed": false
   },
@@ -496,6 +505,15 @@
   },
   {
    "sev": "high",
+   "type": "price-no-date",
+   "msg": "Price increase has no effective date, so it is not on the rate clock: \"Holiday parcel costs rise on fuel surcharges, higher free-shipping minimums\"",
+   "ids": [
+    "a4a5451b27d3c"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "high",
    "type": "no-primary",
    "msg": "No carrier source for a price story; figures rest on press reports: \"FedEx reclassifies 239 ZIP codes into higher delivery area tiers and adds EU inbound fee\"",
    "ids": [
@@ -506,9 +524,9 @@
   {
    "sev": "high",
    "type": "no-primary",
-   "msg": "No carrier source for a price story; figures rest on press reports: \"Holiday shipping costs rise as fuel surcharges and free-shipping minimums climb\"",
+   "msg": "No carrier source for a price story; figures rest on press reports: \"Holiday parcel costs rise on fuel surcharges, higher free-shipping minimums\"",
    "ids": [
-    "acd58f18a151b"
+    "a4a5451b27d3c"
    ],
    "fixed": false
   },
@@ -736,10 +754,10 @@
   {
    "sev": "high",
    "type": "superseded",
-   "msg": "\"Amazon Prime Air prepares drone delivery launch in Australia\" may be out of date: newer story \"Amazon brings Prime Air drone delivery to Fort Wayne, its first Indiana site\"",
+   "msg": "\"Amazon Prime Air prepares drone delivery launch in Australia\" may be out of date: newer story \"Amazon says Baton Rouge drone flights over Broadmoor down 70%; residents split\"",
    "ids": [
     "aff6a32292653",
-    "a5ba476452236"
+    "a0b77fc2d7551"
    ],
    "fixed": false
   },

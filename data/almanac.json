@@ -940,6 +940,30 @@
  {
   "carrier": "FedEx",
   "year": 2026,
+  "kind": "price_change",
+  "announced": "2026-12-18",
+  "effective": null,
+  "pct": null,
+  "headline": "FedEx One Rate retail rates lowered in Local, Regional and National zones",
+  "details": [
+   "Lower listed prices than the earlier rate sheet in Local, Regional and National zones",
+   "Example: Local Express Saver $13.75 -> $12.75",
+   "Reductions range from about $1.00 on the lowest Express Saver tier to over $13 on the highest National 2Day tier",
+   "Old 'Rates effective as of Jan. 18, 2027' footnote removed",
+   "Note added that 2027 FedEx One Rate rates will be available for preview on Dec. 18, 2026",
+   "Carrier page states no effective date; first seen on carrier site 2026-12-18"
+  ],
+  "id": "fedex-2026-price-change-2026-12-18",
+  "sources": [
+   "https://www.fedex.com/content/dam/fedex/us-united-states/services/FedEx_Retail_Rates_2027.pdf"
+  ],
+  "story": "w25bbf6b13f8c",
+  "conf": "confirmed",
+  "auto": true
+ },
+ {
+  "carrier": "FedEx",
+  "year": 2026,
   "kind": "program",
   "announced": "2026-01-05",
   "effective": "2026-01-05",
@@ -958,6 +982,27 @@
    "https://www.fedex.com/en-us/shipping/fuel-surcharge.html"
   ],
   "story": "we85aee3857d1",
+  "conf": "confirmed",
+  "auto": true
+ },
+ {
+  "carrier": "FedEx",
+  "year": 2026,
+  "kind": "program",
+  "announced": "2026-12-18",
+  "effective": null,
+  "pct": null,
+  "headline": "FedEx One Rate delivery commitment times moved earlier for three services",
+  "details": [
+   "Express Saver and 2Day commitment changed from 5 p.m. to 4:30 p.m.",
+   "Standard Overnight commitment changed from 5 p.m. to 3 p.m.",
+   "Carrier page states no effective date; first seen on carrier site 2026-12-18"
+  ],
+  "id": "fedex-2026-program-2026-12-18",
+  "sources": [
+   "https://www.fedex.com/content/dam/fedex/us-united-states/services/FedEx_Retail_Rates_2027.pdf"
+  ],
+  "story": "w25bbf6b13f8c",
   "conf": "confirmed",
   "auto": true
  },
