@@ -1,5 +1,182 @@
 [
  {
+  "id": "a52b21c7294e5",
+  "date": "2026-12-18",
+  "c": [
+   "Amazon"
+  ],
+  "cat": "Same-day & gig delivery",
+  "kind": "Analysis",
+  "title": "Amazon and Walmart push faster delivery with different models",
+  "sum": "A BBC feature compares how Amazon and Walmart are expanding fast delivery. Amazon uses same-day fulfilment sites, while Walmart fulfils from about 4,600 stores. Amazon announced one-hour and three-hour delivery in March, and both announced 30-minute delivery in May.",
+  "imp": "info",
+  "lvl": 1,
+  "plain": "Both retailers promote faster delivery windows on more products, subject to location and slot availability. The article says Amazon charges an extra fee for three-hour delivery and that both invite tips on some of the fastest deliveries.",
+  "why": "Amazon and Walmart hold estimated 40% and 9% of US online retail, and both are widening fast-delivery options beyond groceries.",
+  "score": 4,
+  "tie": "The article says Amazon announced one-hour delivery in hundreds of US cities and three-hour delivery in more than 2,000 in March 2026, and that Business Insider reported a possible same-day network expansion in September 2026.",
+  "act": null,
+  "dates": [],
+  "added": "2026-12-18T01:39:52Z",
+  "src": "BBC",
+  "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o",
+  "srcs": [
+   {
+    "src": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o"
+   }
+  ],
+  "auto": true,
+  "syn": "The BBC compares how Amazon and Walmart are pursuing faster delivery, in a feature quoting academics. In March Amazon announced one-hour delivery in hundreds of US cities and towns and three-hour delivery in more than 2,000. In May both retailers announced delivery in 30 minutes or less. Walmart relies on about 4,600 stores, from which its chief executive said more than 80% of US online orders are fulfilled, while Amazon uses same-day fulfilment sites, micro-fulfilment centres and Flex gig drivers. Business Insider reported in September that Amazon was considering growing its same-day network from around 85 facilities to more than 1000 by 2031, which Amazon said is preliminary.",
+  "aff": [
+   {
+    "who": "Amazon customers",
+    "what": "One-hour delivery in hundreds of US cities and towns and three-hour in more than 2,000, per Amazon's March announcement."
+   },
+   {
+    "who": "Walmart customers",
+    "what": "Walmart's CEO said it reaches 96% of US households in under three hours and 60% in under 30 minutes."
+   },
+   {
+    "who": "Amazon same-day network",
+    "what": "Business Insider reported a possible rise from around 85 facilities to more than 1000 by 2031; Amazon calls the figures preliminary."
+   },
+   {
+    "who": "Gig delivery drivers",
+    "what": "Both retailers hand fast orders to gig-economy drivers using their own vehicles, according to the article."
+   }
+  ],
+  "edge": true,
+  "exclusive": true
+ },
+ {
+  "id": "w25bbf6b13f8c",
+  "date": "2026-12-18",
+  "c": [
+   "FedEx"
+  ],
+  "title": "FedEx cuts 2027 One Rate prices and moves 2Day and Standard Overnight deadlines earlier",
+  "sum": "The FedEx One Rate retail price sheet now shows lower prices than the earlier version across Express Saver, 2Day and Standard Overnight in the Local, Regional and National zones. For example, the first listed Express Saver price drops from $13.75 to $12.75 in every zone. Delivery commitments also moved earlier: 2Day deadlines go from 5 p.m. to 4:30 p.m. and Standard Overnight from 5 p.m. to 3 p.m. The new sheet says 2027 One Rate prices will be available for preview on Dec. 18, 2026.",
+  "plain": "Shippers using FedEx One Rate envelopes, paks and boxes see lower listed prices, roughly $1 to $7 per package on the rows that can be compared. Standard Overnight and 2Day packages now carry earlier delivery cutoffs.",
+  "imp": "down",
+  "lvl": 2,
+  "cat": "Guide changes",
+  "act": null,
+  "inferred": null,
+  "detected": "2026-12-18",
+  "changes": [
+   {
+    "what": "FedEx Express Saver One Rate prices, same in Local, Regional and National zones",
+    "before": "$13.75 first listed price, $47.00 top listed price",
+    "after": "$12.75 first listed price, $42.75 top listed price",
+    "effective": null,
+    "who": "FedEx One Rate Express Saver shipments in all three zone groups",
+    "impact": "-$1.00 on the first listed price, -$4.25 on the top listed price"
+   },
+   {
+    "what": "FedEx 2Day One Rate prices, Local zone (zone 2)",
+    "before": "$39.00 first listed price, $64.05 top listed price",
+    "after": "$36.15 first listed price, $58.30 top listed price",
+    "effective": null,
+    "who": "FedEx One Rate 2Day shipments within the Local zone",
+    "impact": "-$2.85 on the first listed price, -$5.75 on the top listed price"
+   },
+   {
+    "what": "FedEx 2Day One Rate prices, Regional zone (zones 3–4)",
+    "before": "$42.60 first listed price, $82.00 top listed price",
+    "after": "$39.50 first listed price, $74.60 top listed price",
+    "effective": null,
+    "who": "FedEx One Rate 2Day shipments within the Regional zone",
+    "impact": "-$3.10 on the first listed price, -$7.40 on the top listed price"
+   },
+   {
+    "what": "FedEx 2Day One Rate prices, National zone (zones 5–8, Alaska and Hawaii)",
+    "before": "$46.75 first listed price, $147.95 top listed price",
+    "after": "$43.35 first listed price, $134.60 top listed price",
+    "effective": null,
+    "who": "FedEx One Rate 2Day shipments in the National zone, including Alaska and Hawaii",
+    "impact": "-$3.40 on the first listed price, -$13.35 on the top listed price"
+   },
+   {
+    "what": "FedEx Standard Overnight One Rate prices, Local zone",
+    "before": "$53.40 first listed price, $103.25 top listed price",
+    "after": "$49.50 first listed price, $93.95 top listed price",
+    "effective": null,
+    "who": "FedEx One Rate Standard Overnight shipments within the Local zone",
+    "impact": "-$3.90 on the first listed price, -$9.30 on the top listed price"
+   },
+   {
+    "what": "FedEx Standard Overnight One Rate prices, Regional zone",
+    "before": "$71.25 first listed price",
+    "after": "$66.05 first listed price",
+    "effective": null,
+    "who": "FedEx One Rate Standard Overnight shipments within the Regional zone",
+    "impact": "-$5.20 on the first listed price"
+   },
+   {
+    "what": "FedEx Standard Overnight One Rate prices, National zone",
+    "before": "$88.40 first listed price, $294.60 top listed price",
+    "after": "$81.95 first listed price, $268.05 top listed price",
+    "effective": null,
+    "who": "FedEx One Rate Standard Overnight shipments in the National zone, including Alaska and Hawaii",
+    "impact": "-$6.45 on the first listed price, -$26.55 on the top listed price"
+   },
+   {
+    "what": "FedEx Standard Overnight delivery commitment",
+    "before": "Next day by 5 p.m.",
+    "after": "Next day by 3 p.m.",
+    "effective": null,
+    "who": "FedEx One Rate Standard Overnight shipments",
+    "impact": "Deadline moves 2 hours earlier"
+   },
+   {
+    "what": "FedEx 2Day delivery commitment",
+    "before": "2nd day by 5 p.m. (3rd day by 5 p.m. in some cases)",
+    "after": "2nd day by 4:30 p.m. (3rd day by 4:30 p.m. in some cases)",
+    "effective": null,
+    "who": "FedEx One Rate 2Day shipments",
+    "impact": "Deadline moves 30 minutes earlier"
+   },
+   {
+    "what": "Effective-date and preview footnote",
+    "before": "Rates effective as of Jan. 18, 2027.",
+    "after": "2027 rates for FedEx One Rate will be available for preview on Dec. 18, 2026.",
+    "effective": "2026-12-18",
+    "who": "All FedEx One Rate shippers",
+    "impact": null
+   }
+  ],
+  "verdict": "price change",
+  "unknowns": [
+   "The new sheet does not state an effective date for the lower prices; the earlier version said Jan. 18, 2027.",
+   "Which packing type (Envelope, Pak, boxes, tube) each price column belongs to cannot be confirmed, so only first and top listed prices are compared.",
+   "Priority Overnight and First Overnight prices could not be matched to labeled rows, so no change is stated for them.",
+   "Regional Standard Overnight top-end prices are only partly visible, so only the first listed price is compared."
+  ],
+  "dates": [],
+  "kind": "Alert",
+  "exclusive": true,
+  "src": "FedEx",
+  "url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/FedEx_Retail_Rates_2027.pdf",
+  "srcs": [
+   {
+    "src": "FedEx: FedEx Retail Rates 2027",
+    "url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/FedEx_Retail_Rates_2027.pdf"
+   }
+  ],
+  "auto": true,
+  "audit": {
+   "verdicts": "price change",
+   "dropped": 0,
+   "compared": [
+    {
+     "new": "https://www.fedex.com/content/dam/fedex/us-united-states/services/FedEx_Retail_Rates_2027.pdf",
+     "old": "https://www.fedex.com/content/dam/fedex/us-united-states/services/FedEx_Retail_Rates_2027.pdf (previous version)"
+    }
+   ]
+  }
+ },
+ {
   "id": "w25bbf6b13f8c",
   "date": "2026-12-18",
   "c": [
@@ -177,56 +354,6 @@
     }
    ]
   }
- },
- {
-  "id": "a52b21c7294e5",
-  "date": "2026-12-18",
-  "c": [
-   "Amazon"
-  ],
-  "cat": "Same-day & gig delivery",
-  "kind": "Analysis",
-  "title": "Amazon and Walmart push faster delivery with different models",
-  "sum": "A BBC feature compares how Amazon and Walmart are expanding fast delivery. Amazon uses same-day fulfilment sites, while Walmart fulfils from about 4,600 stores. Amazon announced one-hour and three-hour delivery in March, and both announced 30-minute delivery in May.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "Both retailers promote faster delivery windows on more products, subject to location and slot availability. The article says Amazon charges an extra fee for three-hour delivery and that both invite tips on some of the fastest deliveries.",
-  "why": "Amazon and Walmart hold estimated 40% and 9% of US online retail, and both are widening fast-delivery options beyond groceries.",
-  "score": 4,
-  "tie": "The article says Amazon announced one-hour delivery in hundreds of US cities and three-hour delivery in more than 2,000 in March 2026, and that Business Insider reported a possible same-day network expansion in September 2026.",
-  "act": null,
-  "dates": [],
-  "added": "2026-12-18T01:39:52Z",
-  "src": "BBC",
-  "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o",
-  "srcs": [
-   {
-    "src": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o"
-   }
-  ],
-  "auto": true,
-  "syn": "The BBC compares how Amazon and Walmart are pursuing faster delivery, in a feature quoting academics. In March Amazon announced one-hour delivery in hundreds of US cities and towns and three-hour delivery in more than 2,000. In May both retailers announced delivery in 30 minutes or less. Walmart relies on about 4,600 stores, from which its chief executive said more than 80% of US online orders are fulfilled, while Amazon uses same-day fulfilment sites, micro-fulfilment centres and Flex gig drivers. Business Insider reported in September that Amazon was considering growing its same-day network from around 85 facilities to more than 1000 by 2031, which Amazon said is preliminary.",
-  "aff": [
-   {
-    "who": "Amazon customers",
-    "what": "One-hour delivery in hundreds of US cities and towns and three-hour in more than 2,000, per Amazon's March announcement."
-   },
-   {
-    "who": "Walmart customers",
-    "what": "Walmart's CEO said it reaches 96% of US households in under three hours and 60% in under 30 minutes."
-   },
-   {
-    "who": "Amazon same-day network",
-    "what": "Business Insider reported a possible rise from around 85 facilities to more than 1000 by 2031; Amazon calls the figures preliminary."
-   },
-   {
-    "who": "Gig delivery drivers",
-    "what": "Both retailers hand fast orders to gig-economy drivers using their own vehicles, according to the article."
-   }
-  ],
-  "edge": true,
-  "exclusive": true
  },
  {
   "id": "wdb965f43806e",
@@ -13668,102 +13795,6 @@
   ],
   "auto": true,
   "new": "Opponents added a nine-page legal letter to Speaker Menin, citing federal preemption under F4A, state law conflicts and a consulting firm's estimate of 3,000 to more than 10,000 job losses; no rates or service have changed for shippers yet."
- },
- {
-  "id": "a12cdc3699476",
-  "date": "2026-11-19",
-  "c": [
-   "UPS"
-  ],
-  "cat": "Cold chain",
-  "kind": "News",
-  "title": "UPS Healthcare, Medvantx open expanded pharmacy near Worldport",
-  "sum": "UPS Healthcare and Medvantx opened an expanded, fully licensed pharmacy near UPS Worldport in Louisville, UPS said in a story dated Nov. 19, 2026. UPS said the site adds cold storage and later shipping windows for direct-to-patient deliveries. The companies have worked together for 10 years.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "No change to UPS rates or fees. The expanded pharmacy offers later pick, pack and ship times for prescriptions moving through Worldport, according to UPS.",
-  "why": "The site gives pharmacy shippers later pick-up times and cold storage next to UPS's largest air hub, per UPS; no rates or fees are involved.",
-  "score": 4,
-  "tie": null,
-  "act": null,
-  "dates": [],
-  "added": "2026-11-19T21:12:36Z",
-  "src": "UPS",
-  "url": "https://about.ups.com/us/en/our-stories/innovation-driven/a-prescription-for-growth--medvantx-and-ups-partner-on-patient-d.html",
-  "srcs": [
-   {
-    "src": "UPS",
-    "url": "https://about.ups.com/us/en/our-stories/innovation-driven/a-prescription-for-growth--medvantx-and-ups-partner-on-patient-d.html"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-19",
-  "syn": "UPS Healthcare and Medvantx opened an expanded, fully licensed pharmacy near UPS Worldport, UPS said in a story dated Nov. 19, 2026. UPS described Worldport as its largest global air hub. The company said the space adds cold storage, later shipping windows and room to grow for direct-to-patient deliveries. The companies have worked together for 10 years, according to UPS. Medvantx CEO Kurt Browning said the later pick, pack and ship times are a critical advantage.",
-  "aff": [
-   {
-    "who": "Pharmaceutical manufacturers and patients",
-    "what": "Expanded licensed pharmacy near Worldport with more cold storage, per UPS."
-   },
-   {
-    "who": "Prescription shipments",
-    "what": "Later pick, pack and ship times with quick access to Worldport, per UPS."
-   }
-  ],
-  "edge": true,
-  "exclusive": true
- },
- {
-  "id": "a224eeeefa472",
-  "date": "2026-11-19",
-  "c": [
-   "Amazon"
-  ],
-  "cat": "Regulation & trade",
-  "kind": "News",
-  "title": "Amazon faces NYC bill that would end subcontracting for 5,000 delivery workers",
-  "sum": "Amazon employs more than 40 local delivery companies with over 5,000 workers in New York City, and a proposed Delivery Protection Act would require large last-mile operators to hold city licenses and hire drivers directly, TradingView reported. Amazon said the bill could force it to consider moving delivery facilities outside the city and estimated it could add up to $5 to each order. Negotiations with the company and labor representatives continue.",
-  "imp": "watch",
-  "lvl": 2,
-  "plain": "No change has taken effect. If the bill becomes law, Amazon says order costs in New York City could rise by up to $5 and its local delivery operations could move outside the city.",
-  "why": "The bill would affect Amazon's 15 New York City last-mile facilities and more than 5,000 delivery workers, with Amazon estimating up to $5 more per order.",
-  "score": 5,
-  "tie": "Amazon told New York City customers on 2026-11-19 that Intro 518 could add up to $5 per order, and in a Nov. 16 letter a coalition led by Amazon said it could sue if the bill passes in its current form.",
-  "act": null,
-  "dates": [],
-  "added": "2026-11-19T19:06:45Z",
-  "src": "TradingView",
-  "url": "https://www.tradingview.com/news/gurufocus:693e53c50094b:0-amazon-faces-pressure-over-5-000-delivery-jobs-as-new-york-weighs-labor-bill/",
-  "srcs": [
-   {
-    "src": "TradingView",
-    "url": "https://www.tradingview.com/news/gurufocus:693e53c50094b:0-amazon-faces-pressure-over-5-000-delivery-jobs-as-new-york-weighs-labor-bill/"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-19",
-  "new": "TradingView adds that Amazon employs more than 40 local delivery companies with over 5,000 workers and that talks continue, with the bill's financial impact unknown until it is enacted.",
-  "syn": "New York City lawmakers are weighing the Delivery Protection Act, which would require last-mile facility operators to obtain city licenses and turn some subcontracting relationships into direct employment, TradingView reported. Amazon said it employs more than 40 local delivery companies with over 5,000 workers in the city and that the bill could endanger those partnerships and lead it to consider moving facilities outside the city. Amazon estimated the requirements could add up to $5 to each customer order but has not publicly detailed the calculation. Supporters, including labor groups and Mayor Zohran Mamdani, said direct hiring would improve worker safety, accountability and labor protections. The financial impact is unknown until the bill is enacted, according to the article.",
-  "aff": [
-   {
-    "who": "Amazon NYC delivery partners",
-    "what": "More than 40 local delivery companies with over 5,000 workers could lose subcontracting arrangements, Amazon said."
-   },
-   {
-    "who": "NYC Amazon customers",
-    "what": "Amazon estimates the requirements could add up to $5 to each order; the calculation is not public."
-   },
-   {
-    "who": "Amazon last-mile facilities",
-    "what": "Published reports say Amazon runs 15 such facilities in the city; they would need city licenses."
-   },
-   {
-    "who": "Delivery times",
-    "what": "Amazon says the changes could slow deliveries and make them more expensive."
-   }
-  ],
-  "exclusive": true,
-  "tried": "2026-11-29",
-  "unconf": true
  },
  {
   "id": "a384a457a054b",
