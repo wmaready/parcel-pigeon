@@ -1,5 +1,5 @@
 {
- "run": "2026-12-18T22:19Z",
+ "run": "2026-12-18T22:27Z",
  "clock_add": [],
  "clock_link": [
   {
@@ -158,6 +158,15 @@
   {
    "sev": "high",
    "type": "price-no-date",
+   "msg": "Price increase has no effective date, so it is not on the rate clock: \"UPS 5.9% rate increase timing draws scrutiny from Postal Connections owner\"",
+   "ids": [
+    "ad92eb6c394d2"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "high",
+   "type": "price-no-date",
    "msg": "Price increase has no effective date, so it is not on the rate clock: \"UPS, FedEx raise weekly scheduled pickup fees for 2027\"",
    "ids": [
     "ad0773f947d37"
@@ -192,9 +201,18 @@
    "fixed": false
   },
   {
+   "sev": "med",
+   "type": "primary-attached",
+   "msg": "Attached carrier-site source https://assets.ups.com/adobe/assets/urn:aaid:aem:2840054d-e7bd-47d5-925d-a940bcd4efe5/original/as/surge-fee-us-en.pdf to \"UPS 5.9% rate increase timing draws scrutiny from Postal Connections owner\"",
+   "ids": [
+    "ad92eb6c394d2"
+   ],
+   "fixed": true
+  },
+  {
    "sev": "low",
    "type": "primary-not-first",
-   "msg": "Carrier source PR Newswire moved ahead of press coverage on \"Amazon says 5,000 jobs would be lost if NYC Delivery Protection Act passes\"",
+   "msg": "Carrier source PR Newswire moved ahead of press coverage on \"Amazon says 5,000 jobs would be lost if NYC delivery bill passes\"",
    "ids": [
     "a1351ec456393"
    ],
@@ -512,6 +530,15 @@
    "msg": "Price increase has no effective date, so it is not on the rate clock: \"FedEx reclassifies 239 ZIP codes into higher delivery area tiers and adds EU inbound fee\"",
    "ids": [
     "nrb01db6"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "high",
+   "type": "price-no-date",
+   "msg": "Price increase has no effective date, so it is not on the rate clock: \"UPS 5.9% rate increase timing draws scrutiny from Postal Connections owner\"",
+   "ids": [
+    "ad92eb6c394d2"
    ],
    "fixed": false
   },
