@@ -1,5 +1,184 @@
 [
  {
+  "id": "w25bbf6b13f8c",
+  "date": "2026-12-18",
+  "c": [
+   "FedEx"
+  ],
+  "title": "FedEx raises 2027 One Rate prices across Express Saver, 2Day and overnight services",
+  "sum": "FedEx's 2027 Retail Rates (FedEx One Rate) show higher prices in all three zones: Local, Regional and National. Express Saver rose from $12.75 to $13.75 at the lowest price point and from $42.75 to $47.00 at the highest. 2Day and the overnight services rose by more. The document states rates are effective Jan. 18, 2027. Delivery commitments for 2Day, 2Day A.M. and Standard Overnight (first column of the table only) also moved later, to 5 p.m.",
+  "plain": "Shippers using FedEx One Rate flat-rate Express Saver, 2Day and overnight services face higher per-package prices. Express Saver is up about $1.00 to $4.25 per package, 2Day about $2.85 to $13.35, and the overnight rows about $3.15 to $6.45 at their first listed price points.",
+  "imp": "up",
+  "lvl": 3,
+  "cat": "Guide changes",
+  "act": "2027-01-18",
+  "inferred": null,
+  "detected": "2026-12-18",
+  "changes": [
+   {
+    "what": "FedEx Express Saver One Rate prices (identical in Local, Regional and National zones)",
+    "before": "$12.75 lowest price point, $42.75 highest",
+    "after": "$13.75 lowest price point, $47.00 highest",
+    "effective": "2027-01-18",
+    "who": "FedEx One Rate Express Saver shipments in all zones",
+    "impact": "$12.75 -> $13.75, +$1.00 per package at the lowest price point; $42.75 -> $47.00, +$4.25 at the highest"
+   },
+   {
+    "what": "FedEx 2Day One Rate prices, Local zone (zone 2)",
+    "before": "$36.15 lowest price point, $58.30 highest",
+    "after": "$39.00 lowest price point, $64.05 highest",
+    "effective": "2027-01-18",
+    "who": "FedEx One Rate 2Day shipments in zone 2",
+    "impact": "$36.15 -> $39.00, +$2.85 per package; $58.30 -> $64.05, +$5.75 at the highest"
+   },
+   {
+    "what": "FedEx 2Day One Rate prices, Regional zone (zones 3-4)",
+    "before": "$39.50 lowest price point, $74.60 highest",
+    "after": "$42.60 lowest price point, $82.00 highest",
+    "effective": "2027-01-18",
+    "who": "FedEx One Rate 2Day shipments in zones 3-4",
+    "impact": "$39.50 -> $42.60, +$3.10 per package; $74.60 -> $82.00, +$7.40 at the highest"
+   },
+   {
+    "what": "FedEx 2Day One Rate prices, National zone (zones 5-8, Alaska and Hawaii)",
+    "before": "$43.35 lowest price point, $134.60 highest",
+    "after": "$46.75 lowest price point, $147.95 highest",
+    "effective": "2027-01-18",
+    "who": "FedEx One Rate 2Day shipments in zones 5-8 and to, from or within Alaska and Hawaii",
+    "impact": "$43.35 -> $46.75, +$3.40 per package; $134.60 -> $147.95, +$13.35 at the highest"
+   },
+   {
+    "what": "Overnight service One Rate prices, Local zone (first listed price in each of the three overnight rows)",
+    "before": "$49.50, $103.50 and $39.90",
+    "after": "$53.40, $107.40 and $43.05",
+    "effective": "2027-01-18",
+    "who": "FedEx One Rate overnight shipments in zone 2",
+    "impact": "+$3.90, +$3.90 and +$3.15 per package"
+   },
+   {
+    "what": "Overnight service One Rate prices, Regional zone (first listed price in each of the three overnight rows)",
+    "before": "$66.05, $120.05 and $45.70",
+    "after": "$71.25, $125.25 and $49.30",
+    "effective": "2027-01-18",
+    "who": "FedEx One Rate overnight shipments in zones 3-4",
+    "impact": "+$5.20, +$5.20 and +$3.60 per package"
+   },
+   {
+    "what": "Overnight service One Rate prices, National zone (first listed price in each of the three overnight rows)",
+    "before": "$81.95, $135.95 and $45.70",
+    "after": "$88.40, $142.40 and $49.30",
+    "effective": "2027-01-18",
+    "who": "FedEx One Rate overnight shipments in zones 5-8 and to, from or within Alaska and Hawaii",
+    "impact": "+$6.45, +$6.45 and +$3.60 per package"
+   },
+   {
+    "what": "Delivery commitment for FedEx Standard Overnight",
+    "before": "Next day by 3 p.m.",
+    "after": "Next day by 5 p.m.",
+    "effective": "2027-01-18",
+    "who": "FedEx One Rate Standard Overnight shipments",
+    "impact": "Delivery deadline moves 2 hours later"
+   },
+   {
+    "what": "Delivery commitment for FedEx 2Day and 2Day A.M. (the table's 'by 4:30 p.m.' commitments)",
+    "before": "2nd day / 3rd day by 4:30 p.m.",
+    "after": "2nd day / 3rd day by 5 p.m.",
+    "effective": "2027-01-18",
+    "who": "FedEx One Rate 2Day and 2Day A.M. shipments",
+    "impact": "Delivery deadline moves 30 minutes later"
+   },
+   {
+    "what": "Effective-date note for the rates",
+    "before": "2027 rates for FedEx One Rate available for preview on Dec. 18, 2026",
+    "after": "Rates effective as of Jan. 18, 2027",
+    "effective": "2027-01-18",
+    "who": "All FedEx One Rate shippers",
+    "impact": null
+   }
+  ],
+  "verdict": "price change",
+  "unknowns": [
+   "Which packing type (Envelope, Pak, Extra Small Box, etc.) each price column belongs to could not be confirmed, so changes are compared by position within each row",
+   "The weight limits or package sizes tied to each price column are not shown",
+   "Which of the three overnight rows is Priority, First or Standard Overnight could not be confirmed from the price listings alone"
+  ],
+  "dates": [
+   {
+    "d": "2027-01-18",
+    "w": "FedEx: FedEx Express Saver One Rate prices (identical in Local, Regional and National zones)",
+    "imp": "up",
+    "fees": [
+     [
+      "FedEx",
+      "FedEx 2Day One Rate prices, Local zone (zone 2)",
+      "$36.15 -> $39.00, +$2.85 per package; $58.30 -> $64.05, +$5.75 at the highest"
+     ],
+     [
+      "FedEx",
+      "FedEx 2Day One Rate prices, Regional zone (zones 3-4)",
+      "$39.50 -> $42.60, +$3.10 per package; $74.60 -> $82.00, +$7.40 at the highest"
+     ],
+     [
+      "FedEx",
+      "FedEx 2Day One Rate prices, National zone (zones 5-8, Alaska and Hawaii)",
+      "$43.35 -> $46.75, +$3.40 per package; $134.60 -> $147.95, +$13.35 at the highest"
+     ],
+     [
+      "FedEx",
+      "Overnight service One Rate prices, Local zone (first listed price in each of the three overnight rows)",
+      "+$3.90, +$3.90 and +$3.15 per package"
+     ],
+     [
+      "FedEx",
+      "Overnight service One Rate prices, Regional zone (first listed price in each of the three overnight rows)",
+      "+$5.20, +$5.20 and +$3.60 per package"
+     ],
+     [
+      "FedEx",
+      "Overnight service One Rate prices, National zone (first listed price in each of the three overnight rows)",
+      "+$6.45, +$6.45 and +$3.60 per package"
+     ],
+     [
+      "FedEx",
+      "Delivery commitment for FedEx Standard Overnight",
+      "Delivery deadline moves 2 hours later"
+     ],
+     [
+      "FedEx",
+      "Delivery commitment for FedEx 2Day and 2Day A.M. (the table's 'by 4:30 p.m.' commitments)",
+      "Delivery deadline moves 30 minutes later"
+     ],
+     [
+      "FedEx",
+      "Effective-date note for the rates",
+      "Rates effective as of Jan. 18, 2027"
+     ]
+    ]
+   }
+  ],
+  "kind": "Alert",
+  "exclusive": true,
+  "src": "FedEx",
+  "url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/FedEx_Retail_Rates_2027.pdf",
+  "srcs": [
+   {
+    "src": "FedEx: FedEx Retail Rates 2027",
+    "url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/FedEx_Retail_Rates_2027.pdf"
+   }
+  ],
+  "auto": true,
+  "audit": {
+   "verdicts": "price change",
+   "dropped": 0,
+   "compared": [
+    {
+     "new": "https://www.fedex.com/content/dam/fedex/us-united-states/services/FedEx_Retail_Rates_2027.pdf",
+     "old": "https://www.fedex.com/content/dam/fedex/us-united-states/services/FedEx_Retail_Rates_2027.pdf (previous version)"
+    }
+   ]
+  }
+ },
+ {
   "id": "a52b21c7294e5",
   "date": "2026-12-18",
   "c": [

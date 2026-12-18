@@ -1,5 +1,5 @@
 {
- "cursor": 119,
+ "cursor": 134,
  "docs": {
   "https://m.media-amazon.com/images/G/01/amazonshipping/Guides/US_Service_Guide.pdf": {
    "hash": "2b6d3ac0bc55",
@@ -543,9 +543,6 @@
     "txt": "data/snapshots/45730186d708/2026-11-19.txt",
     "prev_d": "2026-11-01"
    },
-   "fails": 1,
-   "err": "blocked by the carrier's site (plain: refused; impersonate: refused; browser: block page; proxy: refused; archive: refused)",
-   "blocked": true,
    "last_try": "2026-12-18"
   },
   "https://www.shipveho.com/service-guide/last-mile-delivery": {
@@ -1726,7 +1723,7 @@
   },
   "https://events.q4inc.com/attendee/395375543": {
    "n": "FedEx Fiscal Q2 2026 (Sep–Nov 2025) earnings call",
-   "fails": 64,
+   "fails": 65,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-18"
@@ -1794,7 +1791,7 @@
   },
   "https://events.q4inc.com/attendee/676762251": {
    "n": "FedEx Fiscal Q3 2026 (Dec 2025–Feb 2026) earnings call",
-   "fails": 65,
+   "fails": 66,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-18"
@@ -1825,7 +1822,7 @@
   },
   "https://events.q4inc.com/attendee/438607205": {
    "n": "FedEx Fiscal Q4 2025 (Mar–May 2025) earnings call",
-   "fails": 64,
+   "fails": 65,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-18"
@@ -2428,14 +2425,14 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 110626 - Postage Statement Draft Redlines.zip": {
    "n": "January 2027 Postage Statements Redlines",
-   "fails": 462,
+   "fails": 463,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-18"
   },
   "https://pe.usps.com/resources/PriceChange/July 2026 - 062626 - Final Postage Statements.zip": {
    "n": "July 2026 Postage Statements",
-   "fails": 462,
+   "fails": 463,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-18"
@@ -2531,7 +2528,7 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 11122026 - SKU Price Files - Piped.zip": {
    "n": "January 2027 Price Change - SKU Price Files - Pipe-Delimited",
-   "fails": 380,
+   "fails": 381,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-18"
@@ -2543,7 +2540,7 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 11122026 - Notice 123.zip": {
    "n": "January 2027 Price Files - CSV",
-   "fails": 380,
+   "fails": 381,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-18"
@@ -2791,7 +2788,7 @@
   },
   "https://speedeedelivery.com/files/2027/Rates/SPDY2027.zip": {
    "n": "2027 Complete Rate Package",
-   "fails": 292,
+   "fails": 293,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-18"
@@ -2815,13 +2812,15 @@
   "https://www.fedex.com/content/dam/fedex/us-united-states/services/FedEx_Retail_Rates_2027.pdf": {
    "first": "2026-12-08",
    "n": "FedEx_Retail_Rates_2027.pdf",
-   "hash": "1ee5b5ad9b82",
+   "hash": "64df98958f1a",
    "checked": "2026-12-18",
    "snap": {
-    "d": "2026-12-08",
+    "d": "2026-12-18",
     "pdf": "https://www.fedex.com/content/dam/fedex/us-united-states/services/FedEx_Retail_Rates_2027.pdf",
-    "txt": "data/snapshots/2c0b67fe858f/2026-12-08.txt"
-   }
+    "txt": "data/snapshots/2c0b67fe858f/2026-12-18.txt",
+    "prev_d": "2026-12-08"
+   },
+   "changed": "2026-12-18"
   },
   "https://www.fedex.com/content/dam/fedex/us-united-states/services/residential-delivery-charge-country-list.pdf": {
    "first": "2026-12-08",
@@ -2854,7 +2853,7 @@
   },
   "https://edge.prnewswire.com/c/link/?amp%3Bl=en&amp%3Bo=4841050-1&amp%3Bh=680321969&amp%3Bu=https%3A%2F%2Fwww.ups.com%2Fus%2Fen%2Fsupport%2Fshipping-support%2Fshipping-costs-rates&amp%3Ba=United+Parcel+Service": {
    "n": "UPS Shipping Costs & Rates",
-   "fails": 194,
+   "fails": 195,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-18"
