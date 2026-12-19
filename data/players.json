@@ -5259,6 +5259,22 @@
    "pending": true,
    "added": "2026-12-17",
    "story": "af9afc141a02e"
+  },
+  {
+   "id": "arinvestments",
+   "n": "A&R Investments",
+   "realm": "capital",
+   "own": null,
+   "tk": null,
+   "parent": null,
+   "hq": null,
+   "yr": null,
+   "s": "Founder Rafał Brzoska's vehicle; fully rolled over its holding and holds 16%.",
+   "al": [],
+   "src": "https://ti-insight.com/consortium-of-advent-fedex-ar-and-ppf-completes-acquisition-of-inpost/",
+   "auto": true,
+   "added": "2026-11-20",
+   "story": "ae64a0aa88828"
   }
  ],
  "edges": [
@@ -8906,6 +8922,15 @@
    "t": "Amazon and Zipline sign drone delivery agreement for Amazon Now",
    "url": "https://www.aboutamazon.com/news/company-news/amazon-zipline-drone-delivery-agreement",
    "story": "a7f0ea9a6d2ec"
+  },
+  {
+   "a": "arinvestments",
+   "b": "inpost",
+   "k": "acquired",
+   "y": "2026",
+   "t": "FedEx-led group buys control of InPost",
+   "url": "https://ti-insight.com/consortium-of-advent-fedex-ar-and-ppf-completes-acquisition-of-inpost/",
+   "story": "ae64a0aa88828"
   }
  ],
  "moves": [

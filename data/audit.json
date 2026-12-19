@@ -1,5 +1,5 @@
 {
- "run": "2026-12-19T01:17Z",
+ "run": "2026-12-19T01:28Z",
  "clock_add": [],
  "clock_link": [],
  "clock_unlink": [],
@@ -162,6 +162,15 @@
   {
    "sev": "high",
    "type": "price-no-date",
+   "msg": "Price increase has no effective date, so it is not on the rate clock: \"Analysis: UPS, FedEx fees may push 2027 parcel rates above 5.9%\"",
+   "ids": [
+    "a8d9a8de8b037"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "high",
+   "type": "price-no-date",
    "msg": "Price increase has no effective date, so it is not on the rate clock: \"UPS, FedEx raise weekly scheduled pickup fees for 2027\"",
    "ids": [
     "ad0773f947d37"
@@ -299,16 +308,6 @@
   {
    "sev": "med",
    "type": "duplicate",
-   "msg": "Possible duplicate stories: \"Advent, FedEx, A&R and PPF complete InPost acquisition\" and \"FedEx-backed consortium completes InPost acquisition\"",
-   "ids": [
-    "a318dc3f022f7",
-    "ae64a0aa88828"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
    "msg": "Possible duplicate stories: \"Amazon Prime Air offers same-hour drone delivery in Tampa area\" and \"Amazon Prime Air prepares drone delivery launch in Australia\"",
    "ids": [
     "a8b0d5163a4b0",
@@ -495,16 +494,6 @@
     "a501efbf4b493"
    ],
    "fixed": false
-  },
-  {
-   "sev": "high",
-   "type": "superseded",
-   "msg": "\"Zipline plans Phoenix drone delivery launch for early 2027, FAA documents show\" may be out of date: newer story \"Pima County opposes Zipline's Tucson-area drone delivery plan\"",
-   "ids": [
-    "a6058d4f53b74",
-    "a71265db10f7e"
-   ],
-   "fixed": false
   }
  ],
  "open": [
@@ -523,6 +512,15 @@
    "msg": "Price increase has no effective date, so it is not on the rate clock: \"UPS 5.9% rate increase timing draws scrutiny from Postal Connections owner\"",
    "ids": [
     "ad92eb6c394d2"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "high",
+   "type": "price-no-date",
+   "msg": "Price increase has no effective date, so it is not on the rate clock: \"Analysis: UPS, FedEx fees may push 2027 parcel rates above 5.9%\"",
+   "ids": [
+    "a8d9a8de8b037"
    ],
    "fixed": false
   },
@@ -630,16 +628,6 @@
   {
    "sev": "med",
    "type": "duplicate",
-   "msg": "Possible duplicate stories: \"Advent, FedEx, A&R and PPF complete InPost acquisition\" and \"FedEx-backed consortium completes InPost acquisition\"",
-   "ids": [
-    "a318dc3f022f7",
-    "ae64a0aa88828"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
    "msg": "Possible duplicate stories: \"Amazon Prime Air offers same-hour drone delivery in Tampa area\" and \"Amazon Prime Air prepares drone delivery launch in Australia\"",
    "ids": [
     "a8b0d5163a4b0",
@@ -824,16 +812,6 @@
    "ids": [
     "a8c1fe913b570",
     "a501efbf4b493"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "high",
-   "type": "superseded",
-   "msg": "\"Zipline plans Phoenix drone delivery launch for early 2027, FAA documents show\" may be out of date: newer story \"Pima County opposes Zipline's Tucson-area drone delivery plan\"",
-   "ids": [
-    "a6058d4f53b74",
-    "a71265db10f7e"
    ],
    "fixed": false
   }
