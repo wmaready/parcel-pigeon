@@ -5245,36 +5245,34 @@
   },
   {
    "id": "metrospeedy",
-   "n": "METROSPEEDY",
+   "n": "MetroSpeedy",
    "realm": "regional",
-   "own": null,
+   "own": "private",
    "tk": null,
    "parent": null,
-   "hq": null,
-   "yr": null,
-   "s": "New York City independent last-mile delivery and logistics company using e-cargo bikes, cars and vans",
-   "al": [],
-   "src": "https://www.freightwaves.com/news/amazon-directed-delivery-act-okd-in-nyc-rocky-implementation-road",
+   "hq": "New York, NY, USA",
+   "yr": "2017",
+   "s": "MetroSpeedy is a New York City-based last-mile courier that delivers small and medium packages for businesses using cars, vans, bikes and pedal-assist cargo cycles, and it also operates as an Amazon delivery service partner.",
+   "al": [
+    "METROSPEEDY",
+    "Metro Speedy"
+   ],
+   "src": "https://www.metrospeedy.com/about-us",
    "auto": true,
-   "pending": true,
+   "pending": false,
    "added": "2026-12-17",
-   "story": "af9afc141a02e"
-  },
-  {
-   "id": "arinvestments",
-   "n": "A&R Investments",
-   "realm": "capital",
-   "own": null,
-   "tk": null,
-   "parent": null,
-   "hq": null,
-   "yr": null,
-   "s": "Founder Rafał Brzoska's vehicle; fully rolled over its holding and holds 16%.",
-   "al": [],
-   "src": "https://ti-insight.com/consortium-of-advent-fedex-ar-and-ppf-completes-acquisition-of-inpost/",
-   "auto": true,
-   "added": "2026-11-20",
-   "story": "ae64a0aa88828"
+   "story": "af9afc141a02e",
+   "site": "metrospeedy.com",
+   "geo": [
+    -74.006,
+    40.713
+   ],
+   "srcs": [
+    "https://www.metrospeedy.com/about-us",
+    "https://www.freightwaves.com/news/amazon-directed-delivery-act-okd-in-nyc-rocky-implementation-road",
+    "https://www.prnewswire.com/news-releases/last-mile-delivery-startup-metrospeedy-closes-5m-seed-funding-301384104.html"
+   ],
+   "enriched": "2026-12-19"
   }
  ],
  "edges": [
@@ -8924,13 +8922,22 @@
    "story": "a7f0ea9a6d2ec"
   },
   {
-   "a": "arinvestments",
-   "b": "inpost",
-   "k": "acquired",
-   "y": "2026",
-   "t": "FedEx-led group buys control of InPost",
-   "url": "https://ti-insight.com/consortium-of-advent-fedex-ar-and-ppf-completes-acquisition-of-inpost/",
-   "story": "ae64a0aa88828"
+   "a": "amazon",
+   "b": "metrospeedy",
+   "k": "partner",
+   "y": null,
+   "t": "MetroSpeedy operates as an Amazon delivery service partner (DSP) in NYC",
+   "url": "https://www.freightwaves.com/news/amazon-directed-delivery-act-okd-in-nyc-rocky-implementation-road",
+   "story": "af9afc141a02e"
+  },
+  {
+   "a": "onfleet",
+   "b": "metrospeedy",
+   "k": "partner",
+   "y": "2017",
+   "t": "MetroSpeedy has used Onfleet delivery software since early 2017",
+   "url": "https://onfleet.com/blog/metrospeedy/",
+   "story": "af9afc141a02e"
   }
  ],
  "moves": [
@@ -9455,7 +9462,8 @@
   "bostondynamics": "2026-12-15",
   "shipmatrix": "2026-12-16",
   "netzerologisti": "2026-12-16",
-  "sliprobotics": "2026-12-18"
+  "sliprobotics": "2026-12-18",
+  "metrospeedy": "2026-12-19"
  },
  "facts": {
   "ups": {
