@@ -68,7 +68,7 @@
   "carrier": "UPS",
   "name": "Developer portal",
   "fails": 0,
-  "thin": 575,
+  "thin": 576,
   "err": null,
   "last_try": "2026-12-19",
   "blocked": false,
@@ -82,7 +82,7 @@
  "https://www.fedex.com/en-us/service-guide.html": {
   "carrier": "FedEx",
   "name": "Service Guide",
-  "fails": 62,
+  "fails": 63,
   "thin": 0,
   "err": "blocked by the carrier's site (block page after rendering; no proxy or archive copy)",
   "last_try": "2026-12-19",
@@ -95,7 +95,7 @@
  "https://www.fedex.com/en-us/shipping/rate-changes/additional-shipping-fees.html": {
   "carrier": "FedEx",
   "name": "Surcharges and fees",
-  "fails": 920,
+  "fails": 921,
   "thin": 0,
   "err": "blocked by the carrier's site (block page after rendering; no proxy or archive copy)",
   "last_try": "2026-12-19",
@@ -119,20 +119,20 @@
  "https://www.fedex.com/en-us/shipping/fuel-surcharge.html": {
   "carrier": "FedEx",
   "name": "Fuel surcharge",
-  "fails": 0,
+  "fails": 1,
   "thin": 0,
-  "err": null,
+  "err": "blocked by the carrier's site (block page after rendering; no proxy or archive copy)",
   "last_try": "2026-12-19",
   "chars": 8290,
   "last_ok": "2026-12-19",
-  "blocked": false,
+  "blocked": true,
   "via": "archive",
   "copy_of": "2026-12-17"
  },
  "https://www.fedex.com/en-us/service-alerts.html": {
   "carrier": "FedEx",
   "name": "Service alerts",
-  "fails": 46,
+  "fails": 47,
   "thin": 0,
   "err": "blocked by the carrier's site (block page after rendering; no proxy or archive copy)",
   "last_try": "2026-12-19",
@@ -145,7 +145,7 @@
  "https://www.fedex.com/en-us/shipping/rate-changes.html": {
   "carrier": "FedEx",
   "name": "Rate changes hub",
-  "fails": 1,
+  "fails": 2,
   "thin": 0,
   "err": "blocked by the carrier's site (block page after rendering; no proxy or archive copy)",
   "last_try": "2026-12-19",
@@ -307,8 +307,8 @@
   "chars": 11606,
   "last_ok": "2026-12-19",
   "blocked": false,
-  "via": "archive",
-  "copy_of": "2026-02-04"
+  "via": "direct",
+  "copy_of": null
  },
  "https://ontrac.sirv.com/pdf/ontrac-area-surcharge-zip-codes.pdf": {
   "carrier": "OnTrac",
@@ -448,7 +448,7 @@
   "err": null,
   "blocked": false,
   "last_try": "2026-12-19",
-  "chars": 2323,
+  "chars": 2356,
   "via": "direct",
   "copy_of": null,
   "last_ok": "2026-12-19"
