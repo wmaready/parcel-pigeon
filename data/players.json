@@ -5273,6 +5273,38 @@
     "https://www.prnewswire.com/news-releases/last-mile-delivery-startup-metrospeedy-closes-5m-seed-funding-301384104.html"
    ],
    "enriched": "2026-12-19"
+  },
+  {
+   "id": "orangeconnex",
+   "n": "Orange Connex",
+   "realm": "global",
+   "own": "private",
+   "tk": null,
+   "parent": null,
+   "hq": "Hong Kong, China",
+   "yr": "2018",
+   "s": "Cross-border e-commerce logistics and fulfillment company, set up as an eBay and CPE joint venture, that runs eBay SpeedPAK shipping and eBay fulfillment services and hands parcels to US last-mile carriers.",
+   "al": [
+    "Orange Connex Holding",
+    "Orange Connex Ltd",
+    "OrangeConnex"
+   ],
+   "src": "https://www.valueaddedresource.net/ebay-orange-connex-pickup-drop-off/",
+   "auto": true,
+   "pending": false,
+   "added": "2026-12-16",
+   "story": "a3f2fd3b8469f",
+   "site": "orangeconnex.com",
+   "geo": [
+    114.17,
+    22.28
+   ],
+   "srcs": [
+    "https://www.valueaddedresource.net/ebay-orange-connex-pickup-drop-off/",
+    "https://www.valueaddedresource.net/uniuni-shutdown/",
+    "https://orangeconnex.jp/"
+   ],
+   "enriched": "2026-12-20"
   }
  ],
  "edges": [
@@ -8938,6 +8970,78 @@
    "t": "MetroSpeedy has used Onfleet delivery software since early 2017",
    "url": "https://onfleet.com/blog/metrospeedy/",
    "story": "af9afc141a02e"
+  },
+  {
+   "a": "ebay",
+   "b": "orangeconnex",
+   "k": "partner",
+   "y": "2026",
+   "t": "Orange Connex is a longtime eBay logistics joint venture",
+   "url": "https://www.valueaddedresource.net/uniuni-shutdown/",
+   "story": "a3f2fd3b8469f"
+  },
+  {
+   "a": "orangeconnex",
+   "b": "uniuni",
+   "k": "partner",
+   "y": null,
+   "t": "UniUni used for US last-mile delivery",
+   "url": "https://www.valueaddedresource.net/uniuni-shutdown/",
+   "story": "a3f2fd3b8469f"
+  },
+  {
+   "a": "orangeconnex",
+   "b": "gofo",
+   "k": "partner",
+   "y": null,
+   "t": "GOFO listed as assigned carrier for US delivery",
+   "url": "https://www.valueaddedresource.net/uniuni-shutdown/",
+   "story": "a3f2fd3b8469f"
+  },
+  {
+   "a": "orangeconnex",
+   "b": "speedx",
+   "k": "partner",
+   "y": null,
+   "t": "SpeedX listed as assigned carrier and final-mile partner",
+   "url": "https://www.valueaddedresource.net/ebay-orange-connex-pickup-drop-off/",
+   "story": "a3f2fd3b8469f"
+  },
+  {
+   "a": "orangeconnex",
+   "b": "usps",
+   "k": "partner",
+   "y": null,
+   "t": "USPS Ground Advantage and Priority Mail as assigned carriers",
+   "url": "https://ocfulfillment.orangeconnex.com/fulfillment.html",
+   "story": "a3f2fd3b8469f"
+  },
+  {
+   "a": "orangeconnex",
+   "b": "fedex",
+   "k": "partner",
+   "y": null,
+   "t": "Carrier network partner for cross-border shipping",
+   "url": "https://orangeconnex.jp/",
+   "story": "a3f2fd3b8469f"
+  },
+  {
+   "a": "orangeconnex",
+   "b": "dhlexpress",
+   "k": "partner",
+   "y": null,
+   "t": "Carrier network partner for cross-border shipping (site names DHL)",
+   "url": "https://orangeconnex.jp/",
+   "story": "a3f2fd3b8469f"
+  },
+  {
+   "a": "orangeconnex",
+   "b": "ups",
+   "k": "partner",
+   "y": null,
+   "t": "UPS listed among US domestic delivery carriers",
+   "url": "https://www.valueaddedresource.net/ebay-orange-connex-pickup-drop-off/",
+   "story": "a3f2fd3b8469f"
   }
  ],
  "moves": [
@@ -9463,7 +9567,8 @@
   "shipmatrix": "2026-12-16",
   "netzerologisti": "2026-12-16",
   "sliprobotics": "2026-12-18",
-  "metrospeedy": "2026-12-19"
+  "metrospeedy": "2026-12-19",
+  "orangeconnex": "2026-12-20"
  },
  "facts": {
   "ups": {
