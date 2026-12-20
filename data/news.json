@@ -1944,6 +1944,60 @@
   ],
   "cat": "Regional & alternative",
   "kind": "News",
+  "title": "UniUni halt strains GOFO, SpeedX as marketplaces rely on low-cost carriers",
+  "sum": "UniUni told customers on Dec. 16 that all US pickups are suspended until further notice while it works through a backlog. Ridge CEO Sean Frank said about 20,000 of its orders were stuck in UniUni warehouses, and the company spent more than $1 million reshipping them. Problems have also spread to GOFO and SpeedX, according to the report.",
+  "imp": "watch",
+  "lvl": 1,
+  "plain": "UniUni is not accepting new US shipments or pickups, including scheduled ones, until further notice. Canadian operations continue, and no date has been set for US service to resume.",
+  "why": "Alternative carriers handle about 4.5 million parcels a day this peak, per ShipMatrix, so UniUni's halt affects marketplace sellers that use them.",
+  "score": 4,
+  "tie": "The suspension follows an investor lawsuit in December alleging UniUni could cut US operations, and a breach notice from SPAC MAK Acquisition Corp. in September.",
+  "act": null,
+  "dates": [],
+  "added": "2026-12-20T23:43:06Z",
+  "src": "Value Added Resource",
+  "url": "https://www.valueaddedresource.net/uniuni-shutdown/",
+  "srcs": [
+   {
+    "src": "Value Added Resource",
+    "url": "https://www.valueaddedresource.net/uniuni-shutdown/"
+   }
+  ],
+  "auto": true,
+  "ann": "2026-12-16",
+  "thread": "uniuni",
+  "upd": 11,
+  "new": "The report adds spillover to GOFO and SpeedX, UniUni's losses and going-concern warning, and Oakmount's allegations, meaning shippers using these carriers face delays beyond UniUni's own network.",
+  "syn": "UniUni told customers on Dec. 16 that all US pickups are suspended until further notice while it clears a backlog, with Canadian operations continuing normally. Ridge CEO Sean Frank said about 20,000 of its orders were stuck in UniUni warehouses, and Ridge spent more than $1 million reshipping them. Delays have also hit GOFO and SpeedX, which take on volume from marketplaces and shippers moving lightweight parcels off UPS and FedEx. ShipMatrix put alternative-carrier volume at about 4.5 million parcels per day this peak, roughly double last year's.",
+  "aff": [
+   {
+    "who": "UniUni US shippers",
+    "what": "New US shipments and pickups, including scheduled ones, are suspended from Dec. 16 until further notice."
+   },
+   {
+    "who": "Ridge",
+    "what": "About 20,000 orders were stuck in UniUni warehouses; the company spent more than $1 million reshipping them."
+   },
+   {
+    "who": "Vinted buyers and sellers on SpeedX",
+    "what": "Vinted warns of issues with the carrier as users report packages sitting at processing facilities for weeks."
+   },
+   {
+    "who": "Depop sellers",
+    "what": "Drop-off becomes mandatory for eligible shipments on Jan. 5, ending the option to pause it and use USPS."
+   }
+  ],
+  "edge": true,
+  "exclusive": true
+ },
+ {
+  "id": "a3f2fd3b8469f",
+  "date": "2026-12-16",
+  "c": [
+   "Regional"
+  ],
+  "cat": "Regional & alternative",
+  "kind": "News",
   "title": "UniUni halts US pickups as backlog strands Ridge and Good Company parcels",
   "sum": "UniUni told customers on December 16 that all US pickups, including scheduled ones, are suspended until further notice while it works through a backlog. Ridge CEO Sean Frank said about 20,000 of the company's orders were stuck in UniUni warehouses, and Ridge spent more than $1 million reshipping them. Canadian operations continue normally.",
   "imp": "watch",
@@ -13780,128 +13834,6 @@
     {
      "new": "https://www.fedex.com/content/dam/fedex/us-united-states/services/2026_Peak_Last_Day_to_ship.pdf",
      "old": "https://www.fedex.com/content/dam/fedex/us-united-states/services/2026_Peak_Last_Day_to_ship.pdf (previous version)"
-    }
-   ]
-  }
- },
- {
-  "id": "w9d297068a7a2",
-  "date": "2026-11-22",
-  "c": [
-   "UPS"
-  ],
-  "title": "UPS adds separate retail-rate demand surcharges for Nov 22 – Dec 26, 2026",
-  "sum": "UPS's November 17, 2026 update adds a UPS Retail Demand Surcharges section (C and D) for packages on Retail Rates, with its own amounts for Nov 22 – Dec 26, 2026. It includes $11.90 Additional Handling, $117.50 Large Package, $590 Over Maximum, $0.75 per package for Ground and Ground Saver, and $2.50 per package for Next Day Air and All Other Air. The existing commercial tables appear unchanged apart from footnote renumbering.",
-  "plain": "Shippers on Retail Rates now have a defined set of peak surcharges, starting November 22, 2026. The per-package amounts range from $0.75 to $590, depending on the service or oversize charge.",
-  "imp": "up",
-  "lvl": 2,
-  "cat": "Guide changes",
-  "act": "2026-11-22",
-  "inferred": null,
-  "detected": "2026-11-22",
-  "changes": [
-   {
-    "what": "Pointer sending Retail Rate shippers to separate retail demand surcharge sections",
-    "before": null,
-    "after": "Packages subject to Retail Rates use the Demand Surcharges in Sections C & D (UPS Retail Demand Surcharges)",
-    "effective": null,
-    "who": "Shippers whose packages are billed at Retail Rates",
-    "impact": null
-   },
-   {
-    "what": "Retail demand surcharge on Additional Handling packages",
-    "before": null,
-    "after": "$11.90 per package, 11/22/26 through 12/26/26",
-    "effective": "2026-11-22",
-    "who": "Retail-rate U.S. domestic packages requiring Additional Handling",
-    "impact": "$11.90 per package added on top of other charges"
-   },
-   {
-    "what": "Retail demand surcharge on Large Packages",
-    "before": null,
-    "after": "$117.50 per package, 11/22/26 through 12/26/26",
-    "effective": "2026-11-22",
-    "who": "Retail-rate U.S. domestic Large Packages",
-    "impact": "$117.50 per package added on top of other charges"
-   },
-   {
-    "what": "Retail demand surcharge on Over Maximum Limits packages",
-    "before": null,
-    "after": "$590 per package, 11/22/26 through 12/26/26",
-    "effective": "2026-11-22",
-    "who": "Retail-rate U.S. domestic packages over maximum limits",
-    "impact": "$590 per package added on top of other charges"
-   },
-   {
-    "what": "Retail demand surcharge on UPS Ground and UPS Ground Saver packages",
-    "before": null,
-    "after": "$0.75 per package for each, Nov 22 – Dec 26, 2026",
-    "effective": "2026-11-22",
-    "who": "Retail-rate UPS Ground and Ground Saver packages",
-    "impact": "$0.75 per package"
-   },
-   {
-    "what": "Retail demand surcharge on UPS Next Day Air and All Other UPS Air packages",
-    "before": null,
-    "after": "$2.50 per package for each, Nov 22 – Dec 26, 2026",
-    "effective": "2026-11-22",
-    "who": "Retail-rate Next Day Air, 2nd Day Air A.M., 2nd Day Air and 3 Day Select packages",
-    "impact": "$2.50 per package"
-   }
-  ],
-  "verdict": "price change",
-  "unknowns": [
-   "Which accounts count as 'Retail Rates' customers is not defined in the document",
-   "Whether the retail amounts replace or differ from any earlier retail treatment is not stated",
-   "Older version not on file"
-  ],
-  "dates": [
-   {
-    "d": "2026-11-22",
-    "w": "UPS: Retail demand surcharge on Additional Handling packages",
-    "imp": "up",
-    "fees": [
-     [
-      "UPS",
-      "Retail demand surcharge on Large Packages",
-      "$117.50 per package added on top of other charges"
-     ],
-     [
-      "UPS",
-      "Retail demand surcharge on Over Maximum Limits packages",
-      "$590 per package added on top of other charges"
-     ],
-     [
-      "UPS",
-      "Retail demand surcharge on UPS Ground and UPS Ground Saver packages",
-      "$0.75 per package"
-     ],
-     [
-      "UPS",
-      "Retail demand surcharge on UPS Next Day Air and All Other UPS Air packages",
-      "$2.50 per package"
-     ]
-    ]
-   }
-  ],
-  "kind": "Alert",
-  "exclusive": true,
-  "src": "UPS",
-  "url": "https://assets.ups.com/adobe/assets/urn:aaid:aem:2c542692-de10-4fa3-b507-3b4f181e0953/original/as/demand-surcharges-us-en.pdf",
-  "srcs": [
-   {
-    "src": "UPS: UPS demand surcharges, 2026–27 season",
-    "url": "https://assets.ups.com/adobe/assets/urn:aaid:aem:2c542692-de10-4fa3-b507-3b4f181e0953/original/as/demand-surcharges-us-en.pdf"
-   }
-  ],
-  "auto": true,
-  "audit": {
-   "verdicts": "price change",
-   "dropped": 0,
-   "compared": [
-    {
-     "new": "https://assets.ups.com/adobe/assets/urn:aaid:aem:2c542692-de10-4fa3-b507-3b4f181e0953/original/as/demand-surcharges-us-en.pdf",
-     "old": "https://assets.ups.com/adobe/assets/urn:aaid:aem:2c542692-de10-4fa3-b507-3b4f181e0953/original/as/demand-surcharges-us-en.pdf (previous version)"
     }
    ]
   }
