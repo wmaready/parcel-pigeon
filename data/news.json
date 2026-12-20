@@ -101,6 +101,44 @@
   "exclusive": true
  },
  {
+  "id": "a2fd37241692f",
+  "date": "2026-12-18",
+  "c": [
+   "Industry"
+  ],
+  "cat": "Drones & robots",
+  "kind": "Analysis",
+  "title": "Coco Robotics says sidewalk robots are cheapest way to deliver dinner",
+  "sum": "Coco Robotics says its slow-moving, low-cost sidewalk robots are the cheapest way to deliver dinner across town, according to a Forbes article published Dec. 18, 2026. The piece, by Alan Ohnsman, also says the sidewalks have not always cooperated.",
+  "imp": "info",
+  "lvl": 1,
+  "plain": "No change to rates or service. The article reports a company's cost claim about sidewalk robot delivery.",
+  "why": "Sidewalk robots are a low-cost option for short local deliveries, and the company's cost claim is the focus of the Forbes piece.",
+  "score": 4,
+  "tie": null,
+  "act": null,
+  "dates": [],
+  "added": "2026-12-20T20:22:15Z",
+  "src": "Forbes",
+  "url": "https://www.forbes.com/sites/alanohnsman/2026/12/18/can-sidewalk-robots-deliver-profits-hauling-burritos-and-groceries/",
+  "srcs": [
+   {
+    "src": "Forbes",
+    "url": "https://www.forbes.com/sites/alanohnsman/2026/12/18/can-sidewalk-robots-deliver-profits-hauling-burritos-and-groceries/"
+   }
+  ],
+  "auto": true,
+  "syn": "Forbes published a feature on Dec. 18, 2026 asking whether sidewalk delivery robots can turn a profit hauling food and groceries. Coco Robotics says its slow-moving, low-cost sidewalk robots are the cheapest way to deliver dinner across town. The article's summary adds that the sidewalks have not always cooperated.",
+  "aff": [
+   {
+    "who": "Shippers",
+    "what": "No change to rates or service."
+   }
+  ],
+  "edge": true,
+  "exclusive": true
+ },
+ {
   "id": "a52b21c7294e5",
   "date": "2026-12-18",
   "c": [
@@ -6374,23 +6412,27 @@
   ],
   "cat": "Drones & robots",
   "kind": "News",
-  "title": "Meridian police say Amazon drones didn't avoid theirs in 2 November incidents",
-  "sum": "Meridian, Idaho, police said officers encountered Amazon Prime Air drones from the Nampa hub on November 18 and November 25 while responding to calls. Police said Amazon's detect-and-avoid system is not built to avoid their drones, and the FAA said it received no near-miss report from the department.",
+  "title": "Meridian police say Amazon drones neared theirs in two incidents",
+  "sum": "Meridian, Idaho, police said officers encountered Amazon Prime Air drones on November 18 and November 25 while responding to calls, and described the first as a near miss. Police told KBOI and CBS2 that Amazon's detect-and-avoid system is not built to avoid their drones, and the FAA said it received no near-miss report from the department.",
   "imp": "watch",
   "lvl": 1,
-  "plain": "No change to rates or service for parcel shippers. The reports concern Amazon Prime Air drone operations near Meridian, Idaho.",
-  "why": "Amazon's Nampa hub began deliveries October 30, and police and Amazon dispute whether its drones can avoid police drones during emergency calls.",
+  "plain": "No change to rates or service for parcel shippers. The reports concern Prime Air drone operations near Meridian, Idaho, and the open questions about collision avoidance and FAA reporting.",
+  "why": "Police and Amazon disagree on whether Prime Air's collision-avoidance covers police drones, a question tied to the Nampa hub, which began deliveries October 30.",
   "score": 5,
-  "tie": "Meridian police first described the two Amazon drone incidents to KBOI on December 10, 2026.",
+  "tie": "In December 2026, coverage reported that the Nampa City Council was weighing a freeze on drone hub permits, a matter tied to the Nampa hub these flights came from.",
   "act": null,
   "dates": [],
-  "added": "2026-12-18T22:25:36Z",
+  "added": "2026-12-20T20:21:22Z",
   "src": "DroneXL",
   "url": "https://dronexl.co/2026/12/16/meridian-police-amazon-drones-two-incidents-detect-and-avoid/",
   "srcs": [
    {
     "src": "DroneXL",
     "url": "https://dronexl.co/2026/12/16/meridian-police-amazon-drones-two-incidents-detect-and-avoid/"
+   },
+   {
+    "src": "Yahoo",
+    "url": "https://www.yahoo.com/news/us/articles/amazon-delivery-drones-nearly-collided-192228901.html"
    },
    {
     "src": "Gadget Review",
@@ -6400,21 +6442,21 @@
   "auto": true,
   "ann": "2026-12-10",
   "thread": "drone-delivery",
-  "upd": 57,
-  "new": "Reports published December 16 and 18 add police detail on the November 18 and November 25 incidents, including the 100-foot estimate and the FAA's statement that it received no near-miss report; Amazon has not said whether it reported either incident, and nothing changes for shippers' rates or service.",
-  "syn": "Meridian police said their officers met Amazon Prime Air drones from the Nampa hub in two incidents, on November 18 and November 25, while responding to calls for service. Police told CBS2 that on November 25 their drone would have been within about 100 feet of a collision had the pilot not checked the sky. They also said Amazon's detect-and-avoid system is designed for crewed aircraft. The FAA said it received no near-miss report from Meridian police, and Amazon has not said whether it reported either incident. The dispute bears on drone delivery growth, since Amazon's Nampa hub began deliveries October 30.",
+  "upd": 61,
+  "new": "Meridian police now say two November incidents involved Amazon drones from the Nampa hub and that its detect-and-avoid system is not built for police drones, which Amazon has not answered; nothing changes for shippers' rates or service.",
+  "syn": "Meridian Police said officers met Amazon Prime Air drones from the Nampa hub in two incidents in November, on November 18 and 25, while responding to calls for service. Police told CBS2 the detect-and-avoid system on Amazon's drones is designed for crewed aircraft, not police drones. Amazon told the city council on December 8 that its drones carry technology to detect and avoid other aircraft. The FAA said it received no near-miss report from Meridian police, and Amazon has not said whether it reported either incident.",
   "aff": [
    {
     "who": "Meridian police drone pilots",
-    "what": "Added training to watch for Amazon drones during calls; police say it adds to emergency response workload."
+    "what": "Added training requiring pilots to watch for Amazon drones, which police say adds to emergency response workload."
    },
    {
-    "who": "Amazon Prime Air Nampa hub",
-    "what": "Began deliveries October 30; Amazon has not said whether it reported either incident to the FAA."
+    "who": "Amazon Prime Air",
+    "what": "Has not said whether it reported either incident to the FAA or whether its system can identify police drones."
    },
    {
-    "who": "Drone oversight",
-    "what": "Prime Air flies under a federal exemption with reporting requirements for certain close encounters, the FAA told CBS2."
+    "who": "Shippers",
+    "what": "No change to rates or service."
    }
   ],
   "exclusive": true
@@ -13863,50 +13905,6 @@
     }
    ]
   }
- },
- {
-  "id": "a1ec24ff9702c",
-  "date": "2026-11-21",
-  "c": [
-   "DHL"
-  ],
-  "cat": "Technology & tools",
-  "kind": "News",
-  "title": "DHL Express launches AI item-identification tool for customs forms",
-  "sum": "DHL Express said its AI-powered smart identification capability is now available in the U.S. and nine other markets in the Americas. Customers photograph an item and receive a structured, customs-compliant description in seconds, according to DHL Express. The company said it will roll the tool out to more markets in 2027.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "DHL Express customers in the U.S. and nine other Americas markets can photograph an item to generate a customs description, with no account required. Rates and fees are not changed.",
-  "why": "DHL Express said small and medium-sized enterprises are about 86% of its U.S. customers, and the tool targets customs-description errors that can delay shipments.",
-  "score": 5,
-  "tie": null,
-  "act": null,
-  "dates": [],
-  "added": "2026-11-21T23:32:04Z",
-  "src": "FreightWaves",
-  "url": "https://www.freightwaves.com/news/dhl-express-makes-customs-clearance-easier-for-small-cross-border-shippers",
-  "srcs": [
-   {
-    "src": "FreightWaves",
-    "url": "https://www.freightwaves.com/news/dhl-express-makes-customs-clearance-easier-for-small-cross-border-shippers"
-   }
-  ],
-  "auto": true,
-  "syn": "DHL Express said last week that its AI-powered smart identification capability is live in the U.S. and nine other markets in the Americas: Brazil, Canada, Chile, Colombia, Costa Rica, Ecuador, Guatemala, Mexico and Peru. Customers photograph an item, and computer vision generates a structured description for the customs declaration within seconds. Customers can review, edit or override it, and no DHL Express account is required. DHL Express said small and medium-sized enterprises are approximately 86% of its U.S. customers, and the company plans to extend the tool to more markets in 2027.",
-  "aff": [
-   {
-    "who": "Small and medium-sized exporters",
-    "what": "Can generate a customs-compliant item description from a photo; no DHL Express account is required."
-   },
-   {
-    "who": "DHL Express shippers in 10 Americas markets",
-    "what": "Tool is live in the U.S. and nine other markets; more markets are planned for 2027."
-   },
-   {
-    "who": "Rates and fees",
-    "what": "No change to rates or fees was stated."
-   }
-  ]
  },
  {
   "id": "a318dc3f022f7",
