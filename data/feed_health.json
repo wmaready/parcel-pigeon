@@ -68,7 +68,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 47,
+  "entries": 46,
   "last_ok": "2026-12-20"
  },
  "Wire: GlobeNewswire": {
@@ -76,7 +76,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 96,
+  "entries": 95,
   "last_ok": "2026-12-20"
  },
  "Newsroom: UPS": {
@@ -84,7 +84,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 6,
+  "entries": 7,
   "last_ok": "2026-12-20"
  },
  "Newsroom: FedEx": {
@@ -204,7 +204,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 71,
+  "entries": 78,
   "last_ok": "2026-12-20"
  },
  "site:bloomberg.com UPS OR FedEx OR USPS OR \"Postal Service\" OR parcel OR \"Amazon Shipping\" OR OnTrac OR \"last mile\"": {
@@ -220,7 +220,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 54,
+  "entries": 56,
   "last_ok": "2026-12-20"
  },
  "site:apnews.com UPS OR FedEx OR USPS OR \"Postal Service\" OR parcel OR \"Amazon Shipping\" OR OnTrac OR \"last mile\"": {
@@ -244,7 +244,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 13,
+  "entries": 12,
   "last_ok": "2026-12-20"
  },
  "site:ft.com UPS OR FedEx OR USPS OR \"Postal Service\" OR parcel OR \"Amazon Shipping\" OR OnTrac OR \"last mile\"": {
@@ -252,7 +252,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 60,
+  "entries": 59,
   "last_ok": "2026-12-20"
  },
  "site:nytimes.com UPS OR FedEx OR USPS OR \"Postal Service\" OR parcel OR \"Amazon Shipping\" OR OnTrac OR \"last mile\"": {
@@ -273,18 +273,18 @@
  },
  "site:fortune.com UPS OR FedEx OR USPS OR \"Postal Service\" OR parcel OR \"Amazon Shipping\" OR OnTrac OR \"last mile\"": {
   "direct": false,
-  "err": "404 Client Error: Not Found for url: https://news.google.com/rss/search?q=site%3Afortune.com%20UPS%20OR%20FedEx%20OR%20U",
-  "fails": 1,
+  "err": null,
+  "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 17,
-  "last_ok": "2026-12-19"
+  "entries": 15,
+  "last_ok": "2026-12-20"
  },
  "site:techcrunch.com UPS OR FedEx OR USPS OR \"Postal Service\" OR parcel OR \"Amazon Shipping\" OR OnTrac OR \"last mile\"": {
   "direct": false,
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 4,
+  "entries": 5,
   "last_ok": "2026-12-20"
  },
  "site:ttnews.com UPS OR FedEx OR USPS OR \"Postal Service\" OR parcel OR \"Amazon Shipping\" OR OnTrac OR \"last mile\"": {
@@ -316,7 +316,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 19,
+  "entries": 18,
   "last_ok": "2026-12-20"
  },
  "site:ccjdigital.com UPS OR FedEx OR USPS OR \"Postal Service\" OR parcel OR \"Amazon Shipping\" OR OnTrac OR \"last mile\"": {
@@ -348,7 +348,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 21,
+  "entries": 20,
   "last_ok": "2026-12-20"
  },
  "site:inboundlogistics.com UPS OR FedEx OR USPS OR \"Postal Service\" OR parcel OR \"Amazon Shipping\" OR OnTrac OR \"last mile\"": {
@@ -372,7 +372,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 15,
+  "entries": 17,
   "last_ok": "2026-12-20"
  },
  "site:parcelindustry.com": {
@@ -412,7 +412,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 82,
+  "entries": 72,
   "last_ok": "2026-12-20"
  },
  "site:supplychaindive.com parcel OR UPS OR FedEx OR USPS OR Amazon": {
@@ -428,7 +428,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 3,
+  "entries": 4,
   "last_ok": "2026-12-20"
  },
  "site:logisticsmgmt.com parcel": {
@@ -500,7 +500,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 19,
+  "entries": 20,
   "last_ok": "2026-12-20"
  },
  "\"LSO\" \"Lone Star Overnight\" OR LSO parcel": {
@@ -580,7 +580,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 12,
+  "entries": 13,
   "last_ok": "2026-12-20"
  },
  "courier acquires OR acquisition last mile": {
@@ -596,7 +596,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 59,
+  "entries": 61,
   "last_ok": "2026-12-20"
  },
  "shipping software acquisition OR acquires": {
@@ -612,7 +612,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 13,
+  "entries": 15,
   "last_ok": "2026-12-20"
  },
  "FedEx surcharge OR \"rate increase\"": {
@@ -620,16 +620,16 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 13,
+  "entries": 12,
   "last_ok": "2026-12-20"
  },
  "USPS price change OR \"Ground Advantage\"": {
   "direct": false,
-  "err": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USPS%20price%20change%20OR%20%22Ground",
-  "fails": 1,
+  "err": null,
+  "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 22,
-  "last_ok": "2026-12-19"
+  "entries": 24,
+  "last_ok": "2026-12-20"
  },
  "\"demand surcharge\" OR \"peak surcharge\"": {
   "direct": false,
@@ -644,23 +644,23 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 6,
+  "entries": 5,
   "last_ok": "2026-12-20"
  },
  "Teamsters UPS": {
   "direct": false,
-  "err": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Teamsters%20UPS%20when%3A7d&hl=en-US&g",
-  "fails": 1,
+  "err": null,
+  "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 26,
-  "last_ok": "2026-12-19"
+  "entries": 29,
+  "last_ok": "2026-12-20"
  },
  "\"de minimis\" shipping": {
   "direct": false,
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 8,
+  "entries": 7,
   "last_ok": "2026-12-20"
  },
  "parcel carrier news": {
@@ -668,7 +668,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 33,
+  "entries": 44,
   "last_ok": "2026-12-20"
  },
  "site:freightwaves.com commentary parcel OR UPS OR FedEx OR USPS": {
@@ -676,7 +676,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 17,
+  "entries": 15,
   "last_ok": "2026-12-20"
  },
  "site:supplychaindive.com opinion OR analysis parcel OR delivery": {
@@ -692,7 +692,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 6,
+  "entries": 7,
   "last_ok": "2026-12-20"
  },
  "last mile delivery industry news": {
@@ -700,7 +700,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 37,
+  "entries": 38,
   "last_ok": "2026-12-20"
  },
  "UPS API OR \"UPS developer\" OR \"UPS.com\" new tool": {
@@ -716,7 +716,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 8,
+  "entries": 9,
   "last_ok": "2026-12-20"
  },
  "USPS API OR \"USPS Web Tools\" OR \"USPS Ship\"": {
@@ -724,7 +724,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 8,
+  "entries": 10,
   "last_ok": "2026-12-20"
  },
  "carrier RFID OR robotics OR AI parcel": {
@@ -732,7 +732,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 14,
+  "entries": 16,
   "last_ok": "2026-12-20"
  },
  "shipping software carrier integration": {
@@ -756,7 +756,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 31,
+  "entries": 28,
   "last_ok": "2026-12-20"
  },
  "\"Postmaster General\" OR \"USPS plan\"": {
@@ -772,7 +772,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 53,
+  "entries": 52,
   "last_ok": "2026-12-20"
  },
  "\"Uber Eats\" OR \"Uber Direct\" retail delivery OR returns OR partnership": {
@@ -796,7 +796,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 46,
+  "entries": 45,
   "last_ok": "2026-12-20"
  },
  "Roadie OR Veho OR OnTrac OR \"Better Trucks\" partnership retailer": {
@@ -804,7 +804,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 3,
+  "entries": 4,
   "last_ok": "2026-12-20"
  },
  "\"Happy Returns\" OR \"FedEx Easy Returns\" OR \"no-box returns\" partnership": {
@@ -836,7 +836,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 48,
+  "entries": 46,
   "last_ok": "2026-12-20"
  },
  "AI agent shipping OR \"parcel audit\" OR \"rate shopping\" launch": {
@@ -844,7 +844,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 56,
+  "entries": 53,
   "last_ok": "2026-12-20"
  },
  "drone delivery Zipline OR Wing OR \"Prime Air\" OR \"Part 108\"": {
@@ -860,7 +860,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 57,
+  "entries": 61,
   "last_ok": "2026-12-20"
  },
  "UPS \"EZ Rates\" OR \"EZ pricing\"": {
@@ -899,7 +899,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 60,
+  "entries": 58,
   "last_ok": "2026-12-20"
  },
  "holiday e-commerce forecast Adobe OR Deloitte OR NRF OR Salesforce": {
@@ -907,7 +907,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 22,
+  "entries": 21,
   "last_ok": "2026-12-20"
  },
  "returns report NRF OR Narvar OR \"Happy Returns\"": {
@@ -915,7 +915,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 25,
+  "entries": 28,
   "last_ok": "2026-12-20"
  },
  "\"Logistics Managers' Index\" OR \"Cass Freight Index\"": {
@@ -939,7 +939,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 39,
+  "entries": 38,
   "last_ok": "2026-12-20"
  },
  "NLRB Amazon DSP OR Teamsters UPS grievance": {
@@ -955,7 +955,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 12,
+  "entries": 13,
   "last_ok": "2026-12-20"
  },
  "antitrust Amazon logistics OR fulfillment": {
@@ -971,7 +971,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 42,
+  "entries": 44,
   "last_ok": "2026-12-20"
  },
  "FedEx news parcel OR shipping": {
@@ -979,7 +979,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 36,
+  "entries": 39,
   "last_ok": "2026-12-20"
  },
  "USPS packages OR \"Ground Advantage\" OR \"Priority Mail\" news": {
@@ -987,7 +987,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 59,
+  "entries": 56,
   "last_ok": "2026-12-20"
  },
  "\"Amazon Logistics\" OR \"Amazon Shipping\" OR \"Amazon delivery\"": {
@@ -1011,7 +1011,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 22,
+  "entries": 21,
   "last_ok": "2026-12-20"
  },
  "UPS OR FedEx building OR hub OR facility closing OR opening": {
@@ -1035,7 +1035,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 54,
+  "entries": 56,
   "last_ok": "2026-12-20"
  },
  "\"FedEx Freight\" OR \"UPS Supply Chain\" parcel": {
@@ -1043,7 +1043,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 2,
+  "entries": 1,
   "last_ok": "2026-12-20"
  },
  "\"Canada Post\" OR Purolator parcel U.S.": {
@@ -1051,7 +1051,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 3,
+  "entries": 2,
   "last_ok": "2026-12-20"
  },
  "\"Postal Regulatory Commission\" OR PRC price OR rates": {
@@ -1059,7 +1059,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 14,
+  "entries": 18,
   "last_ok": "2026-12-20"
  },
  "site:parcelandpostaltechnologyinternational.com": {
@@ -1082,7 +1082,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 27,
+  "entries": 26,
   "last_ok": "2026-12-20"
  },
  "site:retailtouchpoints.com shipping OR delivery OR returns": {
@@ -1090,7 +1090,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-20",
-  "entries": 29,
+  "entries": 30,
   "last_ok": "2026-12-20"
  }
 }

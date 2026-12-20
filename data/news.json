@@ -1138,6 +1138,10 @@
    {
     "src": "Yahoo Finance",
     "url": "https://finance.yahoo.com/small-business/articles/returnpro-nrf-release-latest-data-194455327.html"
+   },
+   {
+    "src": "National Retail Federation | NRF",
+    "url": "https://nrf.com/research/2027-state-of-retail-returns"
    }
   ],
   "auto": true,
@@ -3196,7 +3200,7 @@
    }
   ],
   "exclusive": true,
-  "tried": "2026-12-19",
+  "tried": "2026-12-20",
   "unconf": true
  },
  {
@@ -3462,7 +3466,8 @@
     "what": "Deliveries in these categories are exempt under the revised bill, as are charities and city agencies."
    }
   ],
-  "unconf": true
+  "unconf": true,
+  "tried": "2026-12-20"
  },
  {
   "id": "a402c8a7242dc",
@@ -3564,17 +3569,17 @@
   ],
   "cat": "Postal",
   "kind": "News",
-  "title": "USPS rejects most recommendations in contract trucking safety audit",
-  "sum": "The USPS Office of Inspector General released a follow-up audit of contract trucking safety and compliance, according to FreightWaves. Postal Service management disagreed with seven of the eight recommendations. The audit found 88% of 78 observed trips across 12 postal facilities used expedited emergency procedures.",
+  "title": "USPS disputes most recommendations in OIG contract trucking audit",
+  "sum": "The USPS Office of Inspector General released its \"Contract Trucking Safety and Compliance Follow-Up\" audit on Monday, finding gaps in oversight of contracted trucking companies and subcontracted drivers. USPS management disagreed with all but one of the recommendations, according to the report as described by FreightWaves.",
   "imp": "info",
   "lvl": 1,
-  "plain": "No change to rates or service. The audit concerns how USPS oversees contracted trucking suppliers and drivers.",
-  "why": "USPS managed about 3,000 trucking contracts and spent $5.2 billion on surface transportation in fiscal 2025, so audit findings bear on its mail network.",
-  "score": 4,
+  "plain": "No change to rates or service. The audit covers how USPS oversees contracted truck drivers and suppliers that move mail.",
+  "why": "USPS managed about 3,000 trucking contracts and spent $5.2 billion on surface transportation in fiscal 2025, so audit findings bear on its mail movement.",
+  "score": 5,
   "tie": null,
   "act": null,
   "dates": [],
-  "added": "2026-12-16T15:31:23Z",
+  "added": "2026-12-20T15:46:23Z",
   "src": "FreightWaves",
   "url": "https://www.freightwaves.com/news/us-postal-service-rejects-trucking-safety-recommendations-after-watchdog-audit",
   "srcs": [
@@ -3585,15 +3590,19 @@
   ],
   "auto": true,
   "ann": "2026-12-14",
-  "syn": "The USPS Office of Inspector General released its \"Contract Trucking Safety and Compliance Follow-Up\" audit, which found deficiencies in the agency's oversight of contracted trucking companies and subcontracted drivers. Of 78 observed trips across 12 postal facilities, 88% used expedited emergency procedures, and 62% of suppliers did not certify that they had vetted subcontractors. Postal Service management disagreed with seven of the eight recommendations and accepted only one, on automating oversight in its transportation contract system. USPS managed approximately 3,000 trucking contracts as of September, and surface transportation costs totaled $5.2 billion in fiscal year 2025.",
+  "syn": "The USPS Office of Inspector General released a follow-up audit on contract trucking safety and compliance on Monday. It found that 88% of 78 observed trips across 12 postal facilities used expedited emergency procedures, and that 62% of suppliers did not certify they had vetted subcontractors. USPS management disagreed with all but one of the recommendations, and all were listed as open at release. USPS managed about 3,000 trucking contracts as of September, and surface transportation costs totaled $5.2 billion in fiscal year 2025.",
   "aff": [
    {
-    "who": "USPS contract trucking suppliers",
-    "what": "The OIG recommended financial penalties and stronger accident reporting; management disagreed, and all recommendations were open at release."
+    "who": "USPS contract trucking",
+    "what": "About 3,000 contracts, including Highway Contract Routes and flexible freight auction agreements, as of September."
    },
    {
-    "who": "Mail moved by contracted truck",
-    "what": "Auditors found drivers with invalid credentials were authorized to transport mail in some instances."
+    "who": "Contracted drivers and subcontractors",
+    "what": "59% of observed trips involved drivers who did not consistently follow safety procedures, per the OIG."
+   },
+   {
+    "who": "USPS audit follow-up",
+    "what": "Management accepted only the recommendation to automate oversight in its transportation contract system."
    },
    {
     "who": "Shippers",
@@ -3945,7 +3954,7 @@
    }
   ],
   "edge": true,
-  "tried": "2026-12-19",
+  "tried": "2026-12-20",
   "unconf": true
  },
  {
@@ -4345,7 +4354,7 @@
   ],
   "edge": true,
   "exclusive": true,
-  "tried": "2026-12-19",
+  "tried": "2026-12-20",
   "unconf": true
  },
  {
@@ -6354,7 +6363,7 @@
   ],
   "edge": true,
   "exclusive": true,
-  "tried": "2026-12-19",
+  "tried": "2026-12-20",
   "unconf": true
  },
  {
