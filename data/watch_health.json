@@ -2,26 +2,26 @@
  "https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates": {
   "carrier": "UPS",
   "name": "Rate and Service Guides",
-  "fails": 0,
+  "fails": 1,
   "thin": 0,
-  "err": null,
+  "err": "blocked by the carrier's site (plain: refused; impersonate: refused; browser: block page; proxy: refused; archive: refused)",
   "last_try": "2026-12-20",
   "chars": 4795,
   "last_ok": "2026-12-20",
-  "blocked": false,
+  "blocked": true,
   "via": "chrome-tls",
   "copy_of": null
  },
  "https://ups.com/rateupdates": {
   "carrier": "UPS",
   "name": "Rate updates and notices",
-  "fails": 0,
+  "fails": 1,
   "thin": 0,
-  "err": null,
+  "err": "blocked by the carrier's site (plain: refused; impersonate: refused; browser: block page; proxy: refused; archive: refused)",
   "last_try": "2026-12-20",
   "chars": 4795,
   "last_ok": "2026-12-20",
-  "blocked": false,
+  "blocked": true,
   "via": "chrome-tls",
   "copy_of": null
  },
@@ -35,8 +35,8 @@
   "chars": 10777,
   "last_ok": "2026-12-20",
   "blocked": false,
-  "via": "chrome-tls",
-  "copy_of": null
+  "via": "archive",
+  "copy_of": "2026-12-16"
  },
  "https://www.ups.com/us/en/service-alerts": {
   "carrier": "UPS",
@@ -48,8 +48,8 @@
   "chars": 1241,
   "last_ok": "2026-12-20",
   "blocked": false,
-  "via": "chrome-tls",
-  "copy_of": null
+  "via": "archive",
+  "copy_of": "2026-10-18"
  },
  "https://assets.ups.com/adobe/assets/urn:aaid:aem:bbf2553c-15e5-4b2d-abcd-b7445b13daa0/original/as/small-business-rate-guide-us-en.pdf": {
   "carrier": "UPS",
@@ -68,7 +68,7 @@
   "carrier": "UPS",
   "name": "Developer portal",
   "fails": 0,
-  "thin": 590,
+  "thin": 591,
   "err": null,
   "last_try": "2026-12-20",
   "blocked": false,
@@ -82,7 +82,7 @@
  "https://www.fedex.com/en-us/service-guide.html": {
   "carrier": "FedEx",
   "name": "Service Guide",
-  "fails": 81,
+  "fails": 82,
   "thin": 0,
   "err": "blocked by the carrier's site (block page after rendering; no proxy or archive copy)",
   "last_try": "2026-12-20",
@@ -95,7 +95,7 @@
  "https://www.fedex.com/en-us/shipping/rate-changes/additional-shipping-fees.html": {
   "carrier": "FedEx",
   "name": "Surcharges and fees",
-  "fails": 939,
+  "fails": 940,
   "thin": 0,
   "err": "blocked by the carrier's site (block page after rendering; no proxy or archive copy)",
   "last_try": "2026-12-20",
@@ -119,26 +119,26 @@
  "https://www.fedex.com/en-us/shipping/fuel-surcharge.html": {
   "carrier": "FedEx",
   "name": "Fuel surcharge",
-  "fails": 0,
+  "fails": 1,
   "thin": 0,
-  "err": null,
+  "err": "blocked by the carrier's site (block page after rendering; no proxy or archive copy)",
   "last_try": "2026-12-20",
   "chars": 8290,
   "last_ok": "2026-12-20",
-  "blocked": false,
+  "blocked": true,
   "via": "archive",
   "copy_of": "2026-12-17"
  },
  "https://www.fedex.com/en-us/service-alerts.html": {
   "carrier": "FedEx",
   "name": "Service alerts",
-  "fails": 0,
+  "fails": 1,
   "thin": 0,
-  "err": null,
+  "err": "blocked by the carrier's site (block page after rendering; no proxy or archive copy)",
   "last_try": "2026-12-20",
   "chars": 7459,
   "last_ok": "2026-12-20",
-  "blocked": false,
+  "blocked": true,
   "via": "archive",
   "copy_of": "2026-12-19"
  },
@@ -307,8 +307,8 @@
   "chars": 11606,
   "last_ok": "2026-12-20",
   "blocked": false,
-  "via": "direct",
-  "copy_of": null
+  "via": "archive",
+  "copy_of": "2026-02-04"
  },
  "https://ontrac.sirv.com/pdf/ontrac-area-surcharge-zip-codes.pdf": {
   "carrier": "OnTrac",
@@ -370,9 +370,9 @@
   "err": null,
   "blocked": false,
   "last_try": "2026-12-20",
-  "chars": 409,
-  "via": "chrome-tls",
-  "copy_of": null,
+  "chars": 414,
+  "via": "archive",
+  "copy_of": "2024-12-16",
   "last_ok": "2026-12-20"
  },
  "https://assets.ups.com/adobe/assets/urn:aaid:aem:356d938a-4f0a-4c71-b50e-bdd890f50b47/original/as/daily-rates-us-en.pdf": {
@@ -397,8 +397,8 @@
   "blocked": false,
   "last_try": "2026-12-20",
   "chars": 1230,
-  "via": "chrome-tls",
-  "copy_of": null,
+  "via": "archive",
+  "copy_of": "2026-11-17",
   "last_ok": "2026-12-20"
  },
  "https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates/ups-ground-saver": {
@@ -410,17 +410,17 @@
   "blocked": false,
   "last_try": "2026-12-20",
   "chars": 2563,
-  "via": "chrome-tls",
-  "copy_of": null,
+  "via": "archive",
+  "copy_of": "2026-11-29",
   "last_ok": "2026-12-20"
  },
  "https://www.ups.com/us/en/services/shipping/simple-rate": {
   "carrier": "UPS",
   "name": "Simple Rate page",
-  "fails": 0,
+  "fails": 1,
   "thin": 0,
-  "err": null,
-  "blocked": false,
+  "err": "blocked by the carrier's site (plain: refused; impersonate: refused; browser: block page; proxy: refused; archive: refused)",
+  "blocked": true,
   "last_try": "2026-12-20",
   "chars": 2094,
   "via": "chrome-tls",
