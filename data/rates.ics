@@ -10,39 +10,32 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:xw9283d5aa5a0e0@parcel-pigeon
-DTSTAMP:20261221T152141Z
+UID:xw310d6a6beaf60@parcel-pigeon
+DTSTAMP:20261221T162109Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
-SUMMARY:▲ UPS: Guide edition and effective date
-DESCRIPTION:Carriers: UPS\nTakes effect Dec 21\, 2026.\nUPS · UPS Next Day
-  Air hundredweight rate\, 100+ lbs\, per pound (zones 102\, 108\, 126 show
- n): Zone 102 +$0.10 per lb\; zone 108 +$0.32 per lb\; zone 126 +$0.36 per 
- lb\nUPS · UPS Next Day Air Saver hundredweight rate\, 100+ lbs\, per poun
- d (zone 132): +$0.09 per lb in zone 132\; zone 138 $6.82 -> $7.13 (+$0.31)
- \nUPS · UPS 2nd Day Air A.M. hundredweight rate\, 100+ lbs\, per pound (z
- one 242): +$0.06 per lb in zone 242\; zone 248 $5.99 -> $6.26 (+$0.27)\nUP
- S · UPS 2nd Day Air hundredweight rate\, 100+ lbs\, per pound (zone 202):
-  +$0.06 per lb in zone 202\; zone 226 $6.18 -> $6.46 (+$0.28)\nUPS · UPS 
- 3 Day Select rate per hundredweight unit\, 200-499 lbs (zone 302): +$2.54 
- per unit in zone 302\; zone 308 $250.50 -> $261.77 (+$11.27)\nUPS · UPS 3
-  Day Select rate per hundredweight unit\, 1\,000+ lbs (zone 302): +$2.54 p
- er unit in zone 302\; zone 308 $228.65 -> $238.94 (+$10.29)\nUPS · UPS Gr
- ound rate per hundredweight unit\, 200-499 lbs (zone 2): +$1.93 per unit i
- n zone 2\; zone 8 $115.72 -> $120.93 (+$5.21)\nUPS · UPS Ground rate per 
- hundredweight unit\, 1\,000+ lbs (zone 2): +$1.71 per unit in zone 2\; zon
- e 8 $102.44 -> $107.05 (+$4.61)\nUPS · Commercial charge for packages ove
- r the length/girth\, length\, weight or cubic size limits: +$4.75 per char
- ge\nStory: UPS raises Small Business Hundredweight rates and surcharges in
-  2027 guide\nOn Parcel Pigeon: https://wmaready.github.io/parcel-pigeon/#s
- =w9283d5aa5a0e
-URL:https://wmaready.github.io/parcel-pigeon/#s=w9283d5aa5a0e
+SUMMARY:▲ UPS: Rate table edition and effective date
+DESCRIPTION:Carriers: UPS\nTakes effect Dec 21\, 2026.\nUPS · 1 lb base ra
+ tes\, zones 2-8: Zone 2 +$0.65\; zone 5 +$1.08\; zone 8 +$1.15 per package
+ \nUPS · 1 lb base rates\, zones 9-12 and zone 13: Zones 9-12 +$2.47\; zon
+ e 13 +$2.10 per package\nUPS · 70 lb base rates: Zone 2 +$2.37\; zone 8 +
+ $9.89\; zones 9-12 +$24.27\; zone 13 +$20.66 per package\nUPS · Price per
+  pound for weights over 70 lbs: Zone 2 +$0.05\; zone 8 +$0.14\; zones 9-12
+  +$0.52\; zone 13 +$0.33 per pound\nUPS · 10 lb rate\, zone 2 (example of
+  mid-weight move): +$1.09 per package\nUPS · Non-standard package charges
+  listed in the 2027 rates (cube\, extra length\, length): $21.00\, $7.00 a
+ nd $2.25 per package\, for packages over 2 cubic feet (3456 cubic inches)\
+ , longest side over 30 up to 48 inches\, and longest side over 22 up to 30
+  inches\nStory: UPS Ground Saver 2027 rates raise 1 lb and over prices\, e
+ ffective Dec 21\, 2026\nOn Parcel Pigeon: https://wmaready.github.io/parce
+ l-pigeon/#s=w310d6a6beaf6
+URL:https://wmaready.github.io/parcel-pigeon/#s=w310d6a6beaf6
 TRANSP:TRANSPARENT
 CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:xab26e3872315f0@parcel-pigeon
-DTSTAMP:20261221T152141Z
+DTSTAMP:20261221T162109Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:▲ UPS 5.9% average rate increase takes effect
@@ -55,7 +48,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:xab26e3872315f2@parcel-pigeon
-DTSTAMP:20261221T152141Z
+DTSTAMP:20261221T162109Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:▲ UPS extra-handling minimum billable weight rises to 50 lb
@@ -68,7 +61,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:xa6ca4e9e1dc7a0@parcel-pigeon
-DTSTAMP:20261221T152141Z
+DTSTAMP:20261221T162109Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:▼ Last day of UPS holiday oversize surcharge
@@ -81,7 +74,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:e09@parcel-pigeon
-DTSTAMP:20261221T152141Z
+DTSTAMP:20261221T162109Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261229
 SUMMARY:▼ Peak-week fees end: home-delivery peak fee drops back to $0.50 
@@ -99,7 +92,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:xa6ca4e9e1dc7a1@parcel-pigeon
-DTSTAMP:20261221T152141Z
+DTSTAMP:20261221T162109Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:▼ Last day of FedEx holiday oversize surcharge
@@ -112,7 +105,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:e15@parcel-pigeon
-DTSTAMP:20261221T152141Z
+DTSTAMP:20261221T162109Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:▲ DHL Express 2027 rate increase for U.S. accounts: 5.9% average
@@ -127,7 +120,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:e10@parcel-pigeon
-DTSTAMP:20261221T152141Z
+DTSTAMP:20261221T162109Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:▲ FedEx 2027 general rate increase: 5.9% average
@@ -140,7 +133,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:xw3a667242f8180@parcel-pigeon
-DTSTAMP:20261221T152141Z
+DTSTAMP:20261221T162109Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:▲ FedEx: Effective date of FedEx standard list rates in the Servi
@@ -156,7 +149,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:xw4bd2059c04440@parcel-pigeon
-DTSTAMP:20261221T152141Z
+DTSTAMP:20261221T162109Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:▲ Spee-Dee: Chart effective date
@@ -182,7 +175,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:xa626f55d7e64a0@parcel-pigeon
-DTSTAMP:20261221T152141Z
+DTSTAMP:20261221T162109Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:▲ GOFO 5.2% average GRI takes effect for U.S. shipments
@@ -196,7 +189,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:xa626f55d7e64a0-ann@parcel-pigeon
-DTSTAMP:20261221T152141Z
+DTSTAMP:20261221T162109Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Announced: GOFO 5.2% average GRI takes effect for U.S. shipments
@@ -208,7 +201,7 @@ CATEGORIES:Announcement
 END:VEVENT
 BEGIN:VEVENT
 UID:xa3f96b68455b00@parcel-pigeon
-DTSTAMP:20261221T152141Z
+DTSTAMP:20261221T162109Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:▲ Amazon Shipping base rate and fee increases take effect
@@ -221,7 +214,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:e11@parcel-pigeon
-DTSTAMP:20261221T152141Z
+DTSTAMP:20261221T162109Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270118
 SUMMARY:▼ Peak surcharges end at every major carrier\; USPS holiday price
@@ -238,7 +231,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:xa5af91615eb280@parcel-pigeon
-DTSTAMP:20261221T152141Z
+DTSTAMP:20261221T162109Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:▲ USPS 5.9% average increase and 11% fuel surcharge start
@@ -251,7 +244,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:xace4695bdf13d0@parcel-pigeon
-DTSTAMP:20261221T152141Z
+DTSTAMP:20261221T162109Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:▲ USPS international competitive prices rise an average 7.9%
@@ -265,7 +258,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:xace4695bdf13d0-ann@parcel-pigeon
-DTSTAMP:20261221T152141Z
+DTSTAMP:20261221T162109Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Announced: USPS international competitive prices rise an average 7.
@@ -278,7 +271,7 @@ CATEGORIES:Announcement
 END:VEVENT
 BEGIN:VEVENT
 UID:e12@parcel-pigeon
-DTSTAMP:20261221T152141Z
+DTSTAMP:20261221T162109Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:▲ FedEx paper document fees start
@@ -293,7 +286,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:xw25bbf6b13f8c0@parcel-pigeon
-DTSTAMP:20261221T152141Z
+DTSTAMP:20261221T162109Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:▲ FedEx: FedEx Express Saver One Rate prices (identical in Local\
@@ -320,7 +313,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:xwa1757d92617a1@parcel-pigeon
-DTSTAMP:20261221T152141Z
+DTSTAMP:20261221T162109Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:▲ FedEx: Additional Handling Surcharge – Dimension minimum bill
@@ -339,7 +332,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:xwa76298c0c1c30@parcel-pigeon
-DTSTAMP:20261221T152141Z
+DTSTAMP:20261221T162109Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:▲ FedEx: Residential Delivery Charge starts applying to internati
@@ -372,7 +365,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:e13@parcel-pigeon
-DTSTAMP:20261221T152141Z
+DTSTAMP:20261221T162109Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:▲ FedEx zones change for select U.S. domestic ZIP pairs
@@ -386,7 +379,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:xaa9b11e97a7f01@parcel-pigeon
-DTSTAMP:20261221T152141Z
+DTSTAMP:20261221T162109Z
 DTSTART;VALUE=DATE:20270711
 DTEND;VALUE=DATE:20270712
 SUMMARY:▲ Proposed Pickup on Demand documentation requirement takes effec
@@ -401,7 +394,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:xaa9b11e97a7f01-ann@parcel-pigeon
-DTSTAMP:20261221T152141Z
+DTSTAMP:20261221T162109Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Announced: Proposed Pickup on Demand documentation requirement take

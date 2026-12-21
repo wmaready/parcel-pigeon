@@ -1,5 +1,5 @@
 {
- "run": "2026-12-21T15:21Z",
+ "run": "2026-12-21T16:21Z",
  "clock_add": [],
  "clock_link": [],
  "clock_unlink": [],
@@ -252,9 +252,9 @@
    "fixed": true
   },
   {
-   "sev": "high",
-   "type": "watch-blocked",
-   "msg": "Carrier site is turning our reader away (bot protection), so changes on this page are not being seen: UPS Developer portal https://developer.ups.com/. Fix: add an unblocking proxy as the PP_FETCH_PROXY secret (see pipeline/fetch.py).",
+   "sev": "med",
+   "type": "watch-thin",
+   "msg": "Carrier page reads back almost empty (probably hidden behind scripts or drop-downs): UPS Developer portal https://developer.ups.com/. Server said: HTTP 403, text/html, 371 bytes, starts: '<HTML><HEAD>\\n<TITLE>Access Denied</TITLE>\\n</HEAD><BODY>\\n<H1>Access Denied</H1>\\n \\nYou don\\'t have permission to access \"http&#58;&#47;&#47;dev'",
    "ids": [],
    "fixed": false
   },
@@ -269,13 +269,6 @@
    "sev": "high",
    "type": "watch-blocked",
    "msg": "Carrier site is turning our reader away (bot protection), so changes on this page are not being seen: FedEx Surcharges and fees https://www.fedex.com/en-us/shipping/rate-changes/additional-shipping-fees.html. Fix: add an unblocking proxy as the PP_FETCH_PROXY secret (see pipeline/fetch.py).",
-   "ids": [],
-   "fixed": false
-  },
-  {
-   "sev": "high",
-   "type": "watch-blocked",
-   "msg": "Carrier site is turning our reader away (bot protection), so changes on this page are not being seen: FedEx Service alerts https://www.fedex.com/en-us/service-alerts.html. Fix: add an unblocking proxy as the PP_FETCH_PROXY secret (see pipeline/fetch.py).",
    "ids": [],
    "fixed": false
   },
@@ -466,10 +459,30 @@
   {
    "sev": "med",
    "type": "duplicate",
-   "msg": "Possible duplicate stories: \"UPS posts 2027 Retail Rate and Service Guide, effective December 21, 2026\" and \"UPS posts 2027 Daily Rates guide for U.S. 48, Alaska & Hawaii, effective Dec 21, 2026\"",
+   "msg": "Possible duplicate stories: \"UPS posts 2027 U.S. Tariff/Terms and Conditions of Service, effective Dec. 21, 2026\" and \"UPS Ground Saver 2027 rates raise 1 lb and over prices, effective Dec 21, 2026\"",
    "ids": [
-    "w82302ffb6516",
-    "we1598abb0945"
+    "w07d5b40ed9b6",
+    "w310d6a6beaf6"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"UPS posts 2027 U.S. Tariff/Terms and Conditions of Service, effective Dec. 21, 2026\" and \"UPS posts 2027 Retail Rate and Service Guide, effective December 21, 2026\"",
+   "ids": [
+    "w07d5b40ed9b6",
+    "w82302ffb6516"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"UPS Ground Saver 2027 rates raise 1 lb and over prices, effective Dec 21, 2026\" and \"UPS posts 2027 Retail Rate and Service Guide, effective December 21, 2026\"",
+   "ids": [
+    "w310d6a6beaf6",
+    "w82302ffb6516"
    ],
    "fixed": false
   },
@@ -598,9 +611,9 @@
    "fixed": false
   },
   {
-   "sev": "high",
-   "type": "watch-blocked",
-   "msg": "Carrier site is turning our reader away (bot protection), so changes on this page are not being seen: UPS Developer portal https://developer.ups.com/. Fix: add an unblocking proxy as the PP_FETCH_PROXY secret (see pipeline/fetch.py).",
+   "sev": "med",
+   "type": "watch-thin",
+   "msg": "Carrier page reads back almost empty (probably hidden behind scripts or drop-downs): UPS Developer portal https://developer.ups.com/. Server said: HTTP 403, text/html, 371 bytes, starts: '<HTML><HEAD>\\n<TITLE>Access Denied</TITLE>\\n</HEAD><BODY>\\n<H1>Access Denied</H1>\\n \\nYou don\\'t have permission to access \"http&#58;&#47;&#47;dev'",
    "ids": [],
    "fixed": false
   },
@@ -615,13 +628,6 @@
    "sev": "high",
    "type": "watch-blocked",
    "msg": "Carrier site is turning our reader away (bot protection), so changes on this page are not being seen: FedEx Surcharges and fees https://www.fedex.com/en-us/shipping/rate-changes/additional-shipping-fees.html. Fix: add an unblocking proxy as the PP_FETCH_PROXY secret (see pipeline/fetch.py).",
-   "ids": [],
-   "fixed": false
-  },
-  {
-   "sev": "high",
-   "type": "watch-blocked",
-   "msg": "Carrier site is turning our reader away (bot protection), so changes on this page are not being seen: FedEx Service alerts https://www.fedex.com/en-us/service-alerts.html. Fix: add an unblocking proxy as the PP_FETCH_PROXY secret (see pipeline/fetch.py).",
    "ids": [],
    "fixed": false
   },
@@ -812,10 +818,30 @@
   {
    "sev": "med",
    "type": "duplicate",
-   "msg": "Possible duplicate stories: \"UPS posts 2027 Retail Rate and Service Guide, effective December 21, 2026\" and \"UPS posts 2027 Daily Rates guide for U.S. 48, Alaska & Hawaii, effective Dec 21, 2026\"",
+   "msg": "Possible duplicate stories: \"UPS posts 2027 U.S. Tariff/Terms and Conditions of Service, effective Dec. 21, 2026\" and \"UPS Ground Saver 2027 rates raise 1 lb and over prices, effective Dec 21, 2026\"",
    "ids": [
-    "w82302ffb6516",
-    "we1598abb0945"
+    "w07d5b40ed9b6",
+    "w310d6a6beaf6"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"UPS posts 2027 U.S. Tariff/Terms and Conditions of Service, effective Dec. 21, 2026\" and \"UPS posts 2027 Retail Rate and Service Guide, effective December 21, 2026\"",
+   "ids": [
+    "w07d5b40ed9b6",
+    "w82302ffb6516"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"UPS Ground Saver 2027 rates raise 1 lb and over prices, effective Dec 21, 2026\" and \"UPS posts 2027 Retail Rate and Service Guide, effective December 21, 2026\"",
+   "ids": [
+    "w310d6a6beaf6",
+    "w82302ffb6516"
    ],
    "fixed": false
   },

@@ -1,5 +1,688 @@
 [
  {
+  "status": "published",
+  "story": {
+   "id": "wb71e75ce40db",
+   "date": "2026-12-21",
+   "c": [
+    "UPS"
+   ],
+   "title": "UPS Ground Saver rate tables now labeled effective 12/21/26, replacing 5/6/26",
+   "sum": "The UPS Ground Saver page now labels its current-year rate files (PDF and XLSX, one pound or greater) as effective 12/21/26. Before, they were labeled effective 5/6/26. The page's announced average net increase of 5.9% for all Ground Saver services, effective December 21, 2026, is unchanged, and the \"Previews of the rates below\" lead-in is gone.",
+   "plain": "Shippers using UPS Ground Saver (one pound or greater) now have the rate tables that take effect December 21, 2026. The page gives an average net increase of 5.9%, and the impact on each shipper will vary with their shipping characteristics.",
+   "imp": "up",
+   "lvl": 2,
+   "cat": "Pricing & GRI",
+   "act": "2026-12-21",
+   "inferred": null,
+   "detected": "2026-12-21",
+   "changes": [
+    {
+     "what": "Ground Saver rates (one pound or greater): the current-year PDF/XLSX rate files are now labeled with the December 2026 effective date",
+     "before": "Current Year (effective 5/6/26)",
+     "after": "Current Year (effective 12/21/26)",
+     "effective": "2026-12-21",
+     "who": "Shippers using UPS Ground Saver for packages of one pound or greater",
+     "impact": "Rate table effective date moves from 2026-05-06 to 2026-12-21; the page states an average net increase of 5.9%"
+    },
+    {
+     "what": "The \"Previews of the rates below\" lead-in was removed from the rates section",
+     "before": "Previews of the rates below:",
+     "after": "No preview wording; the section goes straight to the fuel surcharge, terms and labeling links",
+     "effective": null,
+     "who": "Anyone reading the Ground Saver rates page",
+     "impact": null
+    }
+   ],
+   "verdict": "new document",
+   "unknowns": [
+    "The actual new rates in the PDF/XLSX files are not shown on the page, so the size of changes by zone and weight cannot be confirmed.",
+    "Whether the rate files linked under the new 12/21/26 label are different files from the earlier 5/6/26 ones, or whether the earlier rate tables remain available, cannot be confirmed."
+   ],
+   "dates": [
+    {
+     "d": "2026-12-21",
+     "w": "UPS: Ground Saver rates (one pound or greater): the current-year PDF/XLSX rate files are now labeled with the December 2026 effective date",
+     "imp": "up"
+    }
+   ],
+   "kind": "Alert",
+   "src": "UPS Ground Saver page (spotted by Parcel Pigeon)",
+   "url": "https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates/ups-ground-saver",
+   "srcs": [
+    {
+     "src": "UPS Ground Saver page",
+     "url": "https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates/ups-ground-saver"
+    }
+   ],
+   "auto": true,
+   "audit": {
+    "verdicts": "new document",
+    "dropped": 0,
+    "compared": []
+   },
+   "exclusive": true,
+   "primary": true
+  }
+ },
+ {
+  "status": "not material",
+  "date": "2026-12-21",
+  "page": "https://www.ups.com/us/en/shipping/zones-and-rates/small-business-rates",
+  "verdicts": "cosmetic"
+ },
+ {
+  "status": "same as published",
+  "story": {
+   "id": "w2338d9e33471",
+   "date": "2026-12-21",
+   "c": [
+    "UPS"
+   ],
+   "title": "UPS Small Business Rates: Next Day Air Early prices rise in 2027 guide",
+   "sum": "UPS replaced the 2026 Small Business Rates guide (terms effective January 26, 2026) with a 2027 edition effective December 21, 2026. Every Next Day Air Early rate checked is higher. Examples: zone 102 Letter $46.75 -> $47.50 (+$0.75) and zone 102 80 lbs $143.02 -> $148.11 (+$5.09). The separate $30.00 Next Day Air Early surcharge is worded the same in both editions.",
+   "plain": "Small Business Rates shippers who use Next Day Air Early pay more on every weight and zone compared. Increases run from under $1 on light domestic packages to over $20 on heavy zone 124 packages.",
+   "imp": "up",
+   "lvl": 2,
+   "cat": "Pricing & GRI",
+   "act": "2026-12-21",
+   "inferred": null,
+   "detected": "2026-12-21",
+   "changes": [
+    {
+     "what": "Guide edition and effective date",
+     "before": "2026 guide, terms effective January 26, 2026",
+     "after": "2027 guide, terms effective December 21, 2026",
+     "effective": "2026-12-21",
+     "who": "All UPS accounts with Small Business Rates agreements",
+     "impact": null
+    },
+    {
+     "what": "Next Day Air Early Letter rate, zone 102 (and zone 124)",
+     "before": "$46.75 in zone 102; $92.39 in zone 124",
+     "after": "$47.50 in zone 102; $95.20 in zone 124",
+     "effective": "2026-12-21",
+     "who": "Next Day Air Early letter shipments",
+     "impact": "Zone 102: +$0.75 per shipment; zone 124: +$2.81 per shipment"
+    },
+    {
+     "what": "Next Day Air Early 1 lb rate, zones 102 and 108",
+     "before": "$49.86 in zone 102; $64.04 in zone 108",
+     "after": "$50.75 in zone 102; $65.57 in zone 108",
+     "effective": "2026-12-21",
+     "who": "Next Day Air Early packages weighing 1 lb",
+     "impact": "Zone 102: +$0.89 per package; zone 108: +$1.53 per package"
+    },
+    {
+     "what": "Next Day Air Early 35 lb rate, zones 102 and 124",
+     "before": "$89.95 in zone 102; $278.68 in zone 124",
+     "after": "$92.65 in zone 102; $289.87 in zone 124",
+     "effective": "2026-12-21",
+     "who": "Next Day Air Early packages weighing 35 lbs",
+     "impact": "Zone 102: +$2.70 per package; zone 124: +$11.19 per package"
+    },
+    {
+     "what": "Next Day Air Early 80 lb rate, zones 102 and 124",
+     "before": "$143.02 in zone 102; $533.35 in zone 124",
+     "after": "$148.11 in zone 102; $556.00 in zone 124",
+     "effective": "2026-12-21",
+     "who": "Next Day Air Early packages weighing 80 lbs",
+     "impact": "Zone 102: +$5.09 per package; zone 124: +$22.65 per package"
+    }
+   ],
+   "verdict": "price change",
+   "unknowns": [
+    "Only the Next Day Air Early tables and the guide's cover and introduction could be compared; other services in the guide were not available to compare.",
+    "The 80 lb and heavier rows in the later part of the Next Day Air Early table were cut off, so rates above 90 lbs were not compared."
+   ],
+   "dates": [
+    {
+     "d": "2026-12-21",
+     "w": "UPS: Guide edition and effective date",
+     "imp": "up",
+     "fees": [
+      [
+       "UPS",
+       "Next Day Air Early Letter rate, zone 102 (and zone 124)",
+       "Zone 102: +$0.75 per shipment; zone 124: +$2.81 per shipment"
+      ],
+      [
+       "UPS",
+       "Next Day Air Early 1 lb rate, zones 102 and 108",
+       "Zone 102: +$0.89 per package; zone 108: +$1.53 per package"
+      ],
+      [
+       "UPS",
+       "Next Day Air Early 35 lb rate, zones 102 and 124",
+       "Zone 102: +$2.70 per package; zone 124: +$11.19 per package"
+      ],
+      [
+       "UPS",
+       "Next Day Air Early 80 lb rate, zones 102 and 124",
+       "Zone 102: +$5.09 per package; zone 124: +$22.65 per package"
+      ]
+     ]
+    }
+   ],
+   "kind": "Alert",
+   "src": "UPS Small Business Rates guide (spotted by Parcel Pigeon)",
+   "url": "https://assets.ups.com/adobe/assets/urn:aaid:aem:bbf2553c-15e5-4b2d-abcd-b7445b13daa0/original/as/small-business-rate-guide-us-en.pdf",
+   "srcs": [
+    {
+     "src": "UPS Small Business Rates guide",
+     "url": "https://assets.ups.com/adobe/assets/urn:aaid:aem:bbf2553c-15e5-4b2d-abcd-b7445b13daa0/original/as/small-business-rate-guide-us-en.pdf"
+    }
+   ],
+   "auto": true,
+   "audit": {
+    "verdicts": "price change",
+    "dropped": 0,
+    "compared": []
+   },
+   "exclusive": true,
+   "primary": true
+  },
+  "twin": "wedc3f67a97d4"
+ },
+ {
+  "status": "same as published",
+  "story": {
+   "id": "w518809df55e2",
+   "date": "2026-12-21",
+   "c": [
+    "UPS"
+   ],
+   "title": "UPS posts 2027 Daily Rate and Service Guide, effective December 21, 2026",
+   "sum": "UPS replaced the 2026 Daily Rate and Service Guide (updated September 7, 2026) with a 2027 edition dated December 21, 2026. The guide now lists 2027 Package Daily and Standard List Rates for the U.S. 48, Alaska and Hawaii. The rate section grew from pages 28-195 to 28-199, and the UPS Capital contact is now listed as UPS Secure Commerce.",
+   "plain": "Shippers on Daily Rates (U.S. 48, Alaska and Hawaii) will use the 2027 edition from December 21, 2026. The size of any rate or fee changes cannot be confirmed from the front matter alone.",
+   "imp": "watch",
+   "lvl": 2,
+   "cat": "Pricing & GRI",
+   "act": "2026-12-21",
+   "inferred": null,
+   "detected": "2026-12-21",
+   "changes": [
+    {
+     "what": "Guide edition and effective date",
+     "before": "2026 guide, rates effective September 7, 2026",
+     "after": "2027 guide, rates effective December 21, 2026",
+     "effective": "2026-12-21",
+     "who": "All shippers using UPS Daily Rates (U.S. 48, Alaska and Hawaii)",
+     "impact": "Effective date moves from September 7, 2026 to December 21, 2026, a gap of 105 days; the rates are labeled 2026, then 2027"
+    },
+    {
+     "what": "Rate section page range (Determining the Rate)",
+     "before": "Pages 28-195",
+     "after": "Pages 28-199",
+     "effective": null,
+     "who": "Anyone looking up domestic, export and import rates and zones",
+     "impact": "The rate section is 4 pages longer"
+    },
+    {
+     "what": "Tracking and payment section page range",
+     "before": "Pages 197-202",
+     "after": "Pages 200-205",
+     "effective": null,
+     "who": "Anyone looking up tracking, invoice and billing information",
+     "impact": "Section shifts back 3 pages"
+    },
+    {
+     "what": "Insurance and risk contact renamed",
+     "before": "Listed as UPS Capital (insureshield.com)",
+     "after": "Listed as UPS Secure Commerce (insureshield.com)",
+     "effective": null,
+     "who": "Shippers using UPS declared-value and cargo protection contacts",
+     "impact": null
+    },
+    {
+     "what": "Added contacts: UPS Healthcare, Roadie, Happy Returns",
+     "before": null,
+     "after": "UPS Healthcare (ups.com/healthcare), Roadie (roadie.com) and Happy Returns (happyreturns.com) are now listed under Essential Contacts",
+     "effective": null,
+     "who": "Shippers looking for healthcare logistics, on-demand delivery or returns services",
+     "impact": null
+    }
+   ],
+   "verdict": "new document",
+   "unknowns": [
+    "Whether any 2027 rates, surcharges or fees differ from the 2026 edition; the individual rate tables are not shown",
+    "Which specific services or accessorial fees changed, if any"
+   ],
+   "dates": [
+    {
+     "d": "2026-12-21",
+     "w": "UPS: Guide edition and effective date",
+     "imp": "info"
+    }
+   ],
+   "kind": "Alert",
+   "src": "UPS Daily Rate and Service Guide (spotted by Parcel Pigeon)",
+   "url": "https://assets.ups.com/adobe/assets/urn:aaid:aem:356d938a-4f0a-4c71-b50e-bdd890f50b47/original/as/daily-rates-us-en.pdf",
+   "srcs": [
+    {
+     "src": "UPS Daily Rate and Service Guide",
+     "url": "https://assets.ups.com/adobe/assets/urn:aaid:aem:356d938a-4f0a-4c71-b50e-bdd890f50b47/original/as/daily-rates-us-en.pdf"
+    }
+   ],
+   "auto": true,
+   "audit": {
+    "verdicts": "new document",
+    "dropped": 0,
+    "compared": []
+   },
+   "exclusive": true,
+   "primary": true
+  },
+  "twin": "w82302ffb6516"
+ },
+ {
+  "status": "not material",
+  "date": "2026-12-21",
+  "page": "https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates/fuel-surcharges",
+  "verdicts": "cosmetic"
+ },
+ {
+  "status": "same as published",
+  "story": {
+   "id": "wc0f29bf532ed",
+   "date": "2026-12-21",
+   "c": [
+    "UPS"
+   ],
+   "title": "UPS posts updated Tariff/Terms and Rate & Service Guides effective Dec 21, 2026",
+   "sum": "UPS added a notice to its rate updates page that the UPS Tariff/Terms and Conditions of Service and the UPS Rate and Service Guides have been updated, effective December 21, 2026. The listed price items are unchanged: the 5.9% average net increases, the Additional Handling minimum billable weight moving from 40 lbs. to 50 lbs., and the Area Surcharge ZIP list change.",
+   "plain": "All UPS shippers are covered by the updated contract terms and guides from December 21, 2026. The notice does not say which terms changed, so the dollar effect cannot be sized from the page.",
+   "imp": "watch",
+   "lvl": 2,
+   "cat": "Fees & rules",
+   "act": "2026-12-21",
+   "inferred": null,
+   "detected": "2026-12-21",
+   "changes": [
+    {
+     "what": "Updated UPS Tariff/Terms and Conditions of Service and UPS Rate and Service Guides announced",
+     "before": null,
+     "after": "Both documents have been updated, effective December 21, 2026, with links to the new versions",
+     "effective": "2026-12-21",
+     "who": "All shippers using UPS services under the tariff, terms and guides",
+     "impact": null
+    }
+   ],
+   "verdict": "rule change",
+   "unknowns": [
+    "Which specific terms or guide sections changed is not stated on the page",
+    "The earlier page listed the November 16, 2026 fuel surcharge change notice, the 2027 preview rate links and the $5.00 Ground Saver Non-Compliant Label Fee effective on or after August 2, 2026; they do not appear in the current text, but whether they were removed or just not shown cannot be confirmed",
+    "Older version not on file"
+   ],
+   "dates": [
+    {
+     "d": "2026-12-21",
+     "w": "UPS: Updated UPS Tariff/Terms and Conditions of Service and UPS Rate and Service Guides announced",
+     "imp": "info"
+    }
+   ],
+   "kind": "Alert",
+   "src": "UPS Rate updates and notices (spotted by Parcel Pigeon)",
+   "url": "https://ups.com/rateupdates",
+   "srcs": [
+    {
+     "src": "UPS Rate updates and notices",
+     "url": "https://ups.com/rateupdates"
+    }
+   ],
+   "auto": true,
+   "audit": {
+    "verdicts": "new document (terms-carriage-us-en.pdf), rule change",
+    "dropped": 0,
+    "compared": []
+   },
+   "exclusive": true,
+   "primary": true
+  },
+  "twin": "w72df92a64be2"
+ },
+ {
+  "status": "same as published",
+  "story": {
+   "id": "w1be3d0a6d4c8",
+   "date": "2026-12-21",
+   "c": [
+    "UPS"
+   ],
+   "title": "UPS posts 2027 US Tariff/Terms and Conditions of Service, effective Dec. 21, 2026",
+   "sum": "UPS posted its 2027 United States Tariff/Terms and Conditions of Service, effective December 21, 2026 unless otherwise noted. It covers restricted items, surcharges, billing, claims, the service guarantee and liability limits. No earlier edition is on file, so old-versus-new changes cannot be identified.",
+   "plain": "Applies to shippers using UPS in the United States, because it sets the contract terms for their shipments from the effective date. How it differs from the current terms cannot be told from what is on file.",
+   "imp": "watch",
+   "lvl": 2,
+   "cat": "Fees & rules",
+   "act": "2026-12-21",
+   "inferred": null,
+   "detected": "2026-12-21",
+   "changes": [
+    {
+     "what": "2027 UPS Tariff/Terms and Conditions of Service for the United States posted",
+     "before": null,
+     "after": "Effective December 21, 2026 (unless otherwise noted)",
+     "effective": "2026-12-21",
+     "who": "All shippers using UPS in the United States",
+     "impact": null
+    },
+    {
+     "what": "Terms on use of AI agents with UPS electronic information systems",
+     "before": null,
+     "after": "Section 11.1 is titled \"Use of AI Agents\" under use of UPS electronic information systems",
+     "effective": "2026-12-21",
+     "who": "Shippers and software providers that connect to UPS systems",
+     "impact": null
+    },
+    {
+     "what": "Missing package-level detail (PLD) fee and upload timing rule",
+     "before": null,
+     "after": "Section 12 covers timely upload of PLD and a Missing PLD Fee",
+     "effective": "2026-12-21",
+     "who": "Shippers that upload package-level detail",
+     "impact": null
+    },
+    {
+     "what": "Surge, volatility and fuel charge provisions",
+     "before": null,
+     "after": "Separate sections cover Demand Surcharges, Surge Fees, Volatility Fees and Fuel Surcharges",
+     "effective": "2026-12-21",
+     "who": "All UPS shippers subject to these surcharges",
+     "impact": null
+    },
+    {
+     "what": "Declared value and liability limits",
+     "before": null,
+     "after": "Section 57 covers maximum declared values, liability limits, exclusions and UPS Package Shield",
+     "effective": "2026-12-21",
+     "who": "Shippers insuring or claiming for loss or damage",
+     "impact": null
+    },
+    {
+     "what": "Claims process and arbitration terms",
+     "before": null,
+     "after": "Section 56 covers individual binding arbitration of claims and the claim filing process",
+     "effective": "2026-12-21",
+     "who": "Shippers filing claims or disputes with UPS",
+     "impact": null
+    },
+    {
+     "what": "UPS Service Guarantee conditions and exclusions",
+     "before": null,
+     "after": "Section 55 sets out the UPS Service Guarantee with its conditions and exclusions",
+     "effective": "2026-12-21",
+     "who": "Shippers relying on guaranteed delivery services",
+     "impact": null
+    }
+   ],
+   "verdict": "new document",
+   "unknowns": [
+    "Which provisions, such as AI agent use, surge fees or volatility fees, are new or revised compared with the prior edition",
+    "Fee amounts and rates for these provisions are not stated in the portion of the document available",
+    "Full wording of each section beyond the introduction and section list",
+    "Older version not on file"
+   ],
+   "dates": [
+    {
+     "d": "2026-12-21",
+     "w": "UPS: 2027 UPS Tariff/Terms and Conditions of Service for the United States posted",
+     "imp": "info",
+     "fees": [
+      [
+       "UPS",
+       "Terms on use of AI agents with UPS electronic information systems",
+       "Section 11.1 is titled \"Use of AI Agents\" under use of UPS electronic information systems"
+      ],
+      [
+       "UPS",
+       "Missing package-level detail (PLD) fee and upload timing rule",
+       "Section 12 covers timely upload of PLD and a Missing PLD Fee"
+      ],
+      [
+       "UPS",
+       "Surge, volatility and fuel charge provisions",
+       "Separate sections cover Demand Surcharges, Surge Fees, Volatility Fees and Fuel Surcharges"
+      ],
+      [
+       "UPS",
+       "Declared value and liability limits",
+       "Section 57 covers maximum declared values, liability limits, exclusions and UPS Package Shield"
+      ],
+      [
+       "UPS",
+       "Claims process and arbitration terms",
+       "Section 56 covers individual binding arbitration of claims and the claim filing process"
+      ],
+      [
+       "UPS",
+       "UPS Service Guarantee conditions and exclusions",
+       "Section 55 sets out the UPS Service Guarantee with its conditions and exclusions"
+      ]
+     ]
+    }
+   ],
+   "kind": "Alert",
+   "src": "UPS Rate updates and notices (spotted by Parcel Pigeon)",
+   "url": "https://assets.ups.com/adobe/assets/urn:aaid:aem:c6bf8a2f-018f-4aa0-838b-ffc1a75eb1d9/original/as/terms-carriage-us-en.pdf",
+   "srcs": [
+    {
+     "src": "UPS Rate updates and notices",
+     "url": "https://ups.com/rateupdates"
+    },
+    {
+     "src": "UPS: terms-carriage-us-en.pdf",
+     "url": "https://assets.ups.com/adobe/assets/urn:aaid:aem:c6bf8a2f-018f-4aa0-838b-ffc1a75eb1d9/original/as/terms-carriage-us-en.pdf"
+    }
+   ],
+   "auto": true,
+   "audit": {
+    "verdicts": "new document (terms-carriage-us-en.pdf), rule change",
+    "dropped": 0,
+    "compared": [
+     {
+      "new": "https://assets.ups.com/adobe/assets/urn:aaid:aem:c6bf8a2f-018f-4aa0-838b-ffc1a75eb1d9/original/as/terms-carriage-us-en.pdf",
+      "old": null
+     }
+    ]
+   }
+  },
+  "twin": "w07d5b40ed9b6"
+ },
+ {
+  "status": "published",
+  "story": {
+   "id": "w72df92a64be2",
+   "date": "2026-12-21",
+   "c": [
+    "UPS"
+   ],
+   "title": "UPS posts updated Tariff/Terms and Rate and Service Guides effective Dec 21, 2026",
+   "sum": "UPS now states that its Tariff/Terms and Conditions of Service and its Rate and Service Guides have been updated effective December 21, 2026, with links to the new versions. The page's existing notices, including the 5.9% average net increases and the Additional Handling minimum billable weight moving from 40 lbs. to 50 lbs., are still listed. Notices for the 2027 preview rate links, the $5.00 Ground Saver Non-Compliant Label Fee and the November 16 fuel surcharge change no longer appear on the page.",
+   "plain": "All UPS small-parcel shippers fall under the updated Tariff and Guides from December 21, 2026. The size of any change to terms or prices depends on the content of those documents, which the page does not summarize.",
+   "imp": "watch",
+   "lvl": 2,
+   "cat": "Guide changes",
+   "act": "2026-12-21",
+   "inferred": null,
+   "detected": "2026-12-21",
+   "changes": [
+    {
+     "what": "Updated UPS Rate and Service Guides",
+     "before": null,
+     "after": "Updated Rate and Service Guides effective December 21, 2026, with a link to the new guides",
+     "effective": "2026-12-21",
+     "who": "All shippers using UPS Rate and Service Guides",
+     "impact": null
+    }
+   ],
+   "verdict": "new document",
+   "unknowns": [
+    "The $5.00 per package Ground Saver Non-Compliant Label Fee (previously stated as effective on or after August 2, 2026) no longer appears on the page; whether it was withdrawn or moved into the Tariff is not confirmed.",
+    "The 2027 preview rate links and the November 16, 2026 fuel surcharge change notice no longer appear on the page; the reason is not stated.",
+    "Older version not on file"
+   ],
+   "dates": [
+    {
+     "d": "2026-12-21",
+     "w": "UPS: Updated UPS Rate and Service Guides",
+     "imp": "info"
+    }
+   ],
+   "kind": "Alert",
+   "src": "UPS Rate and Service Guides (spotted by Parcel Pigeon)",
+   "url": "https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates",
+   "srcs": [
+    {
+     "src": "UPS Rate and Service Guides",
+     "url": "https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates"
+    }
+   ],
+   "auto": true,
+   "audit": {
+    "verdicts": "new document (terms-carriage-us-en.pdf), new document",
+    "dropped": 0,
+    "compared": []
+   },
+   "exclusive": true,
+   "primary": true
+  }
+ },
+ {
+  "status": "published",
+  "story": {
+   "id": "w07d5b40ed9b6",
+   "date": "2026-12-21",
+   "c": [
+    "UPS"
+   ],
+   "title": "UPS posts 2027 U.S. Tariff/Terms and Conditions of Service, effective Dec. 21, 2026",
+   "sum": "UPS posted its 2027 Tariff/Terms and Conditions of Service for the United States, effective December 21, 2026. It sets the contract terms for UPS package shipments, including fees, surcharges, billing, service guarantee, claims and liability.",
+   "plain": "Applies to U.S. shippers using UPS from December 21, 2026. The fee and surcharge sections are listed by name only here, so the size of any cost change is not known.",
+   "imp": "info",
+   "lvl": 2,
+   "cat": "Fees & rules",
+   "act": "2026-12-21",
+   "inferred": null,
+   "detected": "2026-12-21",
+   "changes": [
+    {
+     "what": "Effective date of the 2027 UPS Tariff/Terms and Conditions of Service (United States)",
+     "before": null,
+     "after": "Effective December 21, 2026 (unless otherwise noted)",
+     "effective": "2026-12-21",
+     "who": "All shippers under UPS U.S. terms of carriage",
+     "impact": null
+    },
+    {
+     "what": "Fee sections for prohibited items, unlawful drugs, disposal processing, and government penalties and processing",
+     "before": null,
+     "after": "Section 3 includes a Prohibited Item Fee, Unlawful Drug Fee, Disposal Processing Fee and Government Penalty & Processing Fee",
+     "effective": "2026-12-21",
+     "who": "Shippers tendering restricted, prohibited or non-compliant items",
+     "impact": null
+    },
+    {
+     "what": "Rules for use of UPS electronic systems, including AI agents",
+     "before": null,
+     "after": "A section on Use of UPS Electronic Information Systems with a subsection on Use of AI Agents",
+     "effective": "2026-12-21",
+     "who": "Shippers and integrators using UPS online tools or automated agents",
+     "impact": null
+    },
+    {
+     "what": "Package level detail (PLD) upload timing and a Missing PLD Fee",
+     "before": null,
+     "after": "Section 12 covers timely upload of PLD and a Missing PLD Fee",
+     "effective": "2026-12-21",
+     "who": "Shippers who upload package data to UPS",
+     "impact": null
+    },
+    {
+     "what": "Demand, surge and volatility pricing provisions",
+     "before": null,
+     "after": "Separate sections for Demand Surcharges, Surge Fees and Volatility Fees, plus Fuel Surcharges",
+     "effective": "2026-12-21",
+     "who": "Shippers subject to UPS surcharges",
+     "impact": null
+    },
+    {
+     "what": "Liability, declared value and claims terms",
+     "before": null,
+     "after": "Sections on Declared Value; Liability, Liability Limits, Exclusions from Liability and UPS Package Shield, plus a claims section with individual binding arbitration",
+     "effective": "2026-12-21",
+     "who": "All UPS shippers filing claims or declaring value",
+     "impact": null
+    }
+   ],
+   "verdict": "new document",
+   "unknowns": [
+    "Dollar amounts, percentages and thresholds for the fees and surcharges listed are not confirmed",
+    "Whether any listed section is new or revised compared with the prior year's terms cannot be confirmed",
+    "Which sections take effect on a date other than December 21, 2026 (the document says 'unless otherwise noted')",
+    "Older version not on file"
+   ],
+   "dates": [
+    {
+     "d": "2026-12-21",
+     "w": "UPS: Effective date of the 2027 UPS Tariff/Terms and Conditions of Service (United States)",
+     "imp": "info",
+     "fees": [
+      [
+       "UPS",
+       "Fee sections for prohibited items, unlawful drugs, disposal processing, and government penalties and processing",
+       "Section 3 includes a Prohibited Item Fee, Unlawful Drug Fee, Disposal Processing Fee and Government Penalty & Processing Fee"
+      ],
+      [
+       "UPS",
+       "Rules for use of UPS electronic systems, including AI agents",
+       "A section on Use of UPS Electronic Information Systems with a subsection on Use of AI Agents"
+      ],
+      [
+       "UPS",
+       "Package level detail (PLD) upload timing and a Missing PLD Fee",
+       "Section 12 covers timely upload of PLD and a Missing PLD Fee"
+      ],
+      [
+       "UPS",
+       "Demand, surge and volatility pricing provisions",
+       "Separate sections for Demand Surcharges, Surge Fees and Volatility Fees, plus Fuel Surcharges"
+      ],
+      [
+       "UPS",
+       "Liability, declared value and claims terms",
+       "Sections on Declared Value; Liability, Liability Limits, Exclusions from Liability and UPS Package Shield, plus a claims section with individual binding arbitration"
+      ]
+     ]
+    }
+   ],
+   "kind": "Alert",
+   "src": "UPS Rate and Service Guides (spotted by Parcel Pigeon)",
+   "url": "https://assets.ups.com/adobe/assets/urn:aaid:aem:c6bf8a2f-018f-4aa0-838b-ffc1a75eb1d9/original/as/terms-carriage-us-en.pdf",
+   "srcs": [
+    {
+     "src": "UPS Rate and Service Guides",
+     "url": "https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates"
+    },
+    {
+     "src": "UPS: terms-carriage-us-en.pdf",
+     "url": "https://assets.ups.com/adobe/assets/urn:aaid:aem:c6bf8a2f-018f-4aa0-838b-ffc1a75eb1d9/original/as/terms-carriage-us-en.pdf"
+    }
+   ],
+   "auto": true,
+   "audit": {
+    "verdicts": "new document (terms-carriage-us-en.pdf), new document",
+    "dropped": 0,
+    "compared": [
+     {
+      "new": "https://assets.ups.com/adobe/assets/urn:aaid:aem:c6bf8a2f-018f-4aa0-838b-ffc1a75eb1d9/original/as/terms-carriage-us-en.pdf",
+      "old": null
+     }
+    ]
+   }
+  }
+ },
+ {
   "status": "not material",
   "date": "2026-12-20",
   "page": "https://www.fedex.com/en-us/shipping/fuel-surcharge.html",
