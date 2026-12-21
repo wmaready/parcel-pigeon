@@ -68,15 +68,15 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-21",
-  "entries": 44,
+  "entries": 46,
   "last_ok": "2026-12-21"
  },
  "Wire: GlobeNewswire": {
   "direct": false,
-  "err": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aglobenewswire.com%20UPS%20OR%20",
-  "fails": 1,
+  "err": null,
+  "fails": 0,
   "last_try": "2026-12-21",
-  "entries": 86,
+  "entries": 82,
   "last_ok": "2026-12-21"
  },
  "Newsroom: UPS": {
@@ -89,10 +89,10 @@
  },
  "Newsroom: FedEx": {
   "direct": false,
-  "err": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Anewsroom.fedex.com%20when%3A7d&",
-  "fails": 1,
+  "err": null,
+  "fails": 0,
   "last_try": "2026-12-21",
-  "entries": 4,
+  "entries": 5,
   "last_ok": "2026-12-21"
  },
  "Newsroom: USPS": {
@@ -100,7 +100,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-21",
-  "entries": 18,
+  "entries": 13,
   "last_ok": "2026-12-21"
  },
  "Newsroom: Amazon": {
@@ -108,7 +108,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-21",
-  "entries": 21,
+  "entries": 19,
   "last_ok": "2026-12-21"
  },
  "TransImpact": {
