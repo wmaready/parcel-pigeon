@@ -1,5 +1,5 @@
 {
- "run": "2026-12-21T11:57Z",
+ "run": "2026-12-21T12:18Z",
  "clock_add": [],
  "clock_link": [],
  "clock_unlink": [],
@@ -253,8 +253,8 @@
   },
   {
    "sev": "med",
-   "type": "watch-thin",
-   "msg": "Carrier page reads back almost empty (probably hidden behind scripts or drop-downs): UPS Developer portal https://developer.ups.com/. Server said: HTTP 403, text/html, 371 bytes, starts: '<HTML><HEAD>\\n<TITLE>Access Denied</TITLE>\\n</HEAD><BODY>\\n<H1>Access Denied</H1>\\n \\nYou don\\'t have permission to access \"http&#58;&#47;&#47;dev'",
+   "type": "watch-stale",
+   "msg": "Carrier page not read in over a day: UPS Developer portal (blocked by the carrier's site (block page after rendering; no proxy or archive copy)) https://developer.ups.com/",
    "ids": [],
    "fixed": false
   },
@@ -504,27 +504,6 @@
     "a8c1fe913b570",
     "a501efbf4b493"
    ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "brief-stale",
-   "msg": "Brief line 1: The stories do not mention Amazon mapping its own delivery to 95% of ZIP codes, Business Insider's 'Project Aurelian,' or its 39,400-ZIP-code and 99.9%-of-demand-by-2029 contingency plan. The stories only cover Amazon drone, same-day, and return-label items.",
-   "ids": [],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "brief-stale",
-   "msg": "Brief line 2: The stories do not mention UPS Protected Delivery, its $10.70 PIN requirement, FedEx Authenticated Delivery, its QR-code requirement, or the $20 select-express price. None of these appear in the stories.",
-   "ids": [],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "brief-stale",
-   "msg": "Brief line 3: The stories do not mention DoorDash's $7.99 courier returns, Macy's, Anthropologie or VF joining, or DoorDash's self-designed drones. These claims are unsupported by the stories.",
-   "ids": [],
    "fixed": false
   }
  ],
@@ -603,8 +582,8 @@
   },
   {
    "sev": "med",
-   "type": "watch-thin",
-   "msg": "Carrier page reads back almost empty (probably hidden behind scripts or drop-downs): UPS Developer portal https://developer.ups.com/. Server said: HTTP 403, text/html, 371 bytes, starts: '<HTML><HEAD>\\n<TITLE>Access Denied</TITLE>\\n</HEAD><BODY>\\n<H1>Access Denied</H1>\\n \\nYou don\\'t have permission to access \"http&#58;&#47;&#47;dev'",
+   "type": "watch-stale",
+   "msg": "Carrier page not read in over a day: UPS Developer portal (blocked by the carrier's site (block page after rendering; no proxy or archive copy)) https://developer.ups.com/",
    "ids": [],
    "fixed": false
   },
@@ -854,27 +833,6 @@
     "a8c1fe913b570",
     "a501efbf4b493"
    ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "brief-stale",
-   "msg": "Brief line 1: The stories do not mention Amazon mapping its own delivery to 95% of ZIP codes, Business Insider's 'Project Aurelian,' or its 39,400-ZIP-code and 99.9%-of-demand-by-2029 contingency plan. The stories only cover Amazon drone, same-day, and return-label items.",
-   "ids": [],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "brief-stale",
-   "msg": "Brief line 2: The stories do not mention UPS Protected Delivery, its $10.70 PIN requirement, FedEx Authenticated Delivery, its QR-code requirement, or the $20 select-express price. None of these appear in the stories.",
-   "ids": [],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "brief-stale",
-   "msg": "Brief line 3: The stories do not mention DoorDash's $7.99 courier returns, Macy's, Anthropologie or VF joining, or DoorDash's self-designed drones. These claims are unsupported by the stories.",
-   "ids": [],
    "fixed": false
   }
  ]
