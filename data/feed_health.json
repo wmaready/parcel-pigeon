@@ -68,7 +68,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-21",
-  "entries": 44,
+  "entries": 45,
   "last_ok": "2026-12-21"
  },
  "Wire: GlobeNewswire": {
@@ -76,7 +76,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-21",
-  "entries": 90,
+  "entries": 88,
   "last_ok": "2026-12-21"
  },
  "Newsroom: UPS": {
@@ -84,7 +84,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-21",
-  "entries": 6,
+  "entries": 7,
   "last_ok": "2026-12-21"
  },
  "Newsroom: FedEx": {
@@ -97,16 +97,16 @@
  },
  "Newsroom: USPS": {
   "direct": false,
-  "err": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aabout.usps.com%20when%3A7d&hl=e",
-  "fails": 1,
+  "err": null,
+  "fails": 0,
   "last_try": "2026-12-21",
-  "entries": 17,
+  "entries": 18,
   "last_ok": "2026-12-21"
  },
  "Newsroom: Amazon": {
   "direct": false,
-  "err": null,
-  "fails": 0,
+  "err": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aaboutamazon.com%20delivery%20OR",
+  "fails": 1,
   "last_try": "2026-12-21",
   "entries": 20,
   "last_ok": "2026-12-21"
