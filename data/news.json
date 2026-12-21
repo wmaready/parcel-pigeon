@@ -53,6 +53,51 @@
   "exclusive": true
  },
  {
+  "id": "a8caaa26c6e72",
+  "date": "2026-12-21",
+  "c": [
+   "Industry"
+  ],
+  "cat": "Market reports",
+  "kind": "Analysis",
+  "title": "Industry analysis: US dry van spot rates up 52% year over year",
+  "sum": "An industry analysis of North America and Europe transportation markets identifies three trends: easing ocean rates with poor service, tight trucking capacity with rising costs, and high air freight rates tied to AI-related shipments. U.S. dry van spot rates including fuel reached $3.56 per mile, up 52% year over year.",
+  "imp": "info",
+  "lvl": 1,
+  "plain": "No direct change to parcel carrier rates or service. The analysis points to higher trucking and air freight costs and expects contract trucking rates to rise for 2027.",
+  "why": "The analysis puts U.S. truckload contract rates up 25% and air spot rates up 29% year over year, which bears on 2027 freight bids.",
+  "score": 4,
+  "tie": null,
+  "act": null,
+  "dates": [],
+  "added": "2026-12-21T19:56:45Z",
+  "src": "DC Velocity",
+  "url": "https://www.dcvelocity.com/transportation/alixpartners-three-transportation-trends-to-watch-in-2027",
+  "srcs": [
+   {
+    "src": "DC Velocity",
+    "url": "https://www.dcvelocity.com/transportation/alixpartners-three-transportation-trends-to-watch-in-2027"
+   }
+  ],
+  "auto": true,
+  "syn": "An industry analysis, a \"Supply Chain Market Update\" for North America and Europe, names three transportation trends. Shanghai to Los Angeles ocean rates fell 6% and Shanghai to New York rates fell 5% in late October, while 50.6% of sailings arrived on time in September. U.S. dry van spot rates including fuel were $3.56 per mile, up 52% year over year, and contract rates were $2.88, up 25%. The analysis expects contract rates to rise for 2027 and recommends that shippers re-evaluate mode choices and start bid planning early, as major lanes are often negotiated in Q1 or Q2.",
+  "aff": [
+   {
+    "who": "Ocean shippers",
+    "what": "Shanghai to Los Angeles rates fell 6% and Shanghai to New York rates fell 5% in late October; 50.6% of sailings were on time in September."
+   },
+   {
+    "who": "Truckload shippers",
+    "what": "U.S. dry van spot rates were $3.56 per mile, up 52%; contract rates were $2.88, up 25%; European spot rates rose 16%."
+   },
+   {
+    "who": "Air freight shippers",
+    "what": "Global air spot rates were $3.11 per kilogram in October, up 29% year over year, driven by AI-related shipments."
+   }
+  ],
+  "edge": true
+ },
+ {
   "id": "ab0966f162926",
   "date": "2026-12-21",
   "c": [
@@ -1097,6 +1142,59 @@
    }
   ],
   "exclusive": true
+ },
+ {
+  "id": "a7ffe95c6e171",
+  "date": "2026-12-18",
+  "c": [
+   "Industry"
+  ],
+  "cat": "Regulation & trade",
+  "kind": "News",
+  "title": "Trade court extends IEEPA tariff refunds to importers who never sued",
+  "sum": "Judge Richard Eaton of the U.S. Court of International Trade ruled Dec. 18 in Freestyle World, Inc. v. U.S. Customs and Border Protection that importers can get IEEPA tariff refunds without filing their own lawsuits. FreightWaves reported the order could clear the way for more than $30 billion in additional refunds. CBP has 60 days to expand its CAPE refund system, with implementation expected in March.",
+  "imp": "watch",
+  "lvl": 1,
+  "plain": "Importers of record that paid IEEPA duties between Feb. 1, 2025, and Feb. 19, 2026, and did not sue separately may claim refunds through CBP's CAPE system. Implementation is expected in March, and refunds require affirmation by importers or their original filing brokers.",
+  "why": "Importers that did not sue, including smaller ones, could recover IEEPA duties; the order could cover more than $30 billion in additional refunds.",
+  "score": 6,
+  "tie": "In August 2026, FedEx, UPS and DHL began passing IEEPA tariff refunds to customers after the Supreme Court struck down the tariffs in February.",
+  "act": null,
+  "dates": [],
+  "added": "2026-12-21T19:55:43Z",
+  "src": "FreightWaves",
+  "url": "https://www.freightwaves.com/news/trade-court-extends-ieepa-tariff-refunds-to-importers-who-never-sued-opening-door-to-30-billion",
+  "srcs": [
+   {
+    "src": "FreightWaves",
+    "url": "https://www.freightwaves.com/news/trade-court-extends-ieepa-tariff-refunds-to-importers-who-never-sued-opening-door-to-30-billion"
+   }
+  ],
+  "auto": true,
+  "ann": "2026-12-18",
+  "thread": "tariff-refunds",
+  "upd": 6,
+  "new": "A Dec. 18 court order extends IEEPA refunds beyond importers who sued, potentially adding more than $30 billion, with implementation expected in March, so importers that never filed suit could recover duties.",
+  "syn": "Judge Richard Eaton of the U.S. Court of International Trade ruled Dec. 18 in Freestyle World, Inc. v. U.S. Customs and Border Protection that importers who paid IEEPA tariffs can get refunds without suing. The order directs CBP to expand Phase 3 of its CAPE system to class members whose entries were liquidated more than 80 days ago, within 60 days. FreightWaves reported the order could open the way for more than $30 billion in additional refunds, with implementation expected in March. According to the government's Friday filing, it agreed to give importers system access while it considers appealing, and Bloomberg reported the Justice Department could soon ask an appeals court to throw out the class action.",
+  "aff": [
+   {
+    "who": "Importers of record in the class",
+    "what": "Can claim IEEPA refunds without their own lawsuit; the class covers duties paid Feb. 1, 2025, to Feb. 19, 2026."
+   },
+   {
+    "who": "Importers with entries liquidated over 80 days ago",
+    "what": "CBP must expand CAPE Phase 3 access within 60 days; implementation expected in March."
+   },
+   {
+    "who": "Refund claimants",
+    "what": "Refunds require affirmation by importers or their original filing brokers."
+   },
+   {
+    "who": "Government appeal",
+    "what": "The Justice Department is considering an appeal; Eaton wrote he is not inclined to delay implementation."
+   }
+  ],
+  "edge": true
  },
  {
   "id": "a95c8a54701a4",
@@ -2729,6 +2827,58 @@
   "unconf": true
  },
  {
+  "id": "a324abb12d931",
+  "date": "2026-12-16",
+  "c": [
+   "Regional"
+  ],
+  "cat": "Regional & alternative",
+  "kind": "News",
+  "title": "UniUni nears US shutdown as parcels sit stranded before Christmas",
+  "sum": "UniUni, which suspended US pickups last Wednesday, could shut its US operations at any moment, FreightWaves reported. Retailers are trying to retrieve and reship parcels held in its facilities. Tusk Logistics CEO Ben Emmrich said the company is seeking creditor financing for working capital.",
+  "imp": "watch",
+  "lvl": 2,
+  "plain": "Shippers with parcels in UniUni's US network face delays and difficulty retrieving them. UniUni is not accepting new US volume and has shut its digital label interface, according to Emmrich.",
+  "why": "Shippers with parcels in UniUni's US network face delays and reshipping costs, and the carrier's US business is about 80% of its revenue.",
+  "score": 8,
+  "tie": "UniUni halted US pickups on Dec. 16, 2026, after an investor suit reported on Dec. 4, 2026 alleged a possible Gofo deal could cut its US operations.",
+  "act": null,
+  "dates": [],
+  "added": "2026-12-21T19:54:27Z",
+  "src": "FreightWaves",
+  "url": "https://www.freightwaves.com/news/uniuni-on-brink-of-full-us-shutdown-christmas-parcel-deliveries-stranded",
+  "srcs": [
+   {
+    "src": "FreightWaves",
+    "url": "https://www.freightwaves.com/news/uniuni-on-brink-of-full-us-shutdown-christmas-parcel-deliveries-stranded"
+   }
+  ],
+  "auto": true,
+  "ann": "2026-12-16",
+  "thread": "uniuni",
+  "upd": 12,
+  "new": "The Dec. 21 report adds that UniUni could close if financing talks fail, its Gofo contract was terminated, its label interface is shut, and stranded volume is estimated at 100,000 to over 1 million parcels.",
+  "syn": "UniUni, a low-cost parcel carrier, could close its US operations at any moment after suspending pickups last Wednesday, FreightWaves reported. Retailers are racing to retrieve parcels from its distribution centers and reroute them before Christmas. UniUni is trying to line up creditor financing to process shipments already in its system, according to Emmrich. Lero CEO Eli Coen estimated that more than 1 million packages could be caught up in the network. UniUni gets 80% of its revenue from the US, and Canadian operations are running normally, it said.",
+  "aff": [
+   {
+    "who": "Retailers with parcels in UniUni's network",
+    "what": "Ridge has 20,000 orders in UniUni warehouses; Shipium estimates its customers have about 100,000 shipments there."
+   },
+   {
+    "who": "Gofo-handled UniUni volume",
+    "what": "Ridge said about 10,000 more orders are in Gofo facilities; Gofo's last-mile contract with UniUni has been terminated."
+   },
+   {
+    "who": "Shippers using UniUni labels",
+    "what": "UniUni has shut its digital interface with transportation and warehouse management systems, according to Emmrich."
+   },
+   {
+    "who": "Delivery service providers and sortation workers",
+    "what": "A Denver provider said it was given same-day notice and that payments for earlier weeks have been withheld."
+   }
+  ]
+ },
+ {
   "id": "a3bec106e99ed",
   "date": "2026-12-16",
   "c": [
@@ -3948,6 +4098,10 @@
    {
     "src": "WPTA | 21Alive | Fort Wayne, IN",
     "url": "https://www.21alivenews.com/2026/12/15/amazon-bringing-drone-delivery-fort-wayne/"
+   },
+   {
+    "src": "Hoosier Enquirer",
+    "url": "https://www.hoosierenquirer.com/post/amazon-drones-take-off-over-fort-wayne-big-tech-s-flying-packages-arrive-in-indiana-s-first-prime-a"
    }
   ],
   "auto": true,
@@ -4134,7 +4288,7 @@
    }
   ],
   "exclusive": true,
-  "tried": "2026-12-20",
+  "tried": "2026-12-21",
   "unconf": true
  },
  {
@@ -4401,7 +4555,7 @@
    }
   ],
   "unconf": true,
-  "tried": "2026-12-20"
+  "tried": "2026-12-21"
  },
  {
   "id": "a402c8a7242dc",
@@ -4888,7 +5042,7 @@
    }
   ],
   "edge": true,
-  "tried": "2026-12-20",
+  "tried": "2026-12-21",
   "unconf": true
  },
  {
@@ -5288,7 +5442,7 @@
   ],
   "edge": true,
   "exclusive": true,
-  "tried": "2026-12-20",
+  "tried": "2026-12-21",
   "unconf": true
  },
  {
@@ -6422,6 +6576,14 @@
    {
     "src": "SupplyChainBrain",
     "url": "https://www.supplychainbrain.com/general-scm/hr-labor-management/article/16582369/new-york-passes-law-improving-status-of-amazon-delivery-drivers"
+   },
+   {
+    "src": "GeekWire",
+    "url": "https://www.geekwire.com/2026/andy-jassy-says-amazon-will-likely-move-delivery-operations-out-of-nyc-if-bill-passes/"
+   },
+   {
+    "src": "Law Commentary",
+    "url": "https://www.lawcommentary.com/articles/nyc-amazon-delivery-worker-bill-passes"
    }
   ],
   "auto": true,
@@ -11971,6 +12133,14 @@
    {
     "src": "Demokratis.co.id",
     "url": "https://demokratis.co.id/en/mamdani-aoc-amazon-delivery-bill"
+   },
+   {
+    "src": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/17/nyregion/amazon-delivery-mamdani-nyc-regulations.html"
+   },
+   {
+    "src": "New York Post",
+    "url": "https://nypost.com/2026/12/17/business/consumers-can-expect-to-pay-more-for-slower-deliveries-after-nyc-passes-controversial-amazon-bill/"
    }
   ],
   "auto": true,
@@ -11997,8 +12167,7 @@
    }
   ],
   "exclusive": true,
-  "tried": "2026-12-08",
-  "unconf": true
+  "tried": "2026-12-08"
  },
  {
   "id": "ae76846b2076c",
@@ -13926,226 +14095,6 @@
    }
   ],
   "exclusive": true
- },
- {
-  "id": "aa39bc7da63b7",
-  "date": "2026-11-24",
-  "c": [
-   "USPS"
-  ],
-  "cat": "Postal",
-  "kind": "News",
-  "title": "USPS finalizes International Proof of Delivery for Priority Mail International",
-  "sum": "USPS published a final rule in the Federal Register on Nov. 24, 2026, creating an optional International Proof of Delivery extra service for Priority Mail International parcels. It takes effect Jan. 17, 2027, according to CASRAI's summary of the rule. The service applies to destinations where the foreign postal operator does not include delivery evidence in its base parcel service.",
-  "imp": "info",
-  "lvl": 2,
-  "plain": "From Jan. 17, 2027, senders of Priority Mail International parcels to destinations outside 68 listed countries can buy International Proof of Delivery for a fee published in USPS Notice 123. For the 68 listed destinations, delivery evidence comes with base service at no added fee.",
-  "why": "Gives Priority Mail International senders a purchasable delivery-evidence option for destinations outside 68 countries where it is already part of base service.",
-  "score": 4,
-  "tie": "USPS requested the classification from the Postal Regulatory Commission on Aug. 21, 2026, and the PRC approved it in Order No. 9727 on Sept. 16, 2026.",
-  "act": "2027-01-17",
-  "dates": [
-   {
-    "d": "2027-01-17",
-    "w": "USPS International Proof of Delivery for Priority Mail International starts",
-    "imp": "info",
-    "fx": null
-   }
-  ],
-  "added": "2026-12-06T18:51:53Z",
-  "src": "CASRAI",
-  "url": "https://casrai.org/news/usps-international-mail-manual-priority-mail-international-proof-of-delivery-final-rule-2026-23917",
-  "srcs": [
-   {
-    "src": "CASRAI",
-    "url": "https://casrai.org/news/usps-international-mail-manual-priority-mail-international-proof-of-delivery-final-rule-2026-23917"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-24",
-  "syn": "USPS issued a final rule on Nov. 24, 2026 (Document 2026-23917), amending the International Mail Manual to establish International Proof of Delivery for Priority Mail International, effective Jan. 17, 2027, according to CASRAI's summary. The extra service applies to destinations where the foreign operator does not natively include delivery evidence. It implements a classification the Postal Regulatory Commission approved in Docket No. MC2026-355. Senders can buy it at mailing for items carrying a customs form with an FA to FZ prefix and a Proof of Delivery sticker.",
-  "aff": [
-   {
-    "who": "PMI shippers to destinations outside the 68 listed",
-    "what": "Can buy International Proof of Delivery at mailing from Jan. 17, 2027; fee is listed in USPS Notice 123."
-   },
-   {
-    "who": "PMI shippers to 68 listed destinations",
-    "what": "Delivery evidence is included in the foreign operator's base service, with no added ancillary fee."
-   },
-   {
-    "who": "Senders and addressees filing inquiries",
-    "what": "Can open an inquiry between 7 days and 6 months after the mailing date if proof is not received."
-   },
-   {
-    "who": "Inbound parcels with FA–FZ prefixes",
-    "what": "USPS carriers capture a delivery scan and recipient signature for these parcels arriving in the U.S."
-   }
-  ],
-  "exclusive": true,
-  "unconf": true
- },
- {
-  "id": "a07a4b5f7b50c",
-  "date": "2026-11-23",
-  "c": [
-   "UPS"
-  ],
-  "cat": "Legal",
-  "kind": "News",
-  "title": "UPS challenges New York $1.50 truck decal fee, citing OOIDA case",
-  "sum": "UPS has sued New York in federal court over the state's $1.50 per-truck administrative fee and decal penalties, Land Line Media reported. The suit uses the reasoning of a 2013 OOIDA case, and on Nov. 23 Judge John Sinatra Jr. denied the state's motion to dismiss on every point.",
-  "imp": "watch",
-  "lvl": 1,
-  "plain": "No change to shipper rates or service has been announced. The case concerns a state truck decal fee and the penalties charged to UPS.",
-  "why": "The suit tests whether New York's flat truck decal fee and penalties burden interstate carriers; UPS was fined $1.829 million after an audit.",
-  "score": 5,
-  "tie": "Land Line Media reported on Nov. 23, 2026 that UPS had sued New York over the $1.50 per-truck fee and that the judge denied the state's motion to dismiss.",
-  "act": null,
-  "dates": [],
-  "added": "2026-12-06T22:17:47Z",
-  "src": "Land Line Media",
-  "url": "https://landline.media/ups-borrows-ooidas-playbook-to-fight-new-york-decal-fees/",
-  "srcs": [
-   {
-    "src": "Land Line Media",
-    "url": "https://landline.media/ups-borrows-ooidas-playbook-to-fight-new-york-decal-fees/"
-   },
-   {
-    "src": "Wisevoter",
-    "url": "https://wisevoter.com/world/us/ny/2026/12/02/ups-sues-new-york-per-truck-fee"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-23",
-  "thread": "ny-truck-fees",
-  "upd": 2,
-  "new": "Land Line Media's report adds the audit findings (1,829 missed decals, $1.829 million in penalties), UPS's per-mile arguments, the link to OOIDA's 2013 case and New York's defenses; no change to shipper rates or service is reported.",
-  "syn": "UPS has filed a federal lawsuit against New York over the state's $1.50 per-truck administrative fee and its decal penalties, according to Land Line Media. A state audit found UPS missed 1,829 decals from April 2016 through June 2019, and at $1,000 per truck UPS was fined $1.829 million. UPS argues that flat fees cost interstate trucks more per mile, the same argument OOIDA made in its 2013 suit. On Nov. 23, Judge John Sinatra Jr. denied New York's motion to dismiss on every point.",
-  "aff": [
-   {
-    "who": "UPS",
-    "what": "Fined $1.829 million after an audit found 1,829 missed decals from April 2016 through June 2019."
-   },
-   {
-    "who": "Motor carriers in New York",
-    "what": "Pay a $1.50 per-truck administrative fee; penalties for missing decals range from $500 to $3,500 per violation."
-   },
-   {
-    "who": "New York State",
-    "what": "Argues the case belongs in state court and that the flat fee is constitutional if applied evenly; its motion to dismiss was denied."
-   }
-  ],
-  "edge": true,
-  "exclusive": true
- },
- {
-  "id": "a6109ec87dec2",
-  "date": "2026-11-23",
-  "c": [
-   "Regional"
-  ],
-  "cat": "Peak season",
-  "kind": "News",
-  "title": "Roadie COO Moon discusses retail delivery strategies for 2026 peak season",
-  "sum": "Logistics Management published a podcast episode with Dennis Moon, chief operating officer of Roadie. Topics included how retailers can optimize delivery strategies for a successful 2026 peak season, shifting demand patterns and consumer preferences, and building a resilient delivery network.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "No change to rates or service. The item is a podcast discussion of retail delivery strategy ahead of the 2026 peak season.",
-  "why": "The discussion covers how retailers plan delivery networks for the 2026 peak season, but the source gives no rates, fees or service changes.",
-  "score": 4,
-  "tie": null,
-  "act": null,
-  "dates": [],
-  "added": "2026-11-23T22:12:35Z",
-  "src": "Logistics Management",
-  "url": "https://www.logisticsmgmt.com/podcast/roadies_moon_addresses_retail_fulfillment_delivery_strategies_navigating_shifting_consumer_experiences",
-  "srcs": [
-   {
-    "src": "Logistics Management",
-    "url": "https://www.logisticsmgmt.com/podcast/roadies_moon_addresses_retail_fulfillment_delivery_strategies_navigating_shifting_consumer_experiences"
-   }
-  ],
-  "auto": true,
-  "syn": "Logistics Management published a podcast episode featuring Dennis Moon, Roadie's COO. The listed topics were how retailers can optimize delivery strategies for the 2026 peak season, key trends in the retail and delivery landscape, how retailers are handling shifting demand patterns and consumer preferences, and the keys to building a resilient delivery network. The episode is a discussion of views and announces no pricing or service changes.",
-  "aff": [
-   {
-    "who": "Shippers",
-    "what": "No change to rates or service."
-   }
-  ]
- },
- {
-  "id": "a6ca4e9e1dc7a",
-  "date": "2026-11-23",
-  "c": [
-   "UPS",
-   "FedEx"
-  ],
-  "cat": "Peak season",
-  "kind": "News",
-  "title": "UPS, FedEx set holiday oversize surcharges above $117 through December",
-  "sum": "UPS is charging $117.50 on qualifying oversized packages from Nov. 22 through Dec. 26, and FedEx $117.25 from Nov. 23 through Dec. 27, according to the New York Post, citing the carriers' published rate schedules. The Post put the increase from 2025 at nearly 10% for UPS and roughly 8% for FedEx.",
-  "imp": "up",
-  "lvl": 2,
-  "plain": "Qualifying oversized packages carry a $117.50 holiday surcharge at UPS (Nov. 22 to Dec. 26) and $117.25 at FedEx (Nov. 23 to Dec. 27), on top of regular oversize and other charges.",
-  "why": "The seasonal fees apply to oversized packages on top of regular oversize charges that the Post said can exceed $300, at the two largest U.S. carriers.",
-  "score": 6,
-  "tie": "UPS's 2025 large-package peak surcharge topped out at $107, set in September 2025 coverage, and UPS and FedEx per-package peak fees of $0.75 and $0.80 for these dates were reported in October 2026.",
-  "act": "2026-11-22",
-  "dates": [
-   {
-    "d": "2026-12-26",
-    "w": "Last day of UPS holiday oversize surcharge",
-    "imp": "down",
-    "fx": null
-   },
-   {
-    "d": "2026-12-27",
-    "w": "Last day of FedEx holiday oversize surcharge",
-    "imp": "down",
-    "fx": null
-   }
-  ],
-  "added": "2026-11-23T22:09:36Z",
-  "src": "New York Post",
-  "url": "https://nypost.com/2026/11/23/business/ups-fedex-slap-117-holiday-surcharge-on-oversized-christmas-packages/",
-  "srcs": [
-   {
-    "src": "FedEx",
-    "url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/2026_Peak_Last_Day_to_ship.pdf"
-   },
-   {
-    "src": "New York Post",
-    "url": "https://nypost.com/2026/11/23/business/ups-fedex-slap-117-holiday-surcharge-on-oversized-christmas-packages/"
-   }
-  ],
-  "auto": true,
-  "thread": "peak-surcharges",
-  "upd": 3,
-  "new": "The Post reports the oversize holiday surcharges at $117.50 for UPS and $117.25 for FedEx, up from $107 and $108.50 in 2025, with example bills of $525.17 at UPS and $681.14 at FedEx for a 97-inch package.",
-  "syn": "UPS and FedEx are applying holiday surcharges of more than $117 to oversized packages, according to the New York Post, which cited the carriers' published rate schedules. UPS charges $117.50 from Nov. 22 through Dec. 26 and FedEx $117.25 from Nov. 23 through Dec. 27. The Post said the fees are higher than in 2025, when UPS's maximum was $107 and FedEx's was $108.50. The charges come on top of regular oversize fees, shipping costs, residential delivery fees and fuel surcharges.",
-  "aff": [
-   {
-    "who": "Oversized-package shippers at UPS",
-    "what": "$117.50 holiday surcharge from Nov. 22 to Dec. 26, up from $107 in 2025; over-maximum packages face a $590 demand surcharge."
-   },
-   {
-    "who": "Oversized-package shippers at FedEx",
-    "what": "$117.25 holiday surcharge from Nov. 23 to Dec. 27, up from $108.50 in 2025; the unauthorized-package charge can reach $595."
-   },
-   {
-    "who": "Residential ground shippers",
-    "what": "UPS adds 75 cents and FedEx 80 cents to ordinary residential ground shipments during the peak stretch."
-   },
-   {
-    "who": "Special-handling shippers",
-    "what": "Peak demand surcharges of $11.90 at UPS and $11.85 at FedEx apply to packages that need special handling but are not oversized."
-   }
-  ],
-  "offc": true,
-  "exclusive": true,
-  "tried": "2026-11-23"
  },
  {
   "id": "a318dc3f022f7",
