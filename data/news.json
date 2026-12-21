@@ -53,6 +53,51 @@
   "exclusive": true
  },
  {
+  "id": "ab0966f162926",
+  "date": "2026-12-21",
+  "c": [
+   "Amazon"
+  ],
+  "cat": "Drones & robots",
+  "kind": "Analysis",
+  "title": "Amazon partners with Walmart's drone delivery partner, TheStreet says",
+  "sum": "TheStreet reported on Dec. 21, 2026 that Amazon is partnering with Walmart's drone delivery partner. The article's description says regulations threaten traditional delivery operations. Its headline frames the move as a dilemma for New York City.",
+  "imp": "watch",
+  "lvl": 1,
+  "plain": "No dated change to rates or service is stated in the available text.",
+  "why": "TheStreet links Amazon's drone push to New York City delivery regulations that it says threaten traditional delivery operations.",
+  "score": 4,
+  "tie": "Amazon Prime Air applied in December 2026 to the Pennsylvania Department of Environmental Protection for drone delivery in Philadelphia, according to earlier coverage.",
+  "act": null,
+  "dates": [],
+  "added": "2026-12-21T11:56:12Z",
+  "src": "TheStreet",
+  "url": "https://www.thestreet.com/employment/amazons-drone-delivery-bet-raises-a-new-dilemma-for-nyc",
+  "srcs": [
+   {
+    "src": "TheStreet",
+    "url": "https://www.thestreet.com/employment/amazons-drone-delivery-bet-raises-a-new-dilemma-for-nyc"
+   }
+  ],
+  "auto": true,
+  "thread": "drone-delivery",
+  "upd": 61,
+  "new": "TheStreet reports Amazon is partnering with Walmart's drone delivery partner amid New York City delivery regulations; no shipper rate or service change is stated.",
+  "syn": "TheStreet reported on Dec. 21, 2026 that Amazon is partnering with Walmart's drone delivery partner. The article's description says regulations threaten traditional delivery operations, and its tags reference New York City delivery rules, a Delivery Protection Act and Prime Air. The available text gives no figures, launch dates or locations for the partnership.",
+  "aff": [
+   {
+    "who": "Shippers",
+    "what": "No change to rates or service is stated in the available text."
+   },
+   {
+    "who": "Traditional delivery operations",
+    "what": "TheStreet says regulations threaten them; no figures or dates are given."
+   }
+  ],
+  "edge": true,
+  "exclusive": true
+ },
+ {
   "id": "a669c370f6e40",
   "date": "2026-12-19",
   "c": [
@@ -334,7 +379,7 @@
    }
   ],
   "exclusive": true,
-  "tried": "2026-12-20",
+  "tried": "2026-12-21",
   "unconf": true
  },
  {
@@ -1843,6 +1888,39 @@
   "exclusive": true
  },
  {
+  "id": "a0d5dc3fb26d1",
+  "date": "2026-12-16",
+  "c": [
+   "Regional"
+  ],
+  "cat": "Network & operations",
+  "kind": "Opinion",
+  "title": "UniUni US pickup halt forced a 3PL to authorize GOFO deliveries, comment says",
+  "sum": "A Loadstar commentary says UniUni asked its US customers last week to stop bringing it parcels. The author says one 3PL had to authorize GOFO to deliver parcels GOFO already held. The piece is behind a paywall, and only its opening lines were available.",
+  "imp": "watch",
+  "lvl": 2,
+  "plain": "UniUni's US customers have been asked to stop bringing it parcels, so affected shippers and 3PLs need another carrier. The commentary says one 3PL had to authorize GOFO to deliver parcels GOFO already had.",
+  "why": "UniUni's US stoppage is pushing shippers and 3PLs to move parcels to other last-mile carriers such as GOFO, according to a Loadstar commentary.",
+  "score": 5,
+  "tie": "UniUni told customers on Dec. 16, 2026 that all US pickups were suspended until further notice, as covered earlier this month.",
+  "act": null,
+  "dates": [],
+  "added": "2026-12-21T11:55:35Z",
+  "src": "The Loadstar",
+  "url": "https://theloadstar.com/canadas-uniuni-the-trouble-with-yesterdays-parcels/",
+  "srcs": [
+   {
+    "src": "The Loadstar",
+    "url": "https://theloadstar.com/canadas-uniuni-the-trouble-with-yesterdays-parcels/"
+   }
+  ],
+  "auto": true,
+  "ann": "2026-12-16",
+  "thread": "uniuni",
+  "upd": 11,
+  "new": "A Loadstar commentary on Dec. 21, 2026 says UniUni asked US customers to stop bringing it parcels and that one 3PL had to authorize GOFO to deliver parcels GOFO already had, pointing to shippers shifting volume to other carriers."
+ },
+ {
   "id": "a1b23b88b262b",
   "date": "2026-12-16",
   "c": [
@@ -1883,7 +1961,7 @@
   ],
   "edge": true,
   "exclusive": true,
-  "tried": "2026-12-20",
+  "tried": "2026-12-21",
   "unconf": true
  },
  {
@@ -2042,7 +2120,7 @@
    }
   ],
   "exclusive": true,
-  "tried": "2026-12-20",
+  "tried": "2026-12-21",
   "unconf": true
  },
  {
@@ -2489,7 +2567,7 @@
   ],
   "edge": true,
   "exclusive": true,
-  "tried": "2026-12-20",
+  "tried": "2026-12-21",
   "unconf": true
  },
  {
@@ -2720,7 +2798,7 @@
     "what": "Amazon said the bill puts more than 40 small businesses and more than 5,000 local jobs at risk."
    }
   ],
-  "tried": "2026-12-20",
+  "tried": "2026-12-21",
   "unconf": true
  },
  {
@@ -13708,135 +13786,6 @@
   "exclusive": true,
   "tried": "2026-12-02",
   "unconf": true
- },
- {
-  "id": "a7b3eaeb033ec",
-  "date": "2026-11-22",
-  "c": [
-   "USPS"
-  ],
-  "cat": "Postal",
-  "kind": "News",
-  "title": "Hawaii businesses press USPS to reverse Ground Advantage ocean shift",
-  "sum": "Hawaii business owners say a USPS change moving Ground Advantage packages under one pound between the mainland and noncontiguous areas mainly to boat from air, effective Oct. 1, is delaying shipments during the holiday season. Rep. Jill Tokuda and Guam Delegate James Moylan led a bipartisan group of lawmakers urging USPS to restore air transport and asked for a response by Nov. 25.",
-  "imp": "watch",
-  "lvl": 2,
-  "plain": "Since Oct. 1, Ground Advantage packages under one pound between the continental U.S. and noncontiguous areas, including Hawaii, move mainly by boat. Businesses report transit of two weeks to a month, and faster options cost more.",
-  "why": "Lightweight Ground Advantage parcels to and from Hawaii and other noncontiguous areas now move slower, and shippers face costlier upgrades such as Priority Mail.",
-  "score": 5,
-  "tie": "The report follows earlier coverage that USPS has carried Ground Advantage parcels under one pound between the continental U.S. and Hawaii mainly by ocean since Oct. 1, 2026.",
-  "act": "2026-10-01",
-  "dates": [],
-  "added": "2026-11-22T17:56:10Z",
-  "src": "Hawaii News Now",
-  "url": "https://www.hawaiinewsnow.com/2026/11/22/hawaii-businesses-push-usps-reverse-shipping-policy/?outputType=amp",
-  "srcs": [
-   {
-    "src": "Hawaii News Now",
-    "url": "https://www.hawaiinewsnow.com/2026/11/22/hawaii-businesses-push-usps-reverse-shipping-policy/?outputType=amp"
-   }
-  ],
-  "auto": true,
-  "new": "Hawaii business owners and a bipartisan group of lawmakers are now publicly pressing USPS to reverse the policy, with a Nov. 25 response deadline, while shippers report delays and higher costs for faster options.",
-  "exclusive": true,
-  "tried": "2026-12-02",
-  "unconf": true
- },
- {
-  "id": "w4d42b194c9f2",
-  "date": "2026-11-22",
-  "c": [
-   "FedEx"
-  ],
-  "title": "FedEx 2026 peak deadlines: Puerto Rico Economy cutoff moves a day earlier",
-  "sum": "FedEx's 2026 peak last-day-to-ship chart moves the U.S. to Puerto Rico FedEx International Economy deadline from Tuesday, December 22 to Monday, December 21. It also adds FedEx International Priority Distribution to the international and Puerto Rico deadline lists. The FedEx Ground Economy row no longer appears in the package services table.",
-  "plain": "Shippers sending FedEx International Economy to Puerto Rico have one day less to hand off parcels for holiday delivery. Shippers using Priority Distribution now have published deadlines, and those using Ground Economy no longer see one in this chart.",
-  "imp": "watch",
-  "lvl": 2,
-  "cat": "Guide changes",
-  "act": "2026-12-21",
-  "inferred": null,
-  "detected": "2026-11-22",
-  "changes": [
-   {
-    "what": "U.S. to Puerto Rico FedEx International Economy last day to ship",
-    "before": "Tuesday, December 22",
-    "after": "Monday, December 21",
-    "effective": "2026-12-21",
-    "who": "FedEx International Economy shipments from the U.S. to Puerto Rico",
-    "impact": "Deadline moves one day earlier (12/22 -> 12/21)"
-   },
-   {
-    "what": "FedEx International Priority Distribution added to the international last-day-to-ship list",
-    "before": null,
-    "after": "Monday, December 21",
-    "effective": "2026-12-21",
-    "who": "FedEx International Priority Distribution shipments to international destinations",
-    "impact": "New deadline listed; no earlier deadline on file"
-   },
-   {
-    "what": "FedEx International Priority Distribution added to the U.S. to Puerto Rico deadlines",
-    "before": null,
-    "after": "Tuesday, December 22",
-    "effective": "2026-12-22",
-    "who": "FedEx International Priority Distribution shipments from the U.S. to Puerto Rico",
-    "impact": "New deadline listed; no earlier deadline on file"
-   },
-   {
-    "what": "FedEx Ground Economy row in the domestic package services last-day-to-ship table",
-    "before": "Row listed",
-    "after": "Row no longer appears after FedEx Home Delivery",
-    "effective": null,
-    "who": "FedEx Ground Economy shippers checking peak deadlines",
-    "impact": null
-   }
-  ],
-  "verdict": "service change",
-  "unknowns": [
-   "Whether FedEx Ground Economy was dropped from the chart or only moved elsewhere in the document is not confirmed",
-   "Whether FedEx International Priority Distribution deadlines are new this year or were previously published elsewhere is not confirmed",
-   "Whether the Puerto Rico Economy change is a correction or an operational change is not stated"
-  ],
-  "dates": [
-   {
-    "d": "2026-12-21",
-    "w": "FedEx: U.S. to Puerto Rico FedEx International Economy last day to ship",
-    "imp": "info",
-    "fees": [
-     [
-      "FedEx",
-      "FedEx International Priority Distribution added to the international last-day-to-ship list",
-      "New deadline listed; no earlier deadline on file"
-     ]
-    ]
-   },
-   {
-    "d": "2026-12-22",
-    "w": "FedEx: FedEx International Priority Distribution added to the U.S. to Puerto Rico deadlines",
-    "imp": "info"
-   }
-  ],
-  "kind": "Alert",
-  "exclusive": true,
-  "src": "FedEx",
-  "url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/2026_Peak_Last_Day_to_ship.pdf",
-  "srcs": [
-   {
-    "src": "FedEx: Shipping Deadlines",
-    "url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/2026_Peak_Last_Day_to_ship.pdf"
-   }
-  ],
-  "auto": true,
-  "audit": {
-   "verdicts": "service change",
-   "dropped": 0,
-   "compared": [
-    {
-     "new": "https://www.fedex.com/content/dam/fedex/us-united-states/services/2026_Peak_Last_Day_to_ship.pdf",
-     "old": "https://www.fedex.com/content/dam/fedex/us-united-states/services/2026_Peak_Last_Day_to_ship.pdf (previous version)"
-    }
-   ]
-  }
  },
  {
   "id": "a318dc3f022f7",
