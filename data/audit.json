@@ -1,5 +1,5 @@
 {
- "run": "2026-12-21T14:18Z",
+ "run": "2026-12-21T15:21Z",
  "clock_add": [],
  "clock_link": [],
  "clock_unlink": [],
@@ -273,6 +273,13 @@
    "fixed": false
   },
   {
+   "sev": "high",
+   "type": "watch-blocked",
+   "msg": "Carrier site is turning our reader away (bot protection), so changes on this page are not being seen: FedEx Service alerts https://www.fedex.com/en-us/service-alerts.html. Fix: add an unblocking proxy as the PP_FETCH_PROXY secret (see pipeline/fetch.py).",
+   "ids": [],
+   "fixed": false
+  },
+  {
    "sev": "med",
    "type": "watch-stale",
    "msg": "Carrier page not read in over a day: USPS PRC daily filings (404 Client Error: Not Found for url: https://www.prc.gov/dockets/daily) https://www.prc.gov/dockets/daily",
@@ -453,6 +460,16 @@
    "ids": [
     "ae6a24a873d29",
     "af4436fb0ed55"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"UPS posts 2027 Retail Rate and Service Guide, effective December 21, 2026\" and \"UPS posts 2027 Daily Rates guide for U.S. 48, Alaska & Hawaii, effective Dec 21, 2026\"",
+   "ids": [
+    "w82302ffb6516",
+    "we1598abb0945"
    ],
    "fixed": false
   },
@@ -602,6 +619,13 @@
    "fixed": false
   },
   {
+   "sev": "high",
+   "type": "watch-blocked",
+   "msg": "Carrier site is turning our reader away (bot protection), so changes on this page are not being seen: FedEx Service alerts https://www.fedex.com/en-us/service-alerts.html. Fix: add an unblocking proxy as the PP_FETCH_PROXY secret (see pipeline/fetch.py).",
+   "ids": [],
+   "fixed": false
+  },
+  {
    "sev": "med",
    "type": "watch-stale",
    "msg": "Carrier page not read in over a day: USPS PRC daily filings (404 Client Error: Not Found for url: https://www.prc.gov/dockets/daily) https://www.prc.gov/dockets/daily",
@@ -782,6 +806,16 @@
    "ids": [
     "ae6a24a873d29",
     "af4436fb0ed55"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"UPS posts 2027 Retail Rate and Service Guide, effective December 21, 2026\" and \"UPS posts 2027 Daily Rates guide for U.S. 48, Alaska & Hawaii, effective Dec 21, 2026\"",
+   "ids": [
+    "w82302ffb6516",
+    "we1598abb0945"
    ],
    "fixed": false
   },
