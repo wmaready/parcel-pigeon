@@ -1,83 +1,5 @@
 [
  {
-  "id": "w0ec6bc972b67",
-  "date": "2026-12-22",
-  "c": [
-   "UPS"
-  ],
-  "title": "UPS Small Business Rates guide now bills Next Day Air Early $30 as a separate surcharge",
-  "sum": "The 2027 Small Business Rates guide, updated December 21, 2026, says Next Day Air Early rates are billed as two separate charges: the service rate and a $30.00 surcharge. The published Next Day Air Early rates are unchanged (Letter, zone 102: $47.50 before and after), so the $30.00 is shown as part of the existing rate rather than added on top. The guide states its terms are effective December 21, 2026.",
-  "plain": "Shippers using Next Day Air Early under Small Business Rates may see the $30.00 as its own invoice line, and totals match the published table. For packages over 150 lbs the guide says to add $30.00 to the weight-times-per-pound price.",
-  "imp": "watch",
-  "lvl": 1,
-  "cat": "Guide changes",
-  "act": "2026-12-21",
-  "inferred": null,
-  "detected": "2026-12-22",
-  "changes": [
-   {
-    "what": "Next Day Air Early billed as two charges: service rate plus a $30.00 surcharge",
-    "before": null,
-    "after": "The table rate is billed as a Next Day Air Early charge plus a $30.00 surcharge; subtracting $30.00 gives the rate net of surcharge.",
-    "effective": "2026-12-21",
-    "who": "Small Business Rates shippers using UPS Next Day Air Early",
-    "impact": "No change to the published total; $30.00 of each rate is itemized as a surcharge"
-   },
-   {
-    "what": "Next Day Air Early published rate (Letter, zone 102)",
-    "before": "$47.50",
-    "after": "$47.50",
-    "effective": "2026-12-21",
-    "who": "Next Day Air Early letters, zone 102",
-    "impact": "$0.00, unchanged"
-   },
-   {
-    "what": "Next Day Air Early packages over 150 lbs: $30.00 added to the per-pound price",
-    "before": null,
-    "after": "Multiply the weight by the price per pound and add $30.00.",
-    "effective": "2026-12-21",
-    "who": "Next Day Air Early packages over 150 lbs",
-    "impact": null
-   },
-   {
-    "what": "Guide terms and effective date stated",
-    "before": null,
-    "after": "Special rates, charges and terms effective December 21, 2026 for accounts with Small Business Rates agreements; other shipments are subject to Daily Rates and the UPS Tariff/Terms and Conditions of Service.",
-    "effective": "2026-12-21",
-    "who": "UPS accounts with Small Business Rates agreements",
-    "impact": null
-   }
-  ],
-  "verdict": "rule change",
-  "unknowns": [
-   "Rates for services other than Next Day Air Early could not be compared in full because the texts are cut off.",
-   "Per-pound dimensional weight rates in the new guide were not visible, so they could not be compared with the old ones.",
-   "Older version not on file"
-  ],
-  "dates": [],
-  "kind": "Alert",
-  "exclusive": true,
-  "src": "UPS",
-  "url": "https://www.ups.com/us/en/shipping/zones-and-rates/small-business-rates",
-  "srcs": [
-   {
-    "src": "UPS: UPS Small Business Rates page",
-    "url": "https://www.ups.com/us/en/shipping/zones-and-rates/small-business-rates"
-   }
-  ],
-  "auto": true,
-  "audit": {
-   "verdicts": "rule change",
-   "dropped": 0,
-   "compared": [
-    {
-     "new": "https://www.ups.com/us/en/shipping/zones-and-rates/small-business-rates",
-     "old": "https://www.ups.com/us/en/shipping/zones-and-rates/small-business-rates (previous version)"
-    }
-   ]
-  }
- },
- {
   "id": "a1266b89baf60",
   "date": "2026-12-21",
   "c": [
@@ -920,6 +842,10 @@
    {
     "src": "UPS: 2026 UPS Small Business Rate Guide",
     "url": "https://assets.ups.com/adobe/assets/urn:aaid:aem:bbf2553c-15e5-4b2d-abcd-b7445b13daa0/original/as/small-business-rate-guide-us-en.pdf"
+   },
+   {
+    "src": "UPS: UPS Small Business Rates page",
+    "url": "https://www.ups.com/us/en/shipping/zones-and-rates/small-business-rates"
    }
   ],
   "auto": true,
