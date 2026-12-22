@@ -1,5 +1,5 @@
 {
- "run": "2026-12-22T02:16Z",
+ "run": "2026-12-22T02:27Z",
  "clock_add": [],
  "clock_link": [],
  "clock_unlink": [],
@@ -218,7 +218,7 @@
   {
    "sev": "low",
    "type": "primary-not-first",
-   "msg": "Carrier source Business Wire moved ahead of press coverage on \"Burq names Dexa first drone delivery provider, starting in Dayton\"",
+   "msg": "Carrier source Business Wire moved ahead of press coverage on \"Burq adds Dexa as first drone provider, starting in Dayton\"",
    "ids": [
     "a5b7b06515ed5"
    ],
@@ -396,10 +396,10 @@
   {
    "sev": "med",
    "type": "duplicate",
-   "msg": "Possible duplicate stories: \"NYC Council passes Delivery Protection Act targeting Amazon's subcontractors\" and \"NYC Council passes Delivery Protection Act 41-8 on last-mile facilities\"",
+   "msg": "Possible duplicate stories: \"NYC Council passes Delivery Protection Act targeting Amazon's subcontractors\" and \"NYC Council passes Delivery Protection Act covering Amazon delivery drivers\"",
    "ids": [
     "a2743c3e61f19",
-    "a501efbf4b493"
+    "a2e8f649bbf5e"
    ],
    "fixed": false
   },
@@ -430,6 +430,16 @@
    "ids": [
     "a0aef95e011f1",
     "af4436fb0ed55"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"NLRB official expected to issue complaint against Amazon over Skokie drivers\" and \"NLRB Region 13 issues complaint naming Amazon joint employer of Skokie DSP drivers\"",
+   "ids": [
+    "a6e68782ecd66",
+    "ab1dfa192b15b"
    ],
    "fixed": false
   },
@@ -506,20 +516,20 @@
   {
    "sev": "high",
    "type": "superseded",
-   "msg": "\"Amazon holds NYC warehouse expansion pending Delivery Protection Act vote\" may be out of date: newer story \"NYC Council passes Delivery Protection Act 41-8 on last-mile facilities\"",
+   "msg": "\"Amazon holds NYC warehouse expansion pending Delivery Protection Act vote\" may be out of date: newer story \"NYC Council passes Delivery Protection Act covering Amazon delivery drivers\"",
    "ids": [
     "ab4a3968db947",
-    "a501efbf4b493"
+    "a2e8f649bbf5e"
    ],
    "fixed": false
   },
   {
    "sev": "high",
    "type": "superseded",
-   "msg": "\"Amazon Prime Air prepares drone delivery launch in Australia\" may be out of date: newer story \"Amazon partners with Walmart's drone delivery partner, TheStreet says\"",
+   "msg": "\"Amazon Prime Air prepares drone delivery launch in Australia\" may be out of date: newer story \"Meridian Police report four Amazon drone encounters to FAA\"",
    "ids": [
     "aff6a32292653",
-    "ab0966f162926"
+    "a845b2082e1ca"
    ],
    "fixed": false
   },
@@ -536,10 +546,10 @@
   {
    "sev": "high",
    "type": "superseded",
-   "msg": "\"Amazon weighs scrapping Queens, Bronx sites over NYC delivery bill\" may be out of date: newer story \"NYC Council passes Delivery Protection Act 41-8 on last-mile facilities\"",
+   "msg": "\"Amazon weighs scrapping Queens, Bronx sites over NYC delivery bill\" may be out of date: newer story \"NYC Council passes Delivery Protection Act covering Amazon delivery drivers\"",
    "ids": [
     "a8c1fe913b570",
-    "a501efbf4b493"
+    "a2e8f649bbf5e"
    ],
    "fixed": false
   }
@@ -762,10 +772,10 @@
   {
    "sev": "med",
    "type": "duplicate",
-   "msg": "Possible duplicate stories: \"NYC Council passes Delivery Protection Act targeting Amazon's subcontractors\" and \"NYC Council passes Delivery Protection Act 41-8 on last-mile facilities\"",
+   "msg": "Possible duplicate stories: \"NYC Council passes Delivery Protection Act targeting Amazon's subcontractors\" and \"NYC Council passes Delivery Protection Act covering Amazon delivery drivers\"",
    "ids": [
     "a2743c3e61f19",
-    "a501efbf4b493"
+    "a2e8f649bbf5e"
    ],
    "fixed": false
   },
@@ -796,6 +806,16 @@
    "ids": [
     "a0aef95e011f1",
     "af4436fb0ed55"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"NLRB official expected to issue complaint against Amazon over Skokie drivers\" and \"NLRB Region 13 issues complaint naming Amazon joint employer of Skokie DSP drivers\"",
+   "ids": [
+    "a6e68782ecd66",
+    "ab1dfa192b15b"
    ],
    "fixed": false
   },
@@ -872,20 +892,20 @@
   {
    "sev": "high",
    "type": "superseded",
-   "msg": "\"Amazon holds NYC warehouse expansion pending Delivery Protection Act vote\" may be out of date: newer story \"NYC Council passes Delivery Protection Act 41-8 on last-mile facilities\"",
+   "msg": "\"Amazon holds NYC warehouse expansion pending Delivery Protection Act vote\" may be out of date: newer story \"NYC Council passes Delivery Protection Act covering Amazon delivery drivers\"",
    "ids": [
     "ab4a3968db947",
-    "a501efbf4b493"
+    "a2e8f649bbf5e"
    ],
    "fixed": false
   },
   {
    "sev": "high",
    "type": "superseded",
-   "msg": "\"Amazon Prime Air prepares drone delivery launch in Australia\" may be out of date: newer story \"Amazon partners with Walmart's drone delivery partner, TheStreet says\"",
+   "msg": "\"Amazon Prime Air prepares drone delivery launch in Australia\" may be out of date: newer story \"Meridian Police report four Amazon drone encounters to FAA\"",
    "ids": [
     "aff6a32292653",
-    "ab0966f162926"
+    "a845b2082e1ca"
    ],
    "fixed": false
   },
@@ -902,10 +922,10 @@
   {
    "sev": "high",
    "type": "superseded",
-   "msg": "\"Amazon weighs scrapping Queens, Bronx sites over NYC delivery bill\" may be out of date: newer story \"NYC Council passes Delivery Protection Act 41-8 on last-mile facilities\"",
+   "msg": "\"Amazon weighs scrapping Queens, Bronx sites over NYC delivery bill\" may be out of date: newer story \"NYC Council passes Delivery Protection Act covering Amazon delivery drivers\"",
    "ids": [
     "a8c1fe913b570",
-    "a501efbf4b493"
+    "a2e8f649bbf5e"
    ],
    "fixed": false
   }
