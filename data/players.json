@@ -5374,35 +5374,57 @@
    "id": "lero",
    "n": "Lero",
    "realm": "software",
-   "own": null,
+   "own": "private",
    "tk": null,
    "parent": null,
-   "hq": null,
+   "hq": "Los Angeles, CA, USA",
    "yr": null,
-   "s": "E-commerce shipping platform and workflow assistant",
-   "al": [],
+   "s": "Lero is a multi-carrier shipping platform and API. E-commerce brands, retailers and 3PLs use it to compare discounted small-parcel rates across USPS, UPS, FedEx and regional carriers, and to buy labels.",
+   "al": [
+    "Lero Shipping"
+   ],
    "src": "https://www.freightwaves.com/news/uniuni-on-brink-of-full-us-shutdown-christmas-parcel-deliveries-stranded",
    "auto": true,
-   "pending": true,
+   "pending": false,
    "added": "2026-12-16",
-   "story": "a324abb12d931"
+   "story": "a324abb12d931",
+   "site": "lero.ai",
+   "geo": [
+    -118.244,
+    34.052
+   ],
+   "srcs": [
+    "https://www.freightwaves.com/news/uniuni-on-brink-of-full-us-shutdown-christmas-parcel-deliveries-stranded",
+    "https://www.fulfill.com/partners/lero",
+    "https://ship.lero.ai/landing/"
+   ],
+   "enriched": "2026-12-22"
   },
   {
    "id": "shipscience",
    "n": "ShipScience",
-   "realm": "software",
-   "own": null,
+   "realm": "consultancy",
+   "own": "private",
    "tk": null,
    "parent": null,
    "hq": null,
    "yr": null,
-   "s": "Data platform that automates tracking and filing of loss and damage claims for retailers",
-   "al": [],
-   "src": "https://www.freightwaves.com/news/why-uniuni-shuts-down-the-15m-recovery-lesson",
+   "s": "ShipScience sells parcel data, invoice-audit and loss-and-damage claims-recovery software to U.S. enterprise shippers, and offers carrier-contract negotiation and network-strategy consulting.",
+   "al": [
+    "ShipScience LLC"
+   ],
+   "src": "https://www.shipscience.com/",
    "auto": true,
-   "pending": true,
+   "pending": false,
    "added": "2026-12-21",
-   "story": "aaa4f9c8a158b"
+   "story": "aaa4f9c8a158b",
+   "site": "shipscience.com",
+   "srcs": [
+    "https://www.shipscience.com/",
+    "https://www.shipscience.com/professional-services/",
+    "https://www.shipscience.com/about/"
+   ],
+   "enriched": "2026-12-22"
   }
  ],
  "edges": [
@@ -9203,6 +9225,24 @@
    "t": "UniUni is Shein's largest last-mile partner in North America",
    "url": "https://www.freightwaves.com/news/uniuni-on-brink-of-full-us-shutdown-christmas-parcel-deliveries-stranded",
    "story": "a324abb12d931"
+  },
+  {
+   "a": "lero",
+   "b": "uniuni",
+   "k": "partner",
+   "y": "2025",
+   "t": "Lero shipped client parcels via UniUni; the clients' packages are stranded in UniUni's network",
+   "url": "https://www.freightwaves.com/news/uniuni-on-brink-of-full-us-shutdown-christmas-parcel-deliveries-stranded",
+   "story": "a324abb12d931"
+  },
+  {
+   "a": "lero",
+   "b": "shiphero",
+   "k": "partner",
+   "y": null,
+   "t": "Lero integrates with the ShipHero warehouse management system",
+   "url": "https://slashdot.org/software/p/Amazon-Shipping/alternatives",
+   "story": "a324abb12d931"
   }
  ],
  "moves": [
@@ -9731,7 +9771,9 @@
   "metrospeedy": "2026-12-19",
   "orangeconnex": "2026-12-20",
   "kodiakai": "2026-12-21",
-  "cartken": "2026-12-21"
+  "cartken": "2026-12-21",
+  "lero": "2026-12-22",
+  "shipscience": "2026-12-22"
  },
  "facts": {
   "ups": {
