@@ -258,6 +258,60 @@
   "unconf": true
  },
  {
+  "id": "w3dca7cf8e3d3",
+  "date": "2026-12-22",
+  "c": [
+   "UPS"
+  ],
+  "title": "UPS raises Additional Handling minimum billable weight from 40 to 50 lb",
+  "sum": "The 2026 UPS Small Business Rate Guide now says Additional Handling packages determined by Length plus Girth, Length, Width or Cubic Size are billed at a minimum of 50 pounds, up from 40 pounds. Packages determined by Weight or Packaging/other still have no Additional Handling minimum billable weight. No effective date is stated.",
+  "plain": "Shippers sending oversize packages that trigger Additional Handling on size, and that weigh under 50 lb, are billed as if they weigh 10 lb more than before. The dollar effect depends on the per-pound rate for each package's zone and service. UPS Ground with Freight Pricing packages stay exempt.",
+  "imp": "up",
+  "lvl": 2,
+  "cat": "Guide changes",
+  "act": "2026-12-21",
+  "inferred": null,
+  "detected": "2026-12-22",
+  "changes": [
+   {
+    "what": "Minimum billable weight for size-based Additional Handling packages (Length plus Girth, Length, Width, Cubic Size)",
+    "before": "40 pounds",
+    "after": "50 pounds",
+    "effective": null,
+    "who": "Packages that incur Additional Handling because of length plus girth, length, width or cubic size, excluding UPS Ground with Freight Pricing",
+    "impact": "+10 lb minimum billable weight per affected package (40 lb -> 50 lb)"
+   }
+  ],
+  "verdict": "rule change",
+  "unknowns": [
+   "Effective date of the new minimum billable weight is not stated",
+   "Dollar impact per package cannot be calculated because the Additional Handling per-pound charge is not shown in the changed sections",
+   "Whether UPS Small Business Rates customers are treated differently for Additional Handling is not stated in the guide"
+  ],
+  "dates": [],
+  "kind": "Alert",
+  "exclusive": true,
+  "src": "UPS",
+  "url": "https://assets.ups.com/adobe/assets/urn:aaid:aem:bbf2553c-15e5-4b2d-abcd-b7445b13daa0/original/as/small-business-rate-guide-us-en.pdf",
+  "srcs": [
+   {
+    "src": "UPS: 2026 UPS Small Business Rate Guide",
+    "url": "https://assets.ups.com/adobe/assets/urn:aaid:aem:bbf2553c-15e5-4b2d-abcd-b7445b13daa0/original/as/small-business-rate-guide-us-en.pdf"
+   }
+  ],
+  "auto": true,
+  "audit": {
+   "verdicts": "rule change",
+   "dropped": 0,
+   "compared": [
+    {
+     "new": "https://assets.ups.com/adobe/assets/urn:aaid:aem:bbf2553c-15e5-4b2d-abcd-b7445b13daa0/original/as/small-business-rate-guide-us-en.pdf",
+     "old": "https://assets.ups.com/adobe/assets/urn:aaid:aem:bbf2553c-15e5-4b2d-abcd-b7445b13daa0/original/as/small-business-rate-guide-us-en.pdf (previous version)"
+    }
+   ]
+  }
+ },
+ {
   "id": "a1266b89baf60",
   "date": "2026-12-21",
   "c": [
@@ -14128,52 +14182,6 @@
     "what": "Peak-day volumes expected to more than double an average day; some markets up to 30% above 2025's busiest day."
    }
   ]
- },
- {
-  "id": "af998d0a2323f",
-  "date": "2026-12-01",
-  "c": [
-   "Regional"
-  ],
-  "cat": "3PL & fulfillment",
-  "kind": "News",
-  "title": "Cart.com launches multi-carrier parcel service at fixed annual rate",
-  "sum": "Cart.com has launched a parcel shipping service that links customers to multiple carriers at a fixed annual rate, Retail Brew reported. Adam Folk, the company's senior director of transportation, said the aim is a clearer, more predictable measure of transportation costs.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "Cart.com customers can ship parcels across several carriers at a fixed annual rate. The sources give no rate level, price or start date.",
-  "why": "A major 3PL is offering retail customers a fixed annual shipping rate across national, regional and gig carriers, as shipping costs rise this holiday season.",
-  "score": 5,
-  "tie": null,
-  "act": null,
-  "dates": [],
-  "added": "2026-12-18T10:39:00Z",
-  "src": "Retail Brew",
-  "url": "https://www.retailbrew.com/stories/cart-com-launches-parcel-shipping-service-at-a-fixed-annual-rate",
-  "srcs": [
-   {
-    "src": "Retail Brew",
-    "url": "https://www.retailbrew.com/stories/cart-com-launches-parcel-shipping-service-at-a-fixed-annual-rate"
-   },
-   {
-    "src": "Wisevoter",
-    "url": "https://wisevoter.com/world/us/2026/12/11/cart-com-launches-cart-parcel-shipping"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-12-01",
-  "syn": "Cart.com, a third-party logistics provider, has launched a parcel shipping service that connects customers to multiple carriers at a fixed annual rate, Retail Brew reported. Adam Folk, the company's senior director of transportation, said the goal is predictable transportation costs and margins. He said the company's scale, relationship management and technology let it pivot quickly between carriers, using a portfolio of national, regional and gig economy carriers. Retail Brew said carriers may cut back volumes for some customers that spread shipments across carriers.",
-  "aff": [
-   {
-    "who": "Cart.com customers",
-    "what": "Can ship parcels via multiple carriers at a fixed annual rate, aimed at making transportation costs more predictable."
-   },
-   {
-    "who": "Brands using multiple carriers",
-    "what": "ePost Global's Kelly Martinez said some carriers may limit volumes for customers that are not among their main accounts."
-   }
-  ],
-  "exclusive": true
  },
  {
   "id": "af090eea140b1",
