@@ -1,5 +1,59 @@
 [
  {
+  "status": "same as published",
+  "story": {
+   "id": "w44c47f91f554",
+   "date": "2026-12-22",
+   "c": [
+    "UPS"
+   ],
+   "title": "UPS raises Additional Handling minimum billable weight from 40 to 50 pounds",
+   "sum": "In the Small Business Rates guide, the minimum billable weight for Additional Handling packages determined by Length plus Girth, Length, Width or Cubic Size rises from 40 pounds to 50 pounds (+10 pounds). Packages flagged for Weight or Packaging/other still have no minimum billable weight. No effective date is stated. The rate tables show only spacing changes.",
+   "plain": "Shippers sending lightweight oversized packages (by length, length plus girth, width or cubic size) are treated as at least 50 pounds instead of 40 when Additional Handling applies. Any weight-based charges on those packages would rise; the size depends on the applicable rate.",
+   "imp": "up",
+   "lvl": 2,
+   "cat": "Fees & rules",
+   "act": "2026-12-21",
+   "inferred": null,
+   "detected": "2026-12-22",
+   "changes": [
+    {
+     "what": "Additional Handling minimum billable weight for Length plus Girth, Length, Width or Cubic Size packages",
+     "before": "40 pounds",
+     "after": "50 pounds",
+     "effective": null,
+     "who": "Packages flagged Additional Handling for length plus girth, length, width or cubic size, except UPS Ground with Freight Pricing packages; applies per package, domestic and international",
+     "impact": "+10 pounds of minimum billable weight per affected package (40 -> 50 lb)"
+    }
+   ],
+   "verdict": "rule change",
+   "unknowns": [
+    "Effective date of the change is not stated",
+    "Whether and how the higher minimum billable weight changes the amount billed for Small Business Rates accounts depends on the Additional Handling rate, which is not shown here",
+    "Spacing-only edits to the export and import rate tables appear to leave the listed prices unchanged"
+   ],
+   "dates": [],
+   "kind": "Alert",
+   "src": "UPS Small Business Rates guide (spotted by Parcel Pigeon)",
+   "url": "https://assets.ups.com/adobe/assets/urn:aaid:aem:bbf2553c-15e5-4b2d-abcd-b7445b13daa0/original/as/small-business-rate-guide-us-en.pdf",
+   "srcs": [
+    {
+     "src": "UPS Small Business Rates guide",
+     "url": "https://assets.ups.com/adobe/assets/urn:aaid:aem:bbf2553c-15e5-4b2d-abcd-b7445b13daa0/original/as/small-business-rate-guide-us-en.pdf"
+    }
+   ],
+   "auto": true,
+   "audit": {
+    "verdicts": "rule change",
+    "dropped": 0,
+    "compared": []
+   },
+   "exclusive": true,
+   "primary": true
+  },
+  "twin": "w3dca7cf8e3d3"
+ },
+ {
   "status": "asked",
   "issue": "https://github.com/wmaready/parcel-pigeon/issues/433",
   "story": {

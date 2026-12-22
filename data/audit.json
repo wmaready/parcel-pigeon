@@ -1,7 +1,16 @@
 {
- "run": "2026-12-22T21:20Z",
+ "run": "2026-12-22T22:20Z",
  "clock_add": [],
- "clock_link": [],
+ "clock_link": [
+  {
+   "clock": "e11",
+   "story": "w4bed65876fcb"
+  },
+  {
+   "clock": "xw07d5b40ed9b60",
+   "story": "w9d3186eab52d"
+  }
+ ],
  "clock_unlink": [],
  "link_cursor": 492,
  "doc_cursor": 66,
@@ -189,6 +198,24 @@
    "fixed": false
   },
   {
+   "sev": "med",
+   "type": "date-not-on-clock",
+   "msg": "Linked \"USPS re-posts proposed January 2027 price files and adds draft postage statements\" to rate clock entry 2027-01-15 \"Peak surcharges end at every major carrier; USPS holiday prices end\"",
+   "ids": [
+    "w4bed65876fcb"
+   ],
+   "fixed": true
+  },
+  {
+   "sev": "med",
+   "type": "date-not-on-clock",
+   "msg": "Linked \"UPS raises Additional Handling minimum billable weight from 40 to 50 lb in Retail Guide\" to rate clock entry 2026-12-21 \"UPS: Effective date of the 2027 UPS Tariff/Terms and Conditions of Service (United States)\"",
+   "ids": [
+    "w9d3186eab52d"
+   ],
+   "fixed": true
+  },
+  {
    "sev": "high",
    "type": "no-primary",
    "msg": "No carrier source for a price story; figures rest on press reports: \"FedEx reclassifies 239 ZIP codes into higher delivery area tiers and adds EU inbound fee\"",
@@ -318,16 +345,6 @@
    "ids": [
     "a3543e6ae5803",
     "a60be548d67b6"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"FedEx orders 16 Boeing 777 freighters to replace MD-11s\" and \"FedEx to acquire 16 Boeing 777F freighters as MD-11 exits\"",
-   "ids": [
-    "a8d87d32b355f",
-    "a9148100096c6"
    ],
    "fixed": false
   },
@@ -528,6 +545,16 @@
    "ids": [
     "w310d6a6beaf6",
     "w82302ffb6516"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"UPS raises Additional Handling minimum billable weight from 40 to 50 lbs\" and \"UPS raises Additional Handling minimum billable weight from 40 to 50 lb in Retail Guide\"",
+   "ids": [
+    "w0ec6bc972b67",
+    "w9d3186eab52d"
    ],
    "fixed": false
   },
@@ -710,16 +737,6 @@
   {
    "sev": "med",
    "type": "duplicate",
-   "msg": "Possible duplicate stories: \"FedEx orders 16 Boeing 777 freighters to replace MD-11s\" and \"FedEx to acquire 16 Boeing 777F freighters as MD-11 exits\"",
-   "ids": [
-    "a8d87d32b355f",
-    "a9148100096c6"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
    "msg": "Possible duplicate stories: \"Senators urge Justice Department to review DoorDash-Instacart deal\" and \"Blumenthal urges DOJ to scrutinize DoorDash-Instacart deal\"",
    "ids": [
     "a0ed991f07a74",
@@ -914,6 +931,16 @@
    "ids": [
     "w310d6a6beaf6",
     "w82302ffb6516"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"UPS raises Additional Handling minimum billable weight from 40 to 50 lbs\" and \"UPS raises Additional Handling minimum billable weight from 40 to 50 lb in Retail Guide\"",
+   "ids": [
+    "w0ec6bc972b67",
+    "w9d3186eab52d"
    ],
    "fixed": false
   },

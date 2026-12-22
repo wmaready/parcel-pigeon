@@ -258,14 +258,14 @@
   "unconf": true
  },
  {
-  "id": "w3dca7cf8e3d3",
+  "id": "w0ec6bc972b67",
   "date": "2026-12-22",
   "c": [
    "UPS"
   ],
-  "title": "UPS raises Additional Handling minimum billable weight from 40 to 50 lb",
-  "sum": "The 2026 UPS Small Business Rate Guide now says Additional Handling packages determined by Length plus Girth, Length, Width or Cubic Size are billed at a minimum of 50 pounds, up from 40 pounds. Packages determined by Weight or Packaging/other still have no Additional Handling minimum billable weight. No effective date is stated.",
-  "plain": "Shippers sending oversize packages that trigger Additional Handling on size, and that weigh under 50 lb, are billed as if they weigh 10 lb more than before. The dollar effect depends on the per-pound rate for each package's zone and service. UPS Ground with Freight Pricing packages stay exempt.",
+  "title": "UPS raises Additional Handling minimum billable weight from 40 to 50 lbs",
+  "sum": "UPS's rate page now says Additional Handling packages determined by Length plus Girth, Length, Width or Cubic Size have a minimum billable weight of 50 pounds, up from 40 pounds. Packages determined by Weight or Packaging/other still have no minimum billable weight. No effective date is stated. The rate tables show only spacing changes, with no changed figures.",
+  "plain": "Shippers sending oversize packages (by length, length plus girth, width or cube) under 50 lbs are now billed as if they weigh 50 lbs for the Additional Handling charge, 10 lbs more than before. The dollar impact depends on each shipper's rates and is not stated.",
   "imp": "up",
   "lvl": 2,
   "cat": "Guide changes",
@@ -274,26 +274,30 @@
   "detected": "2026-12-22",
   "changes": [
    {
-    "what": "Minimum billable weight for size-based Additional Handling packages (Length plus Girth, Length, Width, Cubic Size)",
+    "what": "Additional Handling minimum billable weight for packages determined by Length plus Girth, Length, Width or Cubic Size",
     "before": "40 pounds",
     "after": "50 pounds",
     "effective": null,
-    "who": "Packages that incur Additional Handling because of length plus girth, length, width or cubic size, excluding UPS Ground with Freight Pricing",
-    "impact": "+10 lb minimum billable weight per affected package (40 lb -> 50 lb)"
+    "who": "Packages assessed Additional Handling for length plus girth, length, width or cubic size (excluding UPS Ground with Freight Pricing)",
+    "impact": "40 lbs -> 50 lbs, +10 lbs minimum billable weight per affected package"
    }
   ],
   "verdict": "rule change",
   "unknowns": [
-   "Effective date of the new minimum billable weight is not stated",
-   "Dollar impact per package cannot be calculated because the Additional Handling per-pound charge is not shown in the changed sections",
-   "Whether UPS Small Business Rates customers are treated differently for Additional Handling is not stated in the guide"
+   "Effective date of the change is not stated",
+   "Whether and how the higher minimum billable weight applies to UPS Small Business Rates, which are described as inclusive of Delivery Area Surcharge, Fuel Surcharge and other value-added services, is not stated",
+   "Additional Handling charge amounts are not shown in the changed sections, so the dollar effect cannot be confirmed"
   ],
   "dates": [],
   "kind": "Alert",
   "exclusive": true,
   "src": "UPS",
-  "url": "https://assets.ups.com/adobe/assets/urn:aaid:aem:bbf2553c-15e5-4b2d-abcd-b7445b13daa0/original/as/small-business-rate-guide-us-en.pdf",
+  "url": "https://www.ups.com/us/en/shipping/zones-and-rates/small-business-rates",
   "srcs": [
+   {
+    "src": "UPS: UPS Small Business Rates page",
+    "url": "https://www.ups.com/us/en/shipping/zones-and-rates/small-business-rates"
+   },
    {
     "src": "UPS: 2026 UPS Small Business Rate Guide",
     "url": "https://assets.ups.com/adobe/assets/urn:aaid:aem:bbf2553c-15e5-4b2d-abcd-b7445b13daa0/original/as/small-business-rate-guide-us-en.pdf"
@@ -305,8 +309,156 @@
    "dropped": 0,
    "compared": [
     {
-     "new": "https://assets.ups.com/adobe/assets/urn:aaid:aem:bbf2553c-15e5-4b2d-abcd-b7445b13daa0/original/as/small-business-rate-guide-us-en.pdf",
-     "old": "https://assets.ups.com/adobe/assets/urn:aaid:aem:bbf2553c-15e5-4b2d-abcd-b7445b13daa0/original/as/small-business-rate-guide-us-en.pdf (previous version)"
+     "new": "https://www.ups.com/us/en/shipping/zones-and-rates/small-business-rates",
+     "old": "https://www.ups.com/us/en/shipping/zones-and-rates/small-business-rates (previous version)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w4bed65876fcb",
+  "date": "2026-12-22",
+  "c": [
+   "USPS"
+  ],
+  "title": "USPS re-posts proposed January 2027 price files and adds draft postage statements",
+  "sum": "USPS re-issued its proposed January 2027 price files (Excel and CSV), the SKU price files, the SKU Delta Report and the postage statement redlines. Each now shows a 12/22/2026 revision date, up from 11/12/2026 for the price files and 12/04/2026 for the SKU files and redlines. USPS also added a new 'January 2027 Draft Postage Statements' file. All of these are still marked Proposed.",
+  "plain": "Shippers and software vendors that loaded the earlier proposed January 2027 prices may be working from outdated files. How much any price moved cannot be seen from the listing alone.",
+  "imp": "watch",
+  "lvl": 2,
+  "cat": "Pricing & GRI",
+  "act": "2027-01-17",
+  "inferred": null,
+  "detected": "2026-12-22",
+  "changes": [
+   {
+    "what": "January 2027 Price File (Excel and CSV) and Price Files Change Log re-issued",
+    "before": "Revised 11/12/2026, Proposed",
+    "after": "Revised 12/22/2026, Proposed",
+    "effective": null,
+    "who": "Shippers and rate-loading teams using the proposed January 2027 prices",
+    "impact": "Revision date moved 40 days later (11/12/2026 -> 12/22/2026); price changes not itemized in the listing"
+   },
+   {
+    "what": "January 2027 SKU Price Files (Excel and Pipe-Delimited) re-issued",
+    "before": "Revised 12/04/2026, Proposed",
+    "after": "Revised 12/22/2026, Proposed",
+    "effective": null,
+    "who": "Shippers and vendors that load SKU-level price data",
+    "impact": "Revision date moved from 12/04/2026 to 12/22/2026"
+   },
+   {
+    "what": "January 2027 SKU Delta Report re-issued",
+    "before": "Revised 12/04/2026, Proposed",
+    "after": "Revised 12/22/2026, Proposed",
+    "effective": null,
+    "who": "Shippers comparing SKU changes between current and proposed prices",
+    "impact": "Revision date moved from 12/04/2026 to 12/22/2026"
+   },
+   {
+    "what": "January 2027 Postage Statements Redlines and Change Log re-issued",
+    "before": "Revised 12/04/2026",
+    "after": "Revised 12/22/2026",
+    "effective": null,
+    "who": "Commercial mailers and shippers who use USPS postage statements",
+    "impact": "Revision date moved from 12/04/2026 to 12/22/2026"
+   },
+   {
+    "what": "New 'January 2027 Draft Postage Statements' file added",
+    "before": null,
+    "after": "Listed as Proposed, revised 12/22/2026",
+    "effective": null,
+    "who": "Commercial mailers and shippers who use USPS postage statements",
+    "impact": null
+   }
+  ],
+  "verdict": "new document",
+  "unknowns": [
+   "Which specific prices changed in the re-issued price files is not shown in the listing",
+   "Effective date of the January 2027 prices is not stated in the listing",
+   "Older version not on file"
+  ],
+  "dates": [],
+  "kind": "Alert",
+  "src": "USPS Price change center (spotted by Parcel Pigeon)",
+  "url": "https://pe.usps.com/PriceChange/Index",
+  "srcs": [
+   {
+    "src": "USPS Price change center",
+    "url": "https://pe.usps.com/PriceChange/Index"
+   }
+  ],
+  "auto": true,
+  "audit": {
+   "verdicts": "new document",
+   "dropped": 0,
+   "compared": []
+  },
+  "exclusive": true,
+  "primary": true
+ },
+ {
+  "id": "w9d3186eab52d",
+  "date": "2026-12-22",
+  "c": [
+   "UPS"
+  ],
+  "title": "UPS raises Additional Handling minimum billable weight from 40 to 50 lb in Retail Guide",
+  "sum": "The UPS Retail Rate and Service Guide now sets the minimum billable weight at 50 pounds, up from 40 pounds, for Additional Handling packages determined by Length plus Girth, Length, Width or Cubic Size. Packages flagged by Weight or Packaging/other still have no minimum billable weight, and Ground with Freight Pricing remains excepted. No effective date is stated in the changed text. The carrier's page doesn't state an effective date. This change was first seen on the carrier's own site on 2026-12-22, so it is treated as in effect from then.",
+  "plain": "Shippers of oversized or long packages in the retail rate guide that are under 50 lb will be billed as if they weigh 50 lb, a 10 lb increase in the minimum billed weight versus before. The dollar impact depends on the rate for the service and zone, which is not shown in the changed text.",
+  "imp": "up",
+  "lvl": 2,
+  "cat": "Guide changes",
+  "act": "2026-12-22",
+  "inferred": true,
+  "detected": "2026-12-22",
+  "changes": [
+   {
+    "what": "Additional Handling minimum billable weight for Length plus Girth, Length, Width or Cubic Size packages",
+    "before": "40 pounds",
+    "after": "50 pounds",
+    "effective": null,
+    "who": "Packages (excluding UPS Ground with Freight Pricing) flagged for Additional Handling due to length plus girth, length, width or cubic size",
+    "impact": "+10 pounds minimum billable weight per affected package (40 lb -> 50 lb)"
+   }
+  ],
+  "verdict": "rule change",
+  "unknowns": [
+   "Effective date of the new minimum billable weight is not stated",
+   "Whether the same change applies to other UPS rate guides (e.g., daily rates or other service guides) is not confirmed",
+   "The document revision code changed (R6_V1_121826 to R7_V1_122226), but other revision changes were not shown"
+  ],
+  "dates": [],
+  "kind": "Alert",
+  "exclusive": true,
+  "src": "UPS",
+  "url": "https://assets.ups.com/adobe/assets/urn:aaid:aem:47caed8a-c6fe-41e9-b98f-63f89d3d3f6c/original/as/retail-rates-us-en.pdf",
+  "srcs": [
+   {
+    "src": "UPS: 2026 UPS Retail Rate and Service Guide",
+    "url": "https://assets.ups.com/adobe/assets/urn:aaid:aem:47caed8a-c6fe-41e9-b98f-63f89d3d3f6c/original/as/retail-rates-us-en.pdf"
+   },
+   {
+    "src": "UPS: UPS Daily Rates and Zone Charts page",
+    "url": "https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates/daily-rates"
+   },
+   {
+    "src": "UPS: 2026 UPS Daily Rate and Service Guide (PDF)",
+    "url": "https://assets.ups.com/adobe/assets/urn:aaid:aem:356d938a-4f0a-4c71-b50e-bdd890f50b47/original/as/daily-rates-us-en.pdf"
+   },
+   {
+    "src": "UPS: UPS Retail Rates page",
+    "url": "https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates/retail-rates"
+   }
+  ],
+  "auto": true,
+  "audit": {
+   "verdicts": "rule change",
+   "dropped": 0,
+   "compared": [
+    {
+     "new": "https://assets.ups.com/adobe/assets/urn:aaid:aem:47caed8a-c6fe-41e9-b98f-63f89d3d3f6c/original/as/retail-rates-us-en.pdf",
+     "old": "https://assets.ups.com/adobe/assets/urn:aaid:aem:47caed8a-c6fe-41e9-b98f-63f89d3d3f6c/original/as/retail-rates-us-en.pdf (previous version)"
     }
    ]
   }
@@ -14067,121 +14219,6 @@
   "exclusive": true,
   "tried": "2026-12-08",
   "unconf": true
- },
- {
-  "id": "a8d87d32b355f",
-  "date": "2026-12-01",
-  "c": [
-   "FedEx"
-  ],
-  "cat": "Network & operations",
-  "kind": "News",
-  "title": "FedEx orders 16 Boeing 777 freighters to replace MD-11s",
-  "sum": "FedEx said on Dec. 1 it has agreed to buy 16 Boeing freighters: eight current-model 777Fs and eight 777-8Fs, over the next seven years. The 777Fs are due through 2029 and the 777-8Fs between 2032 and 2034. FedEx said the order fits its plan to retire its MD-11 fleet by 2032.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "No change to rates or service is stated in the sources. The order covers aircraft deliveries through 2029 and from 2032 to 2034.",
-  "why": "The order sets the replacement path for FedEx's MD-11 freighters by 2032, a type it has already cut by more than 40 aircraft in four years.",
-  "score": 6,
-  "tie": "In March 2025, FedEx extended the retirement deadline for its full MD-11 fleet from 2028 to 2032, according to the sources.",
-  "act": null,
-  "dates": [],
-  "added": "2026-12-05T02:45:02Z",
-  "src": "Reuters",
-  "url": "https://www.reuters.com/business/aerospace-defense/fedex-orders-16-boeing-cargo-jets-ahead-md-11-retirement-2026-12-01/",
-  "srcs": [
-   {
-    "src": "Reuters",
-    "url": "https://www.reuters.com/business/aerospace-defense/fedex-orders-16-boeing-cargo-jets-ahead-md-11-retirement-2026-12-01/"
-   },
-   {
-    "src": "Bloomberg.com",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-01/fedex-to-buy-16-boeing-cargo-jets-to-replace-aging-md-11-fleet"
-   },
-   {
-    "src": "FreightWaves",
-    "url": "https://www.freightwaves.com/news/fedex-orders-16-large-777-freighter-aircraft-from-boeing"
-   },
-   {
-    "src": "Air Cargo Week",
-    "url": "https://aircargoweek.com/fedex-orders-16-boeing-freighters-as-md-11s-begin-retirement-phase/"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-12-01",
-  "syn": "FedEx announced on Dec. 1 an agreement with Boeing to buy 16 freighters: eight current-model 777Fs and eight 777-8Fs, over the next seven years. FreightWaves reported FedEx as the first integrated express carrier to commit to a next-generation widebody freighter and the first U.S. operator to acquire the 777-8. FedEx said the order supports its plan to replace its MD-11 fleet by 2032, and that aircraft spending will not exceed $1 billion per year through 2029. Air Cargo Week reported the order is in addition to nine Boeing cargo aircraft already on order.",
-  "aff": [
-   {
-    "who": "FedEx MD-11 fleet",
-    "what": "Full retirement planned by 2032; FedEx has retired more than 40 MD-11s over the past four years."
-   },
-   {
-    "who": "FedEx aircraft deliveries",
-    "what": "Eight 777Fs through 2029; eight 777-8Fs between 2032 and 2034."
-   },
-   {
-    "who": "FedEx capital spending",
-    "what": "Aircraft spending not to exceed $1 billion per year through 2029, per FedEx."
-   },
-   {
-    "who": "Shippers",
-    "what": "No change to rates or service is stated in the sources."
-   }
-  ],
-  "edge": true
- },
- {
-  "id": "a8f0b3673428c",
-  "date": "2026-12-01",
-  "c": [
-   "DHL"
-  ],
-  "cat": "Peak season",
-  "kind": "News",
-  "title": "DHL Express handles 10.2 million shipments in Black Week, 23% above normal",
-  "sum": "DHL Express processed more than 10.2 million shipments in calendar week 48 (Nov. 23-29), about 23% above a typical week, DHL said on Dec. 1. Post & Parcel Germany handled around 12.8 million parcels on Dec. 1, its highest daily volume of the year.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "No change to rates or service. DHL reported peak-season volumes on its networks.",
-  "why": "DHL's Black Week figures show peak-season demand on its express, e-commerce and German parcel networks, which carry cross-border and domestic volume.",
-  "score": 5,
-  "tie": null,
-  "act": null,
-  "dates": [],
-  "added": "2026-12-05T13:30:43Z",
-  "src": "DC Velocity",
-  "url": "https://www.dcvelocity.com/transportation/trucking/parcel-postal-carriers/dhl-express-says-global-shipment-volumes-jumped-23-during-black-week",
-  "srcs": [
-   {
-    "src": "DC Velocity",
-    "url": "https://www.dcvelocity.com/transportation/trucking/parcel-postal-carriers/dhl-express-says-global-shipment-volumes-jumped-23-during-black-week"
-   },
-   {
-    "src": "The STAT Trade Times",
-    "url": "https://www.stattimes.com/air-cargo/dhl-networks-handle-record-volumes-during-black-week-2026-12858717"
-   },
-   {
-    "src": "Supply Chain Digital",
-    "url": "https://supplychaindigital.com/global-freight-trade/articles/black-week-2026-dhl-explores-ai-and-ecommerce-impact"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-12-01",
-  "syn": "DHL Express processed more than 10.2 million shipments worldwide during \"Black Week,\" calendar week 48 (Nov. 23-29), about 23% above a typical week, the company said. Post & Parcel Germany processed around 12.8 million parcels on Dec. 1, its highest daily volume of the year, against an average of around 7.5 million. DHL eCommerce expects volumes to more than double an average day across its European network.",
-  "aff": [
-   {
-    "who": "DHL Express shippers",
-    "what": "10.2 million shipments handled in Black Week, about 23% above a typical week."
-   },
-   {
-    "who": "Germany parcel network",
-    "what": "12.8 million parcels on Dec. 1 against a daily average of around 7.5 million."
-   },
-   {
-    "who": "DHL eCommerce European network",
-    "what": "Peak-day volumes expected to more than double an average day; some markets up to 30% above 2025's busiest day."
-   }
-  ]
  },
  {
   "id": "af090eea140b1",
