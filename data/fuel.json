@@ -16257,15 +16257,12 @@
   "UPS": "2026-12-14",
   "FedEx": "2026-12-21"
  },
- "updated": "2026-12-22T02:18Z",
+ "updated": "2026-12-22T11:40Z",
  "health": {
   "UPS": {
-   "ok": false,
-   "via": "page",
-   "why": "could not render the page: Page.goto: Download is starting",
-   "at": "2026-12-22T11:09Z",
-   "last_ok": "2026-12-22T02:18Z",
-   "latest": null
+   "ok": true,
+   "at": "2026-12-22T11:40Z",
+   "last_ok": "2026-12-22T11:40Z"
   },
   "FedEx": {
    "ok": true,
@@ -16276,8 +16273,8 @@
   },
   "diesel": {
    "ok": true,
-   "at": "2026-12-22T02:18Z",
-   "last_ok": "2026-12-22T02:18Z",
+   "at": "2026-12-22T11:40Z",
+   "last_ok": "2026-12-22T11:40Z",
    "latest": "2026-12-14"
   }
  },

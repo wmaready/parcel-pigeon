@@ -103,6 +103,57 @@
   "exclusive": true
  },
  {
+  "id": "ab8f5191128b0",
+  "date": "2026-12-22",
+  "c": [
+   "Industry"
+  ],
+  "cat": "Regulation & trade",
+  "kind": "Opinion",
+  "title": "Op-ed urges NYC to charge delivery vehicles by time on street",
+  "sum": "In an opinion piece published by Streetsblog New York City, the author of a 2021 report for the City Council argues for time-based, location-based charges on e-commerce delivery vehicles. The author says the charges could equal as little as 6 cents to as much as $2 per package, and that delivery trucks cause travel delays costing New Yorkers more than $500 million a year.",
+  "imp": "info",
+  "lvl": 1,
+  "plain": "No change to rates or service. This is an opinion proposal, not an adopted rule.",
+  "why": "The proposal would put time-based charges on delivery vehicles in New York City, with per-package equivalents of 6 cents to $2.",
+  "score": 4,
+  "tie": null,
+  "act": null,
+  "dates": [],
+  "added": "2026-12-22T11:44:44Z",
+  "src": "Streetsblog New York City",
+  "url": "https://nyc.streetsblog.org/2026/12/22/how-to-shrink-the-high-cost-of-fast-and-free-parcel-delivery",
+  "srcs": [
+   {
+    "src": "Streetsblog New York City",
+    "url": "https://nyc.streetsblog.org/2026/12/22/how-to-shrink-the-high-cost-of-fast-and-free-parcel-delivery"
+   }
+  ],
+  "auto": true,
+  "syn": "An opinion piece in Streetsblog New York City follows this month's passage of the Delivery Protection Act. Its author, who wrote a 2021 report for the City Council, argues that e-commerce delivery vehicles should pay time-based charges that vary by neighborhood. The author puts the delay cost of delivery trucks at more than $500 million a year in lost travel time and estimates the charges would raise around $250 million a year even if demand did not respond. The piece is the author's view, and no charge has been adopted.",
+  "aff": [
+   {
+    "who": "E-commerce delivery vehicles in NYC",
+    "what": "The author proposes charging half of estimated congestion costs, up to around $80 per peak hour in the congestion pricing zone."
+   },
+   {
+    "who": "Per-package cost",
+    "what": "The author estimates charges of as little as 6 cents per package overnight to as much as $2 at peak in the zone."
+   },
+   {
+    "who": "Outer areas",
+    "what": "The author proposes exempting outlying parts of Brooklyn, the Bronx and Queens, and all of Staten Island."
+   },
+   {
+    "who": "Amazon",
+    "what": "The author says Amazon might pass the charges to customers, and that more-affluent households would pay a disproportionate share."
+   }
+  ],
+  "exclusive": true,
+  "tried": "2026-12-22",
+  "unconf": true
+ },
+ {
   "id": "a1266b89baf60",
   "date": "2026-12-21",
   "c": [
@@ -154,6 +205,55 @@
    }
   ],
   "exclusive": true
+ },
+ {
+  "id": "a2e957b979df2",
+  "date": "2026-12-21",
+  "c": [
+   "USPS"
+  ],
+  "cat": "Network & operations",
+  "kind": "News",
+  "title": "USPS confirms cyber incident after group claims database theft",
+  "sum": "USPS said on Dec. 21 it is working to investigate, contain and remediate a cyber incident, after a group calling itself The Cabal claimed on Dec. 19 to have stolen USPS databases. A USPS spokesperson said there is no indication of a widespread attack and that systems remain operational through the holiday season.",
+  "imp": "watch",
+  "lvl": 1,
+  "plain": "No change to rates or service has been announced. USPS said its systems remain available and operational through the holiday season.",
+  "why": "USPS says its systems stay operational through the holiday season, but it has not said whether data was stolen; the group's claims are unverified.",
+  "score": 6,
+  "tie": null,
+  "act": null,
+  "dates": [],
+  "added": "2026-12-22T11:43:30Z",
+  "src": "Nacionale",
+  "url": "https://www.nacionale.com/en/articles/was-usps-hacked-postal-service-cyber-incident-the-cabal-postalone-is-my-package-affected",
+  "srcs": [
+   {
+    "src": "Nacionale",
+    "url": "https://www.nacionale.com/en/articles/was-usps-hacked-postal-service-cyber-incident-the-cabal-postalone-is-my-package-affected"
+   },
+   {
+    "src": "The Star",
+    "url": "https://www.thestar.com.my/tech/tech-news/2026/12/22/us-postal-service-tackles-cyber-incident-in-wake-of-hacking-group-claims"
+   }
+  ],
+  "auto": true,
+  "ann": "2026-12-21",
+  "syn": "USPS confirmed a cyber incident on Dec. 21, two days after a group calling itself The Cabal said on its website that it had stolen USPS databases. A USPS spokesperson said the agency moved to investigate, contain and remediate the activity and has no indication of a widespread attack. USPS did not say whether data was stolen. Reuters said it has not independently verified the group's claims, and the group did not post samples of the data.",
+  "aff": [
+   {
+    "who": "Mail and package service",
+    "what": "USPS said its systems remain available and operational through the holiday season; no schedule change announced."
+   },
+   {
+    "who": "Business mailers",
+    "what": "The Cabal claimed to have taken PostalOne business services program data; USPS has not confirmed this."
+   },
+   {
+    "who": "USPS employees and users",
+    "what": "The group claimed an employee directory and at least 5,700 plaintext passwords; unverified."
+   }
+  ]
  },
  {
   "id": "a8caaa26c6e72",
@@ -256,18 +356,18 @@
    "Regional"
   ],
   "cat": "Regional & alternative",
-  "kind": "Analysis",
-  "title": "ShipScience CEO says UniUni shutdown strands parcels, shippers reroute",
-  "sum": "Anthony Robinson, founder and CEO of ShipScience, said in a FreightWaves interview that most retailers rerouted volume quickly after UniUni's shutdown, while packages stuck in its network remain the main problem. He attributed the collapse to the economics of running a parcel carrier and peak volume costs. ShipScience data shows about 230,000 eligible loss or damage claims went unfiled over the past year and a half.",
-  "imp": "info",
+  "kind": "Opinion",
+  "title": "UniUni shutdown strands parcels as most shippers reroute, CEO says",
+  "sum": "Anthony Robinson, CEO of a parcel data platform, said in a FreightWaves interview that most retailers rerouted volume quickly after UniUni's shutdown. He said packages stuck in UniUni's network are the larger problem. He also cited an industry analysis of about 230,000 eligible loss or damage claims that went unfiled.",
+  "imp": "watch",
   "lvl": 1,
-  "plain": "Shippers that used UniUni have mostly moved volume to other carriers, per ShipScience's CEO. Parcels still in UniUni's network are being sorted out, and carriers generally allow about 60 days to file loss or damage claims.",
-  "why": "UniUni's shutdown left parcels stranded at peak, and ShipScience data points to unfiled claims worth an estimated $25 million to $30 million.",
+  "plain": "Shippers that used UniUni have mostly moved volume to other carriers, according to Robinson. Packages stranded in UniUni's network are still being sorted out with operations teams.",
+  "why": "Over one million parcels were reported stranded in UniUni's network, and loss and damage claims nearly double in November and December, per the interviewee.",
   "score": 5,
-  "tie": "The interview follows December 2026 reports that UniUni suspended US pickups and left retailers' parcels stranded.",
+  "tie": "UniUni suspended all US pickups on December 16, 2026, and Ridge's CEO said about 20,000 of its orders were stuck in UniUni warehouses.",
   "act": null,
   "dates": [],
-  "added": "2026-12-22T02:23:38Z",
+  "added": "2026-12-22T11:43:48Z",
   "src": "FreightWaves",
   "url": "https://www.freightwaves.com/news/why-uniuni-shuts-down-the-15m-recovery-lesson",
   "srcs": [
@@ -278,21 +378,25 @@
   ],
   "auto": true,
   "thread": "uniuni",
-  "upd": 13,
-  "new": "ShipScience's CEO said most retailers have rerouted volume via automated software, and that stranded parcels, not the carrier switch, are the main remaining problem.",
-  "syn": "Anthony Robinson, founder and CEO of ShipScience, said most retailers rerouted volume quickly after UniUni's shutdown using automated carrier-switching software. He said the lasting problem is packages stuck in UniUni's network. Robinson attributed the collapse to high capital needs, the difficulty of winning share from UPS and FedEx, and peak-volume costs. He also said ShipScience data shows about 230,000 eligible claims went unfiled over 18 months, worth an estimated $25 million to $30 million. This is his view as a vendor CEO.",
+  "upd": 14,
+  "new": "A claims-automation executive said most retailers rerouted volume quickly, while stranded packages remain the main problem and loss and damage claims run about 7-8 per 1,000 shipments in November and December.",
+  "syn": "Anthony Robinson, founder and CEO of a parcel data platform, said in a FreightWaves interview that UniUni's sudden shutdown has rippled through retailer networks heading into peak season. He said most shippers rerouted volume quickly using automated carrier-switching software, and that packages stuck in UniUni's network are the more lasting problem. He attributed the collapse to the economics of standing up a parcel carrier, including high capital needs, the difficulty of winning share from UPS and FedEx, and peak-volume costs. He also said an industry analysis found about 230,000 eligible loss or damage claims went unfiled over 18 months, worth an estimated $25 million to $30 million.",
   "aff": [
    {
-    "who": "Retailers with UniUni parcels",
-    "what": "Packages stuck in UniUni's network are being sorted out with operations, Robinson said."
+    "who": "Retailers using UniUni",
+    "what": "Most rerouted volume quickly with carrier-switching software; packages stuck in the network are still being sorted out."
    },
    {
-    "who": "Shippers using UniUni",
-    "what": "Most rerouted volume quickly via automated carrier-switching software, according to Robinson."
+    "who": "Shippers with eligible claims",
+    "what": "Carriers generally allow about 60 days to file a loss or damage claim, per Robinson."
    },
    {
-    "who": "Shippers filing claims",
-    "what": "Carriers generally allow about 60 days to file; claim rates rise from 4-5 to 7-8 per 1,000 in Nov-Dec."
+    "who": "Peak-season claim rates",
+    "what": "Loss and damage claims rise from 4 to 5 per 1,000 shipments in a typical month to 7 to 8 per 1,000 in November and December."
+   },
+   {
+    "who": "Unfiled claims",
+    "what": "An estimated $25 million to $30 million went uncollected on about 230,000 eligible shipments, based on a roughly $100 average claim."
    }
   ]
  },
@@ -342,6 +446,58 @@
   "exclusive": true
  },
  {
+  "id": "ac69b8a2721e7",
+  "date": "2026-12-21",
+  "c": [
+   "USPS"
+  ],
+  "cat": "Postal",
+  "kind": "News",
+  "title": "USPS reports nearly $800M controllable income gain in first two months of FY2027",
+  "sum": "USPS filed preliminary November 2026 financial results with the Postal Regulatory Commission. Combined with October, they show a nearly $800 million improvement in controllable income over the first two months of fiscal 2027. Postmaster General David Steiner said USPS expects the trend to continue through December.",
+  "imp": "info",
+  "lvl": 1,
+  "plain": "No change to rates or service. USPS said service scores improved in 2026 and it expects better peak-season performance than last year.",
+  "why": "USPS reports revenue growth and higher peak package volume, while its FY2026 net loss was $6.5 billion and it plans to seek legislative changes.",
+  "score": 6,
+  "tie": "In December 2026, USPS projections filed with the PRC in November showed a $7.8 billion net loss for fiscal 2027, as reported by Supply Chain Dive.",
+  "act": null,
+  "dates": [],
+  "added": "2026-12-22T11:43:00Z",
+  "src": "Post & Parcel",
+  "url": "https://postandparcel.info/163598/news/parcel/usps-generating-strong-operational-and-revenue-momentum/",
+  "srcs": [
+   {
+    "src": "Post & Parcel",
+    "url": "https://postandparcel.info/163598/news/parcel/usps-generating-strong-operational-and-revenue-momentum/"
+   },
+   {
+    "src": "USPS",
+    "url": "https://about.usps.com/newsroom/national-releases/2026/1221-usps-realizes-nearly-800-million-improvement-in-controllable-income-in-its-first-two-months-of-fiscal-2027.htm"
+   }
+  ],
+  "auto": true,
+  "ann": "2026-12-21",
+  "thread": "usps-finances",
+  "upd": 13,
+  "new": "Post & Parcel carries the Dec. 21 USPS update, adding Steiner's and Tulino's comments on peak volume and service and the FY2026 loss figures; no change to shipper rates or service.",
+  "syn": "USPS posted preliminary November 2026 results with the Postal Regulatory Commission. They show robust revenue growth and, with October, a nearly $800 million improvement in controllable income in the first two months of fiscal 2027. Steiner said December sales so far show strong growth and he expects the full quarter to improve. For fiscal 2026, USPS had a $2.4 billion controllable loss and a $6.5 billion net loss, which includes $4 billion of costs it says are outside management's control. USPS said it will give Congress a legislative package in early 2027 and release full first-quarter results in early February 2027.",
+  "aff": [
+   {
+    "who": "USPS finances",
+    "what": "Controllable income improved by nearly $800 million in the first two months of fiscal 2027, USPS said."
+   },
+   {
+    "who": "Package shippers",
+    "what": "USPS said package volume rose significantly this peak season and that service scores and visibility are improving."
+   },
+   {
+    "who": "FY2026 results",
+    "what": "Controllable loss of $2.4 billion and net loss of $6.5 billion, including $4 billion outside management's control."
+   }
+  ]
+ },
+ {
   "id": "ac7552da4ce71",
   "date": "2026-12-21",
   "c": [
@@ -383,55 +539,6 @@
   "exclusive": true,
   "tried": "2026-12-22",
   "unconf": true
- },
- {
-  "id": "afd73ab1fc661",
-  "date": "2026-12-21",
-  "c": [
-   "USPS"
-  ],
-  "cat": "Postal",
-  "kind": "News",
-  "title": "USPS reports nearly $800M controllable income gain in first two months of FY2027",
-  "sum": "USPS said on Dec. 21, 2026 that it filed preliminary November 2026 financial results with the Postal Regulatory Commission. Combined with October, they show a nearly $800 million improvement in controllable income in the first two months of fiscal 2027. USPS said it expects the gains to continue through December.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "No change to rates or service. USPS said package volume is up this peak season and that it is focused on service and visibility for shippers.",
-  "why": "The figures show how USPS, a major parcel carrier, is performing in peak season, and USPS plans to bring a legislative package to Congress in early 2027.",
-  "score": 6,
-  "tie": "In December 2026, USPS projections filed with the PRC in November showed a $7.8 billion FY2027 net loss, compared with $6.5 billion in FY2026.",
-  "act": null,
-  "dates": [],
-  "added": "2026-12-21T16:19:58Z",
-  "src": "USPS",
-  "url": "https://about.usps.com/newsroom/national-releases/2026/1221-usps-realizes-nearly-800-million-improvement-in-controllable-income-in-its-first-two-months-of-fiscal-2027.htm",
-  "srcs": [
-   {
-    "src": "USPS",
-    "url": "https://about.usps.com/newsroom/national-releases/2026/1221-usps-realizes-nearly-800-million-improvement-in-controllable-income-in-its-first-two-months-of-fiscal-2027.htm"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-12-21",
-  "thread": "usps-finances",
-  "upd": 12,
-  "new": "USPS reported nearly $800 million of controllable income improvement for October and November 2026 and said it expects further gains in December. It said package volume is up this peak season and no rate or service change was announced.",
-  "syn": "USPS said on Dec. 21, 2026 that preliminary November 2026 results, filed with the Postal Regulatory Commission, show revenue growth. Combined with October, controllable income improved by nearly $800 million in the first two months of fiscal 2027. For fiscal 2026, USPS reported a $2.4 billion controllable loss and a $6.5 billion net loss, including $4 billion in costs it said are outside management's control. Postmaster General David Steiner said USPS will give Congress a legislative package in early 2027, and full first-quarter results are due in early February 2027.",
-  "aff": [
-   {
-    "who": "USPS finances",
-    "what": "Controllable income improved by nearly $800 million in the first two months of fiscal 2027, USPS said."
-   },
-   {
-    "who": "Package shippers",
-    "what": "USPS said package volume rose significantly this peak season and that it is working to improve service and visibility."
-   },
-   {
-    "who": "Congress and postal policy",
-    "what": "USPS said it will send Congress a legislative package in early 2027 on the business model."
-   }
-  ],
-  "exclusive": true
  },
  {
   "id": "w07d5b40ed9b6",
@@ -2259,27 +2366,31 @@
   "exclusive": true
  },
  {
-  "id": "a2e8f649bbf5e",
+  "id": "a0f57121b1b55",
   "date": "2026-12-17",
   "c": [
    "Amazon"
   ],
   "cat": "Regulation & trade",
   "kind": "News",
-  "title": "NYC Council passes Delivery Protection Act covering Amazon delivery drivers",
-  "sum": "New York City's City Council voted 41-8 to pass the Delivery Protection Act, which sets rules for how large delivery companies manage drivers, Tech Brew reported. Once Mayor Zohran Mamdani signs it, Amazon would have to hire drivers directly, hand packages to established carriers, use gig workers through Flex, or keep contractors only if they operate with genuine independence. Most of the rules take effect at least a year from now.",
+  "title": "NYC Council passes Delivery Protection Act 41-8; Amazon contractors weigh impact",
+  "sum": "The New York City Council voted 41-8 on Thursday to pass the Delivery Protection Act, which sets licensing requirements for certain warehouse operators and tightens limits on their use of third-party delivery companies. Amazon said about 5,000 workers could lose jobs and that fees of up to $5 per order could follow. Amazon said it will back a legal challenge.",
   "imp": "watch",
   "lvl": 1,
-  "plain": "No change to rates or service yet, because the bill awaits the mayor's signature and most rules start at least a year from now. Amazon says the rules could mean slower, pricier deliveries in NYC.",
-  "why": "The bill could change how Amazon's contractor-based delivery model operates in NYC, with about 500,000 daily residential package deliveries cited.",
+  "plain": "The law's passage does not itself change rates or service for shippers. Amazon said it could add fees of up to $5 per order in the city and serve it from surrounding areas, and no effective date is stated in the sources.",
+  "why": "Amazon said the law could add fees of up to $5 per order in New York City; the Council cited a company-funded study estimating 15 cents per package.",
   "score": 5,
-  "tie": "In December 2026, an NLRB regional director was expected to issue a complaint against Amazon over subcontracted Skokie, Illinois drivers, according to emails obtained by Reuters.",
+  "tie": "Amazon said in December 2026 that revisions to the bill had not changed its plan to serve the city from surrounding areas if it passed.",
   "act": null,
   "dates": [],
-  "added": "2026-12-22T02:25:22Z",
-  "src": "About Amazon",
-  "url": "https://www.aboutamazon.com/news/company-news/amazon-zipline-drone-delivery-agreement",
+  "added": "2026-12-22T11:44:27Z",
+  "src": "Yahoo",
+  "url": "https://www.yahoo.com/news/politics/articles/nyc-mamdani-backed-amazon-delivery-182201115.html",
   "srcs": [
+   {
+    "src": "Yahoo",
+    "url": "https://www.yahoo.com/news/politics/articles/nyc-mamdani-backed-amazon-delivery-182201115.html"
+   },
    {
     "src": "About Amazon",
     "url": "https://www.aboutamazon.com/news/company-news/amazon-zipline-drone-delivery-agreement"
@@ -2295,28 +2406,25 @@
   ],
   "auto": true,
   "ann": "2026-12-17",
-  "thread": "amazon-teamsters-organizing",
-  "upd": 6,
-  "new": "The storyline moves from federal labor complaints to a local law: NYC passed rules on how Amazon manages delivery drivers, with most provisions starting in a year or more, and Amazon says they could slow or raise the cost of deliveries.",
-  "syn": "New York City's City Council voted 41-8 to pass the Delivery Protection Act, according to Tech Brew. The bill sets rules for how big delivery companies manage drivers and, once Mayor Zohran Mamdani signs it, would leave Amazon four options: hire drivers directly, hand packages to established carriers such as UPS and FedEx, use Flex gig workers, or keep contractors only if they operate with genuine independence. Amazon said the rules could add up to $5 per order and cost about 5,000 local jobs, and it wants the council to reopen the bill. Most rules start at least a year from now.",
+  "thread": "last-mile-facility-legislation",
+  "upd": 49,
+  "new": "The Council vote is complete at 41-8, and Amazon said it will support a legal challenge; contractor owners said they cannot say whether jobs are safe, while shipper fees remain Amazon's projection of up to $5 per order.",
+  "syn": "The New York City Council voted 41-8 on Thursday to pass the Delivery Protection Act, backed by Mayor Zohran Mamdani. It would impose licensing requirements on certain warehouse operators and tighten restrictions on their use of third-party delivery companies. Amazon says about 5,000 workers would lose their jobs, more than 40 small businesses could be lost and New Yorkers could face fees of up to $5 per order. The Council points to a company-funded study that estimated a cost increase of 15 cents per package in its most likely scenario, based on an earlier version of the bill. Amazon has pledged to back a legal challenge.",
   "aff": [
    {
-    "who": "Amazon NYC deliveries",
-    "what": "Amazon must choose among direct hires, established carriers, Flex gig workers or independent contractors."
+    "who": "Amazon delivery contractors in NYC",
+    "what": "About 40 small companies employing about 5,000 workers deliver Amazon packages citywide; owners said they cannot say whether jobs are safe."
    },
    {
-    "who": "Amazon's delivery contractors",
-    "what": "Amazon says its NYC drivers work across roughly 40 small businesses; routes and personnel say only for directly employed drivers."
+    "who": "Amazon customers in NYC",
+    "what": "Amazon said it would likely add fees of up to $5 per order; a company-funded study estimated 15 cents per package."
    },
    {
-    "who": "NYC shoppers",
-    "what": "Amazon says orders could cost up to $5 more per order and deliveries could be slower; supporters dispute the framing."
-   },
-   {
-    "who": "Timing",
-    "what": "Most rules do not take effect until at least a year from now."
+    "who": "Amazon",
+    "what": "Amazon said it expects small-business groups to challenge the law as unconstitutional and preempted by federal law, and it will support them."
    }
-  ]
+  ],
+  "exclusive": true
  },
  {
   "id": "a55e54695b7fd",
@@ -3790,7 +3898,7 @@
   ],
   "edge": true,
   "exclusive": true,
-  "tried": "2026-12-21",
+  "tried": "2026-12-22",
   "unconf": true
  },
  {
@@ -4021,7 +4129,7 @@
     "what": "Amazon said the bill puts more than 40 small businesses and more than 5,000 local jobs at risk."
    }
   ],
-  "tried": "2026-12-21",
+  "tried": "2026-12-22",
   "unconf": true
  },
  {
@@ -4601,7 +4709,7 @@
    }
   ],
   "exclusive": true,
-  "tried": "2026-12-21",
+  "tried": "2026-12-22",
   "unconf": true
  },
  {
@@ -4920,7 +5028,7 @@
    }
   ],
   "unconf": true,
-  "tried": "2026-12-21"
+  "tried": "2026-12-22"
  },
  {
   "id": "a402c8a7242dc",
@@ -14112,56 +14220,6 @@
   ],
   "exclusive": true,
   "tried": "2026-12-06"
- },
- {
-  "id": "abca677ac4202",
-  "date": "2026-11-30",
-  "c": [
-   "USPS"
-  ],
-  "cat": "Peak season",
-  "kind": "News",
-  "title": "USPS lists 2026 holiday ship-by dates, issues scam warning",
-  "sum": "The U.S. Postal Service said on Nov. 30, 2026 that it is ready to help businesses meet Cyber Monday demand, and listed ship-by dates for delivery by December 25. USPS Ground Advantage and First-Class Mail should ship by December 17, Priority Mail by December 18 and Priority Mail Express by December 19. The Postal Inspection Service also warned of scams that impersonate USPS.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "No change to USPS rates or fees. USPS recommends shipping Ground Advantage by December 17, Priority Mail by December 18 and Priority Mail Express by December 19 for delivery by December 25.",
-  "why": "The ship-by dates set the cutoffs for USPS Ground Advantage, First-Class, Priority Mail and Priority Mail Express parcels meant to arrive by December 25.",
-  "score": 4,
-  "tie": null,
-  "act": null,
-  "dates": [],
-  "added": "2026-12-05T03:14:36Z",
-  "src": "USPS",
-  "url": "https://about.usps.com/newsroom/local-releases/ca/2026/1130-usps-read-to-help-businesses-meet-cyber-monday-demand.htm",
-  "srcs": [
-   {
-    "src": "USPS",
-    "url": "https://about.usps.com/newsroom/local-releases/ca/2026/1130-usps-read-to-help-businesses-meet-cyber-monday-demand.htm"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-30",
-  "syn": "The U.S. Postal Service said on Nov. 30, 2026 that it is ready to help businesses of all sizes meet holiday demand, pointing to Priority Mail, USPS Ground Advantage, online shipping tools, tracking, package pickup and free supplies for eligible services. It published recommended ship-by dates for delivery by December 25. The Postal Inspection Service, under its \"Don't Get Hit by Holiday Crime\" campaign, said USPS will not contact customers by phone or email to request payment or personal information to release a package.",
-  "aff": [
-   {
-    "who": "USPS Ground Advantage and First-Class Mail shippers",
-    "what": "USPS recommends shipping by December 17 for delivery by December 25."
-   },
-   {
-    "who": "Priority Mail shippers",
-    "what": "USPS recommends shipping by December 18 for delivery by December 25."
-   },
-   {
-    "who": "Priority Mail Express shippers",
-    "what": "USPS recommends shipping by December 19 for delivery by December 25."
-   },
-   {
-    "who": "Ground Advantage to Alaska, Hawaii and territories",
-    "what": "Packages to or from the contiguous U.S. have a service expectation of 10 days or more."
-   }
-  ],
-  "exclusive": true
  },
  {
   "id": "af090eea140b1",

@@ -1,10 +1,10 @@
 {
- "run": "2026-12-22T11:17Z",
+ "run": "2026-12-22T11:46Z",
  "clock_add": [],
  "clock_link": [],
  "clock_unlink": [],
- "link_cursor": 452,
- "doc_cursor": 36,
+ "link_cursor": 492,
+ "doc_cursor": 66,
  "checked_pairs": [
   "6286f4ab6fc6",
   "0b22771a16df",
@@ -196,6 +196,24 @@
     "nrb01db6"
    ],
    "fixed": false
+  },
+  {
+   "sev": "low",
+   "type": "primary-not-first",
+   "msg": "Carrier source USPS moved ahead of press coverage on \"USPS reports nearly $800M controllable income gain in first two months of FY2027\"",
+   "ids": [
+    "ac69b8a2721e7"
+   ],
+   "fixed": true
+  },
+  {
+   "sev": "low",
+   "type": "primary-not-first",
+   "msg": "Carrier source About Amazon moved ahead of press coverage on \"NYC Council passes Delivery Protection Act 41-8; Amazon contractors weigh impact\"",
+   "ids": [
+    "a0f57121b1b55"
+   ],
+   "fixed": true
   },
   {
    "sev": "low",
@@ -396,10 +414,10 @@
   {
    "sev": "med",
    "type": "duplicate",
-   "msg": "Possible duplicate stories: \"NYC Council passes Delivery Protection Act targeting Amazon's subcontractors\" and \"NYC Council passes Delivery Protection Act covering Amazon delivery drivers\"",
+   "msg": "Possible duplicate stories: \"NYC Council passes Delivery Protection Act targeting Amazon's subcontractors\" and \"NYC Council passes Delivery Protection Act 41-8; Amazon contractors weigh impact\"",
    "ids": [
     "a2743c3e61f19",
-    "a2e8f649bbf5e"
+    "a0f57121b1b55"
    ],
    "fixed": false
   },
@@ -516,10 +534,10 @@
   {
    "sev": "high",
    "type": "superseded",
-   "msg": "\"Amazon holds NYC warehouse expansion pending Delivery Protection Act vote\" may be out of date: newer story \"NYC Council passes Delivery Protection Act covering Amazon delivery drivers\"",
+   "msg": "\"Amazon holds NYC warehouse expansion pending Delivery Protection Act vote\" may be out of date: newer story \"NYC Council passes Delivery Protection Act 41-8; Amazon contractors weigh impact\"",
    "ids": [
     "ab4a3968db947",
-    "a2e8f649bbf5e"
+    "a0f57121b1b55"
    ],
    "fixed": false
   },
@@ -546,11 +564,32 @@
   {
    "sev": "high",
    "type": "superseded",
-   "msg": "\"Amazon weighs scrapping Queens, Bronx sites over NYC delivery bill\" may be out of date: newer story \"NYC Council passes Delivery Protection Act covering Amazon delivery drivers\"",
+   "msg": "\"Amazon weighs scrapping Queens, Bronx sites over NYC delivery bill\" may be out of date: newer story \"NYC Council passes Delivery Protection Act 41-8; Amazon contractors weigh impact\"",
    "ids": [
     "a8c1fe913b570",
-    "a2e8f649bbf5e"
+    "a0f57121b1b55"
    ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "brief-stale",
+   "msg": "Brief line 1: The stories do not mention Amazon's ZIP-code delivery coverage (95%), Business Insider's 'Project Aurelian' contingency plan, the 39,400 ZIP codes, or the 99.9% demand target by 2029. The Amazon items in the stories concern drone deals, NLRB complaints, and faster delivery windows.",
+   "ids": [],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "brief-stale",
+   "msg": "Brief line 2: The stories do not mention UPS Protected Delivery, its $10.70 PIN-based fee, FedEx Authenticated Delivery, or its $20 QR-code requirement. The cited AJC source is not among the stories.",
+   "ids": [],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "brief-stale",
+   "msg": "Brief line 3: The stories do not mention DoorDash's $7.99 courier returns, Macy's, Anthropologie or VF joining, or DoorDash's self-designed drones. The drone items in the stories concern Amazon, Walmart, Zipline and Wing.",
+   "ids": [],
    "fixed": false
   }
  ],
@@ -772,10 +811,10 @@
   {
    "sev": "med",
    "type": "duplicate",
-   "msg": "Possible duplicate stories: \"NYC Council passes Delivery Protection Act targeting Amazon's subcontractors\" and \"NYC Council passes Delivery Protection Act covering Amazon delivery drivers\"",
+   "msg": "Possible duplicate stories: \"NYC Council passes Delivery Protection Act targeting Amazon's subcontractors\" and \"NYC Council passes Delivery Protection Act 41-8; Amazon contractors weigh impact\"",
    "ids": [
     "a2743c3e61f19",
-    "a2e8f649bbf5e"
+    "a0f57121b1b55"
    ],
    "fixed": false
   },
@@ -892,10 +931,10 @@
   {
    "sev": "high",
    "type": "superseded",
-   "msg": "\"Amazon holds NYC warehouse expansion pending Delivery Protection Act vote\" may be out of date: newer story \"NYC Council passes Delivery Protection Act covering Amazon delivery drivers\"",
+   "msg": "\"Amazon holds NYC warehouse expansion pending Delivery Protection Act vote\" may be out of date: newer story \"NYC Council passes Delivery Protection Act 41-8; Amazon contractors weigh impact\"",
    "ids": [
     "ab4a3968db947",
-    "a2e8f649bbf5e"
+    "a0f57121b1b55"
    ],
    "fixed": false
   },
@@ -922,11 +961,32 @@
   {
    "sev": "high",
    "type": "superseded",
-   "msg": "\"Amazon weighs scrapping Queens, Bronx sites over NYC delivery bill\" may be out of date: newer story \"NYC Council passes Delivery Protection Act covering Amazon delivery drivers\"",
+   "msg": "\"Amazon weighs scrapping Queens, Bronx sites over NYC delivery bill\" may be out of date: newer story \"NYC Council passes Delivery Protection Act 41-8; Amazon contractors weigh impact\"",
    "ids": [
     "a8c1fe913b570",
-    "a2e8f649bbf5e"
+    "a0f57121b1b55"
    ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "brief-stale",
+   "msg": "Brief line 1: The stories do not mention Amazon's ZIP-code delivery coverage (95%), Business Insider's 'Project Aurelian' contingency plan, the 39,400 ZIP codes, or the 99.9% demand target by 2029. The Amazon items in the stories concern drone deals, NLRB complaints, and faster delivery windows.",
+   "ids": [],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "brief-stale",
+   "msg": "Brief line 2: The stories do not mention UPS Protected Delivery, its $10.70 PIN-based fee, FedEx Authenticated Delivery, or its $20 QR-code requirement. The cited AJC source is not among the stories.",
+   "ids": [],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "brief-stale",
+   "msg": "Brief line 3: The stories do not mention DoorDash's $7.99 courier returns, Macy's, Anthropologie or VF joining, or DoorDash's self-designed drones. The drone items in the stories concern Amazon, Walmart, Zipline and Wing.",
+   "ids": [],
    "fixed": false
   }
  ]
