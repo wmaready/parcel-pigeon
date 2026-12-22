@@ -516,6 +516,29 @@
  {
   "carrier": "USPS",
   "year": 2027,
+  "kind": "price_change",
+  "announced": "2026-12-22",
+  "effective": null,
+  "pct": null,
+  "headline": "USPS re-posts proposed January 2027 price files, SKU files, Delta Report and redlines; still Proposed",
+  "details": [
+   "Price files (Excel and CSV) re-issued; revision date now 12/22/2026, up from 11/12/2026",
+   "SKU price files, SKU Delta Report and postage statement redlines re-issued; revision date now 12/22/2026, up from 12/04/2026",
+   "New 'January 2027 Draft Postage Statements' file added",
+   "All files still marked Proposed",
+   "Story does not state how much any price moved"
+  ],
+  "id": "usps-2027-price-change-2026-12-22",
+  "sources": [
+   "https://pe.usps.com/PriceChange/Index"
+  ],
+  "story": "w4bed65876fcb",
+  "conf": "confirmed",
+  "auto": true
+ },
+ {
+  "carrier": "USPS",
+  "year": 2027,
   "kind": "program",
   "announced": null,
   "effective": "2027-01-17",
@@ -1236,6 +1259,33 @@
  {
   "carrier": "UPS",
   "year": 2026,
+  "kind": "dim",
+  "announced": "2026-12-22",
+  "effective": null,
+  "pct": null,
+  "headline": "UPS raises Additional Handling minimum billable weight from 40 to 50 lb",
+  "details": [
+   "Minimum billable weight for Additional Handling packages rises from 40 lb to 50 lb in the UPS Retail Rate and Service Guide",
+   "Applies to Additional Handling packages determined by Length plus Girth, Length, Width or Cubic Size",
+   "Packages flagged by Weight or Packaging/other still have no minimum billable weight",
+   "Ground with Freight Pricing remains excepted",
+   "No effective date is stated; the change was first seen on the carrier's site on 2026-12-22",
+   "Represents a 10 lb increase in minimum billed weight versus before",
+   "Dollar impact depends on service and zone rates, which are not shown in the changed text"
+  ],
+  "id": "ups-2026-dim-2026-12-22",
+  "sources": [
+   "https://assets.ups.com/adobe/assets/urn:aaid:aem:47caed8a-c6fe-41e9-b98f-63f89d3d3f6c/original/as/retail-rates-us-en.pdf",
+   "https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates/daily-rates",
+   "https://assets.ups.com/adobe/assets/urn:aaid:aem:356d938a-4f0a-4c71-b50e-bdd890f50b47/original/as/daily-rates-us-en.pdf"
+  ],
+  "story": "w9d3186eab52d",
+  "conf": "confirmed",
+  "auto": true
+ },
+ {
+  "carrier": "UPS",
+  "year": 2026,
   "kind": "fuel_table",
   "announced": null,
   "effective": "2026-01-05",
@@ -1751,6 +1801,31 @@
    "https://nypost.com/2026/11/23/business/ups-fedex-slap-117-holiday-surcharge-on-oversized-christmas-packages/"
   ],
   "story": "a6ca4e9e1dc7a",
+  "conf": "confirmed",
+  "auto": true
+ },
+ {
+  "carrier": "UPS",
+  "year": 2026,
+  "kind": "surcharge",
+  "announced": "2026-12-22",
+  "effective": null,
+  "pct": null,
+  "headline": "UPS raises Additional Handling minimum billable weight from 40 to 50 lbs",
+  "details": [
+   "Additional Handling packages determined by Length plus Girth, Length, Width or Cubic Size now have a 50 lb minimum billable weight, up from 40 lbs",
+   "Packages determined by Weight or Packaging/other still have no minimum billable weight",
+   "No effective date is stated",
+   "Rate tables show only spacing changes, with no changed figures",
+   "Oversize packages under 50 lbs are billed as 50 lbs for the Additional Handling charge, 10 lbs more than before",
+   "Dollar impact depends on each shipper's rates and is not stated"
+  ],
+  "id": "ups-2026-surcharge-2026-12-22",
+  "sources": [
+   "https://www.ups.com/us/en/shipping/zones-and-rates/small-business-rates",
+   "https://assets.ups.com/adobe/assets/urn:aaid:aem:bbf2553c-15e5-4b2d-abcd-b7445b13daa0/original/as/small-business-rate-guide-us-en.pdf"
+  ],
+  "story": "w0ec6bc972b67",
   "conf": "confirmed",
   "auto": true
  },
