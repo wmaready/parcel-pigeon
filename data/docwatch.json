@@ -1,5 +1,5 @@
 {
- "cursor": 71,
+ "cursor": 86,
  "docs": {
   "https://m.media-amazon.com/images/G/01/amazonshipping/Guides/US_Service_Guide.pdf": {
    "hash": "2b6d3ac0bc55",
@@ -1381,7 +1381,10 @@
     "pdf": "https://gls-group.eu/US/downloads/GLSUSFuelSurchargeMatrix.pdf",
     "txt": "data/snapshots/d902c14c35e6/2026-10-26.txt"
    },
-   "last_try": "2026-12-21"
+   "last_try": "2026-12-22",
+   "fails": 1,
+   "err": "blocked by the carrier's site (plain: block page; impersonate: block page; browser: refused; proxy: refused; archive: refused)",
+   "blocked": true
   },
   "https://www.lso.com/lso-fuel-surcharge": {
    "hash": "1d3fe6d24aae",
@@ -2435,14 +2438,14 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 110626 - Postage Statement Draft Redlines.zip": {
    "n": "January 2027 Postage Statements Redlines",
-   "fails": 574,
+   "fails": 575,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-22"
   },
   "https://pe.usps.com/resources/PriceChange/July 2026 - 062626 - Final Postage Statements.zip": {
    "n": "July 2026 Postage Statements",
-   "fails": 574,
+   "fails": 575,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-22"
@@ -2544,7 +2547,7 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 11122026 - SKU Price Files - Piped.zip": {
    "n": "January 2027 Price Change - SKU Price Files - Pipe-Delimited",
-   "fails": 492,
+   "fails": 493,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-22"
@@ -2556,7 +2559,7 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 11122026 - Notice 123.zip": {
    "n": "January 2027 Price Files - CSV",
-   "fails": 492,
+   "fails": 493,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-22"
@@ -2807,7 +2810,7 @@
   },
   "https://speedeedelivery.com/files/2027/Rates/SPDY2027.zip": {
    "n": "2027 Complete Rate Package",
-   "fails": 404,
+   "fails": 405,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-22"
@@ -2873,7 +2876,7 @@
   },
   "https://edge.prnewswire.com/c/link/?amp%3Bl=en&amp%3Bo=4841050-1&amp%3Bh=680321969&amp%3Bu=https%3A%2F%2Fwww.ups.com%2Fus%2Fen%2Fsupport%2Fshipping-support%2Fshipping-costs-rates&amp%3Ba=United+Parcel+Service": {
    "n": "UPS Shipping Costs & Rates",
-   "fails": 306,
+   "fails": 307,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-22"
@@ -2993,6 +2996,22 @@
    },
    "changed": "2026-12-19",
    "pic_try": "2026-12-19"
+  },
+  "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 12222026 - Notice 123.xlsx": {
+   "n": "January 2027 Price File - Excel",
+   "checked": "2026-12-22",
+   "skip": "spreadsheet"
+  },
+  "https://postcalc.usps.com/CountryPriceGroup": {
+   "hash": "c2b28bcf72b4",
+   "first": "2026-12-22",
+   "checked": "2026-12-22",
+   "n": "Country Max Limits and Price Groups",
+   "snap": {
+    "d": "2026-12-22",
+    "pdf": "https://pe.usps.com/cpim/ftp/manuals/dmm300/Notice123.pdf",
+    "txt": "data/snapshots/ac18e98650d6/2026-12-22.txt"
+   }
   }
  }
 }
