@@ -1,5 +1,91 @@
 [
  {
+  "status": "asked",
+  "issue": "https://github.com/wmaready/parcel-pigeon/issues/433",
+  "story": {
+   "id": "w4bed65876fcb",
+   "date": "2026-12-22",
+   "c": [
+    "USPS"
+   ],
+   "title": "USPS re-posts proposed January 2027 price files and adds draft postage statements",
+   "sum": "USPS re-issued its proposed January 2027 price files (Excel and CSV), the SKU price files, the SKU Delta Report and the postage statement redlines. Each now shows a 12/22/2026 revision date, up from 11/12/2026 for the price files and 12/04/2026 for the SKU files and redlines. USPS also added a new 'January 2027 Draft Postage Statements' file. All of these are still marked Proposed.",
+   "plain": "Shippers and software vendors that loaded the earlier proposed January 2027 prices may be working from outdated files. How much any price moved cannot be seen from the listing alone.",
+   "imp": "watch",
+   "lvl": 2,
+   "cat": "Pricing & GRI",
+   "act": "2027-01-17",
+   "inferred": null,
+   "detected": "2026-12-22",
+   "changes": [
+    {
+     "what": "January 2027 Price File (Excel and CSV) and Price Files Change Log re-issued",
+     "before": "Revised 11/12/2026, Proposed",
+     "after": "Revised 12/22/2026, Proposed",
+     "effective": null,
+     "who": "Shippers and rate-loading teams using the proposed January 2027 prices",
+     "impact": "Revision date moved 40 days later (11/12/2026 -> 12/22/2026); price changes not itemized in the listing"
+    },
+    {
+     "what": "January 2027 SKU Price Files (Excel and Pipe-Delimited) re-issued",
+     "before": "Revised 12/04/2026, Proposed",
+     "after": "Revised 12/22/2026, Proposed",
+     "effective": null,
+     "who": "Shippers and vendors that load SKU-level price data",
+     "impact": "Revision date moved from 12/04/2026 to 12/22/2026"
+    },
+    {
+     "what": "January 2027 SKU Delta Report re-issued",
+     "before": "Revised 12/04/2026, Proposed",
+     "after": "Revised 12/22/2026, Proposed",
+     "effective": null,
+     "who": "Shippers comparing SKU changes between current and proposed prices",
+     "impact": "Revision date moved from 12/04/2026 to 12/22/2026"
+    },
+    {
+     "what": "January 2027 Postage Statements Redlines and Change Log re-issued",
+     "before": "Revised 12/04/2026",
+     "after": "Revised 12/22/2026",
+     "effective": null,
+     "who": "Commercial mailers and shippers who use USPS postage statements",
+     "impact": "Revision date moved from 12/04/2026 to 12/22/2026"
+    },
+    {
+     "what": "New 'January 2027 Draft Postage Statements' file added",
+     "before": null,
+     "after": "Listed as Proposed, revised 12/22/2026",
+     "effective": null,
+     "who": "Commercial mailers and shippers who use USPS postage statements",
+     "impact": null
+    }
+   ],
+   "verdict": "new document",
+   "unknowns": [
+    "Which specific prices changed in the re-issued price files is not shown in the listing",
+    "Effective date of the January 2027 prices is not stated in the listing",
+    "Older version not on file"
+   ],
+   "dates": [],
+   "kind": "Alert",
+   "src": "USPS Price change center (spotted by Parcel Pigeon)",
+   "url": "https://pe.usps.com/PriceChange/Index",
+   "srcs": [
+    {
+     "src": "USPS Price change center",
+     "url": "https://pe.usps.com/PriceChange/Index"
+    }
+   ],
+   "auto": true,
+   "audit": {
+    "verdicts": "new document",
+    "dropped": 0,
+    "compared": []
+   },
+   "exclusive": true,
+   "primary": true
+  }
+ },
+ {
   "status": "not material",
   "date": "2026-12-21",
   "page": "https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates/daily-rates.page",
