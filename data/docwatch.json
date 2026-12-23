@@ -1,5 +1,5 @@
 {
- "cursor": 77,
+ "cursor": 92,
  "docs": {
   "https://m.media-amazon.com/images/G/01/amazonshipping/Guides/US_Service_Guide.pdf": {
    "hash": "2b6d3ac0bc55",
@@ -1324,14 +1324,14 @@
   "https://www.dhl.com/us-en/home/important-information/2026/express-fuel-surcharge-updates.html": {
    "hash": "1e78bfca5548",
    "first": "2026-10-25",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "n": "DHL Express weekly fuel surcharge updates",
-   "pic_try": "2026-12-22"
+   "pic_try": "2026-12-23"
   },
   "https://www.dhl.com/content/dam/dhl/local/us/dhl-ecommerce/documents/pdf/dec-us-fuel-surcharges-domestic-effective-053026.pdf": {
    "hash": "15a2a93345df",
    "first": "2026-10-25",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "n": "DHL eCommerce domestic fuel table, effective May 30, 2026",
    "snap": {
     "d": "2026-10-26",
@@ -1342,7 +1342,7 @@
   "https://www.dhl.com/content/dam/dhl/local/us/dhl-ecommerce/documents/pdf/us-ecommerce-jet-fuel-surcharge-effective-from-020126.pdf": {
    "hash": "59d8e418ba71",
    "first": "2026-10-25",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "n": "DHL eCommerce jet fuel surcharge, effective Feb 1, 2026",
    "snap": {
     "d": "2026-10-26",
@@ -1353,7 +1353,7 @@
   "https://www.fedex.com/en-us/shipping/fuel-surcharge.html": {
    "hash": "185289a73b08",
    "first": "2026-10-25",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "n": "FedEx fuel surcharge page",
    "snap": {
     "d": "2026-12-05",
@@ -1366,9 +1366,9 @@
   "https://www.fedex.com/en-us/shipping/historical-fuel-surcharge.html": {
    "hash": "11132a841194",
    "first": "2026-10-26",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "n": "FedEx historical fuel surcharges",
-   "pic_try": "2026-12-22",
+   "pic_try": "2026-12-23",
    "changed": "2026-12-18"
   },
   "https://gls-group.eu/US/downloads/GLSUSFuelSurchargeMatrix.pdf": {
@@ -1381,15 +1381,15 @@
     "pdf": "https://gls-group.eu/US/downloads/GLSUSFuelSurchargeMatrix.pdf",
     "txt": "data/snapshots/d902c14c35e6/2026-10-26.txt"
    },
-   "last_try": "2026-12-22",
-   "fails": 1,
+   "last_try": "2026-12-23",
+   "fails": 2,
    "err": "blocked by the carrier's site (plain: block page; impersonate: block page; browser: refused; proxy: refused; archive: refused)",
    "blocked": true
   },
   "https://www.lso.com/lso-fuel-surcharge": {
    "hash": "1d3fe6d24aae",
    "first": "2026-10-26",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "n": "LSO fuel surcharge page",
    "snap": {
     "d": "2026-11-16",
@@ -2435,14 +2435,14 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 110626 - Postage Statement Draft Redlines.zip": {
    "n": "January 2027 Postage Statements Redlines",
-   "fails": 586,
+   "fails": 587,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-23"
   },
   "https://pe.usps.com/resources/PriceChange/July 2026 - 062626 - Final Postage Statements.zip": {
    "n": "July 2026 Postage Statements",
-   "fails": 586,
+   "fails": 587,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-23"
@@ -2463,7 +2463,7 @@
   "https://postcalc.usps.com/DomesticZoneChart": {
    "hash": "c2b28bcf72b4",
    "first": "2026-11-06",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "n": "Zone Charts",
    "snap": {
     "d": "2026-12-18",
@@ -2538,7 +2538,7 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 11122026 - SKU Price Files - Piped.zip": {
    "n": "January 2027 Price Change - SKU Price Files - Pipe-Delimited",
-   "fails": 504,
+   "fails": 505,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-23"
@@ -2550,7 +2550,7 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 11122026 - Notice 123.zip": {
    "n": "January 2027 Price Files - CSV",
-   "fails": 504,
+   "fails": 505,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-23"
@@ -2798,7 +2798,7 @@
   },
   "https://speedeedelivery.com/files/2027/Rates/SPDY2027.zip": {
    "n": "2027 Complete Rate Package",
-   "fails": 416,
+   "fails": 417,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-23"
@@ -2864,7 +2864,7 @@
   },
   "https://edge.prnewswire.com/c/link/?amp%3Bl=en&amp%3Bo=4841050-1&amp%3Bh=680321969&amp%3Bu=https%3A%2F%2Fwww.ups.com%2Fus%2Fen%2Fsupport%2Fshipping-support%2Fshipping-costs-rates&amp%3Ba=United+Parcel+Service": {
    "n": "UPS Shipping Costs & Rates",
-   "fails": 318,
+   "fails": 319,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-23"
@@ -2957,7 +2957,7 @@
   "https://postcalc.usps.com/DomesticZoneChart/Index": {
    "hash": "c2b28bcf72b4",
    "first": "2026-12-17",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "n": "Zone Chart",
    "snap": {
     "d": "2026-12-17",
