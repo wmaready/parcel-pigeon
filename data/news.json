@@ -49,6 +49,49 @@
   "exclusive": true
  },
  {
+  "id": "a31f945e36fa5",
+  "date": "2026-12-23",
+  "c": [
+   "DHL"
+  ],
+  "cat": "M&A",
+  "kind": "News",
+  "title": "Latvia opens in-depth review of DHL eCommerce's Venipak acquisition",
+  "sum": "Latvia's competition council said DHL eCommerce International Holdings' acquisition of Baltic parcel delivery company Venipak will undergo an in-depth merger review, according to MLex on December 23, 2026. The regulator is seeking views from market participants until Jan. 8. Lithuania's competition authority cleared the deal in October.",
+  "imp": "watch",
+  "lvl": 1,
+  "plain": "No change to rates or service has been announced. The deal remains under regulatory review in Latvia.",
+  "why": "The review tests whether DHL's purchase of a Baltic parcel carrier affects competition in small-parcel delivery and related freight markets in Latvia.",
+  "score": 4,
+  "tie": null,
+  "act": null,
+  "dates": [],
+  "added": "2026-12-23T23:24:09Z",
+  "src": "MLex",
+  "url": "https://www.mlex.com/mlex/articles/2570735/-dhl-s-acquisition-of-venipak-comes-under-in-depth-review-in-latvia",
+  "srcs": [
+   {
+    "src": "MLex",
+    "url": "https://www.mlex.com/mlex/articles/2570735/-dhl-s-acquisition-of-venipak-comes-under-in-depth-review-in-latvia"
+   }
+  ],
+  "auto": true,
+  "ann": "2026-12-23",
+  "syn": "Latvia's competition council has put DHL eCommerce International Holdings' acquisition of Baltic parcel delivery company Venipak under in-depth merger review, MLex reported on December 23, 2026. The council said the deal could affect competition in small-parcel delivery and related freight markets. It will examine whether parcel delivery can be separated from freight transport and is taking views from market participants until Jan. 8. Lithuania's competition authority cleared the deal in October.",
+  "aff": [
+   {
+    "who": "Baltic parcel delivery market",
+    "what": "Latvia's regulator is assessing competition effects in small-parcel delivery and related freight markets."
+   },
+   {
+    "who": "Market participants",
+    "what": "The competition council is seeking views until Jan. 8."
+   }
+  ],
+  "edge": true,
+  "exclusive": true
+ },
+ {
   "id": "a6a1bb1bbe7f8",
   "date": "2026-12-23",
   "c": [
@@ -85,19 +128,26 @@
   "c": [
    "Regional"
   ],
-  "cat": "Network & operations",
+  "cat": "Regional & alternative",
   "kind": "News",
   "title": "Gofo offers to redeliver parcels stranded in UniUni warehouses",
-  "sum": "Gofo told UniUni customers it will recover and deliver parcels stuck in UniUni warehouses if they send a signed authorization and a list of affected orders, FreightWaves reported. UniUni's court-appointed receiver in Canada approved the retrieval, and Gofo asked for responses by 6 p.m. Eastern on Wednesday.",
+  "sum": "Gofo told UniUni customers it will recover and deliver parcels stuck in UniUni warehouses if they send a signed authorization and a list of affected orders, FreightWaves reported. UniUni's court-appointed receiver in Canada, FTI Consulting Canada, approved the retrieval. Gofo asked for responses by 6 p.m. Eastern on Wednesday.",
   "imp": "watch",
   "lvl": 2,
-  "plain": "Shippers with parcels tendered to UniUni since Dec. 11 can authorize Gofo to retrieve and deliver them, and Gofo will invoice them directly on delivery. Gofo said it has no delivery commitment on these parcels.",
-  "why": "Some estimates put more than 1 million parcels in UniUni's system; shippers must authorize Gofo by 6 p.m. ET Wednesday to have them retrieved.",
+  "plain": "Shippers with parcels stuck at UniUni can ask Gofo to retrieve them by sending a signed authorization and a spreadsheet of orders tendered since Dec. 11. Gofo said it has no delivery commitment and will invoice shippers directly on delivery.",
+  "why": "More than 1 million parcels may be stuck in UniUni's system, by some estimates, ahead of the Christmas weekend.",
   "score": 6,
-  "tie": "UniUni suspended U.S. pickups and was placed in receivership in December 2026, according to earlier coverage; Gofo had been handling part of its volume since October.",
+  "tie": "UniUni enlisted Gofo in October 2026 to deliver a significant portion of its U.S. volume, and Gofo later said it terminated that contract when UniUni's operations collapsed.",
   "act": null,
-  "dates": [],
-  "added": "2026-12-23T17:36:07Z",
+  "dates": [
+   {
+    "d": "2026-12-23",
+    "w": "Gofo's 6 p.m. ET deadline for UniUni shippers to respond",
+    "imp": "info",
+    "fx": null
+   }
+  ],
+  "added": "2026-12-23T23:23:02Z",
   "src": "FreightWaves",
   "url": "https://www.freightwaves.com/news/gofo-steps-in-to-rescue-stranded-uniuni-parcels",
   "srcs": [
@@ -108,8 +158,27 @@
   ],
   "auto": true,
   "thread": "uniuni",
-  "upd": 16,
-  "new": "Gofo, which had earlier ended its UniUni contract, now offers to recover and deliver stranded parcels with the receiver's approval; shippers must send authorization and an order list by 6 p.m. ET Wednesday."
+  "upd": 17,
+  "new": "Gofo is now offering to recover and deliver parcels stuck in UniUni warehouses with the receiver's approval, giving shippers a route to get them out, though with no delivery commitment.",
+  "syn": "Gofo is offering to recover and deliver merchants' parcels trapped in UniUni warehouses after UniUni closed its U.S. operations, FreightWaves reported. Shippers must send a signed authorization and an Excel list of orders tendered to UniUni since Dec. 11, and Gofo said it will invoice them directly on delivery. Gofo said it has no delivery commitment on these parcels. FTI Consulting Canada, UniUni's court-appointed receiver, approved the retrieval as part of an agreement on liquidating UniUni's assets. Some estimates put more than 1 million parcels in UniUni's system.",
+  "aff": [
+   {
+    "who": "Shippers with stranded UniUni parcels",
+    "what": "Can authorize Gofo to retrieve and deliver them; response requested by 6 p.m. Eastern on Wednesday."
+   },
+   {
+    "who": "Orders tendered to UniUni since Dec. 11",
+    "what": "Shippers must list them in an Excel file; Gofo will invoice shippers directly on delivery."
+   },
+   {
+    "who": "Delivery times",
+    "what": "Gofo said it has no delivery commitment on these parcels."
+   },
+   {
+    "who": "UniUni's creditors",
+    "what": "The receiver represents Royal Bank of Canada, which is owed $30 million, according to court documents."
+   }
+  ]
  },
  {
   "id": "a884fcae3a4e5",
@@ -194,6 +263,39 @@
   ],
   "auto": true,
   "ann": "2026-12-23",
+  "exclusive": true
+ },
+ {
+  "id": "af94f00b822bc",
+  "date": "2026-12-23",
+  "c": [
+   "Amazon"
+  ],
+  "cat": "Drones & robots",
+  "kind": "News",
+  "title": "Amazon withdraws Winfield drone delivery application, plans 2027 resubmission",
+  "sum": "Amazon withdrew its application for Prime Air drone delivery at its Winfield fulfillment center ahead of a public hearing scheduled for next month, the Daily Herald reported. According to an Amazon statement, it will submit a revised plan sometime in 2027. Residents formed a group called \"Say no to Drones\" and township officials wrote letters of concern.",
+  "imp": "watch",
+  "lvl": 1,
+  "plain": "No change to rates or service for shippers. Prime Air drone delivery from Winfield will not start until Amazon submits and wins approval for a revised plan in 2027.",
+  "why": "Local approval of launch pads can limit where Amazon's Prime Air drone hubs operate; Amazon reports 6,000+ drone packages a day.",
+  "score": 4,
+  "tie": null,
+  "act": null,
+  "dates": [],
+  "added": "2026-12-23T23:23:58Z",
+  "src": "Daily Herald",
+  "url": "https://www.dailyherald.com/2026/12/23/amazon-delays-winfield-drone-delivery/",
+  "srcs": [
+   {
+    "src": "Daily Herald",
+    "url": "https://www.dailyherald.com/2026/12/23/amazon-delays-winfield-drone-delivery/"
+   }
+  ],
+  "auto": true,
+  "thread": "drone-delivery",
+  "upd": 67,
+  "new": "Amazon withdrew its Winfield, Illinois, drone hub application and plans a revised filing in 2027, so that site will not launch soon; this adds to local pushback seen in Nampa and Meridian, Idaho.",
   "exclusive": true
  },
  {
@@ -4115,6 +4217,63 @@
   "tried": "2026-12-18"
  },
  {
+  "id": "aef0387ded22e",
+  "date": "2026-12-17",
+  "c": [
+   "UPS"
+  ],
+  "cat": "Network & operations",
+  "kind": "News",
+  "title": "UPS orders 20 Boeing 777 freighters to expand global air fleet",
+  "sum": "UPS ordered 20 Boeing freighters: eight 777 Freighters and 12 next-generation 777-8 Freighters. The agreement includes options for eight more 777-8F aircraft. UPS expects its first 777 Freighter in 2028, with all eight delivered by 2029.",
+  "imp": "info",
+  "lvl": 1,
+  "plain": "No change to rates or service has been announced. The aircraft add long-range capacity to the UPS air network, with deliveries starting in 2028.",
+  "why": "The order adds long-range air capacity for UPS and means each of the three largest cargo carriers by tonne-kilometres has ordered the 777-8F.",
+  "score": 6,
+  "tie": null,
+  "act": null,
+  "dates": [],
+  "added": "2026-12-23T23:22:33Z",
+  "src": "Reuters",
+  "url": "https://www.reuters.com/business/autos-transportation/ups-orders-20-boeing-777-freighters-support-rising-air-cargo-demand-2026-12-17/",
+  "srcs": [
+   {
+    "src": "Reuters",
+    "url": "https://www.reuters.com/business/autos-transportation/ups-orders-20-boeing-777-freighters-support-rising-air-cargo-demand-2026-12-17/"
+   },
+   {
+    "src": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-17/ups-orders-20-boeing-777-freighters-to-expand-air-cargo-fleet"
+   },
+   {
+    "src": "The STAT Trade Times",
+    "url": "https://www.stattimes.com/air-cargo/ups-orders-20-boeing-freighters-to-expand-global-air-fleet-12919389"
+   },
+   {
+    "src": "Seeking Alpha",
+    "url": "https://seekingalpha.com/news/4683885-boeing-wins-order-for-20-ups-freighters-for-air-cargo-fleet-modernization"
+   }
+  ],
+  "auto": true,
+  "ann": "2026-12-17",
+  "syn": "UPS has ordered 20 Boeing freighters, made up of eight 777 Freighters and 12 next-generation 777-8 Freighters, with options for eight more 777-8F aircraft. The first 777 Freighter is expected in 2028 and all eight by 2029, with the 777-8F deliveries to follow. UPS said the aircraft will add long-range capacity and flexibility on major international trade lanes, including for time-sensitive cargo. Boeing's firm orders for the 777-8F now exceed 100 aircraft from more than 10 operators.",
+  "aff": [
+   {
+    "who": "UPS air network",
+    "what": "20 Boeing freighters ordered, with options for eight more 777-8F aircraft."
+   },
+   {
+    "who": "Healthcare, high-tech, manufacturing and automotive shippers",
+    "what": "Added long-range capacity for time-sensitive cargo on international lanes."
+   },
+   {
+    "who": "Delivery schedule",
+    "what": "First 777 Freighter expected in 2028, all eight by 2029; 777-8F deliveries follow."
+   }
+  ]
+ },
+ {
   "id": "w134affbeef98",
   "date": "2026-12-17",
   "c": [
@@ -4863,7 +5022,7 @@
    }
   ],
   "exclusive": true,
-  "tried": "2026-12-22",
+  "tried": "2026-12-23",
   "unconf": true
  },
  {
@@ -5260,7 +5419,7 @@
   ],
   "edge": true,
   "exclusive": true,
-  "tried": "2026-12-22",
+  "tried": "2026-12-23",
   "unconf": true
  },
  {
@@ -5463,9 +5622,13 @@
   "act": null,
   "dates": [],
   "added": "2026-12-16T00:30:02Z",
-  "src": "New York Post",
-  "url": "https://nypost.com/2026/12/15/business/amazon-weighs-lawsuit-against-nyc-as-city-council-nears-vote-on-delivery-protection-act-sources/",
+  "src": "Reuters",
+  "url": "https://www.reuters.com/legal/government/nyc-safety-bill-could-disrupt-amazons-low-cost-delivery-model-2026-12-16/",
   "srcs": [
+   {
+    "src": "Reuters",
+    "url": "https://www.reuters.com/legal/government/nyc-safety-bill-could-disrupt-amazons-low-cost-delivery-model-2026-12-16/"
+   },
    {
     "src": "New York Post",
     "url": "https://nypost.com/2026/12/15/business/amazon-weighs-lawsuit-against-nyc-as-city-council-nears-vote-on-delivery-protection-act-sources/"
@@ -5491,8 +5654,8 @@
     "what": "Amazon said the bill puts more than 40 small businesses and more than 5,000 local jobs at risk."
    }
   ],
-  "tried": "2026-12-22",
-  "unconf": true
+  "tried": "2026-12-23",
+  "updated": "2026-12-16"
  },
  {
   "id": "a1a05dd69d24d",
@@ -6147,7 +6310,7 @@
    }
   ],
   "exclusive": true,
-  "tried": "2026-12-22",
+  "tried": "2026-12-23",
   "unconf": true
  },
  {
@@ -6527,7 +6690,7 @@
    }
   ],
   "unconf": true,
-  "tried": "2026-12-22"
+  "tried": "2026-12-23"
  },
  {
   "id": "a402c8a7242dc",
@@ -14193,137 +14356,6 @@
     "what": "The meteorology team flags potential problems up to 72 hours ahead, FedEx said."
    }
   ],
-  "exclusive": true
- },
- {
-  "id": "aec564d7564e8",
-  "date": "2026-12-03",
-  "c": [
-   "FedEx"
-  ],
-  "cat": "Peak season",
-  "kind": "News",
-  "title": "FedEx details AI and meteorology tools for holiday peak",
-  "sum": "FedEx said its network handles about 18 million shipments a day and that its 13-person Memphis meteorology team can flag weather risks up to 72 hours ahead. The company said it pairs forecasts with AI tools such as FedEx Surround and SenseAware to identify shipments at risk of delay and reroute them.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "No change to rates or service. FedEx described the tools it uses to anticipate weather disruption during the holiday peak.",
-  "why": "FedEx handles about 18 million shipments a day, and it says weather forecasting and AI rerouting are meant to limit peak-season delays.",
-  "score": 6,
-  "tie": null,
-  "act": null,
-  "dates": [],
-  "added": "2026-12-05T03:12:42Z",
-  "src": "FedEx newsroom",
-  "url": "https://newsroom.fedex.com/newsroom/europe-english/fedex-prepares-for-the-holiday-peak-ai-and-meteorologists-help-anticipate-disruption",
-  "srcs": [
-   {
-    "src": "FedEx newsroom",
-    "url": "https://newsroom.fedex.com/newsroom/europe-english/fedex-prepares-for-the-holiday-peak-ai-and-meteorologists-help-anticipate-disruption"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-12-03",
-  "syn": "FedEx said it is using AI combined with weather forecasting to prepare its network for the holiday peak. The company said the network handles approximately 18 million shipments a day and generates two petabytes of shipment-flow data daily. Its 13-person Memphis meteorology team identifies potential issues up to 72 hours in advance, and tools such as FedEx Surround and SenseAware flag at-risk shipments for rerouting. FedEx also said a Krakow data team of nearly 100 specialists is developing an AI platform to anticipate and respond to disruption.",
-  "aff": [
-   {
-    "who": "Shippers",
-    "what": "No change to rates or service."
-   },
-   {
-    "who": "At-risk shipments",
-    "what": "FedEx said individual shipments can be rerouted before a forecast disruption, such as a winter storm near a hub."
-   }
-  ],
-  "exclusive": true
- },
- {
-  "id": "a3bd00f52b121",
-  "date": "2026-12-02",
-  "c": [
-   "Regional"
-  ],
-  "cat": "Cold chain",
-  "kind": "News",
-  "title": "PeriShip partners with U-PIC on insurance for perishable shipments",
-  "sum": "PeriShip, a logistics management provider for perishable and time-sensitive shipments, has partnered with U-PIC Shipping Insurance to offer customers added coverage, according to a Business Wire release dated Dec. 2, 2026. Coverage applies to eligible shipments for loss, damage, theft and spoilage caused by covered transit and weather-related delays.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "PeriShip customers can add U-PIC insurance for eligible perishable shipments, with claims handled through the PeriShip portal. No change to carrier rates or service was announced.",
-  "why": "PeriShip customers shipping perishables such as meat and seafood get an insurance option paired with claims management through the PeriShip portal.",
-  "score": 4,
-  "tie": null,
-  "act": null,
-  "dates": [],
-  "added": "2026-12-05T03:13:58Z",
-  "src": "Business Wire",
-  "url": "https://www.businesswire.com/news/home/20261202821399/en/PeriShip-Expands-Customer-Protection-with-U-PIC-Shipping-Insurance-Partnership",
-  "srcs": [
-   {
-    "src": "Business Wire",
-    "url": "https://www.businesswire.com/news/home/20261202821399/en/PeriShip-Expands-Customer-Protection-with-U-PIC-Shipping-Insurance-Partnership"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-12-02",
-  "syn": "PeriShip, which manages perishable and time-sensitive shipments, has partnered with U-PIC Shipping Insurance to offer customers added coverage, according to a Dec. 2, 2026 release. The program covers eligible shipments against loss, damage, theft and spoilage caused by covered transit and weather-related delays. It pairs U-PIC insurance with PeriShip Claims Management, and claims can be started and managed through the PeriShip portal. PeriShip said it has worked on these risks for more than 25 years, and U-PIC said it has provided parcel shipping insurance since 1989.",
-  "aff": [
-   {
-    "who": "PeriShip customers",
-    "what": "Can use U-PIC insurance for eligible shipments against loss, damage, theft and spoilage from covered delays."
-   },
-   {
-    "who": "Perishable shippers",
-    "what": "Claims are initiated and managed through the PeriShip portal, paired with PeriShip Claims Management."
-   }
-  ],
-  "exclusive": true
- },
- {
-  "id": "a4e84b36e97a0",
-  "date": "2026-12-02",
-  "c": [
-   "DHL"
-  ],
-  "cat": "International",
-  "kind": "News",
-  "title": "India Post and DHL launch Global Express to 12 export markets",
-  "sum": "India Post has launched India Post Global Express with DHL, a tracked international parcel service from Indian collection points to 12 overseas markets. Harpreet Singh of the Postal Services Board announced it at an exporter conclave in Mumbai on 2 December 2026, according to Retail News Asia.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "Indian exporters can ship tracked parcels to 12 markets through India Post and DHL. Pricing uses weight and dimensions, with discounts tied to monthly billed shipping revenue. No start date or rates are given.",
-  "why": "The service gives Indian exporters a tracked postal-to-DHL route to 12 markets, with weight and dimension pricing and volume discounts.",
-  "score": 4,
-  "tie": null,
-  "act": null,
-  "dates": [],
-  "added": "2026-12-11T03:44:17Z",
-  "src": "Retail News Asia",
-  "url": "https://retailnews.asia/india-post-and-dhl-launch-global-express-shipping-across-12-export-markets",
-  "srcs": [
-   {
-    "src": "Retail News Asia",
-    "url": "https://retailnews.asia/india-post-and-dhl-launch-global-express-shipping-across-12-export-markets"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-12-02",
-  "syn": "India Post has rolled out India Post Global Express with DHL, a tracked service for Indian exporters, small businesses and e-commerce merchants. Harpreet Singh, Member (Operations) of the Postal Services Board, announced it on 2 December 2026 at an Export Conclave in Mumbai attended by around 100 exporters. India Post handles initial processing and handover, and DHL supports onward international delivery. Door-to-door transit to the US is scheduled at about three to four days.",
-  "aff": [
-   {
-    "who": "Indian exporters and e-commerce merchants",
-    "what": "Tracked service from postal collection points to 12 overseas markets, with same-day or next-day handover."
-   },
-   {
-    "who": "Delivery times",
-    "what": "International transit of 48 to 72 hours; about three to four days door-to-door to the US."
-   },
-   {
-    "who": "Pricing",
-    "what": "Charges based on package weight and dimensions; volume discounts tied to monthly billed shipping revenue."
-   }
-  ],
-  "edge": true,
   "exclusive": true
  },
  {

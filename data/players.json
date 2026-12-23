@@ -5456,6 +5456,37 @@
     "https://www.tn.gov/ecd/news/2023/12/18/-governor-lee--commissioner-mcwhorter-announce-freightwise--llc-to-expand-brentwood-headquarters--.html"
    ],
    "enriched": "2026-12-22"
+  },
+  {
+   "id": "dhlecommercein",
+   "n": "DHL eCommerce International Holdings B.V.",
+   "realm": "global",
+   "own": "sub",
+   "tk": null,
+   "parent": "dhl",
+   "hq": "Maastricht, Netherlands",
+   "yr": null,
+   "s": "Dutch holding company within DHL Group's eCommerce division. It holds DHL eCommerce parcel operations that deliver domestic and cross-border parcels in Europe, the U.S. and parts of Asia. It is the acquiring entity in the pending Venipak deal and the DHL Group vehicle for the Evri/DHL Parcel UK tie-up.",
+   "al": [
+    "DHL eCommerce International",
+    "DHL eCommerce International Holdings",
+    "DHL eCommerce International Holdings BV"
+   ],
+   "src": "https://kt.gov.lt/en/news/international-logistics-and-parcel-delivery-company-dhl-to-acquire-competitors-operating-in-the-three-baltic-states",
+   "auto": true,
+   "added": "2026-12-23",
+   "story": "a31f945e36fa5",
+   "geo": [
+    5.691,
+    50.851
+   ],
+   "srcs": [
+    "https://kt.gov.lt/en/news/international-logistics-and-parcel-delivery-company-dhl-to-acquire-competitors-operating-in-the-three-baltic-states",
+    "https://www.mlex.com/mlex/mergers-acquisitions/articles/2570735",
+    "https://group.dhl.com/content/dam/deutschepostdhl/en/media-center/investors/documents/annual-reports/DHL-Group-List-of-shareholdings-2025-12-31.pdf"
+   ],
+   "enriched": "2026-12-23",
+   "pending": false
   }
  ],
  "edges": [
@@ -9319,6 +9350,42 @@
    "t": "UPS owns its Supply Chain Solutions unit",
    "url": "https://www.freightwaves.com/news/captive-meetings-during-unionization-push-okd-by-nlrb-in-reversal",
    "story": "a7804e8f2934e"
+  },
+  {
+   "a": "dhlecommercein",
+   "b": "venipak",
+   "k": "acquired",
+   "y": "2026",
+   "t": "DHL eCommerce buys Venipak Baltic companies",
+   "url": "https://www.mlex.com/mlex/articles/2570735/-dhl-s-acquisition-of-venipak-comes-under-in-depth-review-in-latvia",
+   "story": "a31f945e36fa5"
+  },
+  {
+   "a": "dhl",
+   "b": "dhlecommercein",
+   "k": "owns",
+   "y": null,
+   "t": "100% subsidiary of DHL Group",
+   "url": "https://group.dhl.com/content/dam/deutschepostdhl/en/media-center/investors/documents/annual-reports/DHL-Group-List-of-shareholdings-2025-12-31.pdf",
+   "story": "a31f945e36fa5"
+  },
+  {
+   "a": "dhlecommercein",
+   "b": "evri",
+   "k": "invested",
+   "y": "2025",
+   "t": "Minority stake in Evri through the DHL eCommerce UK merger; joint control with Apollo",
+   "url": "https://www.tipranks.com/news/apollos-stock-apo-jumps-as-eu-stamps-joint-control-of-dhl-uk-and-evri",
+   "story": "a31f945e36fa5"
+  },
+  {
+   "a": "dhlecommercein",
+   "b": "apollo",
+   "k": "partner",
+   "y": "2025",
+   "t": "Joint control of Evri and DHL Parcel UK with Apollo-managed funds",
+   "url": "https://www.tipranks.com/news/apollos-stock-apo-jumps-as-eu-stamps-joint-control-of-dhl-uk-and-evri",
+   "story": "a31f945e36fa5"
   }
  ],
  "moves": [
@@ -9850,7 +9917,8 @@
   "cartken": "2026-12-21",
   "lero": "2026-12-22",
   "shipscience": "2026-12-22",
-  "freightwise": "2026-12-22"
+  "freightwise": "2026-12-22",
+  "dhlecommercein": "2026-12-23"
  },
  "facts": {
   "ups": {
