@@ -1286,6 +1286,29 @@
  {
   "carrier": "UPS",
   "year": 2026,
+  "kind": "dim",
+  "announced": null,
+  "effective": null,
+  "pct": null,
+  "headline": "UPS raises Additional Handling minimum billable weight from 40 to 50 lbs",
+  "details": [
+   "Minimum billable weight for Additional Handling rises from 40 to 50 pounds, a 10-pound increase",
+   "Applies to packages triggering Additional Handling by Length plus Girth, Length, Width, or Cubic Size",
+   "No effective date is stated in the changed text or on the carrier's page",
+   "First seen on UPS's site 2026-12-23; treated as in effect from that date",
+   "Packages flagged by Weight or Packaging/other, and UPS Ground with Freight Pricing packages, are not affected"
+  ],
+  "id": "ups-2026-dim",
+  "sources": [
+   "https://assets.ups.com/adobe/assets/urn:aaid:aem:356d938a-4f0a-4c71-b50e-bdd890f50b47/original/as/daily-rates-us-en.pdf"
+  ],
+  "story": "wc6b3068022a1",
+  "conf": "confirmed",
+  "auto": true
+ },
+ {
+  "carrier": "UPS",
+  "year": 2026,
   "kind": "fuel_table",
   "announced": null,
   "effective": "2026-01-05",
