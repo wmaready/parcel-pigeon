@@ -1,5 +1,5 @@
 {
- "run": "2026-12-23T17:30Z",
+ "run": "2026-12-23T17:39Z",
  "clock_add": [],
  "clock_link": [
   {
@@ -271,6 +271,15 @@
    "fixed": true
   },
   {
+   "sev": "low",
+   "type": "primary-not-first",
+   "msg": "Carrier source FedEx newsroom moved ahead of press coverage on \"FedEx, UPS, USPS post higher on-time rates in 2026 Cyber Week\"",
+   "ids": [
+    "ad8573d2ebee2"
+   ],
+   "fixed": true
+  },
+  {
    "sev": "high",
    "type": "no-primary",
    "msg": "No carrier source for a price story; figures rest on press reports: \"Holiday parcel costs rise on fuel surcharges, higher free-shipping minimums\"",
@@ -519,6 +528,26 @@
   {
    "sev": "med",
    "type": "duplicate",
+   "msg": "Possible duplicate stories: \"Amazon seeks approval for Prime Air drone delivery in Philadelphia\" and \"Amazon starts Prime Air drone deliveries in Richmond, Virginia\"",
+   "ids": [
+    "ae6a24a873d29",
+    "a771567df3225"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"Amazon launches Prime Air drone delivery in Bondurant, Iowa\" and \"Amazon starts Prime Air drone deliveries in Richmond, Virginia\"",
+   "ids": [
+    "af4436fb0ed55",
+    "a771567df3225"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
    "msg": "Possible duplicate stories: \"UPS posts 2027 U.S. Tariff/Terms and Conditions of Service, effective Dec. 21, 2026\" and \"UPS Ground Saver 2027 rates raise 1 lb and over prices, effective Dec 21, 2026\"",
    "ids": [
     "w07d5b40ed9b6",
@@ -609,10 +638,10 @@
   {
    "sev": "high",
    "type": "superseded",
-   "msg": "\"Amazon Prime Air prepares drone delivery launch in Australia\" may be out of date: newer story \"Meridian Police report four Amazon drone encounters to FAA\"",
+   "msg": "\"Amazon Prime Air prepares drone delivery launch in Australia\" may be out of date: newer story \"Amazon starts Prime Air drone deliveries in Richmond, Virginia\"",
    "ids": [
     "aff6a32292653",
-    "a845b2082e1ca"
+    "a771567df3225"
    ],
    "fixed": false
   },
@@ -932,6 +961,26 @@
   {
    "sev": "med",
    "type": "duplicate",
+   "msg": "Possible duplicate stories: \"Amazon seeks approval for Prime Air drone delivery in Philadelphia\" and \"Amazon starts Prime Air drone deliveries in Richmond, Virginia\"",
+   "ids": [
+    "ae6a24a873d29",
+    "a771567df3225"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"Amazon launches Prime Air drone delivery in Bondurant, Iowa\" and \"Amazon starts Prime Air drone deliveries in Richmond, Virginia\"",
+   "ids": [
+    "af4436fb0ed55",
+    "a771567df3225"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
    "msg": "Possible duplicate stories: \"UPS posts 2027 U.S. Tariff/Terms and Conditions of Service, effective Dec. 21, 2026\" and \"UPS Ground Saver 2027 rates raise 1 lb and over prices, effective Dec 21, 2026\"",
    "ids": [
     "w07d5b40ed9b6",
@@ -1022,10 +1071,10 @@
   {
    "sev": "high",
    "type": "superseded",
-   "msg": "\"Amazon Prime Air prepares drone delivery launch in Australia\" may be out of date: newer story \"Meridian Police report four Amazon drone encounters to FAA\"",
+   "msg": "\"Amazon Prime Air prepares drone delivery launch in Australia\" may be out of date: newer story \"Amazon starts Prime Air drone deliveries in Richmond, Virginia\"",
    "ids": [
     "aff6a32292653",
-    "a845b2082e1ca"
+    "a771567df3225"
    ],
    "fixed": false
   },
