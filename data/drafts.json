@@ -1,5 +1,65 @@
 [
  {
+  "status": "published",
+  "story": {
+   "id": "wc6b3068022a1",
+   "date": "2026-12-23",
+   "c": [
+    "UPS"
+   ],
+   "title": "UPS raises Additional Handling minimum billable weight from 40 to 50 pounds",
+   "sum": "UPS's Daily Rate and Service Guide now sets the Additional Handling minimum billable weight at 50 pounds, up from 40 pounds. It applies to packages determined by Length plus Girth, Length, Width, or Cubic Size. No effective date is stated in the changed text. The carrier's page doesn't state an effective date. This change was first seen on the carrier's own site on 2026-12-23, so it is treated as in effect from then.",
+   "plain": "Shippers sending oversized packages that trigger Additional Handling by dimensions are billed on at least 50 pounds instead of 40, a 10-pound increase in minimum billable weight. Packages whose weight is below 50 pounds can cost more. Packages flagged by Weight or Packaging/other, and UPS Ground with Freight Pricing packages, are not affected.",
+   "imp": "up",
+   "lvl": 2,
+   "cat": "Fees & rules",
+   "act": "2026-12-23",
+   "inferred": true,
+   "detected": "2026-12-23",
+   "changes": [
+    {
+     "what": "Additional Handling minimum billable weight for dimension-based packages (Length plus Girth, Length, Width, Cubic Size)",
+     "before": "40 pounds",
+     "after": "50 pounds",
+     "effective": null,
+     "who": "Packages assessed Additional Handling by Length plus Girth, Length, Width, or Cubic Size, excluding UPS Ground with Freight Pricing",
+     "impact": "+10 pounds minimum billable weight per affected package"
+    },
+    {
+     "what": "Guide revision code updated",
+     "before": "UPS_2027_Daily_R10_V1_121826",
+     "after": "UPS_2027_Daily_R11_V1_122226",
+     "effective": null,
+     "who": "All readers of the guide",
+     "impact": null
+    }
+   ],
+   "verdict": "rule change",
+   "unknowns": [
+    "Effective date of the new minimum billable weight is not stated",
+    "Whether the Additional Handling charge amounts changed is not shown"
+   ],
+   "dates": [],
+   "kind": "Alert",
+   "src": "UPS Daily Rate and Service Guide (spotted by Parcel Pigeon)",
+   "url": "https://assets.ups.com/adobe/assets/urn:aaid:aem:356d938a-4f0a-4c71-b50e-bdd890f50b47/original/as/daily-rates-us-en.pdf",
+   "srcs": [
+    {
+     "src": "UPS Daily Rate and Service Guide",
+     "url": "https://assets.ups.com/adobe/assets/urn:aaid:aem:356d938a-4f0a-4c71-b50e-bdd890f50b47/original/as/daily-rates-us-en.pdf"
+    }
+   ],
+   "auto": true,
+   "audit": {
+    "verdicts": "rule change",
+    "dropped": 0,
+    "compared": []
+   },
+   "exclusive": true,
+   "primary": true
+  }
+ },
+ {
   "status": "same as published",
   "story": {
    "id": "w44c47f91f554",
