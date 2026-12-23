@@ -197,6 +197,93 @@
   "exclusive": true
  },
  {
+  "id": "w3457e5e0d574",
+  "date": "2026-12-23",
+  "c": [
+   "OnTrac"
+  ],
+  "title": "OnTrac posts new West fuel surcharge index effective Jan 16, 2027",
+  "sum": "OnTrac added an \"Upcoming West Fuel Surcharge Index\" table with new diesel price bands, running from 21.75% at $2.83 to 27.75% at $6.34. It takes effect January 16, 2027. The weekly rate for December 28, 2026 to January 3, 2027 is listed at 25.00%, down from 25.75% the week before.",
+  "plain": "West Coast shippers will have fuel surcharges set by the new price bands from January 16, 2027. The weekly rate drop of 0.75 points applies to the week of December 28, 2026.",
+  "imp": "watch",
+  "lvl": 2,
+  "cat": "Guide changes",
+  "act": "2027-01-16",
+  "inferred": null,
+  "detected": "2026-12-23",
+  "changes": [
+   {
+    "what": "New upcoming West fuel surcharge index (price bands and percentages)",
+    "before": null,
+    "after": "Bands run from $2.83 to $6.34, with surcharges from 21.75% to 27.75%. Above $6.34 the table extends in $0.09 steps, and below $2.83 in $0.27 steps, with the surcharge moving in 0.25% increments.",
+    "effective": "2027-01-16",
+    "who": "All shipments subject to the OnTrac West fuel surcharge",
+    "impact": "Not comparable to the current index; the full current table is not on file"
+   },
+   {
+    "what": "Extension rule for prices above the top band of the upcoming index",
+    "before": null,
+    "after": "If the diesel price reaches $6.34 or higher, the table extends in $0.09 increments and the surcharge adjusts in 0.25% increments",
+    "effective": "2027-01-16",
+    "who": "All shipments subject to the OnTrac West fuel surcharge",
+    "impact": null
+   },
+   {
+    "what": "Weekly West fuel surcharge, week of December 28, 2026",
+    "before": "25.75% (December 21-27, 2026)",
+    "after": "25.00% (December 28, 2026 to January 3, 2027)",
+    "effective": "2026-12-28",
+    "who": "West Coast shipments in that week",
+    "impact": "25.75% -> 25.00%, -0.75 percentage points"
+   }
+  ],
+  "verdict": "price change",
+  "unknowns": [
+   "The full current index (effective April 4, 2026) is only partly shown, so the effect of the new bands on a given week's rate cannot be determined",
+   "Older version not on file"
+  ],
+  "dates": [
+   {
+    "d": "2026-12-28",
+    "w": "OnTrac: Weekly West fuel surcharge, week of December 28, 2026",
+    "imp": "info"
+   },
+   {
+    "d": "2027-01-16",
+    "w": "OnTrac: New upcoming West fuel surcharge index (price bands and percentages)",
+    "imp": "info",
+    "fees": [
+     [
+      "OnTrac",
+      "Extension rule for prices above the top band of the upcoming index",
+      "If the diesel price reaches $6.34 or higher, the table extends in $0.09 increments and the surcharge adjusts in 0.25% increments"
+     ]
+    ]
+   }
+  ],
+  "kind": "Alert",
+  "exclusive": true,
+  "src": "OnTrac",
+  "url": "https://www.ontrac.com/west-coast-fuel-surcharge",
+  "srcs": [
+   {
+    "src": "OnTrac: OnTrac West Coast fuel surcharge",
+    "url": "https://www.ontrac.com/west-coast-fuel-surcharge"
+   }
+  ],
+  "auto": true,
+  "audit": {
+   "verdicts": "price change",
+   "dropped": 0,
+   "compared": [
+    {
+     "new": "https://www.ontrac.com/west-coast-fuel-surcharge",
+     "old": "https://www.ontrac.com/west-coast-fuel-surcharge (previous version)"
+    }
+   ]
+  }
+ },
+ {
   "id": "wc6b3068022a1",
   "date": "2026-12-23",
   "c": [
