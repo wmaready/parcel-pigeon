@@ -1,5 +1,89 @@
 [
  {
+  "id": "wd8664a2964a1",
+  "date": "2026-12-23",
+  "c": [
+   "OnTrac"
+  ],
+  "title": "OnTrac replaces Reno wildfire alert with nationwide severe weather delay alert",
+  "sum": "OnTrac's Service Alerts page dropped the 08/24/2026 Reno, NV wildfire alert. It now carries a 12/23/2026 alert warning of potential delays from a severe weather system affecting multiple U.S. regions through 12/24.",
+  "plain": "Shippers with parcels moving through or to the Midwest, Great Lakes, Ohio Valley, North-East, Southeast, Mid-Atlantic, Pacific Northwest and Northern California may see delays through 12/24. The Reno-only wildfire notice no longer appears.",
+  "imp": "watch",
+  "lvl": 2,
+  "cat": "Network & operations",
+  "act": "2026-12-23",
+  "inferred": null,
+  "detected": "2026-12-23",
+  "changes": [
+   {
+    "what": "Active service alert changed from a local wildfire disruption to a multi-region severe weather disruption",
+    "before": "Delays and disruptions in Reno, NV due to wild fires (dated 08/24/2026)",
+    "after": "Potential delays and disruptions due to severe weather throughout the U.S. (dated 12/23/2026)",
+    "effective": "2026-12-23",
+    "who": "Shipments in or routed through the affected U.S. regions",
+    "impact": "Scope widened from one metro area (Reno, NV) to multiple U.S. regions"
+   },
+   {
+    "what": "Regions named as affected, with an end date of 12/24",
+    "before": "Reno, NV only",
+    "after": "Midwest, Great Lakes, Ohio Valley, North-East, Southeast, Mid-Atlantic, Pacific Northwest and Northern California, through 12/24",
+    "effective": "2026-12-23",
+    "who": "Shippers and recipients in the listed regions",
+    "impact": null
+   },
+   {
+    "what": "Impacted-ZIP list no longer offered; the alert is described by region",
+    "before": "Website to be updated with impacted ZIP codes, with a link to view them",
+    "after": "No ZIP code list referenced; regions named instead",
+    "effective": "2026-12-23",
+    "who": "Shippers checking whether specific addresses are affected",
+    "impact": null
+   }
+  ],
+  "verdict": "service change",
+  "unknowns": [
+   "Whether the Reno wildfire disruption has ended or was only removed from the page",
+   "Which specific ZIP codes or service lanes are affected by the weather alert",
+   "Whether delays will continue after 12/24"
+  ],
+  "dates": [
+   {
+    "d": "2026-12-23",
+    "w": "OnTrac: Active service alert changed from a local wildfire disruption to a multi-region severe weather disruption",
+    "imp": "info",
+    "fees": [
+     [
+      "OnTrac",
+      "Regions named as affected, with an end date of 12/24",
+      "Midwest, Great Lakes, Ohio Valley, North-East, Southeast, Mid-Atlantic, Pacific Northwest and Northern California, through 12/24"
+     ],
+     [
+      "OnTrac",
+      "Impacted-ZIP list no longer offered; the alert is described by region",
+      "No ZIP code list referenced; regions named instead"
+     ]
+    ]
+   }
+  ],
+  "kind": "Alert",
+  "src": "OnTrac Service alerts (spotted by Parcel Pigeon)",
+  "url": "https://www.ontrac.com/service-alerts/",
+  "srcs": [
+   {
+    "src": "OnTrac Service alerts",
+    "url": "https://www.ontrac.com/service-alerts/"
+   }
+  ],
+  "auto": true,
+  "audit": {
+   "verdicts": "service change",
+   "dropped": 0,
+   "compared": []
+  },
+  "exclusive": true,
+  "primary": true
+ },
+ {
   "id": "a1f81485bf86b",
   "date": "2026-12-23",
   "c": [
