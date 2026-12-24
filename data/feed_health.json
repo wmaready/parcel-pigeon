@@ -60,7 +60,7 @@
   "err": null,
   "fails": 0,
   "last_try": "2026-12-24",
-  "entries": 63,
+  "entries": 59,
   "last_ok": "2026-12-24"
  },
  "Wire: Business Wire": {
@@ -81,8 +81,8 @@
  },
  "Newsroom: UPS": {
   "direct": false,
-  "err": null,
-  "fails": 0,
+  "err": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aabout.ups.com%20when%3A7d&hl=en",
+  "fails": 1,
   "last_try": "2026-12-24",
   "entries": 6,
   "last_ok": "2026-12-24"
