@@ -1,30 +1,21 @@
 [
  {
   "type": "headline-only",
-  "title": "Abrupt UniUni shutdown leaves Bay Area holiday gifts stuck in Fremont warehouse",
-  "url": "https://www.ktvu.com/video/fmc-f4kl3daywxrdtp4f",
-  "src": "KTVU",
-  "date": "2026-12-24",
-  "retried": false,
-  "note": "Couldn't read the article automatically. Write it up by hand or delete this entry."
- },
- {
-  "type": "headline-only",
-  "title": "FedEx agrees to $30.8M wage settlement to end Washington class action",
-  "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/fedex-agrees-to-30-8m-wage-settlement-to-end-washington-class-action/",
-  "src": "Top Class Actions",
-  "date": "2026-12-21",
-  "retried": false,
-  "note": "Couldn't read the article automatically. Write it up by hand or delete this entry."
- },
- {
-  "type": "headline-only",
   "title": "UniUni delivery crisis leaves over 100,000 packages stranded - Bloomberg",
   "url": "https://www.investing.com/news/company-news/uniuni-delivery-crisis-leaves-over-100000-packages-stranded--bloomberg-5096810",
   "src": "Investing.com",
   "date": "2026-12-20",
-  "retried": false,
+  "retried": true,
   "note": "Couldn't read the article automatically. Write it up by hand or delete this entry."
+ },
+ {
+  "type": "content-mismatch",
+  "title": "City Council votes to make Amazon get a city license to deliver in NYC despite $10 million lobbying fight",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcmZUZ09EUzF0OGtkMlItTkU1NHZqOWdjX0x5OWx3cHF1MDlnb0hJR241UEdDcjN4WFMxNlpVVXhyN3MxelE4S1dUUFJMWGlOZ0pfS3dWWmcxSUEzcVFqaFZYeEpRNXpyWi1SVG9vUFYxQmNVM1BiZUZ6d0JJNE9LN19NQ2lSNnNvak8xekJoOTB2V2tZTmNfQk81UFlyZ2lxNjZWek9YOXNjRDNCZzFfandtZ2QxUzJPbE1iV0JHbUkyMTdaLUYwR1dUTC1aNExLQ3c?oc=5",
+  "src": "Bushwick Daily",
+  "date": "2026-12-18",
+  "content_verified": false,
+  "note": "Kept out of the feed: content_verified:false: https://bushwickdaily.com/news/city-council-votes-to-make-amazon-get-a-city-license-to-deliver-in-nyc-despite-10-million-lobbying-fight/ ('NYC Council Votes to Make Amazon Get a License to Deliver | Bushwick Daily') doesn't name City, Council, Amazon, NYC Find the page that really carries this story, or delete this entry."
  },
  {
   "type": "content-mismatch",
@@ -1598,5 +1589,12 @@
   "date": "2026-11-19",
   "retried": true,
   "note": "Couldn't read the article automatically. Write it up by hand or delete this entry."
+ },
+ {
+  "type": "fuel-event",
+  "key": "fuel-event-flat|2020-03-11|COVID-19 declared a pandemic",
+  "event": "COVID-19 declared a pandemic",
+  "d": "2020-03-11",
+  "note": "No diesel move of $0.25 within 28 days of this event. Check it still belongs on the chart."
  }
 ]
