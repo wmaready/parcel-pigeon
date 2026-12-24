@@ -1,5 +1,5 @@
 {
- "run": "2026-12-24T17:24Z",
+ "run": "2026-12-24T17:31Z",
  "clock_add": [],
  "clock_link": [
   {
@@ -230,6 +230,15 @@
    "msg": "Carrier source About Amazon moved ahead of press coverage on \"NYC Council passes Delivery Protection Act 41-8; Amazon contractors weigh impact\"",
    "ids": [
     "a0f57121b1b55"
+   ],
+   "fixed": true
+  },
+  {
+   "sev": "low",
+   "type": "primary-not-first",
+   "msg": "Carrier source UPS moved ahead of press coverage on \"UPS orders 20 Boeing 777 freighters, with options for 8 more\"",
+   "ids": [
+    "a2961cc579d8c"
    ],
    "fixed": true
   },
@@ -474,9 +483,9 @@
   {
    "sev": "med",
    "type": "duplicate",
-   "msg": "Possible duplicate stories: \"UPS to add 20 Boeing 777 freighters, with option for eight more\" and \"UPS adds 20 Boeing 777 freighters to its air fleet\"",
+   "msg": "Possible duplicate stories: \"UPS orders 20 Boeing 777 freighters, with options for 8 more\" and \"UPS adds 20 Boeing 777 freighters to its air fleet\"",
    "ids": [
-    "a55e54695b7fd",
+    "a2961cc579d8c",
     "a5c7327f4dfa9"
    ],
    "fixed": false
@@ -893,9 +902,9 @@
   {
    "sev": "med",
    "type": "duplicate",
-   "msg": "Possible duplicate stories: \"UPS to add 20 Boeing 777 freighters, with option for eight more\" and \"UPS adds 20 Boeing 777 freighters to its air fleet\"",
+   "msg": "Possible duplicate stories: \"UPS orders 20 Boeing 777 freighters, with options for 8 more\" and \"UPS adds 20 Boeing 777 freighters to its air fleet\"",
    "ids": [
-    "a55e54695b7fd",
+    "a2961cc579d8c",
     "a5c7327f4dfa9"
    ],
    "fixed": false
