@@ -1,5 +1,76 @@
 [
  {
+  "id": "w6dfc88b674f4",
+  "date": "2026-12-24",
+  "c": [
+   "OnTrac"
+  ],
+  "title": "OnTrac posts upcoming fuel surcharge table effective January 16, 2027",
+  "sum": "OnTrac added an 'Upcoming Fuel Surcharge Index' to its surcharges page. It runs from 21.75% for diesel at $2.83 to under $3.10 up to 27.75% for $6.25 to under $6.34, and takes effect January 16, 2027. The current table, which tops out at 28.50% for $6.88 to under $6.97 as of April 4, 2026, is unchanged.",
+  "plain": "Ground and other fuel-surcharged shippers will pay under the new bands from January 16, 2027. The size of the change depends on where diesel prices sit then, because the new bands and steps differ from the current table.",
+  "imp": "watch",
+  "lvl": 2,
+  "cat": "Fuel",
+  "act": "2027-01-16",
+  "inferred": null,
+  "detected": "2026-12-24",
+  "changes": [
+   {
+    "what": "New fuel surcharge table posted, starting at 21.75% for diesel at $2.83 to under $3.10 and rising in 0.25% steps",
+    "before": null,
+    "after": "21.75% at $2.83 to under $3.10, rising to 27.75% at $6.25 to under $6.34",
+    "effective": "2027-01-16",
+    "who": "All OnTrac shipments subject to the fuel surcharge",
+    "impact": "Bands are $0.27 wide from $2.83 to $4.45, then $0.09 wide from $4.45 upward. The percentage rises 0.25% per band."
+   },
+   {
+    "what": "Table extension rules for diesel prices above and below the listed range",
+    "before": null,
+    "after": "At $6.34 or higher the table extends in $0.09 increments. Below $2.83 it extends in $0.27 increments. Both adjust the surcharge in 0.25% steps.",
+    "effective": "2027-01-16",
+    "who": "All OnTrac shipments subject to the fuel surcharge",
+    "impact": null
+   }
+  ],
+  "verdict": "price change",
+  "unknowns": [
+   "Whether the current table stays in force until January 16, 2027",
+   "Which diesel price band will apply on the effective date",
+   "Older version not on file"
+  ],
+  "dates": [
+   {
+    "d": "2027-01-16",
+    "w": "OnTrac: New fuel surcharge table posted, starting at 21.75% for diesel at $2.83 to under $3.10 and rising in 0.25% steps",
+    "imp": "info",
+    "fees": [
+     [
+      "OnTrac",
+      "Table extension rules for diesel prices above and below the listed range",
+      "At $6.34 or higher the table extends in $0.09 increments. Below $2.83 it extends in $0.27 increments. Both adjust the surcharge in 0.25% steps."
+     ]
+    ]
+   }
+  ],
+  "kind": "Alert",
+  "src": "OnTrac Surcharges and rates (spotted by Parcel Pigeon)",
+  "url": "https://www.ontrac.com/surchargesandrates/",
+  "srcs": [
+   {
+    "src": "OnTrac Surcharges and rates",
+    "url": "https://www.ontrac.com/surchargesandrates/"
+   }
+  ],
+  "auto": true,
+  "audit": {
+   "verdicts": "price change",
+   "dropped": 0,
+   "compared": []
+  },
+  "exclusive": true,
+  "primary": true
+ },
+ {
   "id": "a1f81485bf86b",
   "date": "2026-12-23",
   "c": [
@@ -14315,48 +14386,6 @@
   ],
   "exclusive": true,
   "tried": "2026-12-08"
- },
- {
-  "id": "ae76846b2076c",
-  "date": "2026-12-03",
-  "c": [
-   "FedEx"
-  ],
-  "cat": "Network & operations",
-  "kind": "News",
-  "title": "FedEx reroutes at-risk shipments up to 72 hours before storms",
-  "sum": "FedEx said in a Dec. 3 press release that it reroutes at-risk shipments before weather arrives, using a 13-person meteorology team in Memphis that flags problems up to 72 hours ahead. The company said it is also building an AI platform, developed by a FedEx Dataworks team of nearly 100 specialists in Kraków, Poland, to anticipate and respond to disruptions. Its network handles about 18 million shipments a day, FedEx said.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "No change to rates or fees. FedEx said it reroutes at-risk shipments ahead of storms and flags delays down to individual packages.",
-  "why": "FedEx's network handles about 18 million shipments a day, and the company says weather rerouting is meant to limit peak-season delays.",
-  "score": 5,
-  "tie": "FedEx's Investor Day in February set a target of AI in more than 50% of core operational workflows by 2028, PYMNTS reported.",
-  "act": null,
-  "dates": [],
-  "added": "2026-12-15T07:49:16Z",
-  "src": "PYMNTS.com",
-  "url": "https://www.pymnts.com/news/artificial-intelligence/2026/fedexs-ai-sees-holiday-storms-coming-72-hours-out/",
-  "srcs": [
-   {
-    "src": "PYMNTS.com",
-    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/fedexs-ai-sees-holiday-storms-coming-72-hours-out/"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-12-03",
-  "syn": "FedEx said in a Dec. 3 press release that it reroutes at-risk shipments before weather arrives. A 13-person meteorology team in Memphis flags potential problems up to 72 hours ahead, and operations teams then adjust flight schedules and routes. The network generates two petabytes of shipment-flow data a day, which FedEx combines with weather information in AI tools including Surround and SenseAware. FedEx also said a Dataworks team of nearly 100 specialists in Kraków is building a platform that uses AI and autonomous agents to anticipate disruptions and start responses. Its network handles about 18 million shipments a day.",
-  "aff": [
-   {
-    "who": "Shippers on the FedEx network",
-    "what": "At-risk shipments can be rerouted before a storm arrives, with delay flags down to individual packages, FedEx said."
-   },
-   {
-    "who": "Peak-season deliveries",
-    "what": "The meteorology team flags potential problems up to 72 hours ahead, FedEx said."
-   }
-  ],
-  "exclusive": true
  },
  {
   "id": "af090eea140b1",

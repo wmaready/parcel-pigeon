@@ -1,11 +1,7 @@
 {
- "run": "2026-12-23T23:25Z",
+ "run": "2026-12-24T00:17Z",
  "clock_add": [],
  "clock_link": [
-  {
-   "clock": "xw07d5b40ed9b60",
-   "story": "wc6b3068022a1"
-  },
   {
    "clock": "e11",
    "story": "w4bed65876fcb"
@@ -197,15 +193,6 @@
     "a4a5451b27d3c"
    ],
    "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "date-not-on-clock",
-   "msg": "Linked \"UPS raises Additional Handling minimum billable weight from 40 to 50 pounds\" to rate clock entry 2026-12-21 \"UPS: Effective date of the 2027 UPS Tariff/Terms and Conditions of Service (United States)\"",
-   "ids": [
-    "wc6b3068022a1"
-   ],
-   "fixed": true
   },
   {
    "sev": "med",
@@ -595,6 +582,16 @@
    "ids": [
     "w9d3186eab52d",
     "wc6b3068022a1"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"OnTrac posts new West fuel surcharge index effective Jan 16, 2027\" and \"OnTrac posts upcoming fuel surcharge table effective January 16, 2027\"",
+   "ids": [
+    "w3457e5e0d574",
+    "w6dfc88b674f4"
    ],
    "fixed": false
   },
@@ -1021,6 +1018,16 @@
    "ids": [
     "w9d3186eab52d",
     "wc6b3068022a1"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"OnTrac posts new West fuel surcharge index effective Jan 16, 2027\" and \"OnTrac posts upcoming fuel surcharge table effective January 16, 2027\"",
+   "ids": [
+    "w3457e5e0d574",
+    "w6dfc88b674f4"
    ],
    "fixed": false
   },

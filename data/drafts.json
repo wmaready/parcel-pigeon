@@ -1,5 +1,79 @@
 [
  {
+  "status": "published",
+  "story": {
+   "id": "w6dfc88b674f4",
+   "date": "2026-12-24",
+   "c": [
+    "OnTrac"
+   ],
+   "title": "OnTrac posts upcoming fuel surcharge table effective January 16, 2027",
+   "sum": "OnTrac added an 'Upcoming Fuel Surcharge Index' to its surcharges page. It runs from 21.75% for diesel at $2.83 to under $3.10 up to 27.75% for $6.25 to under $6.34, and takes effect January 16, 2027. The current table, which tops out at 28.50% for $6.88 to under $6.97 as of April 4, 2026, is unchanged.",
+   "plain": "Ground and other fuel-surcharged shippers will pay under the new bands from January 16, 2027. The size of the change depends on where diesel prices sit then, because the new bands and steps differ from the current table.",
+   "imp": "watch",
+   "lvl": 2,
+   "cat": "Fuel",
+   "act": "2027-01-16",
+   "inferred": null,
+   "detected": "2026-12-24",
+   "changes": [
+    {
+     "what": "New fuel surcharge table posted, starting at 21.75% for diesel at $2.83 to under $3.10 and rising in 0.25% steps",
+     "before": null,
+     "after": "21.75% at $2.83 to under $3.10, rising to 27.75% at $6.25 to under $6.34",
+     "effective": "2027-01-16",
+     "who": "All OnTrac shipments subject to the fuel surcharge",
+     "impact": "Bands are $0.27 wide from $2.83 to $4.45, then $0.09 wide from $4.45 upward. The percentage rises 0.25% per band."
+    },
+    {
+     "what": "Table extension rules for diesel prices above and below the listed range",
+     "before": null,
+     "after": "At $6.34 or higher the table extends in $0.09 increments. Below $2.83 it extends in $0.27 increments. Both adjust the surcharge in 0.25% steps.",
+     "effective": "2027-01-16",
+     "who": "All OnTrac shipments subject to the fuel surcharge",
+     "impact": null
+    }
+   ],
+   "verdict": "price change",
+   "unknowns": [
+    "Whether the current table stays in force until January 16, 2027",
+    "Which diesel price band will apply on the effective date",
+    "Older version not on file"
+   ],
+   "dates": [
+    {
+     "d": "2027-01-16",
+     "w": "OnTrac: New fuel surcharge table posted, starting at 21.75% for diesel at $2.83 to under $3.10 and rising in 0.25% steps",
+     "imp": "info",
+     "fees": [
+      [
+       "OnTrac",
+       "Table extension rules for diesel prices above and below the listed range",
+       "At $6.34 or higher the table extends in $0.09 increments. Below $2.83 it extends in $0.27 increments. Both adjust the surcharge in 0.25% steps."
+      ]
+     ]
+    }
+   ],
+   "kind": "Alert",
+   "src": "OnTrac Surcharges and rates (spotted by Parcel Pigeon)",
+   "url": "https://www.ontrac.com/surchargesandrates/",
+   "srcs": [
+    {
+     "src": "OnTrac Surcharges and rates",
+     "url": "https://www.ontrac.com/surchargesandrates/"
+    }
+   ],
+   "auto": true,
+   "audit": {
+    "verdicts": "price change",
+    "dropped": 0,
+    "compared": []
+   },
+   "exclusive": true,
+   "primary": true
+  }
+ },
+ {
   "status": "not material",
   "date": "2026-12-23",
   "page": "https://speedeedelivery.com/service-updates/",
