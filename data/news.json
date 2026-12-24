@@ -1,5 +1,40 @@
 [
  {
+  "id": "a36662b2206ba",
+  "date": "2026-12-24",
+  "c": [
+   "USPS"
+  ],
+  "cat": "Network & operations",
+  "kind": "News",
+  "title": "USPS sea transport for light Ground Advantage parcels delays Hawaii mail",
+  "sum": "Since Oct. 1, USPS has sent mainland-bound Lightweight Ground Advantage packages under one pound from Hawaii by cargo ship rather than by air, Hawaii News Now reported. U.S. Rep. Jill Tokuda said the change caused weeks of delays, including a 17-day trip for one test box. USPS said it would not comment publicly and would address the matter directly with leaders.",
+  "imp": "watch",
+  "lvl": 2,
+  "plain": "Since Oct. 1, mainland-bound Lightweight Ground Advantage packages under one pound from Hawaii travel by cargo ship instead of air, with delays of weeks reported. No reversal has been announced.",
+  "why": "Hawaii, Alaska and U.S. territory shippers using Ground Advantage under one pound face weeks-long transit after the October switch to sea transport.",
+  "score": 4,
+  "tie": null,
+  "act": null,
+  "dates": [],
+  "added": "2026-12-24T11:33:56Z",
+  "src": "Hawaii News Now",
+  "url": "https://www.hawaiinewsnow.com/2026/12/24/amid-holiday-rush-usps-policy-change-leads-mailing-delays/",
+  "srcs": [
+   {
+    "src": "Hawaii News Now",
+    "url": "https://www.hawaiinewsnow.com/2026/12/24/amid-holiday-rush-usps-policy-change-leads-mailing-delays/"
+   }
+  ],
+  "auto": true,
+  "thread": "usps-service-network",
+  "upd": 8,
+  "new": "Hawaii News Now reports a 17-day test shipment and delays for businesses and medical supplies, and says USPS declined public comment, while the issue also reaches Alaska and U.S. territories.",
+  "exclusive": true,
+  "tried": "2026-12-24",
+  "unconf": true
+ },
+ {
   "id": "w6dfc88b674f4",
   "date": "2026-12-24",
   "c": [
@@ -302,7 +337,7 @@
    }
   ],
   "exclusive": true,
-  "tried": "2026-12-23",
+  "tried": "2026-12-24",
   "unconf": true
  },
  {
@@ -334,6 +369,55 @@
   ],
   "auto": true,
   "ann": "2026-12-23",
+  "exclusive": true
+ },
+ {
+  "id": "acdc50d9a4f36",
+  "date": "2026-12-23",
+  "c": [
+   "Amazon",
+   "UPS"
+  ],
+  "cat": "Carrier strategy",
+  "kind": "Analysis",
+  "title": "GeekWire revisits 2013 UPS holiday failure that led Amazon to build own network",
+  "sum": "GeekWire published a retrospective on the Christmas Eve 2013 UPS air hub overload in Louisville, which stranded many Amazon orders. The article traces how the episode led Amazon to build sortation centers, an air network and a Delivery Service Partner program. It cites ShipMatrix data that Amazon delivered 6.7 billion U.S. parcels last year, versus 4.4 billion for UPS.",
+  "imp": "info",
+  "lvl": 1,
+  "plain": "No change to rates or service. The article is a historical retrospective with current volume figures.",
+  "why": "Amazon, now the largest U.S. carrier by volume per ShipMatrix, is cutting UPS volume and opening its network to outside shippers.",
+  "score": 5,
+  "tie": null,
+  "act": null,
+  "dates": [],
+  "added": "2026-12-24T11:33:48Z",
+  "src": "GeekWire",
+  "url": "https://www.geekwire.com/2026/the-holiday-shipping-fiasco-that-pushed-amazon-to-build-its-own-delivery-network/",
+  "srcs": [
+   {
+    "src": "GeekWire",
+    "url": "https://www.geekwire.com/2026/the-holiday-shipping-fiasco-that-pushed-amazon-to-build-its-own-delivery-network/"
+   }
+  ],
+  "auto": true,
+  "thread": "amazon-network-buildout",
+  "upd": 4,
+  "new": "A GeekWire retrospective adds history on why Amazon built its network and cites a forecast of over 86% in-house delivery next year, with UPS at 1.8% and FedEx at about 0.4%, but announces no new changes for shippers.",
+  "syn": "GeekWire's retrospective says UPS ran short of cargo planes on Christmas Eve 2013, after a surge of last-minute orders swamped its Louisville hub and left many Amazon packages undelivered. Amazon gave affected customers $20 gift cards and, according to Brad Stone's book, began building sortation centers, then chartered planes, leased 40 Boeing 767 freighters in 2016 and launched its Delivery Service Partner program in 2018. According to ShipMatrix, Amazon delivered 6.7 billion U.S. parcels last year, passing the Postal Service, while UPS handled 4.4 billion and finished cutting its Amazon volume in half in June.",
+  "aff": [
+   {
+    "who": "UPS",
+    "what": "Finished cutting its Amazon volume in half in June; handled 4.4 billion parcels last year, per ShipMatrix."
+   },
+   {
+    "who": "Amazon",
+    "what": "Delivered 6.7 billion U.S. parcels last year; projects over 86% of its own U.S. packages delivered itself next year."
+   },
+   {
+    "who": "FedEx",
+    "what": "Handles about 0.4% of Amazon's projected U.S. packages next year, per a preliminary forecast reported by Business Insider."
+   }
+  ],
   "exclusive": true
  },
  {
@@ -852,7 +936,7 @@
   ],
   "edge": true,
   "exclusive": true,
-  "tried": "2026-12-23",
+  "tried": "2026-12-24",
   "unconf": true
  },
  {
@@ -1051,7 +1135,7 @@
    }
   ],
   "exclusive": true,
-  "tried": "2026-12-23",
+  "tried": "2026-12-24",
   "unconf": true
  },
  {
@@ -1152,7 +1236,7 @@
    }
   ],
   "exclusive": true,
-  "tried": "2026-12-23",
+  "tried": "2026-12-24",
   "unconf": true
  },
  {
@@ -3844,6 +3928,10 @@
    {
     "src": "ABC7 New York",
     "url": "https://abc7ny.com/post/nyc-delivery-protection-act-passes-city-council-amazon-warns-5-surcharge/20171273/?userab=abcn_article_nfy_v2-691*v2_model_enabled-3729%2Cotv_web_content_rec-539*variant_c_trending-2268%2Cotv_web_topic-580*variant_b_topic_redesign-2509%2Cfollow_abcnews_otv_on_google-654*variant_b_share_drop_down-3495%2Cotv_search_page_design_unification-546*variant_b_search_redesign-2300%2Cfollow_otv_on_google-683*variant_c_share_plus_google_button-3662%2Cotv_web_live-581*variant_b_live_redesign-2511%2Cabcn_news_for_you_exp-757*variant_b_one_article-4048%2Cotv_web_content_rec_v2-703*control-3787%2Cotvlink_abcnnav-576*variant_c_localnews-3316%2Cabcn_verts_article_entry-747*variant_c_bottom_entry-4049%2Cabcn_verts_temporal_ctx-749*variant_a_control-4003%2Cabcn_verts_carousel_pos-746*variant_a_control-3994%2Cabcn_verts_duration_badge-748*variant_b_no_badge-4002"
+   },
+   {
+    "src": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-threatens-serve-york-city-154130726.html"
    }
   ],
   "auto": true,
@@ -8802,6 +8890,14 @@
    {
     "src": "Yahoo",
     "url": "https://www.yahoo.com/news/videos/nyc-amazon-delivery-bill-could-131155079.html"
+   },
+   {
+    "src": "NPR",
+    "url": "https://www.npr.org/2026/12/20/nx-s1-6085179/new-york-city-council-passes-rules-restricting-amazons-use-of-third-party-drivers"
+   },
+   {
+    "src": "upi",
+    "url": "https://www.upi.com/Top_News/US/2026/12/17/new-york-amazon-delivery/4021797559160/"
    }
   ],
   "auto": true,
@@ -14270,122 +14366,6 @@
    }
   ],
   "exclusive": true
- },
- {
-  "id": "a8c1fe913b570",
-  "date": "2026-12-03",
-  "c": [
-   "Amazon"
-  ],
-  "cat": "Regulation & trade",
-  "kind": "News",
-  "title": "Amazon weighs scrapping Queens, Bronx sites over NYC delivery bill",
-  "sum": "Amazon could scrap two planned last-mile warehouses in Queens and the Bronx if New York City's Delivery Protection Act (Intro 518) passes as written, the New York Post reported, citing a source. Amazon is putting expansion plans on hold, and industry insiders expect a City Council vote on Dec. 17.",
-  "imp": "watch",
-  "lvl": 1,
-  "plain": "No rate or service change has taken effect. Amazon has paused NYC warehouse expansion pending the bill, and a City Council vote is expected Dec. 17.",
-  "why": "Amazon's NYC delivery operation is at 98% capacity, and the bill could affect about 40 contractors employing 5,000 workers, per the report.",
-  "score": 6,
-  "tie": "Amazon's Project Onyx contingency planning was reported earlier in December 2026 from an August company planning document reviewed by Business Insider.",
-  "act": null,
-  "dates": [],
-  "added": "2026-12-06T13:37:17Z",
-  "src": "New York Post",
-  "url": "https://nypost.com/2026/12/03/business/amazon-plans-to-scrap-nyc-warehouse-expansion-over-mamdanis-delivery-bill-sources/",
-  "srcs": [
-   {
-    "src": "New York Post",
-    "url": "https://nypost.com/2026/12/03/business/amazon-plans-to-scrap-nyc-warehouse-expansion-over-mamdanis-delivery-bill-sources/"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-12-03",
-  "thread": "last-mile-facility-legislation",
-  "upd": 15,
-  "new": "The New York Post adds that Amazon could scrap or repurpose the Queens and Bronx sites, that the Queens project is halted and its landlord is considering another tenant, and that the Bronx site paused construction in March.",
-  "syn": "Amazon could abandon two new last-mile warehouses in Queens and the Bronx, or repurpose them as storage or fulfillment sites, if Intro 518 passes as written, the New York Post reported, citing a source. The bill would require last-mile warehouses to directly employ delivery workers. Amazon spokesperson Steve Kelly called the plans preliminary scenarios, subject to revision. Industry insiders expect a City Council vote on Dec. 17, and Council Speaker Julie Menin said amendments are under review.",
-  "aff": [
-   {
-    "who": "Amazon NYC last-mile expansion",
-    "what": "Queens and Bronx warehouse plans are on hold; they could be scrapped or repurposed if the bill passes as written."
-   },
-   {
-    "who": "Amazon delivery contractors",
-    "what": "About 40 independent companies employing 5,000 workers are at risk if a direct-hire requirement stays in the bill."
-   },
-   {
-    "who": "NYC Amazon customers",
-    "what": "Amazon and a coalition of subcontractors warned of up to $5 more per order if operations move outside the city."
-   },
-   {
-    "who": "NYC delivery and warehouse jobs",
-    "what": "An Amazon-paid study by AKFR said the bill could eliminate some 10,000 jobs, including at FedEx."
-   }
-  ],
-  "exclusive": true,
-  "tried": "2026-12-08",
-  "unconf": true
- },
- {
-  "id": "abb1bf2c22900",
-  "date": "2026-12-03",
-  "c": [
-   "Amazon"
-  ],
-  "cat": "Regulation & trade",
-  "kind": "News",
-  "title": "Mamdani, Ocasio-Cortez back NYC bill Amazon says could add $5 per order",
-  "sum": "Mayor Zohran Mamdani and Rep. Alexandria Ocasio-Cortez are backing the Delivery Protection Act, which would require licenses for certain last-mile delivery facilities in New York City and direct employment of core delivery workers. Amazon says the requirements could raise delivery costs by as much as $5 per order. Council Speaker Julie Menin has called for revisions.",
-  "imp": "watch",
-  "lvl": 1,
-  "plain": "Nothing has changed for shippers yet, because the bill has not passed. If enacted as proposed, certain last-mile facilities would need licenses and the workers would need to be directly employed, and Amazon says per-order delivery costs could rise.",
-  "why": "Amazon says the bill could cover 15 NYC last-mile facilities and add up to $5 per order; the measure is not yet law.",
-  "score": 5,
-  "tie": "Earlier coverage in December 2026 reported that Amazon was holding its New York City warehouse expansion pending the bill, and that it cited 180,000 emails to Council members.",
-  "act": null,
-  "dates": [],
-  "added": "2026-12-06T18:49:55Z",
-  "src": "Demokratis.co.id",
-  "url": "https://demokratis.co.id/en/mamdani-aoc-amazon-delivery-bill",
-  "srcs": [
-   {
-    "src": "Demokratis.co.id",
-    "url": "https://demokratis.co.id/en/mamdani-aoc-amazon-delivery-bill"
-   },
-   {
-    "src": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/17/nyregion/amazon-delivery-mamdani-nyc-regulations.html"
-   },
-   {
-    "src": "New York Post",
-    "url": "https://nypost.com/2026/12/17/business/consumers-can-expect-to-pay-more-for-slower-deliveries-after-nyc-passes-controversial-amazon-bill/"
-   }
-  ],
-  "auto": true,
-  "thread": "last-mile-facility-legislation",
-  "upd": 16,
-  "new": "The article adds Ocasio-Cortez's backing, Mamdani's Nov. 30 opinion article, Menin's call for revisions and bill details such as 30 days' notice before termination; Amazon's reported email count is 150,000 as of Nov. 27, and the bill is not yet law, so nothing changes for shippers yet.",
-  "syn": "Mayor Zohran Mamdani and Rep. Alexandria Ocasio-Cortez are campaigning for the Delivery Protection Act, introduced by Councilmember Tiffany Cabán. It would require licenses for certain last-mile delivery facilities in New York City, direct employment of workers performing core services, third-party training, and 30 days' notice before employee termination except for serious misconduct. Amazon says the requirements could raise delivery costs by as much as $5 per order and threaten its work with more than 40 independent delivery businesses. Council Speaker Julie Menin has called for revisions that would preserve subcontracting businesses, and the article says a revised version is expected.",
-  "aff": [
-   {
-    "who": "Amazon's NYC last-mile facilities",
-    "what": "Amazon operates 15 last-mile facilities in New York City that could fall under the proposed licensing system."
-   },
-   {
-    "who": "Amazon's delivery partners",
-    "what": "Amazon says direct employment would threaten more than 40 independent delivery businesses employing over 5,000 New Yorkers."
-   },
-   {
-    "who": "NYC consumers",
-    "what": "Amazon cites up to $5 more per order and an analysis estimating $409 to $664 in added annual expenses."
-   },
-   {
-    "who": "Amazon Flex",
-    "what": "Amazon warned the proposal could prevent the program from continuing in its current form."
-   }
-  ],
-  "exclusive": true,
-  "tried": "2026-12-08"
  },
  {
   "id": "af090eea140b1",
