@@ -1,5 +1,5 @@
 {
- "run": "2026-12-24T16:16Z",
+ "run": "2026-12-24T17:24Z",
  "clock_add": [],
  "clock_link": [
   {
@@ -313,13 +313,6 @@
   {
    "sev": "high",
    "type": "watch-blocked",
-   "msg": "Carrier site is turning our reader away (bot protection), so changes on this page are not being seen: FedEx Fuel surcharge https://www.fedex.com/en-us/shipping/fuel-surcharge.html. Fix: add an unblocking proxy as the PP_FETCH_PROXY secret (see pipeline/fetch.py).",
-   "ids": [],
-   "fixed": false
-  },
-  {
-   "sev": "high",
-   "type": "watch-blocked",
    "msg": "Carrier site is turning our reader away (bot protection), so changes on this page are not being seen: FedEx Service alerts https://www.fedex.com/en-us/service-alerts.html. Fix: add an unblocking proxy as the PP_FETCH_PROXY secret (see pipeline/fetch.py).",
    "ids": [],
    "fixed": false
@@ -645,16 +638,6 @@
    "ids": [
     "aff6a32292653",
     "af94f00b822bc"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "high",
-   "type": "superseded",
-   "msg": "\"Amazon puts NYC warehouse expansion on hold over Intro 518, sources say\" may be out of date: newer story \"Amazon requires prepaid return labels on sellers' own-shipped US orders from Dec. 18\"",
-   "ids": [
-    "a726b8f9e66ce",
-    "a0919f011df2f"
    ],
    "fixed": false
   }
@@ -749,13 +732,6 @@
   {
    "sev": "high",
    "type": "watch-blocked",
-   "msg": "Carrier site is turning our reader away (bot protection), so changes on this page are not being seen: FedEx Fuel surcharge https://www.fedex.com/en-us/shipping/fuel-surcharge.html. Fix: add an unblocking proxy as the PP_FETCH_PROXY secret (see pipeline/fetch.py).",
-   "ids": [],
-   "fixed": false
-  },
-  {
-   "sev": "high",
-   "type": "watch-blocked",
    "msg": "Carrier site is turning our reader away (bot protection), so changes on this page are not being seen: FedEx Service alerts https://www.fedex.com/en-us/service-alerts.html. Fix: add an unblocking proxy as the PP_FETCH_PROXY secret (see pipeline/fetch.py).",
    "ids": [],
    "fixed": false
@@ -1081,16 +1057,6 @@
    "ids": [
     "aff6a32292653",
     "af94f00b822bc"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "high",
-   "type": "superseded",
-   "msg": "\"Amazon puts NYC warehouse expansion on hold over Intro 518, sources say\" may be out of date: newer story \"Amazon requires prepaid return labels on sellers' own-shipped US orders from Dec. 18\"",
-   "ids": [
-    "a726b8f9e66ce",
-    "a0919f011df2f"
    ],
    "fixed": false
   }
