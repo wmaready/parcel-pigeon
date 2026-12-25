@@ -580,6 +580,49 @@
   "exclusive": true
  },
  {
+  "id": "abbbc229f2c56",
+  "date": "2026-12-23",
+  "c": [
+   "FedEx"
+  ],
+  "cat": "Legal",
+  "kind": "News",
+  "title": "Customer sues FedEx in Tennessee over late Priority Overnight package",
+  "sum": "A FedEx customer filed a proposed class action in Tennessee federal court, alleging breach of contract over a late package and a refused refund, according to Top Class Actions. Lead plaintiff Siala Taito, a Hawaii resident, says he shipped via FedEx Express Priority Overnight from a FedEx Office store in July 2021 and that the package arrived two days late.",
+  "imp": "info",
+  "lvl": 1,
+  "plain": "No change to rates or service. The suit is an allegation against FedEx and has not been decided.",
+  "why": "The suit tests whether FedEx must refund a paid express service for late delivery when the customer says he was never shown the terms and conditions.",
+  "score": 5,
+  "tie": null,
+  "act": null,
+  "dates": [],
+  "added": "2026-12-25T17:19:37Z",
+  "src": "Top Class Actions",
+  "url": "https://topclassactions.com/lawsuit-settlements/money/fedex-delivery-times-delayed-customers-denied-refunds-alleges-class-action-lawsuit/",
+  "srcs": [
+   {
+    "src": "Top Class Actions",
+    "url": "https://topclassactions.com/lawsuit-settlements/money/fedex-delivery-times-delayed-customers-denied-refunds-alleges-class-action-lawsuit/"
+   }
+  ],
+  "auto": true,
+  "syn": "A FedEx customer has sued the company in Tennessee federal court, alleging breach of contract, according to Top Class Actions. Lead plaintiff Siala Taito, a Hawaii resident, says he sent a package by FedEx Express Priority Overnight from a FedEx Office store in July 2021, paying more than $500. He says it arrived two days late and FedEx has not refunded any of the amount. He also says he has no FedEx account and was not told of any terms and conditions at purchase. The suit seeks to represent other consumers.",
+  "aff": [
+   {
+    "who": "FedEx Express Priority Overnight customers",
+    "what": "Plaintiff alleges a package shipped in July 2021 arrived two days late and no refund was issued."
+   },
+   {
+    "who": "Retail-counter shippers without a FedEx account",
+    "what": "Plaintiff says he was not made aware of FedEx terms and conditions at the FedEx Office store."
+   }
+  ],
+  "exclusive": true,
+  "tried": "2026-12-25",
+  "unconf": true
+ },
+ {
   "id": "acdc50d9a4f36",
   "date": "2026-12-23",
   "c": [
@@ -1544,7 +1587,7 @@
    }
   ],
   "exclusive": true,
-  "tried": "2026-12-24",
+  "tried": "2026-12-25",
   "unconf": true
  },
  {
@@ -2246,7 +2289,7 @@
    }
   ],
   "exclusive": true,
-  "tried": "2026-12-24",
+  "tried": "2026-12-25",
   "unconf": true
  },
  {
@@ -3428,6 +3471,59 @@
   "edge": true
  },
  {
+  "id": "a833a35514841",
+  "date": "2026-12-18",
+  "c": [
+   "Amazon"
+  ],
+  "cat": "Drones & robots",
+  "kind": "News",
+  "title": "Amazon seeks approval for Prime Air drone delivery in Philadelphia",
+  "sum": "Amazon Prime Air LLC wants to start electric drone package delivery in Philadelphia, according to a Dec. 18 Pennsylvania Department of Environmental Protection notice in the Pennsylvania Bulletin. MK-30 drones would fly from a West Deptford, New Jersey, delivery center, and public comments are open before Jan. 4, 2027.",
+  "imp": "watch",
+  "lvl": 1,
+  "plain": "No change to rates or service yet. If approved, some Philadelphia-area packages of up to 5 pounds could be delivered by Amazon drone from a New Jersey center.",
+  "why": "A Philadelphia-area drone operation would extend Amazon's 5-pound-payload delivery service into Pennsylvania for the first time, pending state and FAA review.",
+  "score": 5,
+  "tie": null,
+  "act": null,
+  "dates": [],
+  "added": "2026-12-25T17:19:49Z",
+  "src": "The Keystone Newsroom",
+  "url": "https://keystonenewsroom.com/news/business/amazon-seeks-ok-to-launch-prime-air-drone-delivery-in-pennsylvania/",
+  "srcs": [
+   {
+    "src": "The Keystone Newsroom",
+    "url": "https://keystonenewsroom.com/news/business/amazon-seeks-ok-to-launch-prime-air-drone-delivery-in-pennsylvania/"
+   },
+   {
+    "src": "Carlisle Sentinel",
+    "url": "https://cumberlink.com/news/state-regional/pennsylvania/article_8c2defde-1ccb-5b1e-a20f-019641f37333.html"
+   }
+  ],
+  "auto": true,
+  "ann": "2026-12-18",
+  "thread": "drone-delivery",
+  "upd": 71,
+  "new": "Amazon's Pennsylvania filing, with state comments open before Jan. 4, 2027 and FAA approval also required, adds a Philadelphia-area site to its expansion plans; no service change yet for shippers.",
+  "syn": "Amazon Prime Air LLC wants to launch drone delivery in Pennsylvania for the first time, according to a Dec. 18 Pennsylvania Department of Environmental Protection notice in the Pennsylvania Bulletin. The notice says MK-30 drones would take off between 6 a.m. and 10:30 p.m. from a West Deptford, New Jersey, delivery center, with a proposed range of 7½ miles. Amazon is also seeking Federal Aviation Administration approval, and public comments on the DEP notice are open before Jan. 4, 2027.",
+  "aff": [
+   {
+    "who": "Philadelphia-area deliveries",
+    "what": "Drones would carry packages up to 5 pounds within 7½ miles of West Deptford, N.J., if approved."
+   },
+   {
+    "who": "Package handling",
+    "what": "Only packages that can sustain a 13-foot drop would go by drone, per the notice."
+   },
+   {
+    "who": "Public",
+    "what": "Comments on the DEP notice are accepted before Jan. 4, 2027."
+   }
+  ],
+  "exclusive": true
+ },
+ {
   "id": "a95c8a54701a4",
   "date": "2026-12-18",
   "c": [
@@ -3472,7 +3568,7 @@
    }
   ],
   "exclusive": true,
-  "tried": "2026-12-24",
+  "tried": "2026-12-25",
   "unconf": true
  },
  {
@@ -3618,51 +3714,6 @@
    }
   ],
   "edge": true,
-  "exclusive": true
- },
- {
-  "id": "ae6a24a873d29",
-  "date": "2026-12-18",
-  "c": [
-   "Amazon"
-  ],
-  "cat": "Drones & robots",
-  "kind": "News",
-  "title": "Amazon seeks approval for Prime Air drone delivery in Philadelphia",
-  "sum": "Amazon Prime Air has applied to the Pennsylvania Department of Environmental Protection (DEP) for drone package delivery in the City of Philadelphia, according to a notice in the Pennsylvania Bulletin. The company also seeks Federal Aviation Administration approval. The MK-30 drones would fly from a delivery center in West Deptford, New Jersey, if approved.",
-  "imp": "watch",
-  "lvl": 1,
-  "plain": "No change to rates or service yet. Select Amazon orders in parts of Philadelphia could be delivered by drone only if the FAA and the DEP approve.",
-  "why": "Approval would extend Amazon's drone delivery into Philadelphia, served from a New Jersey center, and needs both state and FAA review.",
-  "score": 3,
-  "tie": "The filing follows Amazon's Dec. 18, 2026 launch of Prime Air drone delivery in Bondurant, Iowa.",
-  "act": null,
-  "dates": [],
-  "added": "2026-12-19T23:19:02Z",
-  "src": "Carlisle Sentinel",
-  "url": "https://cumberlink.com/news/state-regional/pennsylvania/article_8c2defde-1ccb-5b1e-a20f-019641f37333.html",
-  "srcs": [
-   {
-    "src": "Carlisle Sentinel",
-    "url": "https://cumberlink.com/news/state-regional/pennsylvania/article_8c2defde-1ccb-5b1e-a20f-019641f37333.html"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-12-18",
-  "thread": "drone-delivery",
-  "upd": 60,
-  "new": "Amazon has filed for state and federal approval to start Prime Air delivery in Philadelphia, which would be its first Pennsylvania service. Nothing changes for shippers unless approved; comments are due before Jan. 4, 2027.",
-  "syn": "Amazon Prime Air plans to launch drone delivery in Pennsylvania for the first time, according to a notice in the Pennsylvania Bulletin, reported by the USA TODAY Network on Dec. 19, 2026. The notice says Amazon wants to establish electric drone package delivery operations in the City of Philadelphia and is also seeking Federal Aviation Administration approval. The MK-30 drones would operate from a delivery center in West Deptford, New Jersey, and the proposal needs both federal and state review. The DEP did not immediately respond to a request for comment, the report said.",
-  "aff": [
-   {
-    "who": "Philadelphia-area Amazon customers",
-    "what": "Select orders in parts of Philadelphia would be delivered by MK-30 drone if the FAA and DEP approve."
-   },
-   {
-    "who": "Amazon Prime Air",
-    "what": "Needs FAA approval and DEP review before it can start service in Pennsylvania."
-   }
-  ],
   "exclusive": true
  },
  {
@@ -4294,6 +4345,10 @@
    {
     "src": "Yahoo Finance",
     "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-threatens-serve-york-city-154130726.html"
+   },
+   {
+    "src": "NeoTeo",
+    "url": "https://www.neoteo.com/en/nyc-council-approves-delivery-measure-opposed-by-amazon"
    }
   ],
   "auto": true,
@@ -4481,7 +4536,7 @@
    }
   ],
   "exclusive": true,
-  "tried": "2026-12-24",
+  "tried": "2026-12-25",
   "unconf": true
  },
  {
@@ -6033,6 +6088,10 @@
    {
     "src": "FreightWaves",
     "url": "https://www.freightwaves.com/news/amazon-directed-delivery-act-okd-in-nyc-rocky-implementation-road"
+   },
+   {
+    "src": "AOL.com",
+    "url": "https://www.aol.com/articles/amazon-warns-nyc-delivery-law-184513000.html"
    }
   ],
   "auto": true,
@@ -14397,52 +14456,6 @@
     "what": "DoorDash said passwords, payment card information and full bank account information were not accessed."
    }
   ]
- },
- {
-  "id": "aff6a32292653",
-  "date": "2026-12-04",
-  "c": [
-   "Amazon"
-  ],
-  "cat": "Drones & robots",
-  "kind": "News",
-  "title": "Amazon Prime Air prepares drone delivery launch in Australia",
-  "sum": "Amazon is taking steps to launch Prime Air drone delivery in Australia, according to a company manager and a job posting on Amazon's website. The posting seeks a head of regulatory approvals to secure Civil Aviation Safety Authority permissions. Australia would be the second country outside the United States with Amazon drone delivery.",
-  "imp": "watch",
-  "lvl": 1,
-  "plain": "No change to rates or service yet. Amazon has not announced a launch date or locations for Australian drone delivery.",
-  "why": "Prime Air would add a second market outside the US as Amazon expands faster delivery options for Prime members in Australia.",
-  "score": 4,
-  "tie": "Amazon made its first Prime Air drone deliveries in metro Atlanta on Nov. 14 and 15, according to DroneXL, and the NTSB said in November it had not decided whether to investigate a Michigan MK30 crash.",
-  "act": null,
-  "dates": [],
-  "added": "2026-12-05T02:47:06Z",
-  "src": "About Amazon",
-  "url": "https://www.aboutamazon.com/news/transportation/thank-my-driver-amazon-delivery",
-  "srcs": [
-   {
-    "src": "About Amazon",
-    "url": "https://www.aboutamazon.com/news/transportation/thank-my-driver-amazon-delivery"
-   },
-   {
-    "src": "FreightWaves",
-    "url": "https://www.freightwaves.com/news/amazon-prepares-to-launch-drone-delivery-in-australia"
-   }
-  ],
-  "auto": true,
-  "new": "Amazon is hiring a head of regulatory approvals for Australia, according to a job posting; no launch date is given and nothing changes yet for shippers.",
-  "syn": "Amazon is preparing to launch Prime Air drone delivery in Australia, according to a job posting on Amazon's website and a LinkedIn post by a Prime Air managing director, Darren Sekiguchi. The posting seeks a head of regulatory approvals to secure approvals from the Civil Aviation Safety Authority, including drone certification, airspace authorizations and operating certificates. Australia would be the second country outside the United States with Amazon drone delivery. The service is aimed at bringing orders to homes within 30 minutes.",
-  "aff": [
-   {
-    "who": "Australian Prime members",
-    "what": "Amazon is building a drone service aimed at delivery within 30 minutes; no launch date or locations given."
-   },
-   {
-    "who": "Amazon Prime Air",
-    "what": "Needs Civil Aviation Safety Authority approvals before it can deliver to Australian customers by drone."
-   }
-  ],
-  "edge": true
  },
  {
   "id": "a0ed991f07a74",
