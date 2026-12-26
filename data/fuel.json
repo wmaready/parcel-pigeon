@@ -282,6 +282,10 @@
   "2026-12-21": [
    31.75,
    35.5
+  ],
+  "2027-01-04": [
+   28.5,
+   32.25
   ]
  },
  "spot": {
@@ -16272,15 +16276,12 @@
   "UPS": "2026-12-21",
   "FedEx": "2026-12-21"
  },
- "updated": "2026-12-26T11:00Z",
+ "updated": "2026-12-26T16:29Z",
  "health": {
   "UPS": {
-   "ok": false,
-   "via": "page",
-   "why": "could not render the page: Page.goto: Download is starting",
-   "at": "2026-12-26T16:09Z",
-   "last_ok": "2026-12-26T11:00Z",
-   "latest": null
+   "ok": true,
+   "at": "2026-12-26T16:29Z",
+   "last_ok": "2026-12-26T16:29Z"
   },
   "FedEx": {
    "ok": true,
@@ -16291,8 +16292,8 @@
   },
   "diesel": {
    "ok": true,
-   "at": "2026-12-26T11:00Z",
-   "last_ok": "2026-12-26T11:00Z",
+   "at": "2026-12-26T16:29Z",
+   "last_ok": "2026-12-26T16:29Z",
    "latest": "2026-12-21"
   }
  },
