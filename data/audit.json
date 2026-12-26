@@ -1,5 +1,5 @@
 {
- "run": "2026-12-26T10:17Z",
+ "run": "2026-12-26T11:05Z",
  "clock_add": [],
  "clock_link": [
   {
@@ -8,8 +8,8 @@
   }
  ],
  "clock_unlink": [],
- "link_cursor": 612,
- "doc_cursor": 156,
+ "link_cursor": 652,
+ "doc_cursor": 186,
  "checked_pairs": [
   "51f1d20b8e2c",
   "e1e51ea74c3f",
@@ -489,16 +489,6 @@
   {
    "sev": "med",
    "type": "duplicate",
-   "msg": "Possible duplicate stories: \"NLRB official expected to issue complaint against Amazon over Skokie drivers\" and \"NLRB Region 13 issues complaint naming Amazon joint employer of Skokie DSP drivers\"",
-   "ids": [
-    "a6e68782ecd66",
-    "ab1dfa192b15b"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
    "msg": "Possible duplicate stories: \"UPS orders 20 Boeing 777 freighters, with options for 8 more\" and \"UPS adds 20 Boeing 777 freighters to its air fleet\"",
    "ids": [
     "a2961cc579d8c",
@@ -559,6 +549,16 @@
   {
    "sev": "med",
    "type": "duplicate",
+   "msg": "Possible duplicate stories: \"Amazon launches Prime Air drone delivery in Bondurant, Iowa\" and \"Amazon Prime Air starts drone delivery in parts of Leawood, Kansas\"",
+   "ids": [
+    "af4436fb0ed55",
+    "a5ad1bbcabd1f"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
    "msg": "Possible duplicate stories: \"UPS posts 2027 U.S. Tariff/Terms and Conditions of Service, effective Dec. 21, 2026\" and \"UPS Ground Saver 2027 rates raise 1 lb and over prices, effective Dec 21, 2026\"",
    "ids": [
     "w07d5b40ed9b6",
@@ -583,6 +583,16 @@
    "ids": [
     "w310d6a6beaf6",
     "w82302ffb6516"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"Amazon starts Prime Air drone deliveries in Richmond, Virginia\" and \"Amazon Prime Air starts drone delivery in parts of Leawood, Kansas\"",
+   "ids": [
+    "a771567df3225",
+    "a5ad1bbcabd1f"
    ],
    "fixed": false
   },
@@ -644,6 +654,93 @@
     "a2efffcde93af",
     "ad9a3e618c12b"
    ],
+   "fixed": false
+  },
+  {
+   "sev": "low",
+   "type": "link-broken",
+   "msg": "Source link failed (401 Client Error: HTTP Forbidden for url: https://www.reuters.com/business/alphabet-drone-unit-wing-doordash-expand-partnership-faster-deliveries-2026-12-07/): https://www.reuters.com/business/alphabet-drone-unit-wing-doordash-expand-partnership-faster-deliveries-2026-12-07/",
+   "ids": [
+    "a0220c6f58a47"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "low",
+   "type": "link-broken",
+   "msg": "Source link failed (401 Client Error: HTTP Forbidden for url: https://www.reuters.com/business/autos-transportation/ups-orders-20-boeing-777-freighters-support-rising-air-cargo-demand-2026-12-17/): https://www.reuters.com/business/autos-transportation/ups-orders-20-boeing-777-freighters-support-rising-air-cargo-demand-2026-12-17/",
+   "ids": [
+    "a2961cc579d8c",
+    "a5c7327f4dfa9"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "low",
+   "type": "link-broken",
+   "msg": "Source link failed (401 Client Error: HTTP Forbidden for url: https://www.reuters.com/business/doordash-talks-buy-instacart-wsj-reports-2026-10-26/): https://www.reuters.com/business/doordash-talks-buy-instacart-wsj-reports-2026-10-26/",
+   "ids": [
+    "ae89309b5e834"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "low",
+   "type": "link-broken",
+   "msg": "Source link failed (401 Client Error: HTTP Forbidden for url: https://www.reuters.com/business/retail-consumer/new-york-set-pass-amazon-delivery-worker-bill-2026-12-10/): https://www.reuters.com/business/retail-consumer/new-york-set-pass-amazon-delivery-worker-bill-2026-12-10/",
+   "ids": [
+    "a2743c3e61f19",
+    "a64ae6a6dd5df"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "low",
+   "type": "link-broken",
+   "msg": "Source link failed (401 Client Error: HTTP Forbidden for url: https://www.reuters.com/legal/government/nyc-safety-bill-could-disrupt-amazons-low-cost-delivery-model-2026-12-16/): https://www.reuters.com/legal/government/nyc-safety-bill-could-disrupt-amazons-low-cost-delivery-model-2026-12-16/",
+   "ids": [
+    "a181781ac89bc",
+    "a64ae6a6dd5df"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "low",
+   "type": "link-broken",
+   "msg": "Source link failed (401 Client Error: HTTP Forbidden for url: https://www.reuters.com/world/amazon-face-new-labor-complaint-over-chicago-area-delivery-drivers-emails-show-2026-12-15/): https://www.reuters.com/world/amazon-face-new-labor-complaint-over-chicago-area-delivery-drivers-emails-show-2026-12-15/",
+   "ids": [
+    "a6e68782ecd66"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "low",
+   "type": "link-broken",
+   "msg": "Source link failed (401 Client Error: HTTP Forbidden for url: https://www.reuters.com/world/us-postal-service-chief-told-associates-he-wants-quit-sources-say-2026-09-16/): https://www.reuters.com/world/us-postal-service-chief-told-associates-he-wants-quit-sources-say-2026-09-16/",
+   "ids": [
+    "36"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "brief-stale",
+   "msg": "Brief line 1: The stories do not mention Amazon mapping its own delivery to 95% of ZIP codes or 'Project Aurelian' (39,400 ZIP codes, 99.9% of demand by 2029). Nothing in the stories supports these figures or the Business Insider report.",
+   "ids": [],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "brief-stale",
+   "msg": "Brief line 2: The stories do not mention UPS Protected Delivery, its $10.70 PIN requirement, FedEx Authenticated Delivery, or its $20 QR-code charge. These prices and products are unsupported by the stories.",
+   "ids": [],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "brief-stale",
+   "msg": "Brief line 3: The stories do not mention DoorDash's $7.99 courier returns, the Macy's, Anthropologie, or VF brand partners, or DoorDash's in-house drones. These claims are unsupported by the stories.",
+   "ids": [],
    "fixed": false
   }
  ],
@@ -902,16 +999,6 @@
   {
    "sev": "med",
    "type": "duplicate",
-   "msg": "Possible duplicate stories: \"NLRB official expected to issue complaint against Amazon over Skokie drivers\" and \"NLRB Region 13 issues complaint naming Amazon joint employer of Skokie DSP drivers\"",
-   "ids": [
-    "a6e68782ecd66",
-    "ab1dfa192b15b"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
    "msg": "Possible duplicate stories: \"UPS orders 20 Boeing 777 freighters, with options for 8 more\" and \"UPS adds 20 Boeing 777 freighters to its air fleet\"",
    "ids": [
     "a2961cc579d8c",
@@ -972,6 +1059,16 @@
   {
    "sev": "med",
    "type": "duplicate",
+   "msg": "Possible duplicate stories: \"Amazon launches Prime Air drone delivery in Bondurant, Iowa\" and \"Amazon Prime Air starts drone delivery in parts of Leawood, Kansas\"",
+   "ids": [
+    "af4436fb0ed55",
+    "a5ad1bbcabd1f"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
    "msg": "Possible duplicate stories: \"UPS posts 2027 U.S. Tariff/Terms and Conditions of Service, effective Dec. 21, 2026\" and \"UPS Ground Saver 2027 rates raise 1 lb and over prices, effective Dec 21, 2026\"",
    "ids": [
     "w07d5b40ed9b6",
@@ -996,6 +1093,16 @@
    "ids": [
     "w310d6a6beaf6",
     "w82302ffb6516"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "duplicate",
+   "msg": "Possible duplicate stories: \"Amazon starts Prime Air drone deliveries in Richmond, Virginia\" and \"Amazon Prime Air starts drone delivery in parts of Leawood, Kansas\"",
+   "ids": [
+    "a771567df3225",
+    "a5ad1bbcabd1f"
    ],
    "fixed": false
   },
@@ -1057,6 +1164,93 @@
     "a2efffcde93af",
     "ad9a3e618c12b"
    ],
+   "fixed": false
+  },
+  {
+   "sev": "low",
+   "type": "link-broken",
+   "msg": "Source link failed (401 Client Error: HTTP Forbidden for url: https://www.reuters.com/business/alphabet-drone-unit-wing-doordash-expand-partnership-faster-deliveries-2026-12-07/): https://www.reuters.com/business/alphabet-drone-unit-wing-doordash-expand-partnership-faster-deliveries-2026-12-07/",
+   "ids": [
+    "a0220c6f58a47"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "low",
+   "type": "link-broken",
+   "msg": "Source link failed (401 Client Error: HTTP Forbidden for url: https://www.reuters.com/business/autos-transportation/ups-orders-20-boeing-777-freighters-support-rising-air-cargo-demand-2026-12-17/): https://www.reuters.com/business/autos-transportation/ups-orders-20-boeing-777-freighters-support-rising-air-cargo-demand-2026-12-17/",
+   "ids": [
+    "a2961cc579d8c",
+    "a5c7327f4dfa9"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "low",
+   "type": "link-broken",
+   "msg": "Source link failed (401 Client Error: HTTP Forbidden for url: https://www.reuters.com/business/doordash-talks-buy-instacart-wsj-reports-2026-10-26/): https://www.reuters.com/business/doordash-talks-buy-instacart-wsj-reports-2026-10-26/",
+   "ids": [
+    "ae89309b5e834"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "low",
+   "type": "link-broken",
+   "msg": "Source link failed (401 Client Error: HTTP Forbidden for url: https://www.reuters.com/business/retail-consumer/new-york-set-pass-amazon-delivery-worker-bill-2026-12-10/): https://www.reuters.com/business/retail-consumer/new-york-set-pass-amazon-delivery-worker-bill-2026-12-10/",
+   "ids": [
+    "a2743c3e61f19",
+    "a64ae6a6dd5df"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "low",
+   "type": "link-broken",
+   "msg": "Source link failed (401 Client Error: HTTP Forbidden for url: https://www.reuters.com/legal/government/nyc-safety-bill-could-disrupt-amazons-low-cost-delivery-model-2026-12-16/): https://www.reuters.com/legal/government/nyc-safety-bill-could-disrupt-amazons-low-cost-delivery-model-2026-12-16/",
+   "ids": [
+    "a181781ac89bc",
+    "a64ae6a6dd5df"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "low",
+   "type": "link-broken",
+   "msg": "Source link failed (401 Client Error: HTTP Forbidden for url: https://www.reuters.com/world/amazon-face-new-labor-complaint-over-chicago-area-delivery-drivers-emails-show-2026-12-15/): https://www.reuters.com/world/amazon-face-new-labor-complaint-over-chicago-area-delivery-drivers-emails-show-2026-12-15/",
+   "ids": [
+    "a6e68782ecd66"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "low",
+   "type": "link-broken",
+   "msg": "Source link failed (401 Client Error: HTTP Forbidden for url: https://www.reuters.com/world/us-postal-service-chief-told-associates-he-wants-quit-sources-say-2026-09-16/): https://www.reuters.com/world/us-postal-service-chief-told-associates-he-wants-quit-sources-say-2026-09-16/",
+   "ids": [
+    "36"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "brief-stale",
+   "msg": "Brief line 1: The stories do not mention Amazon mapping its own delivery to 95% of ZIP codes or 'Project Aurelian' (39,400 ZIP codes, 99.9% of demand by 2029). Nothing in the stories supports these figures or the Business Insider report.",
+   "ids": [],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "brief-stale",
+   "msg": "Brief line 2: The stories do not mention UPS Protected Delivery, its $10.70 PIN requirement, FedEx Authenticated Delivery, or its $20 QR-code charge. These prices and products are unsupported by the stories.",
+   "ids": [],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "brief-stale",
+   "msg": "Brief line 3: The stories do not mention DoorDash's $7.99 courier returns, the Macy's, Anthropologie, or VF brand partners, or DoorDash's in-house drones. These claims are unsupported by the stories.",
+   "ids": [],
    "fixed": false
   }
  ]
