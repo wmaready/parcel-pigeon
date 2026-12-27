@@ -74,6 +74,50 @@
   "tried": "2026-12-27"
  },
  {
+  "id": "a9339f63d52b5",
+  "date": "2026-12-27",
+  "c": [
+   "Industry"
+  ],
+  "cat": "Legal",
+  "kind": "News",
+  "title": "DoorDash sues San Francisco in $31.5 million tax dispute",
+  "sum": "DoorDash has sued the city of San Francisco in a $31.5 million tax dispute, TheStreet reported on Dec. 27, 2026. The outlet described the delivery company as challenging its hometown, following similar legal battles involving Uber and Lyft.",
+  "imp": "watch",
+  "lvl": 1,
+  "plain": "No change to rates or service is stated in the source. The dispute is between DoorDash and the city over $31.5 million in taxes.",
+  "why": "The suit puts DoorDash alongside Uber and Lyft in tax legal battles, TheStreet reported; the source gives no rate or service effect on shippers.",
+  "score": 4,
+  "tie": null,
+  "act": null,
+  "dates": [],
+  "added": "2026-12-27T22:28:24Z",
+  "src": "TheStreet",
+  "url": "https://www.thestreet.com/latest-news/doordash-sues-san-francisco-in-31-5-million-tax-dispute",
+  "srcs": [
+   {
+    "src": "TheStreet",
+    "url": "https://www.thestreet.com/latest-news/doordash-sues-san-francisco-in-31-5-million-tax-dispute"
+   }
+  ],
+  "auto": true,
+  "syn": "DoorDash has sued San Francisco, its hometown, in a dispute over $31.5 million in taxes, according to TheStreet on Dec. 27, 2026. TheStreet said the case follows similar legal battles involving Uber and Lyft. The available text does not describe any change to delivery pricing or service.",
+  "aff": [
+   {
+    "who": "DoorDash",
+    "what": "Is challenging San Francisco in a $31.5 million tax dispute, per TheStreet."
+   },
+   {
+    "who": "Shippers",
+    "what": "No change to rates or service is stated in the source."
+   }
+  ],
+  "edge": true,
+  "exclusive": true,
+  "tried": "2026-12-27",
+  "unconf": true
+ },
+ {
   "id": "abe3bcfeca68b",
   "date": "2026-12-26",
   "c": [
@@ -14475,54 +14519,6 @@
    }
   ],
   "exclusive": true
- },
- {
-  "id": "a2548991b33f0",
-  "date": "2026-12-04",
-  "c": [
-   "Industry"
-  ],
-  "cat": "Technology & tools",
-  "kind": "News",
-  "title": "Shipduo adds SDKs and AI connections to parcel and LTL shipping platform",
-  "sum": "Shipduo, a shipping software company that began as a Shopify app, said it is building parcel and less-than-truckload (LTL) booking into business software and AI workflows. According to FreightWaves, it offers a dashboard, a shipping API, SDKs and Model Context Protocol (MCP) support, plus an AI invoice tool. A manufacturer customer said the platform saves an average of five minutes per shipment.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "No change to carrier rates or service. Shipduo customers can book parcel and LTL shipments in its dashboard or through its API, SDKs and MCP support.",
-  "why": "Shipduo's tools let businesses that ship both parcels and LTL freight book and audit shipments through one platform or inside their own software.",
-  "score": 4,
-  "tie": null,
-  "act": null,
-  "dates": [],
-  "added": "2026-12-05T13:32:10Z",
-  "src": "FreightWaves",
-  "url": "https://www.freightwaves.com/news/shipduo-is-building-shipping-into-business-software-and-ai-workflows-to-save-users-time-and-money",
-  "srcs": [
-   {
-    "src": "FreightWaves",
-    "url": "https://www.freightwaves.com/news/shipduo-is-building-shipping-into-business-software-and-ai-workflows-to-save-users-time-and-money"
-   }
-  ],
-  "auto": true,
-  "syn": "Shipduo, which started as a Shopify app for comparing rates and booking shipments, now serves business-to-business customers such as manufacturers, distributors and wholesalers, FreightWaves reported. Its platform lets teams compare carrier rates, book parcel and freight shipments, create labels and bills of lading, and track deliveries in one dashboard. It also offers a shipping API, SDKs and MCP support so other applications and compatible AI assistants can request rates, book shipments and retrieve tracking. An Invoice Hub uses AI to match carrier invoices to shipments and compare charges with the original quotes. The article is a company-focused feature that relies on statements from Shipduo and one customer.",
-  "aff": [
-   {
-    "who": "Shipduo dashboard users",
-    "what": "Compare carrier rates, book parcel and freight, create labels and bills of lading, and track deliveries in one place."
-   },
-   {
-    "who": "Software providers and developers",
-    "what": "Shipping API, SDKs and MCP support let apps request rates, book shipments and pull tracking without separate carrier connections."
-   },
-   {
-    "who": "Shippers checking carrier invoices",
-    "what": "Invoice Hub reads invoices, auto-approves those matching quotes and flags differences for review."
-   },
-   {
-    "who": "Lithium Rhino",
-    "what": "Said Shipduo saves an average of five minutes per shipment, or 100 to 150 minutes a day at 20 to 30 shipments."
-   }
-  ]
  },
  {
   "id": "a95ea2f870f9e",
