@@ -1442,12 +1442,12 @@
   "buyer": "DoorDash",
   "target": "Instacart",
   "value": "Undisclosed",
-  "status": "Pending",
+  "status": "Terminated",
   "ann": null,
   "closed": null,
-  "ended": null,
-  "latest": "DOJ issued a second request, reported Dec. 22, 2026; DoorDash expects closing from end-2027 to first half of 2028.",
-  "sum": "DoorDash is in advanced talks to acquire Instacart, according to the Wall Street Journal as discussed by CNBC. No value or terms were given.",
+  "ended": "2026-11-17",
+  "latest": "Under DOJ second-request review; termination fee of $1.25 billion reported Dec. 27, 2026.",
+  "sum": "DoorDash has proposed to acquire Instacart for $17 billion. The merger agreement carries a $1.25 billion termination fee, according to TheStreet.",
   "who": [
    [
     "Target",
@@ -1518,7 +1518,7 @@
    "n": "Instacart",
    "c": []
   },
-  "note": "Based on WSJ reporting of talks; no deal has been announced in the source.",
+  "note": "Expected to close by end of 2027 or first half of 2028, per DoorDash.",
   "ties": [
    {
     "d": "2026-10-22",
@@ -1812,6 +1812,10 @@
    {
     "src": "Tech Times",
     "url": "https://www.techtimes.com/articles/332914/20261223/senators-say-doordash-instacart-deal-would-give-77-delivery-app-share-grocery-data-says-19-share.htm"
+   },
+   {
+    "src": "TheStreet",
+    "url": "https://www.thestreet.com/retail/doordashs-instacart-deal-comes-with-a-1-25-billion-catch"
    }
   ],
   "checked": "2026-12-22",
@@ -1825,6 +1829,11 @@
     "d": "2026-10-29",
     "t": "Gridwise: 40% of Instacart couriers also work for DoorDash",
     "story": "af090eea140b1"
+   },
+   {
+    "d": "2026-11-17",
+    "t": "DoorDash's $17B Instacart deal carries $1.25B termination fee",
+    "story": "a1db34bbc0528"
    },
    {
     "d": "2026-11-28",
@@ -1844,11 +1853,6 @@
    {
     "d": "2026-12-14",
     "t": "Baldwin, Warren, Balint question DoorDash on $17B Instacart deal",
-    "story": "a9af248934543"
-   },
-   {
-    "d": "2026-12-15",
-    "t": "Warren, Baldwin, Balint press DoorDash CEO on $17B Instacart deal",
     "story": "a9af248934543"
    },
    {

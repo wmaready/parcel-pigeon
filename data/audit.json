@@ -1,5 +1,5 @@
 {
- "run": "2026-12-27T16:18Z",
+ "run": "2026-12-27T17:02Z",
  "clock_add": [],
  "clock_link": [
   {
@@ -225,6 +225,15 @@
     "nrb01db6"
    ],
    "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "primary-attached",
+   "msg": "Attached carrier-site source https://postcalc.usps.com/DomesticZoneChart to \"USPS to raise shipping prices 5.9% on average from Jan. 17\"",
+   "ids": [
+    "a785046b58f96"
+   ],
+   "fixed": true
   },
   {
    "sev": "low",
@@ -647,16 +656,6 @@
     "a3e25dba0e1dd"
    ],
    "fixed": false
-  },
-  {
-   "sev": "high",
-   "type": "superseded",
-   "msg": "\"Aurora grants permits for Walmart drone pads at two stores\" may be out of date: newer story \"DoorDash and Wing plan drone delivery in Philadelphia and six other cities\"",
-   "ids": [
-    "a2efffcde93af",
-    "abe3bcfeca68b"
-   ],
-   "fixed": false
   }
  ],
  "open": [
@@ -1070,16 +1069,6 @@
    "ids": [
     "a9af248934543",
     "a3e25dba0e1dd"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "high",
-   "type": "superseded",
-   "msg": "\"Aurora grants permits for Walmart drone pads at two stores\" may be out of date: newer story \"DoorDash and Wing plan drone delivery in Philadelphia and six other cities\"",
-   "ids": [
-    "a2efffcde93af",
-    "abe3bcfeca68b"
    ],
    "fixed": false
   }

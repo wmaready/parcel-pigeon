@@ -1,5 +1,80 @@
 [
  {
+  "id": "a785046b58f96",
+  "date": "2026-12-27",
+  "c": [
+   "USPS"
+  ],
+  "cat": "Pricing & GRI",
+  "kind": "News",
+  "title": "USPS to raise shipping prices 5.9% on average from Jan. 17",
+  "sum": "The U.S. Postal Service will raise domestic shipping prices by an average of 5.9% beginning Jan. 17, Just The News reported. The increase covers Priority Mail, Priority Mail Express, USPS Ground Advantage and Parcel Select, and international prices will rise by an average of 7.9%, per Newsweek. The changes must be approved by the Postal Regulatory Commission.",
+  "imp": "up",
+  "lvl": 3,
+  "plain": "Domestic USPS shipping prices rise by an average of 5.9% from Jan. 17, with an 11% fuel surcharge on all shipments. Actual increases vary by package size and destination.",
+  "why": "The increase covers USPS's main domestic package products and adds an 11% fuel surcharge on all shipments, with fees on some other products.",
+  "score": 8,
+  "tie": null,
+  "act": "2027-01-17",
+  "dates": [
+   {
+    "d": "2027-01-17",
+    "w": "USPS 5.9% average increase and 11% fuel surcharge start",
+    "imp": "up",
+    "fx": {
+     "t": "gri",
+     "car": "USPS",
+     "pct": 5.9
+    }
+   },
+   {
+    "d": "2027-07-01",
+    "w": "USPS to review 11% fuel surcharge",
+    "imp": "info",
+    "fx": null
+   }
+  ],
+  "added": "2026-12-27T17:01:26Z",
+  "src": "Just The News",
+  "url": "https://justthenews.com/government/federal-agencies/us-postal-service-shipping-prices-rise-59-percent-2027",
+  "srcs": [
+   {
+    "src": "USPS",
+    "url": "https://postcalc.usps.com/DomesticZoneChart"
+   },
+   {
+    "src": "Just The News",
+    "url": "https://justthenews.com/government/federal-agencies/us-postal-service-shipping-prices-rise-59-percent-2027"
+   }
+  ],
+  "auto": true,
+  "thread": "usps-fuel-surcharge",
+  "upd": 3,
+  "new": "The latest report adds the 7.9% average international increase, new fees on address enhancements and premium forwarding, and the need for Postal Regulatory Commission approval.",
+  "syn": "The U.S. Postal Service will raise domestic shipping prices by an average of 5.9% beginning Jan. 17, according to Just The News. The increase applies to Priority Mail, Priority Mail Express, USPS Ground Advantage and Parcel Select, including shipments to U.S. territories. A permanent 11% fuel surcharge will apply to all shipments and be reviewed in July 2027, and new fees will be added on address enhancements, premium forwarding and other products. The Postal Regulatory Commission must approve the changes.",
+  "aff": [
+   {
+    "who": "Domestic package shippers",
+    "what": "Average 5.9% price increase on Priority Mail, Priority Mail Express, Ground Advantage and Parcel Select from Jan. 17."
+   },
+   {
+    "who": "All USPS shippers",
+    "what": "A permanent 11% fuel surcharge on all shipments, to be reviewed in July 2027."
+   },
+   {
+    "who": "International shippers",
+    "what": "Prices rise by an average of 7.9%, Newsweek reported."
+   },
+   {
+    "who": "Users of address enhancements and premium forwarding",
+    "what": "New fees on these and other products."
+   }
+  ],
+  "exclusive": true,
+  "tried": "2026-12-27",
+  "unconf": true
+ },
+ {
   "id": "abe3bcfeca68b",
   "date": "2026-12-26",
   "c": [
@@ -3768,6 +3843,10 @@
    {
     "src": "DroneXL",
     "url": "https://dronexl.co/2026/12/26/pilot-institute-news-update-fcc-bans-rebranded-dji-south-carolina-law-amazon-zipline/"
+   },
+   {
+    "src": "RetailWire",
+    "url": "https://retailwire.com/daily/amazon-partners-with-zipline-to-expand-ultrafast-delivery-infrastructure/"
    }
   ],
   "auto": true,
@@ -5020,7 +5099,7 @@
    }
   ],
   "exclusive": true,
-  "tried": "2026-12-26",
+  "tried": "2026-12-27",
   "unconf": true
  },
  {
@@ -14447,54 +14526,6 @@
   ]
  },
  {
-  "id": "a2efffcde93af",
-  "date": "2026-12-04",
-  "c": [
-   "Regional"
-  ],
-  "cat": "Drones & robots",
-  "kind": "News",
-  "title": "Aurora grants permits for Walmart drone pads at two stores",
-  "sum": "The city of Aurora, Colorado, granted temporary use permits for drone delivery pads at two Walmart stores, at 9400 E. Hampden Ave. and 6101 S. Aurora Parkway, as Walmart plans a 2027 drone launch in the metro area. The permits are valid for one year starting in January 2027, Sentinel Colorado reported.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "No change to rates or service yet. Walmart has not announced a launch date or store list; customers will see a drone option in the Walmart app or on Walmart.com based on their delivery address once service is live.",
-  "why": "Two Aurora Walmart stores are being outfitted for drone delivery ahead of a 2027 Denver-area launch, with deliveries of up to five pounds.",
-  "score": 4,
-  "tie": null,
-  "act": null,
-  "dates": [],
-  "added": "2026-12-05T18:55:44Z",
-  "src": "Sentinel Colorado",
-  "url": "https://sentinelcolorado.com/metro/drone-delivery-service-coming-to-aurora-walmart-stores-next-year/",
-  "srcs": [
-   {
-    "src": "Sentinel Colorado",
-    "url": "https://sentinelcolorado.com/metro/drone-delivery-service-coming-to-aurora-walmart-stores-next-year/"
-   }
-  ],
-  "auto": true,
-  "thread": "wing-walmart-drone",
-  "upd": 4,
-  "new": "Aurora approved temporary permits for drone pads at two Walmart stores for a Denver-area launch in 2027, with drones carrying up to five pounds; the city said it will review land use rules for drone delivery in 2027.",
-  "syn": "The city of Aurora, Colorado, granted temporary use permits to two Walmart stores, at 9400 E. Hampden Ave. and 6101 S. Aurora Parkway, for drone delivery pads. Each site is to have three charging pads, a storage shed, a battery-powered generator and lighting, and the permits run for one year from January 2027. A Walmart spokesperson said a launch date and store list have not been announced. According to Walmart's release, the drones fly up to 60 miles per hour and carry up to five pounds.",
-  "aff": [
-   {
-    "who": "Aurora Walmart customers",
-    "what": "Drone delivery option to appear in the Walmart app and Walmart.com by delivery address once live; no date set."
-   },
-   {
-    "who": "Drone delivery sites",
-    "what": "Hampden site is 3,840 sq ft and Aurora Parkway site 5,000 sq ft, each with a six-foot wire fence."
-   },
-   {
-    "who": "Drone deliveries",
-    "what": "Up to five pounds per delivery at up to 60 mph; Walmart's website says around 30 minutes."
-   }
-  ],
-  "exclusive": true
- },
- {
   "id": "a95ea2f870f9e",
   "date": "2026-12-04",
   "c": [
@@ -14951,6 +14982,52 @@
    }
   ],
   "edge": true
+ },
+ {
+  "id": "a1db34bbc0528",
+  "date": "2026-11-17",
+  "c": [
+   "Industry"
+  ],
+  "cat": "M&A",
+  "kind": "News",
+  "title": "DoorDash's $17B Instacart deal carries $1.25B termination fee",
+  "sum": "TheStreet reported on Dec. 27, 2026 that DoorDash's proposed acquisition of Instacart carries a $1.25 billion termination fee and faces regulatory obstacles. The article cites federal regulators and Senate concerns. DoorDash has said it expects the $17 billion deal to close by the end of 2027 or in the first half of 2028.",
+  "imp": "watch",
+  "lvl": 1,
+  "plain": "No change to rates or service for parcel shippers. The deal is still under regulatory review and has not closed.",
+  "why": "Sen. Blumenthal said the two firms account for three of every four online delivery dollars, so the antitrust review bears on grocery delivery.",
+  "score": 5,
+  "tie": "In December 2026, DoorDash confirmed the Justice Department had issued a second request on the deal and said it expects closing by the end of 2027 or the first half of 2028.",
+  "act": null,
+  "dates": [],
+  "added": "2026-12-27T17:02:19Z",
+  "src": "TheStreet",
+  "url": "https://www.thestreet.com/retail/doordashs-instacart-deal-comes-with-a-1-25-billion-catch",
+  "srcs": [
+   {
+    "src": "TheStreet",
+    "url": "https://www.thestreet.com/retail/doordashs-instacart-deal-comes-with-a-1-25-billion-catch"
+   }
+  ],
+  "auto": true,
+  "thread": "doordash-instacart-deal",
+  "upd": 15,
+  "new": "TheStreet reported the deal carries a $1.25 billion termination fee, a figure not in earlier coverage; nothing changes for parcel shippers yet.",
+  "syn": "TheStreet reported on Dec. 27, 2026 that DoorDash's proposed acquisition of Instacart carries a $1.25 billion termination fee. It described federal regulators and Senate concerns as a major obstacle to the deal. The Justice Department issued a second request earlier in December for the planned $17 billion purchase. DoorDash has said it expects the deal to close by the end of 2027 or in the first half of 2028.",
+  "aff": [
+   {
+    "who": "DoorDash and Instacart",
+    "what": "The $17 billion deal carries a $1.25 billion termination fee and is under Justice Department review."
+   },
+   {
+    "who": "Independent grocers",
+    "what": "Three Democratic lawmakers asked DoorDash how the deal would affect commissions, advertising fees and terms for them."
+   }
+  ],
+  "edge": true,
+  "exclusive": true,
+  "unconf": true
  },
  {
   "id": "a51635acddd06",
