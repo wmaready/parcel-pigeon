@@ -1,5 +1,5 @@
 {
- "run": "2026-12-27T11:21Z",
+ "run": "2026-12-27T12:23Z",
  "clock_add": [],
  "clock_link": [
   {
@@ -232,15 +232,6 @@
    "msg": "Carrier source USPS moved ahead of press coverage on \"USPS reports nearly $800M controllable income gain in first two months of FY2027\"",
    "ids": [
     "ac69b8a2721e7"
-   ],
-   "fixed": true
-  },
-  {
-   "sev": "med",
-   "type": "primary-attached",
-   "msg": "Attached carrier-site source https://www.ups.com/us/en/shipping/zones-and-rates/small-business-rates to \"Paccurate CEO: 5.9% UPS, FedEx increases hit oversized boxes hardest\"",
-   "ids": [
-    "ad058714997eb"
    ],
    "fixed": true
   },
@@ -666,27 +657,6 @@
     "abe3bcfeca68b"
    ],
    "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "brief-stale",
-   "msg": "Brief line 1: The stories do not mention Amazon's 95% ZIP code coverage, Business Insider's 'Project Aurelian' contingency plan, the 39,400 ZIP codes, or the 99.9% demand target by 2029.",
-   "ids": [],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "brief-stale",
-   "msg": "Brief line 2: The stories do not mention UPS Protected Delivery, its $10.70 PIN requirement, the AJC source, FedEx Authenticated Delivery, its QR code requirement, or its $20 price.",
-   "ids": [],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "brief-stale",
-   "msg": "Brief line 3: The stories do not mention DoorDash's $7.99 courier returns service, the Macy's, Anthropologie or VF participation, or DoorDash's self-designed drones.",
-   "ids": [],
-   "fixed": false
   }
  ],
  "open": [
@@ -1111,27 +1081,6 @@
     "a2efffcde93af",
     "abe3bcfeca68b"
    ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "brief-stale",
-   "msg": "Brief line 1: The stories do not mention Amazon's 95% ZIP code coverage, Business Insider's 'Project Aurelian' contingency plan, the 39,400 ZIP codes, or the 99.9% demand target by 2029.",
-   "ids": [],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "brief-stale",
-   "msg": "Brief line 2: The stories do not mention UPS Protected Delivery, its $10.70 PIN requirement, the AJC source, FedEx Authenticated Delivery, its QR code requirement, or its $20 price.",
-   "ids": [],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "brief-stale",
-   "msg": "Brief line 3: The stories do not mention DoorDash's $7.99 courier returns service, the Macy's, Anthropologie or VF participation, or DoorDash's self-designed drones.",
-   "ids": [],
    "fixed": false
   }
  ]
