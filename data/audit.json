@@ -1,5 +1,5 @@
 {
- "run": "2026-12-27T11:16Z",
+ "run": "2026-12-27T11:21Z",
  "clock_add": [],
  "clock_link": [
   {
@@ -8,8 +8,8 @@
   }
  ],
  "clock_unlink": [],
- "link_cursor": 652,
- "doc_cursor": 186,
+ "link_cursor": 692,
+ "doc_cursor": 216,
  "checked_pairs": [
   "51f1d20b8e2c",
   "e1e51ea74c3f",
@@ -166,6 +166,15 @@
   {
    "sev": "high",
    "type": "price-no-date",
+   "msg": "Price increase has no effective date, so it is not on the rate clock: \"Paccurate CEO: 5.9% UPS, FedEx increases hit oversized boxes hardest\"",
+   "ids": [
+    "ad058714997eb"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "high",
+   "type": "price-no-date",
    "msg": "Price increase has no effective date, so it is not on the rate clock: \"UPS 5.9% rate increase timing draws scrutiny from Postal Connections owner\"",
    "ids": [
     "ad92eb6c394d2"
@@ -223,6 +232,15 @@
    "msg": "Carrier source USPS moved ahead of press coverage on \"USPS reports nearly $800M controllable income gain in first two months of FY2027\"",
    "ids": [
     "ac69b8a2721e7"
+   ],
+   "fixed": true
+  },
+  {
+   "sev": "med",
+   "type": "primary-attached",
+   "msg": "Attached carrier-site source https://www.ups.com/us/en/shipping/zones-and-rates/small-business-rates to \"Paccurate CEO: 5.9% UPS, FedEx increases hit oversized boxes hardest\"",
+   "ids": [
+    "ad058714997eb"
    ],
    "fixed": true
   },
@@ -648,6 +666,27 @@
     "abe3bcfeca68b"
    ],
    "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "brief-stale",
+   "msg": "Brief line 1: The stories do not mention Amazon's 95% ZIP code coverage, Business Insider's 'Project Aurelian' contingency plan, the 39,400 ZIP codes, or the 99.9% demand target by 2029.",
+   "ids": [],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "brief-stale",
+   "msg": "Brief line 2: The stories do not mention UPS Protected Delivery, its $10.70 PIN requirement, the AJC source, FedEx Authenticated Delivery, its QR code requirement, or its $20 price.",
+   "ids": [],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "brief-stale",
+   "msg": "Brief line 3: The stories do not mention DoorDash's $7.99 courier returns service, the Macy's, Anthropologie or VF participation, or DoorDash's self-designed drones.",
+   "ids": [],
+   "fixed": false
   }
  ],
  "open": [
@@ -657,6 +696,15 @@
    "msg": "Price increase has no effective date, so it is not on the rate clock: \"FedEx reclassifies 239 ZIP codes into higher delivery area tiers and adds EU inbound fee\"",
    "ids": [
     "nrb01db6"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "high",
+   "type": "price-no-date",
+   "msg": "Price increase has no effective date, so it is not on the rate clock: \"Paccurate CEO: 5.9% UPS, FedEx increases hit oversized boxes hardest\"",
+   "ids": [
+    "ad058714997eb"
    ],
    "fixed": false
   },
@@ -1063,6 +1111,27 @@
     "a2efffcde93af",
     "abe3bcfeca68b"
    ],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "brief-stale",
+   "msg": "Brief line 1: The stories do not mention Amazon's 95% ZIP code coverage, Business Insider's 'Project Aurelian' contingency plan, the 39,400 ZIP codes, or the 99.9% demand target by 2029.",
+   "ids": [],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "brief-stale",
+   "msg": "Brief line 2: The stories do not mention UPS Protected Delivery, its $10.70 PIN requirement, the AJC source, FedEx Authenticated Delivery, its QR code requirement, or its $20 price.",
+   "ids": [],
+   "fixed": false
+  },
+  {
+   "sev": "med",
+   "type": "brief-stale",
+   "msg": "Brief line 3: The stories do not mention DoorDash's $7.99 courier returns service, the Macy's, Anthropologie or VF participation, or DoorDash's self-designed drones.",
+   "ids": [],
    "fixed": false
   }
  ]
