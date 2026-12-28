@@ -1,5 +1,5 @@
 {
- "cursor": 83,
+ "cursor": 98,
  "docs": {
   "https://m.media-amazon.com/images/G/01/amazonshipping/Guides/US_Service_Guide.pdf": {
    "hash": "2b6d3ac0bc55",
@@ -1382,7 +1382,10 @@
     "pdf": "https://gls-group.eu/US/downloads/GLSUSFuelSurchargeMatrix.pdf",
     "txt": "data/snapshots/d902c14c35e6/2026-10-26.txt"
    },
-   "last_try": "2026-12-27"
+   "last_try": "2026-12-28",
+   "fails": 1,
+   "err": "blocked by the carrier's site (plain: block page; impersonate: block page; browser: refused; proxy: refused; archive: refused)",
+   "blocked": true
   },
   "https://www.lso.com/lso-fuel-surcharge": {
    "hash": "1d3fe6d24aae",
@@ -1467,7 +1470,10 @@
     "pdf": "https://public-inspection.federalregister.gov/2026-21421.pdf?1792413913",
     "txt": "data/snapshots/e5f2c699239a/2026-10-26.txt"
    },
-   "last_try": "2026-12-27"
+   "last_try": "2026-12-28",
+   "fails": 1,
+   "err": "page is blank or blocked; snapshot kept as-is",
+   "blocked": false
   },
   "https://www.federalregister.gov/documents/2026/10/19/2026-21317/new-mailing-standards-for-live-animals": {
    "hash": "5a9c72bb7ccb",
@@ -2437,14 +2443,14 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 110626 - Postage Statement Draft Redlines.zip": {
    "n": "January 2027 Postage Statements Redlines",
-   "fails": 714,
+   "fails": 715,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-28"
   },
   "https://pe.usps.com/resources/PriceChange/July 2026 - 062626 - Final Postage Statements.zip": {
    "n": "July 2026 Postage Statements",
-   "fails": 714,
+   "fails": 715,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-28"
@@ -2497,8 +2503,11 @@
     "txt": "data/snapshots/531bcaf173d6/2026-11-18.txt",
     "prev_d": "2026-11-11"
    },
-   "last_try": "2026-12-27",
-   "changed": "2026-11-18"
+   "last_try": "2026-12-28",
+   "changed": "2026-11-18",
+   "fails": 1,
+   "err": "page is blank or blocked; snapshot kept as-is",
+   "blocked": false
   },
   "https://www.federalregister.gov/documents/2026/11/12/2026-22963/product-change-priority-mail-express-priority-mail-and-usps-ground-advantage-negotiated-service": {
    "hash": "a1fa6ece4680",
@@ -2540,7 +2549,7 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 11122026 - SKU Price Files - Piped.zip": {
    "n": "January 2027 Price Change - SKU Price Files - Pipe-Delimited",
-   "fails": 632,
+   "fails": 633,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-28"
@@ -2552,7 +2561,7 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 11122026 - Notice 123.zip": {
    "n": "January 2027 Price Files - CSV",
-   "fails": 632,
+   "fails": 633,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-28"
@@ -2647,8 +2656,11 @@
     "txt": "data/snapshots/a516eddc83e2/2026-12-05.txt",
     "prev_d": "2026-11-19"
    },
-   "last_try": "2026-12-27",
-   "changed": "2026-12-05"
+   "last_try": "2026-12-28",
+   "changed": "2026-12-05",
+   "fails": 1,
+   "err": "page is blank or blocked; snapshot kept as-is",
+   "blocked": false
   },
   "https://www.federalregister.gov/documents/2026/11/23/2026-23783/new-postal-products": {
    "hash": "0e79d9e442a0",
@@ -2800,7 +2812,7 @@
   },
   "https://speedeedelivery.com/files/2027/Rates/SPDY2027.zip": {
    "n": "2027 Complete Rate Package",
-   "fails": 544,
+   "fails": 545,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-28"
@@ -2866,7 +2878,7 @@
   },
   "https://edge.prnewswire.com/c/link/?amp%3Bl=en&amp%3Bo=4841050-1&amp%3Bh=680321969&amp%3Bu=https%3A%2F%2Fwww.ups.com%2Fus%2Fen%2Fsupport%2Fshipping-support%2Fshipping-costs-rates&amp%3Ba=United+Parcel+Service": {
    "n": "UPS Shipping Costs & Rates",
-   "fails": 446,
+   "fails": 447,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-28"
