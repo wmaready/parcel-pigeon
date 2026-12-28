@@ -5487,6 +5487,39 @@
    ],
    "enriched": "2026-12-23",
    "pending": false
+  },
+  {
+   "id": "dexadroneexpre",
+   "n": "DEXA (Drone Express, Inc.)",
+   "realm": "national",
+   "own": "private",
+   "tk": null,
+   "parent": null,
+   "hq": "Dayton, OH, USA",
+   "yr": null,
+   "s": "DEXA is an FAA Part 135 certified drone air carrier. It designs and builds its own DE-2020 hexacopter and flies on-demand small-package and food deliveries for retailers and restaurants.",
+   "al": [
+    "DEXA",
+    "Dexa",
+    "Drone Express",
+    "Drone Express, Inc."
+   ],
+   "src": "https://www.einpresswire.com/article/749049914/drone-express-rebrands-as-dexa-marking-a-new-chapter-as-an-faa-part-135-air-carrier",
+   "auto": true,
+   "added": "2026-12-28",
+   "from": "discover",
+   "site": "flydexa.com",
+   "geo": [
+    -84.192,
+    39.759
+   ],
+   "srcs": [
+    "https://www.einpresswire.com/article/749049914/drone-express-rebrands-as-dexa-marking-a-new-chapter-as-an-faa-part-135-air-carrier",
+    "https://www.ohiotechnews.com/dexa-drone-delivery-tech-crunch-disrupt/",
+    "https://dronelife.com/2025/09/25/dexa-secures-15m-to-expand-at-home-drone-delivery-in-major-u-s-cities/"
+   ],
+   "enriched": "2026-12-28",
+   "pending": false
   }
  ],
  "edges": [
@@ -9377,6 +9410,24 @@
    "t": "Joint control of Evri and DHL Parcel UK with Apollo-managed funds",
    "url": "https://www.tipranks.com/news/apollos-stock-apo-jumps-as-eu-stamps-joint-control-of-dhl-uk-and-evri",
    "story": "a31f945e36fa5"
+  },
+  {
+   "a": "kroger",
+   "b": "dexadroneexpre",
+   "k": "partner",
+   "y": "2020",
+   "t": "Anchor drone delivery customer",
+   "url": "https://www.ohiotechnews.com/dexa-drone-delivery-tech-crunch-disrupt/",
+   "story": null
+  },
+  {
+   "a": "burq",
+   "b": "dexadroneexpre",
+   "k": "partner",
+   "y": "2026",
+   "t": "DEXA is Burq's first drone delivery provider (Dayton)",
+   "url": "https://www.freightwaves.com/news/burq-dexa-drone-delivery-dayton?hss_channel=tw-1299960384321998849",
+   "story": null
   }
  ],
  "moves": [
@@ -9909,7 +9960,8 @@
   "lero": "2026-12-22",
   "shipscience": "2026-12-22",
   "freightwise": "2026-12-22",
-  "dhlecommercein": "2026-12-23"
+  "dhlecommercein": "2026-12-23",
+  "dexadroneexpre": "2026-12-28"
  },
  "facts": {
   "ups": {
