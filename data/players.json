@@ -5520,6 +5520,39 @@
    ],
    "enriched": "2026-12-28",
    "pending": false
+  },
+  {
+   "id": "greatvisionexp",
+   "n": "Great Vision Express",
+   "realm": "3pl",
+   "own": null,
+   "tk": null,
+   "parent": null,
+   "hq": "Shenzhen, China",
+   "yr": "2016",
+   "s": "Cross-border logistics provider for China-Canada e-commerce parcels that handles pickup, pre-sorting, charter air freight, customs clearance, warehousing and hand-off to last-mile couriers such as UniUni.",
+   "al": [
+    "Great Vision Electronics Ltd",
+    "Great Vision HK Express",
+    "Great Vision International",
+    "佳邮国际"
+   ],
+   "src": "https://www.greatvisionhk.com/",
+   "auto": true,
+   "pending": false,
+   "added": "2026-12-28",
+   "story": "adedf80520071",
+   "site": "greatvisionhk.com",
+   "geo": [
+    114.058,
+    22.543
+   ],
+   "srcs": [
+    "https://www.greatvisionhk.com/",
+    "http://greatvisionhk.com/ContactUs",
+    "https://www.freightwaves.com/news/failed-parcel-carrier-uniuni-schemed-with-gofo-to-curb-competition-suit-claims"
+   ],
+   "enriched": "2026-12-28"
   }
  ],
  "edges": [
@@ -9428,6 +9461,51 @@
    "t": "DEXA is Burq's first drone delivery provider (Dayton)",
    "url": "https://www.freightwaves.com/news/burq-dexa-drone-delivery-dayton?hss_channel=tw-1299960384321998849",
    "story": null
+  },
+  {
+   "a": "zongteng",
+   "b": "gofo",
+   "k": "owns",
+   "y": "2026",
+   "t": "Zongteng is the parent company of Gofo",
+   "url": "https://www.freightwaves.com/news/failed-parcel-carrier-uniuni-schemed-with-gofo-to-curb-competition-suit-claims",
+   "story": "adedf80520071"
+  },
+  {
+   "a": "uniuni",
+   "b": "greatvisionexp",
+   "k": "partner",
+   "y": "2026",
+   "t": "Great Vision Express handed off cross-border parcels to UniUni",
+   "url": "https://www.freightwaves.com/news/failed-parcel-carrier-uniuni-schemed-with-gofo-to-curb-competition-suit-claims",
+   "story": "adedf80520071"
+  },
+  {
+   "a": "greatvisionexp",
+   "b": "cargojet",
+   "k": "partner",
+   "y": "2024",
+   "t": "Three-year China-Canada scheduled charter contract",
+   "url": "https://www.freightwaves.com/news/cargojet-enters-charter-deal-for-chinese-e-commerce",
+   "story": "adedf80520071"
+  },
+  {
+   "a": "greatvisionexp",
+   "b": "chinasoutherna",
+   "k": "partner",
+   "y": "2023",
+   "t": "Strategic cooperation on China-Canada 777F freighter flights",
+   "url": "https://www.greatvisionhk.com/",
+   "story": "adedf80520071"
+  },
+  {
+   "a": "greatvisionexp",
+   "b": "uniuni",
+   "k": "invested",
+   "y": null,
+   "t": "Shareholder in UniUni; hands off parcels to it for Canadian last mile",
+   "url": "https://www.freightwaves.com/news/failed-parcel-carrier-uniuni-schemed-with-gofo-to-curb-competition-suit-claims",
+   "story": "adedf80520071"
   }
  ],
  "moves": [
@@ -9961,7 +10039,8 @@
   "shipscience": "2026-12-22",
   "freightwise": "2026-12-22",
   "dhlecommercein": "2026-12-23",
-  "dexadroneexpre": "2026-12-28"
+  "dexadroneexpre": "2026-12-28",
+  "greatvisionexp": "2026-12-28"
  },
  "facts": {
   "ups": {
