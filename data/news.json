@@ -191,6 +191,103 @@
   "exclusive": true
  },
  {
+  "id": "w67a2cfeba609",
+  "date": "2026-12-29",
+  "c": [
+   "UPS"
+  ],
+  "title": "UPS Ship API EU PID guide v1.3 sets Dec 29, 2026 start and adds de minimis flag",
+  "sum": "UPS's updated EU Product Identifier guide now gives a start date of December 29, 2026 for qualifying Ship API transactions to Germany, Netherlands, Belgium, Spain and Ireland. The earlier version gave no date or country list. It also adds an EU de minimis indicator tied to a EUR 150 shipment value, and the sale-transaction label changes from \"For Sale\" to \"Sale\".",
+  "plain": "Shippers and platforms sending non-EU-origin B2C sale parcels to the five named countries through UPS Ship API will need to send Product Identifier data and the new de minimis indicator from the start date. UPS says the fields are still not live in production.",
+  "imp": "watch",
+  "lvl": 2,
+  "cat": "International",
+  "act": "2026-12-29",
+  "inferred": null,
+  "detected": "2026-12-29",
+  "changes": [
+   {
+    "what": "Start date and destination countries for PID requirements",
+    "before": "No start date or country list given; final production timing to be communicated later",
+    "after": "Requirements scheduled to be effective December 29, 2026 for shipments to Germany, Netherlands, Belgium, Spain and Ireland",
+    "effective": "2026-12-29",
+    "who": "Non-EU-origin B2C sale shipments to Germany, Netherlands, Belgium, Spain and Ireland booked through UPS Ship API",
+    "impact": "Adds a firm date and five named destination countries where there was none"
+   },
+   {
+    "what": "New EU de minimis indicator rule at EUR 150",
+    "before": null,
+    "after": "Indicator must be True when the applicable shipment value is EUR 150 or less, and False when it is greater than EUR 150",
+    "effective": "2026-12-29",
+    "who": "EU-inbound B2C sale transactions in scope for PID",
+    "impact": "New required value-threshold flag at EUR 150"
+   },
+   {
+    "what": "New API field EUDeMinimisIndicator",
+    "before": null,
+    "after": "New field at /ShipmentRequest/Shipment/EuDeMinimisIndicator, type String, indicating whether the shipment is EUR 150 or less",
+    "effective": null,
+    "who": "Developers integrating UPS Ship API for EU-bound B2C shipments",
+    "impact": "One additional shipment-level field beyond the existing PID fields"
+   },
+   {
+    "what": "Sale transaction condition label",
+    "before": "Shipment designated as a sale transaction (\"For Sale\")",
+    "after": "Shipment designated as a sale transaction (\"Sale\")",
+    "effective": null,
+    "who": "Shippers setting the shipment designation for EU-bound B2C parcels",
+    "impact": "Wording change in the qualifying conditions; the old and new labels differ"
+   }
+  ],
+  "verdict": "rule change",
+  "unknowns": [
+   "The guide says the indicator's presence signals EUR 150 or less, but the rule section says it must be True or False; how it is actually sent is unclear.",
+   "The sample request shows EUDeMinimisIndicator with no value, and the field name is spelled with different capitalisation in different places.",
+   "The guide does not define which value counts as the 'applicable shipment value' for the EUR 150 test.",
+   "The guide still says the PID fields are not yet available in the UPS Ship API production environment, with no production date given."
+  ],
+  "dates": [
+   {
+    "d": "2026-12-29",
+    "w": "UPS: Start date and destination countries for PID requirements",
+    "imp": "info",
+    "fees": [
+     [
+      "UPS",
+      "New EU de minimis indicator rule at EUR 150",
+      "New required value-threshold flag at EUR 150"
+     ]
+    ]
+   }
+  ],
+  "kind": "Alert",
+  "src": "UPS Developer portal (spotted by Parcel Pigeon)",
+  "url": "https://developer.ups.com/assets/resources/pdf/UPS_Ship_API_EU_PID_Requirements_v1.3.pdf",
+  "srcs": [
+   {
+    "src": "UPS Developer portal",
+    "url": "https://developer.ups.com/"
+   },
+   {
+    "src": "UPS: UPS_Ship_API_EU_PID_Requirements_v1.3.pdf",
+    "url": "https://developer.ups.com/assets/resources/pdf/UPS_Ship_API_EU_PID_Requirements_v1.3.pdf"
+   }
+  ],
+  "auto": true,
+  "audit": {
+   "verdicts": "rule change (UPS_Ship_API_EU_PID_Requirements_v1.3.pdf), cosmetic",
+   "dropped": 0,
+   "compared": [
+    {
+     "new": "https://developer.ups.com/assets/resources/pdf/UPS_Ship_API_EU_PID_Requirements_v1.3.pdf",
+     "old": "https://developer.ups.com/assets/resources/pdf/UPS_Ship_API_EU_PID_Requirements_v1.1.pdf"
+    }
+   ]
+  },
+  "exclusive": true,
+  "primary": true
+ },
+ {
   "id": "a057eb758caa5",
   "date": "2026-12-28",
   "c": [
@@ -13985,118 +14082,6 @@
     {
      "new": "https://www.fedex.com/content/dam/fedex/us-united-states/services/residential-delivery-charge-country-list.pdf",
      "old": null
-    }
-   ]
-  },
-  "exclusive": true,
-  "primary": true
- },
- {
-  "id": "wf77a88f9153d",
-  "date": "2026-12-08",
-  "c": [
-   "FedEx"
-  ],
-  "title": "FedEx raises Europe/Israel-to-U.S. import Demand Surcharge for Economy services to $0.35/lb",
-  "sum": "FedEx's import Demand Surcharge for shipments from Europe and Israel to the U.S. was a flat $0.28 per lb for parcel and freight. From Dec. 4, 2026 it is split by service: Priority-type services stay at $0.28 per lb, while Connect Plus, Economy, Economy Freight and Deferred Freight go to $0.35 per lb. The flat $0.28 rate now ends Dec. 3, 2026, and the document's update date moved from Nov. 24 to Dec. 3, 2026.",
-  "plain": "Shippers importing into the U.S. from Europe or Israel on Connect Plus, Economy, Economy Freight or Deferred Freight pay $0.07 more per lb from Dec. 4. Priority, Express and First shipments from those origins see no rate change.",
-  "imp": "up",
-  "lvl": 2,
-  "cat": "Peak season",
-  "act": "2026-12-04",
-  "inferred": null,
-  "detected": "2026-12-08",
-  "changes": [
-   {
-    "what": "Europe to U.S. import Demand Surcharge for Connect Plus, Economy, Economy Freight and Deferred Freight",
-    "before": "$0.28 per lb, parcel and freight",
-    "after": "$0.35 per lb",
-    "effective": "2026-12-04",
-    "who": "Shipments from Europe to the U.S. on FedEx International Connect Plus, Economy, Economy Freight and Deferred Freight",
-    "impact": "$0.28 -> $0.35, +$0.07 per lb"
-   },
-   {
-    "what": "Israel to U.S. import Demand Surcharge for Connect Plus, Economy, Economy Freight and Deferred Freight",
-    "before": "$0.28 per lb, parcel and freight",
-    "after": "$0.35 per lb",
-    "effective": "2026-12-04",
-    "who": "Shipments from Israel to the U.S. on FedEx International Connect Plus, Economy, Economy Freight and Deferred Freight",
-    "impact": "$0.28 -> $0.35, +$0.07 per lb"
-   },
-   {
-    "what": "Europe and Israel to U.S. Demand Surcharge for First, Priority Express, Priority and Priority Freight, now listed by service",
-    "before": "$0.28 per lb, parcel and freight",
-    "after": "$0.28 per lb (unchanged amount)",
-    "effective": "2026-12-04",
-    "who": "Shipments from Europe or Israel to the U.S. on International First, Priority Express, Priority and Priority Freight",
-    "impact": "No change in amount ($0.28 per lb)"
-   },
-   {
-    "what": "End date added to the flat $0.28 per lb Europe/Israel rate",
-    "before": "Effective Nov. 2, 2026 until further notice",
-    "after": "Effective Nov. 2, 2026–Dec. 3, 2026",
-    "effective": "2026-12-03",
-    "who": "Shipments from Europe and Israel to the U.S. before Dec. 4, 2026",
-    "impact": "Flat $0.28 rate for all services ends Dec. 3, 2026"
-   },
-   {
-    "what": "Page update date",
-    "before": "Updated Nov. 24, 2026",
-    "after": "Updated Dec. 3, 2026",
-    "effective": null,
-    "who": "All readers of the document",
-    "impact": null
-   }
-  ],
-  "verdict": "price change",
-  "unknowns": [
-   "The layout of the PDF does not make clear whether the Dec. 4, 2026 effective date line applies only to the Europe and Israel block; it appears to."
-  ],
-  "dates": [
-   {
-    "d": "2026-12-03",
-    "w": "FedEx: End date added to the flat $0.28 per lb Europe/Israel rate",
-    "imp": "up"
-   },
-   {
-    "d": "2026-12-04",
-    "w": "FedEx: Europe to U.S. import Demand Surcharge for Connect Plus, Economy, Economy Freight and Deferred Freight",
-    "imp": "up",
-    "fees": [
-     [
-      "FedEx",
-      "Israel to U.S. import Demand Surcharge for Connect Plus, Economy, Economy Freight and Deferred Freight",
-      "$0.28 -> $0.35, +$0.07 per lb"
-     ],
-     [
-      "FedEx",
-      "Europe and Israel to U.S. Demand Surcharge for First, Priority Express, Priority and Priority Freight, now listed by service",
-      "No change in amount ($0.28 per lb)"
-     ]
-    ]
-   }
-  ],
-  "kind": "Alert",
-  "src": "FedEx Demand surcharges (spotted by Parcel Pigeon)",
-  "url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/12-4-26_US-Import-Demand-Surcharges.pdf",
-  "srcs": [
-   {
-    "src": "FedEx Demand surcharges",
-    "url": "https://www.fedex.com/en-us/shipping/rate-changes/demand-surcharges.html"
-   },
-   {
-    "src": "FedEx: 12-4-26_US-Import-Demand-Surcharges.pdf",
-    "url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/12-4-26_US-Import-Demand-Surcharges.pdf"
-   }
-  ],
-  "auto": true,
-  "audit": {
-   "verdicts": "price change (12-4-26_US-Import-Demand-Surcharges.pdf), price change",
-   "dropped": 0,
-   "compared": [
-    {
-     "new": "https://www.fedex.com/content/dam/fedex/us-united-states/services/12-4-26_US-Import-Demand-Surcharges.pdf",
-     "old": "https://www.fedex.com/content/dam/fedex/us-united-states/services/12-1-26_US-Import-Demand-Surcharges.pdf"
     }
    ]
   },
