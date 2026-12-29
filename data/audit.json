@@ -1,5 +1,5 @@
 {
- "run": "2026-12-29T18:16Z",
+ "run": "2026-12-29T18:22Z",
  "clock_add": [],
  "clock_link": [
   {
@@ -231,15 +231,6 @@
   {
    "sev": "low",
    "type": "primary-not-first",
-   "msg": "Carrier source USPS moved ahead of press coverage on \"USPS reports nearly $800M controllable income gain in first two months of FY2027\"",
-   "ids": [
-    "ac69b8a2721e7"
-   ],
-   "fixed": true
-  },
-  {
-   "sev": "low",
-   "type": "primary-not-first",
    "msg": "Carrier source About Amazon moved ahead of press coverage on \"NYC Council passes Delivery Protection Act 41-8; Amazon contractors weigh impact\"",
    "ids": [
     "a0f57121b1b55"
@@ -379,16 +370,6 @@
    "type": "feed-dead",
    "msg": "5 news feeds failing or empty: SEC: UPS 8-K; SEC: FedEx 8-K; SEC: Amazon 8-K; SEC: Pitney Bowes 8-K; Federal Register: de minimis and postal imports",
    "ids": [],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"Senators urge Justice Department to review DoorDash-Instacart deal\" and \"Blumenthal urges DOJ to scrutinize DoorDash-Instacart deal\"",
-   "ids": [
-    "a0ed991f07a74",
-    "a4fac2155684e"
-   ],
    "fixed": false
   },
   {
@@ -684,6 +665,16 @@
   {
    "sev": "high",
    "type": "superseded",
+   "msg": "\"UPS asks court to order UniUni to release 170,000 parcels\" may be out of date: newer story \"Investor sues Gofo, UniUni, alleging scheme to split U.S., Canada markets\"",
+   "ids": [
+    "a32b036732955",
+    "adedf80520071"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "high",
+   "type": "superseded",
    "msg": "\"Baldwin, Warren, Balint question DoorDash on $17B Instacart deal\" may be out of date: newer story \"DOJ issues second request on DoorDash's $17 billion Instacart deal\"",
    "ids": [
     "a9af248934543",
@@ -835,16 +826,6 @@
    "type": "feed-dead",
    "msg": "5 news feeds failing or empty: SEC: UPS 8-K; SEC: FedEx 8-K; SEC: Amazon 8-K; SEC: Pitney Bowes 8-K; Federal Register: de minimis and postal imports",
    "ids": [],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"Senators urge Justice Department to review DoorDash-Instacart deal\" and \"Blumenthal urges DOJ to scrutinize DoorDash-Instacart deal\"",
-   "ids": [
-    "a0ed991f07a74",
-    "a4fac2155684e"
-   ],
    "fixed": false
   },
   {
@@ -1134,6 +1115,16 @@
    "ids": [
     "a5ad1bbcabd1f",
     "af937aa281ea6"
+   ],
+   "fixed": false
+  },
+  {
+   "sev": "high",
+   "type": "superseded",
+   "msg": "\"UPS asks court to order UniUni to release 170,000 parcels\" may be out of date: newer story \"Investor sues Gofo, UniUni, alleging scheme to split U.S., Canada markets\"",
+   "ids": [
+    "a32b036732955",
+    "adedf80520071"
    ],
    "fixed": false
   },

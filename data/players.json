@@ -5585,6 +5585,33 @@
     "https://nrs3pl.com/secaucus-location/"
    ],
    "enriched": "2026-12-29"
+  },
+  {
+   "id": "upsmailinnovat",
+   "n": "UPS Mail Innovations",
+   "realm": "national",
+   "own": "sub",
+   "tk": null,
+   "parent": "ups",
+   "hq": null,
+   "yr": null,
+   "s": "UPS Mail Innovations is a UPS contract service for high-volume lightweight parcels and flats. UPS picks up, sorts and trucks the pieces, then hands them to USPS for final delivery.",
+   "al": [
+    "UPS MI",
+    "UPS Mail Innovations, Inc."
+   ],
+   "src": "https://www.freightwaves.com/news/ups-seeks-court-order-to-recover-170k-stranded-parcels-from-uniuni",
+   "auto": true,
+   "pending": false,
+   "added": "2026-12-18",
+   "story": "a32b036732955",
+   "site": "ups.com",
+   "srcs": [
+    "https://www.freightwaves.com/news/ups-seeks-court-order-to-recover-170k-stranded-parcels-from-uniuni",
+    "https://parcelpath.com/shipping-companies/ups/ups-mail-innovations/",
+    "https://www.rollo.com/blog/what-is-ups-mail-innovations/"
+   ],
+   "enriched": "2026-12-29"
   }
  ],
  "edges": [
@@ -9538,6 +9565,33 @@
    "t": "Shareholder in UniUni; hands off parcels to it for Canadian last mile",
    "url": "https://www.freightwaves.com/news/failed-parcel-carrier-uniuni-schemed-with-gofo-to-curb-competition-suit-claims",
    "story": "adedf80520071"
+  },
+  {
+   "a": "upsmailinnovat",
+   "b": "uniuni",
+   "k": "partner",
+   "y": "2026",
+   "t": "UPS Mail Innovations contracts UniUni for last-mile and storage, September 2025",
+   "url": "https://www.freightwaves.com/news/ups-seeks-court-order-to-recover-170k-stranded-parcels-from-uniuni",
+   "story": "a32b036732955"
+  },
+  {
+   "a": "ups",
+   "b": "upsmailinnovat",
+   "k": "owns",
+   "y": null,
+   "t": "UPS subsidiary",
+   "url": "https://en.wikipedia.org/wiki/United_Parcel_Service",
+   "story": "a32b036732955"
+  },
+  {
+   "a": "upsmailinnovat",
+   "b": "usps",
+   "k": "partner",
+   "y": null,
+   "t": "USPS handles final-mile delivery",
+   "url": "https://parcelpath.com/shipping-companies/ups/ups-mail-innovations/",
+   "story": "a32b036732955"
   }
  ],
  "moves": [
@@ -10073,7 +10127,8 @@
   "dhlecommercein": "2026-12-23",
   "dexadroneexpre": "2026-12-28",
   "greatvisionexp": "2026-12-28",
-  "nrsinc": "2026-12-29"
+  "nrsinc": "2026-12-29",
+  "upsmailinnovat": "2026-12-29"
  },
  "facts": {
   "ups": {
