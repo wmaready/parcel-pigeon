@@ -1,5 +1,5 @@
 {
- "cursor": 95,
+ "cursor": 110,
  "docs": {
   "https://m.media-amazon.com/images/G/01/amazonshipping/Guides/US_Service_Guide.pdf": {
    "hash": "2b6d3ac0bc55",
@@ -1470,7 +1470,10 @@
     "pdf": "https://public-inspection.federalregister.gov/2026-21421.pdf?1792413913",
     "txt": "data/snapshots/e5f2c699239a/2026-10-26.txt"
    },
-   "last_try": "2026-12-28"
+   "last_try": "2026-12-29",
+   "fails": 1,
+   "err": "page is blank or blocked; snapshot kept as-is",
+   "blocked": false
   },
   "https://www.federalregister.gov/documents/2026/10/19/2026-21317/new-mailing-standards-for-live-animals": {
    "hash": "5a9c72bb7ccb",
@@ -1483,8 +1486,11 @@
     "txt": "data/snapshots/58373f1b7bc3/2026-11-18.txt",
     "prev_d": "2026-11-14"
    },
-   "last_try": "2026-12-28",
-   "changed": "2026-11-18"
+   "last_try": "2026-12-29",
+   "changed": "2026-11-18",
+   "fails": 1,
+   "err": "page is blank or blocked; snapshot kept as-is",
+   "blocked": false
   },
   "https://public-inspection.federalregister.gov/2026-06162.pdf": {
    "hash": "97f2d2e31dd1",
@@ -2383,7 +2389,10 @@
     "pdf": "https://public-inspection.federalregister.gov/2026-22505.pdf?1793713514",
     "txt": "data/snapshots/e12ca75552ef/2026-11-04.txt"
    },
-   "last_try": "2026-12-28"
+   "last_try": "2026-12-29",
+   "fails": 1,
+   "err": "page is blank or blocked; snapshot kept as-is",
+   "blocked": false
   },
   "https://www.dhl.com/discover/en-sg/logistics-advice/import-export-advice/eu-product-identifier--pid--requirement-for-b2c-shipments": {
    "hash": "2c3a4984e56a",
@@ -2394,7 +2403,7 @@
   },
   "https://about.usps.com/resources/publications.htm?cat=notices": {
    "n": "Notices",
-   "fails": 73,
+   "fails": 74,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-29"
@@ -2443,14 +2452,14 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 110626 - Postage Statement Draft Redlines.zip": {
    "n": "January 2027 Postage Statements Redlines",
-   "fails": 738,
+   "fails": 739,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-29"
   },
   "https://pe.usps.com/resources/PriceChange/July 2026 - 062626 - Final Postage Statements.zip": {
    "n": "July 2026 Postage Statements",
-   "fails": 738,
+   "fails": 739,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-29"
@@ -2546,7 +2555,7 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 11122026 - SKU Price Files - Piped.zip": {
    "n": "January 2027 Price Change - SKU Price Files - Pipe-Delimited",
-   "fails": 656,
+   "fails": 657,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-29"
@@ -2558,7 +2567,7 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 11122026 - Notice 123.zip": {
    "n": "January 2027 Price Files - CSV",
-   "fails": 656,
+   "fails": 657,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-29"
@@ -2640,7 +2649,10 @@
     "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-11-17/pdf/2026-23363.pdf",
     "txt": "data/snapshots/11632770438c/2026-11-20.txt"
    },
-   "last_try": "2026-12-28"
+   "last_try": "2026-12-29",
+   "fails": 1,
+   "err": "page is blank or blocked; snapshot kept as-is",
+   "blocked": false
   },
   "https://www.federalregister.gov/documents/2026/11/19/2026-23595/domestic-competitive-products-pricing-and-mailing-standards-changes": {
    "hash": "8d83601fd89f",
@@ -2653,8 +2665,11 @@
     "txt": "data/snapshots/a516eddc83e2/2026-12-05.txt",
     "prev_d": "2026-11-19"
    },
-   "last_try": "2026-12-28",
-   "changed": "2026-12-05"
+   "last_try": "2026-12-29",
+   "changed": "2026-12-05",
+   "fails": 1,
+   "err": "page is blank or blocked; snapshot kept as-is",
+   "blocked": false
   },
   "https://www.federalregister.gov/documents/2026/11/23/2026-23783/new-postal-products": {
    "hash": "0e79d9e442a0",
@@ -2668,7 +2683,10 @@
     "prev_d": "2026-11-21"
    },
    "changed": "2026-12-05",
-   "last_try": "2026-12-28"
+   "last_try": "2026-12-29",
+   "fails": 1,
+   "err": "page is blank or blocked; snapshot kept as-is",
+   "blocked": false
   },
   "https://www.federalregister.gov/documents/2026/11/23/2026-23737/product-change-priority-mail-and-usps-ground-advantage-negotiated-service-agreements-priority-mail": {
    "hash": "27c014e59dce",
@@ -2802,11 +2820,14 @@
     "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24269.pdf",
     "txt": "data/snapshots/ce4695bdf13d/2026-12-05.txt"
    },
-   "last_try": "2026-12-28"
+   "last_try": "2026-12-29",
+   "fails": 1,
+   "err": "page is blank or blocked; snapshot kept as-is",
+   "blocked": false
   },
   "https://speedeedelivery.com/files/2027/Rates/SPDY2027.zip": {
    "n": "2027 Complete Rate Package",
-   "fails": 568,
+   "fails": 569,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-29"
@@ -2872,7 +2893,7 @@
   },
   "https://edge.prnewswire.com/c/link/?amp%3Bl=en&amp%3Bo=4841050-1&amp%3Bh=680321969&amp%3Bu=https%3A%2F%2Fwww.ups.com%2Fus%2Fen%2Fsupport%2Fshipping-support%2Fshipping-costs-rates&amp%3Ba=United+Parcel+Service": {
    "n": "UPS Shipping Costs & Rates",
-   "fails": 470,
+   "fails": 471,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2026-12-29"
@@ -2894,7 +2915,10 @@
     "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25393.pdf",
     "txt": "data/snapshots/a9b11e97a7f0/2026-12-12.txt"
    },
-   "last_try": "2026-12-28"
+   "last_try": "2026-12-29",
+   "fails": 1,
+   "err": "page is blank or blocked; snapshot kept as-is",
+   "blocked": false
   },
   "https://www.federalregister.gov/documents/2026/12/14/2026-25365/new-postal-products": {
    "hash": "734c13e51cbc",
@@ -2906,7 +2930,10 @@
     "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25365.pdf",
     "txt": "data/snapshots/ff3e338eb5e9/2026-12-13.txt"
    },
-   "last_try": "2026-12-28"
+   "last_try": "2026-12-29",
+   "fails": 1,
+   "err": "page is blank or blocked; snapshot kept as-is",
+   "blocked": false
   },
   "https://www.federalregister.gov/documents/2026/12/15/2026-25538/manifest-for-usps-returns-service-labels": {
    "hash": "673e11e94cd2",
@@ -2918,7 +2945,10 @@
     "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/pdf/2026-25538.pdf",
     "txt": "data/snapshots/38d4b5dc897c/2026-12-16.txt"
    },
-   "last_try": "2026-12-28"
+   "last_try": "2026-12-29",
+   "fails": 1,
+   "err": "page is blank or blocked; snapshot kept as-is",
+   "blocked": false
   },
   "https://www.fedex.com/content/dam/fedex/us-united-states/services/12-14-26_US-Export-Demand-Surcharges.pdf": {
    "first": "2026-12-17",
@@ -2994,7 +3024,10 @@
    },
    "changed": "2026-12-19",
    "pic_try": "2026-12-19",
-   "last_try": "2026-12-28"
+   "last_try": "2026-12-29",
+   "fails": 1,
+   "err": "page is blank or blocked; snapshot kept as-is",
+   "blocked": false
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 12222026 - Notice 123.xlsx": {
    "n": "January 2027 Price File - Excel",
