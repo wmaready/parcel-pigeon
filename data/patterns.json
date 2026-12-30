@@ -1,104 +1,106 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-30",
  "items": [
   {
-   "t": "2027 GRIs: fourth straight 5.9% average from UPS and FedEx",
-   "body": "UPS announced its 2027 GRI on 2026-10-23 for Dec. 21, 2026, and FedEx announced on 2026-09-18 for Jan. 4, 2027. That compares with 2026 announcements of 2025-10-31 (UPS, effective Dec. 22, 2025) and 2025-09-12 (FedEx, effective Jan. 5, 2026). The 5.9% average also applied in 2024 and 2025, after 6.9% in 2023 and 4.9% in 2018. An analysis in an annual rate guide says fee changes may push totals above 5.9%, including UPS's Daily Pickup fee going from $39 to $42.50 a week.",
+   "t": "UPS and FedEx 2027 increases: announcement and effective dates",
+   "body": "UPS announced its 2027 increase on Oct. 23, 2026, effective Dec. 21, 2026. It announced the 2026 increase on Oct. 31, 2025 (effective Dec. 22, 2025) and the 2018 increase on Oct. 25, 2017 (effective Dec. 24, 2017). In 2019 UPS announced on Dec. 5, 2018 for Dec. 26, 2018, about 3 weeks' notice. FedEx announced its 2027 increase on Sept. 18, 2026, effective Jan. 4, 2027, versus an announcement on Nov. 5, 2018 for Jan. 7, 2019.",
    "carriers": [
     "UPS",
     "FedEx"
    ],
    "refs": [
     "ups-2027-gri",
-    "fedex-2027-gri-2027-01-04",
     "ups-2026-gri-2025-12-22",
-    "fedex-2026-gri-2026-01-05",
-    "fedex-2023-gri-2023-01-02",
-    "ups-2023-gri-2022-12-27",
-    "fedex-2018-gri-2018-01-01",
-    "a8d9a8de8b037",
-    "ad0773f947d37"
+    "ups-2018-gri-2017-12-24",
+    "ups-2019-gri-2018-12-26",
+    "fedex-2027-gri-2027-01-04",
+    "fedex-2019-gri-2019-01-07"
    ]
   },
   {
-   "t": "USPS moves toward a permanent fuel charge; 2021 had none",
-   "body": "In 2021 USPS noted it had no surcharges for fuel, residential delivery or regular Saturday delivery. In 2026 it added a temporary 8% increase on base postage, effective Apr. 26 (announced Mar. 25) through Jan. 17, 2027. USPS filed Nov. 12 to make it a permanent 11% fuel surcharge effective Jan. 17, 2027, pending PRC review, with weekly adjustments planned later in 2027 and a reevaluation in July 2027. Earlier mid-year USPS changes were July 14, 2024 (Parcel Select +25% average) and July 13, 2025 (Ground Advantage about +7.1%).",
+   "t": "Average increase holds at 5.9% for a fourth year at FedEx",
+   "body": "FedEx's 2027 increase averages 5.9%, as did its 2024, 2025 and 2026 increases, and UPS's 2027 average is also 5.9%. FedEx's 2018 through 2021 increases averaged 4.9%, and its 2023 increase averaged 6.9%. For USPS, a Dec. 27 report puts the January 2027 domestic average at 5.9%, after January 2026 increases of 6.6% for Priority Mail and 7.8% for Ground Advantage.",
+   "carriers": [
+    "FedEx",
+    "UPS",
+    "USPS"
+   ],
+   "refs": [
+    "fedex-2027-gri-2027-01-04",
+    "fedex-2026-gri-2026-01-05",
+    "fedex-2023-gri-2023-01-02",
+    "fedex-2021-gri-2021-01-04",
+    "ups-2027-gri",
+    "usps-2027-price-change-2026-12-15",
+    "usps-2026-price-change-2026-01-18",
+    "a785046b58f96"
+   ]
+  },
+  {
+   "t": "Fuel tables changed repeatedly again in 2026",
+   "body": "UPS changed its domestic fuel tables on Jan. 5, 2026 (about 1 point), Mar. 9 (its third increase of 2026), Nov. 2, and Nov. 16 (0.50 point per band, announced Nov. 12). FedEx moved its diesel table pivot from $3.55 to $4.99 effective June 1, 2026, and UPS moved its extension threshold from $4.99 to $5.80 (announced Nov. 3). In June 2025 UPS and FedEx Ground fuel surcharges both reached 20%, while the UPS Nov. 2, 2026 flyer lists Ground at 30.00% for diesel at $6.25-$6.34.",
+   "carriers": [
+    "UPS",
+    "FedEx"
+   ],
+   "refs": [
+    "ups-2026-fuel-table-2026-01-05",
+    "ups-2026-fuel-table-2026-03-09",
+    "ups-2026-fuel-table-2026-11-02",
+    "ups-2026-fuel-table-2026-11-16",
+    "ups-2026-fuel-table-2026-11-03",
+    "fedex-2026-fuel-table-2026-06-01",
+    "ups-2025-fuel-table-2025-06-23"
+   ]
+  },
+  {
+   "t": "USPS adds a fuel surcharge after earlier years without one",
+   "body": "In January 2021 USPS noted it had no surcharges for fuel, residential delivery or regular Saturday delivery, and in 2023 it applied no peak surcharge. In 2026 it announced on Mar. 25 a temporary 8% increase on parcel base postage, effective Apr. 26, and on Nov. 12 filed to replace it with an 11% fuel surcharge effective Jan. 17, 2027. USPS also made off-cycle July changes in 2024 (Parcel Select +25%), 2025 (Priority Mail +6.3%) and 2026 (Ground Advantage Commercial +11.8% average).",
    "carriers": [
     "USPS"
    ],
    "refs": [
     "usps-2021-price-change-2021-01-24",
+    "usps-2023-peak",
     "usps-2026-price-change-2026-04-26",
     "usps-2027-surcharge-2026-11-12",
     "usps-2027-surcharge-2027-01-17",
-    "a76aa9c6c2421",
     "usps-2024-price-change-2024-07-14",
-    "usps-2025-price-change-2025-07-13"
+    "usps-2025-price-change-2025-07-13",
+    "usps-2026-price-change-2026-07-12"
    ]
   },
   {
-   "t": "Carrier fuel tables reach 30%, against a 20% record in 2025",
-   "body": "UPS's flyer published Oct. 23, 2026 puts Ground at 30.00% at diesel $6.25-$6.34 in the table replacing Nov. 2, 2026. A further +0.50 point per band, announced Nov. 12, takes effect Nov. 16. In June 2025 UPS and FedEx Ground both reached a record 20%, above FedEx's 19.50% peak in mid-2022. For 2027, UPS Small Business Rates rise 4.5% with a new 5% fuel surcharge on all SBR shipments, effective Dec. 21, 2026.",
-   "carriers": [
-    "UPS",
-    "FedEx"
-   ],
-   "refs": [
-    "ups-2026-fuel-table-2026-11-02",
-    "ups-2026-fuel-table-2026-11-16",
-    "ups-2025-fuel-table-2025-06-23",
-    "ups-2027-sbr-2026-12-21"
-   ]
-  },
-  {
-   "t": "Peak charges: 2026 amounts exceed 2025 and 2018 levels",
-   "body": "FedEx's Nov. 23-Dec. 27, 2026 window sets Ground residential at $0.80 (vs $0.65 in 2025), Additional Handling at $11.85 (vs $10.90), Oversize at $117.25 (vs $108.50) and Ground Economy at $4.05 (vs $3.55). UPS lists Large Package at $117.50 (vs $107 in 2025) and Over Maximum Limits at $590 (vs $540). In 2018 FedEx's peak Additional Handling add-on was $3.20 with no residential peak surcharge. USPS's 2026 peak charge runs Oct. 4, 2026 to Jan. 17, 2027 on top of the temporary 8%, while it applied none in 2023.",
+   "t": "Peak fees and handling thresholds step up from 2025",
+   "body": "FedEx's 2026 peak-window charges (Nov. 23-Dec. 27) list Ground residential at $0.80 (2025: $0.65), Additional Handling at $11.85 ($10.90) and oversize at $117.25 ($108.50). In 2018 FedEx had no residential peak surcharge and a Peak Additional Handling add-on of $3.20. FedEx's Additional Handling-Dimension minimum billable weight rises from 40 to 50 lb effective Jan. 18, 2027 (announced Dec. 8, 2026); UPS posted the same change on Dec. 22, 2026 with no effective date stated, after setting a 40 lb minimum in its 2025 increase.",
    "carriers": [
     "FedEx",
-    "UPS",
-    "USPS"
+    "UPS"
    ],
    "refs": [
     "fedex-2026-peak-2026-09-28",
     "fedex-2025-peak-2025-09-29",
-    "ups-2026-peak-2026-09-27",
-    "ups-2025-peak-2025-09-28",
     "fedex-2018-peak-2018-11-19",
-    "usps-2026-peak-2026-10-04",
-    "usps-2023-peak"
-   ]
-  },
-  {
-   "t": "Additional Handling minimum weight rises to 50 lb; DIM divisor falls",
-   "body": "UPS introduced a 40 lb Additional Handling minimum billable weight in its 2025 GRI (effective Dec. 23, 2024). UPS pages seen Dec. 22 and 23, 2026 show 50 lb with no stated effective date. FedEx announced 2026-12-08 that its minimum rises from 40 to 50 lb effective Jan. 18, 2027. Separately, USPS announced May 11 a DIM divisor cut from 166 to 139 for packages over 1 cubic foot, effective July 12, 2026, after the 194-to-166 change of June 23, 2019.",
-   "carriers": [
-    "UPS",
-    "FedEx",
-    "USPS"
-   ],
-   "refs": [
-    "ups-2025-gri-2024-12-23",
-    "ups-2026-surcharge-2026-12-22",
-    "wc6b3068022a1",
     "fedex-2027-dim-2027-01-18",
-    "usps-2026-other-2026-07-12",
-    "usps-2019-other-2019-06-23"
+    "ups-2026-dim-2026-12-22",
+    "ups-2025-gri-2024-12-23"
    ]
   },
   {
-   "t": "New in 2026: per-pound surge fees tied to specific regions",
-   "body": "FedEx added $0.50 per lb on exports to and $0.70 per lb on imports from Zone K (U.S.-Middle East) from Mar. 5, 2026. UPS set $1.34 per lb for U.S.-Middle East from Mar. 22 and a $0.23 per lb fee on most international lanes from Apr. 19. FedEx added Vietnam-origin charges of $0.36 and $0.27 per lb from Nov. 2, and UPS announced Nov. 12 a China/Hong Kong/Macau fee rise from $0.91 to $1.03 per lb effective Nov. 16. In 2025 the comparable international peak fees ran $0.10 to $0.52 per lb.",
+   "t": "New in 2026: per-pound international fees and origin-ZIP charge",
+   "body": "Per-pound international fees were introduced outside peak windows in 2026, on an until-further-notice basis. Examples: FedEx Zone K at $0.50 per lb exports and $0.70 imports (Mar. 5), UPS Middle East at $1.34 per lb (Mar. 22) and a broad $0.23 per lb UPS fee (Apr. 19), and FedEx Vietnam imports at $0.36 or $0.27 per lb (Nov. 2). In 2025, international peak fees of $0.10 to $0.52 per lb ran in set windows. UPS's Dec. 21, 2026 increase also adds a per-package origin-ZIP surcharge on Ground and Ground Saver for Qualified customers, with the amount not stated.",
    "carriers": [
-    "UPS",
-    "FedEx"
+    "FedEx",
+    "UPS"
    ],
    "refs": [
     "fedex-2026-surcharge-2026-03-05",
     "ups-2026-surcharge-2026-03-22",
     "ups-2026-surcharge-2026-04-19",
     "fedex-2026-surcharge-2026-11-02",
-    "ups-2026-surcharge-2026-11-16",
-    "ups-2025-peak-2025-10-26"
+    "fedex-2025-peak-2025-09-22",
+    "ups-2025-peak-2025-10-26",
+    "ups-2027-gri"
    ]
   }
  ]

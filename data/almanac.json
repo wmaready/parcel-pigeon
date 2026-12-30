@@ -539,6 +539,27 @@
  {
   "carrier": "USPS",
   "year": 2027,
+  "kind": "price_change",
+  "announced": "2026-12-15",
+  "effective": null,
+  "pct": 5.9,
+  "headline": "USPS shipping rate increase approved for Priority Mail Express, Priority Mail, Ground Advantage, Parcel Select",
+  "details": [
+   "Postal Regulatory Commission approved another round of shipping rate increases on December 15",
+   "Average 5.9% increase for Priority Mail Express, Priority Mail, Ground Advantage and Parcel Select",
+   "Story states the 5.9% increase is not applied on top of the temporary 8% increase from April"
+  ],
+  "id": "usps-2027-price-change-2026-12-15",
+  "sources": [
+   "https://www.valueaddedresource.net/usps-revenue-package-volume-up/"
+  ],
+  "story": "a560e5792b0e2",
+  "conf": "confirmed",
+  "auto": true
+ },
+ {
+  "carrier": "USPS",
+  "year": 2027,
   "kind": "program",
   "announced": null,
   "effective": "2027-01-17",
