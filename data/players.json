@@ -5612,6 +5612,34 @@
     "https://www.rollo.com/blog/what-is-ups-mail-innovations/"
    ],
    "enriched": "2026-12-29"
+  },
+  {
+   "id": "gofoinc",
+   "n": "GOFO",
+   "realm": "national",
+   "own": "private",
+   "tk": null,
+   "parent": null,
+   "hq": null,
+   "yr": "2023",
+   "s": "GOFO is a U.S.-founded last-mile parcel carrier. It delivers e-commerce parcels for marketplaces and retailers across a multi-state U.S. network, and it also operates in Canada and Europe.",
+   "al": [
+    "GOFO Express",
+    "GoFo",
+    "Gofo Express",
+    "Gofo Inc."
+   ],
+   "src": "https://www.prnewswire.com/news-releases/gofo-white-paper-highlights-structural-shift-in-us-last-mile-delivery-302934176.html",
+   "auto": true,
+   "pending": false,
+   "added": "2026-12-28",
+   "story": "a2eb2f846bbfa",
+   "srcs": [
+    "https://www.prnewswire.com/news-releases/gofo-white-paper-highlights-structural-shift-in-us-last-mile-delivery-302934176.html",
+    "https://www.globenewswire.com/news-release/2025/08/20/3136451/0/en/gofo-express-acquires-cirro-parcel-unifying-operations-under-the-gofo-brand.html",
+    "https://finance.yahoo.com/small-business/articles/uniuni-receiver-winds-down-carrier-170247458.html"
+   ],
+   "enriched": "2026-12-30"
   }
  ],
  "edges": [
@@ -9592,6 +9620,87 @@
    "t": "USPS handles final-mile delivery",
    "url": "https://parcelpath.com/shipping-companies/ups/ups-mail-innovations/",
    "story": "a32b036732955"
+  },
+  {
+   "a": "gofoinc",
+   "b": "uniuni",
+   "k": "partner",
+   "y": "2026",
+   "t": "GOFO had a delivery arrangement with Uni Express before the receivership",
+   "url": "https://thinkpol.ca/2026/12/30/uniuni-parcel-group-owes-us-41-8-million-to-unsecured-creditors-receiver-says/",
+   "story": "a2eb2f846bbfa"
+  },
+  {
+   "a": "rbc",
+   "b": "gofoinc",
+   "k": "sold",
+   "y": "2026",
+   "t": "RBC's UniUni loans and security interests purchased by GOFO and CIRRO E-Commerce",
+   "url": "https://cwibc.co.id/en/uniuni-winds-down-operations-debt",
+   "story": "a2eb2f846bbfa"
+  },
+  {
+   "a": "gofoinc",
+   "b": "cirro",
+   "k": "acquired",
+   "y": "2026",
+   "t": "Acquired CIRRO E-Commerce (U.S., Europe, Oceania parcel logistics)",
+   "url": "https://finance.yahoo.com/news/startup-courier-gofo-acquires-cirro-141919720.html",
+   "story": "a2eb2f846bbfa"
+  },
+  {
+   "a": "gofoinc",
+   "b": "gofofrance",
+   "k": "owns",
+   "y": "2025",
+   "t": "Former CIRRO Parcel business (France, Netherlands, Italy), acquired Aug 2025 and now operating under the GOFO brand",
+   "url": "https://www.globenewswire.com/news-release/2025/08/20/3136451/0/en/gofo-express-acquires-cirro-parcel-unifying-operations-under-the-gofo-brand.html",
+   "story": "a2eb2f846bbfa"
+  },
+  {
+   "a": "zongteng",
+   "b": "gofoinc",
+   "k": "invested",
+   "y": null,
+   "t": "Zongteng Group funds and backs GOFO",
+   "url": "https://www.freightwaves.com/news/sen-cotton-urges-doj-investigation-of-china-backed-parcel-carriers",
+   "story": "a2eb2f846bbfa"
+  },
+  {
+   "a": "ups",
+   "b": "gofoinc",
+   "k": "partner",
+   "y": "2026",
+   "t": "UPS engaged Gofo to deliver stranded UniUni mailers, with FTI's permission",
+   "url": "https://finance.yahoo.com/small-business/articles/uniuni-receiver-winds-down-carrier-170247458.html",
+   "story": "a2eb2f846bbfa"
+  },
+  {
+   "a": "temu",
+   "b": "gofoinc",
+   "k": "partner",
+   "y": null,
+   "t": "Temu is a marketplace customer of GOFO's last-mile delivery",
+   "url": "https://www.freightwaves.com/news/sen-cotton-urges-doj-investigation-of-china-backed-parcel-carriers",
+   "story": "a2eb2f846bbfa"
+  },
+  {
+   "a": "shein",
+   "b": "gofoinc",
+   "k": "partner",
+   "y": null,
+   "t": "Shein is a marketplace customer of GOFO's last-mile delivery",
+   "url": "https://www.freightwaves.com/news/sen-cotton-urges-doj-investigation-of-china-backed-parcel-carriers",
+   "story": "a2eb2f846bbfa"
+  },
+  {
+   "a": "tiktokshop",
+   "b": "gofoinc",
+   "k": "partner",
+   "y": null,
+   "t": "TikTok Shop is a marketplace customer of GOFO's last-mile delivery",
+   "url": "https://www.freightwaves.com/news/sen-cotton-urges-doj-investigation-of-china-backed-parcel-carriers",
+   "story": "a2eb2f846bbfa"
   }
  ],
  "moves": [
@@ -10128,7 +10237,8 @@
   "dexadroneexpre": "2026-12-28",
   "greatvisionexp": "2026-12-28",
   "nrsinc": "2026-12-29",
-  "upsmailinnovat": "2026-12-29"
+  "upsmailinnovat": "2026-12-29",
+  "gofoinc": "2026-12-30"
  },
  "facts": {
   "ups": {
