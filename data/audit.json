@@ -1,5 +1,5 @@
 {
- "run": "2026-12-30T12:00Z",
+ "run": "2026-12-30T12:16Z",
  "clock_add": [],
  "clock_link": [
   {
@@ -610,37 +610,6 @@
     "a3e25dba0e1dd"
    ],
    "fixed": false
-  },
-  {
-   "sev": "low",
-   "type": "link-broken",
-   "msg": "Source link failed (404 Client Error: Not Found for url: https://www.cep-research.com/news/ups-matches-fedex-dhl-with-59-us-rates-hike-for-2025): https://cep-research.com/news/ups-matches-fedex-dhl-with-59-us-rates-hike-for-2025",
-   "ids": [
-    "h426",
-    "h427"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "brief-stale",
-   "msg": "Brief line 1: Neither the Amazon 95% ZIP-code coverage figure nor 'Project Aurelian' (39,400 ZIP codes, 99.9% of demand by 2029) appears in any story.",
-   "ids": [],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "brief-stale",
-   "msg": "Brief line 2: No story covers UPS Protected Delivery, its $10.70 PIN requirement, or FedEx Authenticated Delivery and its $20 QR-code fee.",
-   "ids": [],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "brief-stale",
-   "msg": "Brief line 3: No story covers DoorDash's $7.99 courier returns or the Macy's, Anthropologie and VF participation. The drone claim also conflicts with the stories: DoorDash and Wing only plan drone delivery in Philadelphia and six other cities, with Wing involved, and no story says DoorDash is flying drones it designed itself.",
-   "ids": [],
-   "fixed": false
   }
  ],
  "open": [
@@ -1025,37 +994,6 @@
     "a9af248934543",
     "a3e25dba0e1dd"
    ],
-   "fixed": false
-  },
-  {
-   "sev": "low",
-   "type": "link-broken",
-   "msg": "Source link failed (404 Client Error: Not Found for url: https://www.cep-research.com/news/ups-matches-fedex-dhl-with-59-us-rates-hike-for-2025): https://cep-research.com/news/ups-matches-fedex-dhl-with-59-us-rates-hike-for-2025",
-   "ids": [
-    "h426",
-    "h427"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "brief-stale",
-   "msg": "Brief line 1: Neither the Amazon 95% ZIP-code coverage figure nor 'Project Aurelian' (39,400 ZIP codes, 99.9% of demand by 2029) appears in any story.",
-   "ids": [],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "brief-stale",
-   "msg": "Brief line 2: No story covers UPS Protected Delivery, its $10.70 PIN requirement, or FedEx Authenticated Delivery and its $20 QR-code fee.",
-   "ids": [],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "brief-stale",
-   "msg": "Brief line 3: No story covers DoorDash's $7.99 courier returns or the Macy's, Anthropologie and VF participation. The drone claim also conflicts with the stories: DoorDash and Wing only plan drone delivery in Philadelphia and six other cities, with Wing involved, and no story says DoorDash is flying drones it designed itself.",
-   "ids": [],
    "fixed": false
   }
  ]
