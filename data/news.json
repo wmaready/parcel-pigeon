@@ -190,7 +190,7 @@
    }
   ],
   "exclusive": true,
-  "tried": "2026-12-29",
+  "tried": "2026-12-30",
   "unconf": true
  },
  {
@@ -717,7 +717,7 @@
    }
   ],
   "exclusive": true,
-  "tried": "2026-12-29",
+  "tried": "2026-12-30",
   "unconf": true
  },
  {
@@ -1080,7 +1080,7 @@
   ],
   "edge": true,
   "exclusive": true,
-  "tried": "2026-12-29",
+  "tried": "2026-12-30",
   "unconf": true
  },
  {
@@ -1305,7 +1305,7 @@
   "upd": 8,
   "new": "Hawaii News Now reports a 17-day test shipment and delays for businesses and medical supplies, and says USPS declined public comment, while the issue also reaches Alaska and U.S. territories.",
   "exclusive": true,
-  "tried": "2026-12-29",
+  "tried": "2026-12-30",
   "unconf": true
  },
  {
@@ -1468,7 +1468,7 @@
    }
   ],
   "exclusive": true,
-  "tried": "2026-12-29",
+  "tried": "2026-12-30",
   "unconf": true
  },
  {
@@ -3398,6 +3398,10 @@
    {
     "src": "USPS",
     "url": "https://about.usps.com/newsroom/national-releases/2026/1221-usps-realizes-nearly-800-million-improvement-in-controllable-income-in-its-first-two-months-of-fiscal-2027.htm"
+   },
+   {
+    "src": "NTD News",
+    "url": "https://www.ntd.com/usps-announces-almost-800-million-improvement-in-income-for-first-2-months-of-fiscal-2027-post_1193157.html"
    }
   ],
   "auto": true,
@@ -4755,19 +4759,19 @@
   "c": [
    "Amazon"
   ],
-  "cat": "Drones & robots",
-  "kind": "Analysis",
-  "title": "Amazon starts Bondurant, Iowa drone delivery; no sound study posted yet",
-  "sum": "Amazon began Prime Air drone delivery in Bondurant, Iowa, on December 18, about four weeks before the mid-January start it had said was possible. DroneXL reported on December 29 that it found no sound study in the city's public meeting portal. The city council made a study a condition of its November 16 approval.",
-  "imp": "watch",
+  "cat": "Amazon",
+  "kind": "News",
+  "title": "Amazon starts Iowa drone delivery four weeks early; no sound study posted",
+  "sum": "Amazon began Prime Air drone delivery in Bondurant, Iowa, on December 18, about four weeks before the mid-January start it had said was possible. DroneXL reported on December 29 that it found no sound study in the city's public meeting portal, although the council made one a condition of its November 16 approval.",
+  "imp": "info",
   "lvl": 1,
-  "plain": "Eligible customers within 7.5 miles of Amazon's Bondurant warehouse can get Prime Air drone delivery from December 18. Delivery is free for Prime members on orders of $50 or more and $2.99 on smaller ones.",
-  "why": "Amazon's Iowa drone site opened early, and a noise-study condition set by the city is still unmet in public records, according to DroneXL.",
+  "plain": "Eligible Amazon customers within 7.5 miles of the Bondurant warehouse can get Prime Air drone delivery from December 18. It is free for Prime members on orders of $50 or more and costs $2.99 on smaller ones.",
+  "why": "Bondurant is Amazon's first Iowa drone site, serving eligible customers within 7.5 miles; a noise study condition is still unmet in public records.",
   "score": 5,
-  "tie": "Amazon Prime Air's Bondurant launch on December 18, 2026 was reported earlier by KCRG, and the service also went live in Tallahassee, Florida, in December 2026.",
+  "tie": null,
   "act": null,
   "dates": [],
-  "added": "2026-12-29T23:48:43Z",
+  "added": "2026-12-30T11:56:51Z",
   "src": "DroneXL",
   "url": "https://dronexl.co/2026/12/29/amazon-bondurant-iowa-drone-delivery-starts-early/",
   "srcs": [
@@ -4783,25 +4787,21 @@
   "auto": true,
   "ann": "2026-12-18",
   "thread": "drone-delivery",
-  "upd": 82,
-  "new": "DroneXL adds that the Bondurant launch came about four weeks ahead of the mid-January start, that the council's November 16 sound-study condition has no posted result, and that Prime members pay $2.99 on orders under $50, with no change to prices or service terms.",
-  "syn": "Amazon began Prime Air drone delivery in Bondurant, Iowa, on December 18, about four weeks before the mid-January start it had said was possible. The site is Amazon's first drone site in Iowa. The city council approved it on November 16 on condition of a sound study showing the drones are no louder than the levels Amazon presented. DroneXL reported that it found no study or related file in the city's public meeting portal on December 29, and that the resolution sets no deadline. DroneXL also said the FAA's public list of drone environmental reviews, last updated December 3, had no Iowa entry.",
+  "upd": 83,
+  "new": "DroneXL found no sound study posted in Bondurant's portal and no Iowa entry on the FAA's environmental review list as of December 29; this does not change prices or service for shippers.",
+  "syn": "Amazon began Prime Air drone delivery in Bondurant, Iowa, on December 18, about four weeks ahead of the mid-January start it had said was possible. The site serves eligible customers within 7.5 miles of its warehouse northeast of Des Moines. The city council approved the site on November 16 on condition of a sound study showing the drones are no louder than the levels Amazon presented. DroneXL said it found no study in the city's meeting portal on December 29, and the resolution sets no deadline for one.",
   "aff": [
    {
-    "who": "Bondurant-area Prime customers",
-    "what": "Eligible customers within 7.5 miles (12 km) of the 32nd Street Southwest warehouse can get drone delivery from December 18."
+    "who": "Eligible customers near Bondurant",
+    "what": "Prime Air drone delivery within 7.5 miles of the warehouse since December 18; packages up to 5 pounds."
    },
    {
     "who": "Prime members",
-    "what": "Delivery is free on orders of $50 or more and costs $2.99 on smaller orders; packages weigh up to 5 pounds."
+    "what": "Delivery is free on orders of $50 or more and costs $2.99 on smaller orders."
    },
    {
-    "who": "Nearby residents",
-    "what": "The council's approval is conditioned on a sound study; the resolution sets no deadline, DroneXL said."
-   },
-   {
-    "who": "Delivery hours",
-    "what": "Deliveries run in daylight and favorable weather only, according to Amazon's Iowa page."
+    "who": "Bondurant residents",
+    "what": "A sound study is required by the council; the resolution sets no deadline and DroneXL found none posted on December 29."
    }
   ],
   "exclusive": true
@@ -6230,6 +6230,10 @@
    {
     "src": "NeoTeo",
     "url": "https://www.neoteo.com/en/nyc-council-approves-delivery-measure-opposed-by-amazon"
+   },
+   {
+    "src": "The Daily Wire",
+    "url": "https://www.dailywire.com/news/why-your-amazon-delivery-could-cost-you-an-extra-5"
    }
   ],
   "auto": true,
