@@ -1,5 +1,62 @@
 [
  {
+  "id": "w41946c486083",
+  "date": "2026-12-30",
+  "c": [
+   "OnTrac"
+  ],
+  "title": "OnTrac posts new severe weather delay alert running through 12/31",
+  "sum": "OnTrac's service alert page now carries a 12/30/2026 severe weather notice with the disruption window running through 12/31. The previous notice, dated 12/23/2026, ran through 12/24. The affected regions and the guidance to shippers are unchanged.",
+  "plain": "Shippers with parcels moving through the Midwest, Great Lakes, Ohio Valley, North-East, Southeast, Mid-Atlantic, Pacific Northwest and Northern California may see delays a week later than the prior alert covered. OnTrac says facilities stay open except where roads are impassable or safety is a concern.",
+  "imp": "watch",
+  "lvl": 1,
+  "cat": "Network & operations",
+  "act": "2026-12-30",
+  "inferred": null,
+  "detected": "2026-12-30",
+  "changes": [
+   {
+    "what": "Weather disruption window",
+    "before": "Delays expected through 12/24",
+    "after": "Delays expected through 12/31",
+    "effective": "2026-12-30",
+    "who": "Shipments to or through the listed Midwest, Great Lakes, Ohio Valley, North-East, Southeast, Mid-Atlantic, Pacific Northwest and Northern California regions",
+    "impact": "Window end date moves from 12/24 to 12/31, 7 days later"
+   },
+   {
+    "what": "Alert posting date",
+    "before": "12/23/2026",
+    "after": "12/30/2026",
+    "effective": "2026-12-30",
+    "who": "All shippers reading the service alert page",
+    "impact": "Alert date moves 7 days later"
+   }
+  ],
+  "verdict": "service change",
+  "unknowns": [
+   "Whether delays will be heavier or lighter than under the 12/23 alert is not stated.",
+   "The affected regions and the guidance to contact recipients are unchanged, so no new geographic coverage is announced."
+  ],
+  "dates": [],
+  "kind": "Alert",
+  "src": "OnTrac Service alerts (spotted by Parcel Pigeon)",
+  "url": "https://www.ontrac.com/service-alerts/",
+  "srcs": [
+   {
+    "src": "OnTrac Service alerts",
+    "url": "https://www.ontrac.com/service-alerts/"
+   }
+  ],
+  "auto": true,
+  "audit": {
+   "verdicts": "service change",
+   "dropped": 0,
+   "compared": []
+  },
+  "exclusive": true,
+  "primary": true
+ },
+ {
   "id": "a96d9cea0b93b",
   "date": "2026-12-30",
   "c": [
