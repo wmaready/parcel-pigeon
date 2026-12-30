@@ -1,5 +1,99 @@
 [
  {
+  "status": "same as published",
+  "story": {
+   "id": "we5f9cb11668f",
+   "date": "2026-12-30",
+   "c": [
+    "USPS"
+   ],
+   "title": "USPS finalizes January 2027 price files, replacing the proposed versions",
+   "sum": "The January 2027 price files (Excel, CSV and the SKU price files in Excel and pipe-delimited format) moved from Proposed to Final, with the revision date changing from 12/22/2026 to 12/30/2026. The draft postage statements were replaced by a Final \"January 2027 Postage Statements\" file, also dated 12/30/2026. The price change log, SKU delta report and redlines keep their 12/22/2026 dates.",
+   "plain": "Shippers who load USPS price files into rating, billing or shipping software now have final January 2027 prices to use instead of the proposed ones. Whether any individual price differs from the proposed version can't be told from the listing.",
+   "imp": "watch",
+   "lvl": 2,
+   "cat": "Pricing & GRI",
+   "act": "2027-01-17",
+   "inferred": null,
+   "detected": "2026-12-30",
+   "changes": [
+    {
+     "what": "January 2027 Price File (Excel) status and revision date",
+     "before": "Proposed, revised 12/22/2026",
+     "after": "Final, revised 12/30/2026",
+     "effective": null,
+     "who": "Shippers and software vendors that rate parcels using USPS price files",
+     "impact": "Proposed -> Final; revision date moved 8 days later"
+    },
+    {
+     "what": "January 2027 Price Files (CSV) status and revision date",
+     "before": "Proposed, revised 12/22/2026",
+     "after": "Final, revised 12/30/2026",
+     "effective": null,
+     "who": "Shippers and software vendors that import USPS price data",
+     "impact": "Proposed -> Final"
+    },
+    {
+     "what": "January 2027 SKU price files (Excel) status and revision date",
+     "before": "Proposed, revised 12/22/2026",
+     "after": "Final, revised 12/30/2026",
+     "effective": null,
+     "who": "Shippers and resellers using USPS SKU-level prices",
+     "impact": "Proposed -> Final"
+    },
+    {
+     "what": "January 2027 SKU price files (pipe-delimited) status and revision date",
+     "before": "Proposed, revised 12/22/2026",
+     "after": "Final, revised 12/30/2026",
+     "effective": null,
+     "who": "Shippers and resellers using USPS SKU-level prices",
+     "impact": "Proposed -> Final"
+    },
+    {
+     "what": "Postage statements: draft replaced by final January 2027 Postage Statements",
+     "before": "January 2027 Draft Postage Statements, Proposed, 12/22/2026",
+     "after": "January 2027 Postage Statements, Final, 12/30/2026",
+     "effective": null,
+     "who": "Shippers who file USPS postage statements",
+     "impact": null
+    },
+    {
+     "what": "SKU Delta Report no longer labeled Proposed (date unchanged)",
+     "before": "Proposed, 12/22/2026",
+     "after": "No status shown, 12/22/2026",
+     "effective": null,
+     "who": "Shippers comparing old and new SKU prices",
+     "impact": null
+    }
+   ],
+   "verdict": "new document",
+   "unknowns": [
+    "Whether any prices in the final files differ from the proposed files; the listing shows only status and revision dates",
+    "The effective date of the January 2027 prices is not stated in the listing",
+    "The Time-Limited 2026 Price Change entry (October 4, 2026 through January 17, 2027) is unchanged"
+   ],
+   "dates": [],
+   "kind": "Alert",
+   "src": "USPS Price change center (spotted by Parcel Pigeon)",
+   "url": "https://pe.usps.com/PriceChange/Index",
+   "srcs": [
+    {
+     "src": "USPS Price change center",
+     "url": "https://pe.usps.com/PriceChange/Index"
+    }
+   ],
+   "auto": true,
+   "audit": {
+    "verdicts": "new document",
+    "dropped": 0,
+    "compared": []
+   },
+   "exclusive": true,
+   "primary": true
+  },
+  "twin": "w4bed65876fcb"
+ },
+ {
   "status": "published",
   "story": {
    "id": "w41946c486083",
