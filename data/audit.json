@@ -1,5 +1,5 @@
 {
- "run": "2026-12-31T23:17Z",
+ "run": "2026-12-31T23:45Z",
  "clock_add": [],
  "clock_link": [
   {
@@ -169,36 +169,9 @@
   {
    "sev": "high",
    "type": "price-no-date",
-   "msg": "Price increase has no effective date, so it is not on the rate clock: \"Paccurate CEO: 5.9% UPS, FedEx increases hit oversized boxes hardest\"",
-   "ids": [
-    "ad058714997eb"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "high",
-   "type": "price-no-date",
    "msg": "Price increase has no effective date, so it is not on the rate clock: \"UPS 5.9% rate increase timing draws scrutiny from Postal Connections owner\"",
    "ids": [
     "ad92eb6c394d2"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "high",
-   "type": "price-no-date",
-   "msg": "Price increase has no effective date, so it is not on the rate clock: \"Analysis: UPS, FedEx fees may push 2027 parcel rates above 5.9%\"",
-   "ids": [
-    "a8d9a8de8b037"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "high",
-   "type": "price-no-date",
-   "msg": "Price increase has no effective date, so it is not on the rate clock: \"UPS, FedEx raise weekly scheduled pickup fees for 2027\"",
-   "ids": [
-    "ad0773f947d37"
    ],
    "fixed": false
   },
@@ -228,15 +201,6 @@
     "nrb01db6"
    ],
    "fixed": false
-  },
-  {
-   "sev": "low",
-   "type": "primary-not-first",
-   "msg": "Carrier source About Amazon moved ahead of press coverage on \"NYC Council passes Delivery Protection Act 41-8; Amazon contractors weigh impact\"",
-   "ids": [
-    "a0f57121b1b55"
-   ],
-   "fixed": true
   },
   {
    "sev": "low",
@@ -291,6 +255,15 @@
     "a4a5451b27d3c"
    ],
    "fixed": false
+  },
+  {
+   "sev": "low",
+   "type": "primary-not-first",
+   "msg": "Carrier source About Amazon moved ahead of press coverage on \"NYC Council passes Delivery Protection Act targeting Amazon's subcontractors\"",
+   "ids": [
+    "a2743c3e61f19"
+   ],
+   "fixed": true
   },
   {
    "sev": "high",
@@ -385,80 +358,10 @@
   {
    "sev": "med",
    "type": "duplicate",
-   "msg": "Possible duplicate stories: \"NYC Council passes Delivery Protection Act targeting Amazon's subcontractors\" and \"NYC Council passes Delivery Protection Act 41-8; Amazon contractors weigh impact\"",
-   "ids": [
-    "a2743c3e61f19",
-    "a0f57121b1b55"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"FedEx adds G20 Summit Miami service alert with possible pickup and delivery delays\" and \"FedEx adds ZIP list of G20 Miami summit pickup and delivery impacts\"",
-   "ids": [
-    "w1f4f3e2375db",
-    "wee0305505f86"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
    "msg": "Possible duplicate stories: \"Amazon opens Prime Air drone delivery center in Matteson, Illinois\" and \"Amazon seeks approval for Prime Air drone delivery in Philadelphia\"",
    "ids": [
     "a0aef95e011f1",
     "a833a35514841"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"Amazon Now reaches more than 300 cities in 18 states\" and \"Amazon Now 30-minute delivery expands to 300+ cities in 18 states\"",
-   "ids": [
-    "a2ba549ac8b03",
-    "a2d447ee80d64"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"Boston Dynamics tests Spot robot delivery with Veho in Boston\" and \"Boston Dynamics and Veho test Spot robots on residential deliveries\"",
-   "ids": [
-    "a2e29ede8da5c",
-    "ad07e58c8fc65"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"UPS orders 20 Boeing 777 freighters, with options for 8 more\" and \"UPS adds 20 Boeing 777 freighters to its air fleet\"",
-   "ids": [
-    "a2961cc579d8c",
-    "a5c7327f4dfa9"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"USPS posts domestic zone chart effective December 1, 2026\" and \"USPS posts Notice 123 Price List effective October 4, 2026\"",
-   "ids": [
-    "w134affbeef98",
-    "w99f91fe3bb4a"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"FedEx delays international Demand Surcharge increase from Dec. 4 to Dec. 14, 2026\" and \"FedEx moves up start of international Demand Surcharge increase to Dec. 4\"",
-   "ids": [
-    "w2b3bc87cf38d",
-    "w7239b853b403"
    ],
    "fixed": false
   },
@@ -479,16 +382,6 @@
    "ids": [
     "af0e58360f48b",
     "a5ad1bbcabd1f"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"USPS confirms cyberattack as The Cabal claims data theft\" and \"USPS confirms cyber incident after group claims database theft\"",
-   "ids": [
-    "a664cade13418",
-    "a2e957b979df2"
    ],
    "fixed": false
   },
@@ -545,46 +438,6 @@
   {
    "sev": "med",
    "type": "duplicate",
-   "msg": "Possible duplicate stories: \"UPS raises Additional Handling minimum billable weight from 40 to 50 lbs\" and \"UPS raises Additional Handling minimum billable weight from 40 to 50 lb in Retail Guide\"",
-   "ids": [
-    "w0ec6bc972b67",
-    "w9d3186eab52d"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"UPS raises Additional Handling minimum billable weight from 40 to 50 lbs\" and \"UPS raises Additional Handling minimum billable weight from 40 to 50 pounds\"",
-   "ids": [
-    "w0ec6bc972b67",
-    "wc6b3068022a1"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"UPS raises Additional Handling minimum billable weight from 40 to 50 lb in Retail Guide\" and \"UPS raises Additional Handling minimum billable weight from 40 to 50 pounds\"",
-   "ids": [
-    "w9d3186eab52d",
-    "wc6b3068022a1"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"OnTrac posts new West fuel surcharge index effective Jan 16, 2027\" and \"OnTrac posts upcoming fuel surcharge table effective January 16, 2027\"",
-   "ids": [
-    "w3457e5e0d574",
-    "w6dfc88b674f4"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
    "msg": "Possible duplicate stories: \"Amazon Prime Air starts drone delivery in parts of Leawood, Kansas\" and \"Amazon Prime Air starts drone delivery in Tallahassee, Florida\"",
    "ids": [
     "a5ad1bbcabd1f",
@@ -616,36 +469,9 @@
   {
    "sev": "high",
    "type": "price-no-date",
-   "msg": "Price increase has no effective date, so it is not on the rate clock: \"Paccurate CEO: 5.9% UPS, FedEx increases hit oversized boxes hardest\"",
-   "ids": [
-    "ad058714997eb"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "high",
-   "type": "price-no-date",
    "msg": "Price increase has no effective date, so it is not on the rate clock: \"UPS 5.9% rate increase timing draws scrutiny from Postal Connections owner\"",
    "ids": [
     "ad92eb6c394d2"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "high",
-   "type": "price-no-date",
-   "msg": "Price increase has no effective date, so it is not on the rate clock: \"Analysis: UPS, FedEx fees may push 2027 parcel rates above 5.9%\"",
-   "ids": [
-    "a8d9a8de8b037"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "high",
-   "type": "price-no-date",
-   "msg": "Price increase has no effective date, so it is not on the rate clock: \"UPS, FedEx raise weekly scheduled pickup fees for 2027\"",
-   "ids": [
-    "ad0773f947d37"
    ],
    "fixed": false
   },
@@ -760,80 +586,10 @@
   {
    "sev": "med",
    "type": "duplicate",
-   "msg": "Possible duplicate stories: \"NYC Council passes Delivery Protection Act targeting Amazon's subcontractors\" and \"NYC Council passes Delivery Protection Act 41-8; Amazon contractors weigh impact\"",
-   "ids": [
-    "a2743c3e61f19",
-    "a0f57121b1b55"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"FedEx adds G20 Summit Miami service alert with possible pickup and delivery delays\" and \"FedEx adds ZIP list of G20 Miami summit pickup and delivery impacts\"",
-   "ids": [
-    "w1f4f3e2375db",
-    "wee0305505f86"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
    "msg": "Possible duplicate stories: \"Amazon opens Prime Air drone delivery center in Matteson, Illinois\" and \"Amazon seeks approval for Prime Air drone delivery in Philadelphia\"",
    "ids": [
     "a0aef95e011f1",
     "a833a35514841"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"Amazon Now reaches more than 300 cities in 18 states\" and \"Amazon Now 30-minute delivery expands to 300+ cities in 18 states\"",
-   "ids": [
-    "a2ba549ac8b03",
-    "a2d447ee80d64"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"Boston Dynamics tests Spot robot delivery with Veho in Boston\" and \"Boston Dynamics and Veho test Spot robots on residential deliveries\"",
-   "ids": [
-    "a2e29ede8da5c",
-    "ad07e58c8fc65"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"UPS orders 20 Boeing 777 freighters, with options for 8 more\" and \"UPS adds 20 Boeing 777 freighters to its air fleet\"",
-   "ids": [
-    "a2961cc579d8c",
-    "a5c7327f4dfa9"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"USPS posts domestic zone chart effective December 1, 2026\" and \"USPS posts Notice 123 Price List effective October 4, 2026\"",
-   "ids": [
-    "w134affbeef98",
-    "w99f91fe3bb4a"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"FedEx delays international Demand Surcharge increase from Dec. 4 to Dec. 14, 2026\" and \"FedEx moves up start of international Demand Surcharge increase to Dec. 4\"",
-   "ids": [
-    "w2b3bc87cf38d",
-    "w7239b853b403"
    ],
    "fixed": false
   },
@@ -854,16 +610,6 @@
    "ids": [
     "af0e58360f48b",
     "a5ad1bbcabd1f"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"USPS confirms cyberattack as The Cabal claims data theft\" and \"USPS confirms cyber incident after group claims database theft\"",
-   "ids": [
-    "a664cade13418",
-    "a2e957b979df2"
    ],
    "fixed": false
   },
@@ -914,46 +660,6 @@
    "ids": [
     "a771567df3225",
     "a68f070a1907d"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"UPS raises Additional Handling minimum billable weight from 40 to 50 lbs\" and \"UPS raises Additional Handling minimum billable weight from 40 to 50 lb in Retail Guide\"",
-   "ids": [
-    "w0ec6bc972b67",
-    "w9d3186eab52d"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"UPS raises Additional Handling minimum billable weight from 40 to 50 lbs\" and \"UPS raises Additional Handling minimum billable weight from 40 to 50 pounds\"",
-   "ids": [
-    "w0ec6bc972b67",
-    "wc6b3068022a1"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"UPS raises Additional Handling minimum billable weight from 40 to 50 lb in Retail Guide\" and \"UPS raises Additional Handling minimum billable weight from 40 to 50 pounds\"",
-   "ids": [
-    "w9d3186eab52d",
-    "wc6b3068022a1"
-   ],
-   "fixed": false
-  },
-  {
-   "sev": "med",
-   "type": "duplicate",
-   "msg": "Possible duplicate stories: \"OnTrac posts new West fuel surcharge index effective Jan 16, 2027\" and \"OnTrac posts upcoming fuel surcharge table effective January 16, 2027\"",
-   "ids": [
-    "w3457e5e0d574",
-    "w6dfc88b674f4"
    ],
    "fixed": false
   },
