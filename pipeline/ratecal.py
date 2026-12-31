@@ -147,8 +147,13 @@ def entries():
         for i, d in enumerate(cos.clean_dates(s)):
             if not isinstance(d, dict) or not re.match(r"^\d{4}-\d{2}-\d{2}$", str(d.get("d") or "")) or not clock_worthy(s, d):
                 continue
-            cars = {c.lower() for c in s.get("c") or [] if c not in ("Industry", "Regional")}
-            near = next((x for x in clock if same_day(x, d["d"]) and (not cars or cars & _cars(x.get("c")))
+            own = cos.own(s)
+            def about_same(x):
+                # mirrors the app: an entry takes the story only when it is about the same company (or neither names one);
+                # a story tagged only Regional (GOFO's 5.2% increase) never joins FedEx's 5.9% line because the labels read alike
+                xi = {cos.logo_id(c) for c in re.split(r"\s*[\u00b7,]\s*", str(x.get("c") or "")) if cos.logo_id(c)} | set(cos.mentions(x.get("w")))
+                return bool(xi & own) if own else not xi
+            near = next((x for x in clock if same_day(x, d["d"]) and about_same(x)
                          and same_label(x.get("w"), d.get("w")) and x.get("imp") == (d.get("imp") or "up")), None)
             if near:
                 near.setdefault("news", [])

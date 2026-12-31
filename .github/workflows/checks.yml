@@ -8,6 +8,9 @@ on:
     branches: [main]
     paths-ignore: ["data/**"]
   workflow_dispatch:
+  # data pushed by the robots never triggers a run, so the tests also run once a day on the live data: rot shows up within a day, not weeks
+  schedule:
+    - cron: "47 11 * * *"
 
 permissions:
   contents: read

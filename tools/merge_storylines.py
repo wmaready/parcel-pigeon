@@ -27,6 +27,11 @@ PLAN = [
     {"into": "de-minimis", "from": ["cbp-low-value-import-filing"], "n": "End of de minimis and low-value import rules"},
     # an analysis of UPS's parcel pivot, which the app already folded into the UPS-Amazon cutback storyline
     {"into": "ups-amazon-glide-down", "from": ["ups-parcel-pivot"], "co": "UPS"},
+    # December 2026 clean-up: storylines that told one subject twice
+    {"into": "de-minimis", "from": ["de-minimis-end"]},
+    {"into": "last-mile-facility-legislation", "from": ["amazon-surcharges-2026", "chicago-delivery-protection-act"],
+     "n": "Delivery Protection Acts: NYC and Chicago"},
+    {"into": "drone-delivery", "from": ["wing-walmart-drone", "wing-doordash-expansion", "uber-zipline-drones"]},
 ]
 
 

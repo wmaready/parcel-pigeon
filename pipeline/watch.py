@@ -66,6 +66,14 @@ def page_text(url, full=False):
 
 
 
+def stale_archive(pg, prev):
+    """A read through the Internet Archive that is OLDER than the copy the saved text came from. The archive's "latest" capture
+    is not always the newest one, so reading an older capture after a newer one looks like the carrier reverted its page and then
+    changed it again: two contradictory stories about one page (the FedEx One Rate sheet, Dec. 18). Such a read is skipped."""
+    seen = (prev or {}).get("copy")
+    return bool(getattr(pg, "via", None) == "archive" and seen and getattr(pg, "when", None) and pg.when < seen)
+
+
 def pdf_text(data):
     return pdf_to_text(data)
 
@@ -190,6 +198,8 @@ def main():
             hh["blocked"] = isinstance(e, Blocked)
             print(f"skip {item['name']}: {e}", file=sys.stderr); continue
         new = norm(text)
+        if stale_archive(pg, state.get(item["url"])):
+            print(f"skip {item['name']}: the archive copy ({pg.when}) is older than the one already read", file=sys.stderr); continue
         # coverage record: the audit flags any source we haven't read successfully in the last day or so, or that reads back nearly empty
         hh.update({"fails": 0, "err": None, "blocked": False, "last_try": today, "chars": len(text or ""),
                    "via": pg.via, "copy_of": pg.when, "last_ok": today if len(text or "") >= 300 else hh.get("last_ok")})
@@ -218,6 +228,7 @@ def main():
             snap.write_text("\n".join(new))
             was = state.get(item["url"]) or {}
             state[item["url"]] = {"checked": today, "pdfs": pdfs, "lines": len(new), "told": was.get("told", []),
+                                  "copy": pg.when if pg.via == "archive" else None,
                                   **{k: was[k] for k in ("told2", "told_until") if was.get(k)}}
         if first:
             accept(); print(f"baseline saved: {item['carrier']} {item['name']}"); continue

@@ -665,6 +665,13 @@ def same_event(a, b):
     if days > 21:
         return False
     ea, eb = _effective(a), _effective(b)
+    # one carrier change posted in several of its guides (Daily, Retail, Small Business): the watcher writes a story per page,
+    # each stamped with the day it was read, so the dates can differ by a day or two. It is one story with every page as a source.
+    if str(a.get("id") or "").startswith("w") and str(b.get("id") or "").startswith("w") and days <= 3:
+        WA, WB = _words(a.get("title")), _words(b.get("title"))
+        if WA and WB and len(WA & WB) / max(1, min(len(WA), len(WB))) >= 0.85 and \
+                _service_set(a.get("title")) == _service_set(b.get("title")) and _figures(a.get("title")) == _figures(b.get("title")):
+            return True
     if ea and eb and ea != eb:
         return False
     sa, sb = _service_set(a.get("title")), _service_set(b.get("title"))
@@ -689,6 +696,8 @@ def same_event(a, b):
         return True                                   # one carrier change, same effective date, described twice
     if days <= 4 and sim >= 0.6 and pa and pb and (pa <= pb or pb <= pa):
         return True                                   # same place or company named ("Amazon opens Markham drone center" x2)
+    if days <= 2 and pa and pa == pb and sim >= (0.5 if len(pa) >= 2 else 0.55) and not (fa and fb and fa != fb):
+        return True                                   # the same companies, within two days ("UPS orders 20 Boeing 777s" x3)
     return bool(ua and ua == ub and sim >= 0.34 and days <= 4)
 
 
@@ -715,6 +724,51 @@ def _effective(s):
     return f"{_MONTHS[m.group(1).lower()]:02d}-{int(m.group(2)):02d}" if m else None
 
 
+def remap_story_ids(twin_of):
+    """A story that merged into a twin: storylines and same-week links that named it follow the twin, so nothing points at a
+    story that is no longer on the site. A step note written for the merged story moves too, unless the twin has its own."""
+    th, moved = load("threads.json", {}), False
+    for t in th.values():
+        ids = t.get("ids") or []
+        if any(i in twin_of for i in ids):
+            new = []
+            for i in ids:
+                j = twin_of.get(i, i)
+                if j not in new:
+                    new.append(j)
+            was_current = (t.get("cx") or {}).get("sig") is not None
+            t["ids"], moved = new, True
+            t["_remapped"] = was_current
+        beats = (t.get("cx") or {}).get("beats") or {}
+        for i in [k for k in beats if k in twin_of]:
+            beats.setdefault(twin_of[i], beats[i]); beats.pop(i)
+    if moved:
+        # a story that only changed its id (it merged into its twin) does not make the storyline's narration stale
+        pool = {x.get("id") for x in load("news.json", []) + (load("seed.json", {}) or {}).get("news", []) if isinstance(x, dict)}
+        for t in th.values():
+            if t.pop("_remapped", False):
+                t["cx"]["sig"] = h(",".join(i for i in t["ids"] if i in pool))
+                if t.get("rv"):
+                    t["rv"] = h(",".join(t["ids"]))
+        save("threads.json", th)
+    al = load("almanac.json", [])
+    if isinstance(al, list) and any(isinstance(x, dict) and x.get("story") in twin_of for x in al):
+        for x in al:
+            if isinstance(x, dict) and x.get("story") in twin_of:
+                x["story"] = twin_of[x["story"]]
+        save("almanac.json", al)
+    ev = load("events.json", {})
+    links = ev.get("links") if isinstance(ev, dict) else None
+    if links:
+        out, seen = [], set()
+        for l in links:
+            a, b = twin_of.get(l.get("a"), l.get("a")), twin_of.get(l.get("b"), l.get("b"))
+            if a != b and (a, b) not in seen:
+                seen.add((a, b)); out.append({**l, "a": a, "b": b})
+        if out != links:
+            ev["links"] = out; save("events.json", ev)
+
+
 def dedupe_live(live):
     """Keep the first story of each event (merging the others' sources into it); log the rest in retracted.json."""
     out, gone = [], []
@@ -723,6 +777,18 @@ def dedupe_live(live):
     for s in [x for x in live if x.get("id") in drop]:
         gone.append({"id": s.get("id"), "why": "Removed by the editor: " + (s.get("title") or "")})
     live = [x for x in live if x.get("id") not in drop]
+    # One id is one story. An id is made from the lead link, so a page that changes (a carrier rate sheet revised the same day,
+    # a court case that moves on) can come back as a second record with the same id. The newest version stays, with every
+    # source either version listed; the older version is logged, so the app never shows two stories under one id.
+    seen_id = {}
+    for s in sorted(live, key=lambda x: (str(x.get("added") or ""), x.get("date") or "")):
+        old = seen_id.get(s.get("id"))
+        if old is not None:
+            have = {canon(x.get("url") or "") for x in s.get("srcs") or []}
+            s["srcs"] = (s.get("srcs") or []) + [x for x in old.get("srcs") or [] if canon(x.get("url") or "") not in have]
+            gone.append({"id": s.get("id") + "~old", "why": f"Older version of {s.get('id')}: {old.get('title')}"})
+        seen_id[s.get("id")] = s
+    live = [x for x in live if seen_id.get(x.get("id")) is x]
     for s in sorted(live, key=lambda x: (x.get("date") or "", x.get("id") or "")):
         twin = next((k for k in out if same_event(k, s)), None)
         if twin is None:
@@ -738,6 +804,8 @@ def dedupe_live(live):
         save("retracted.json", log + [g for g in gone if g["id"] not in known])
         # an M&A card whose story merged into a twin follows the twin, so the card and News stay linked
         twin_of = {g["id"]: g["why"].split(":")[0].replace("Same event as ", "") for g in gone if g["why"].startswith("Same event as ")}
+        if twin_of:
+            remap_story_ids(twin_of)
         if twin_of:
             dl, moved = load("deals.json", []), False
             for d in dl:

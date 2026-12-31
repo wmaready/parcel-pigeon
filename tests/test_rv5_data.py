@@ -205,12 +205,11 @@ def test_storyline_narration_is_marked_current_for_its_stories():
     P = pool()
     for k in ("fedex-freight-spin", "amazon-network-buildout", "carrier-gri"):
         t = j("threads.json")[k]
-        if k != "carrier-gri":      # this one gains stories weekly; the next run re-narrates it, so only the hand-written lines are checked
+        if k == "fedex-freight-spin":   # a closed subject: its narration stays current
             assert t["cx"]["sig"] == h(",".join(i for i in t["ids"] if i in P)), k
-        else:
-            assert len(t["cx"]["beats"]) >= 8, k
-        if k != "carrier-gri":
             assert t["rv"] == h(",".join(t["ids"])), k
+        else:                           # these gain stories as news arrives; the next run re-narrates, so only the hand-written lines are checked
+            assert len(t["cx"]["beats"]) >= (8 if k == "carrier-gri" else 1), k
 
 
 # ---------------------------------------------------------------- B21

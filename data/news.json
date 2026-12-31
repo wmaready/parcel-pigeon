@@ -400,7 +400,8 @@
     "what": "Rector said he received a text message when his delivery was on the way; the drone dropped the package at the corner of his property."
    }
   ],
-  "exclusive": true
+  "exclusive": true,
+  "edge": true
  },
  {
   "id": "a7521ff9ac5be",
@@ -803,7 +804,8 @@
     "what": "Parts of the city are in the new zone; deliveries were set to begin Dec. 24, per the city."
    }
   ],
-  "exclusive": true
+  "exclusive": true,
+  "edge": true
  },
  {
   "id": "a11c4c6d1ea0d",
@@ -1283,7 +1285,8 @@
    }
   ],
   "exclusive": true,
-  "updated": "2026-12-31"
+  "updated": "2026-12-31",
+  "edge": true
  },
  {
   "id": "a25bbf847dfc6",
@@ -1334,7 +1337,8 @@
     "who": "Delivery times",
     "what": "Some orders reach customers in as little as 30 minutes; trucks take over in unsuitable weather."
    }
-  ]
+  ],
+  "edge": true
  },
  {
   "id": "a785046b58f96",
@@ -1548,7 +1552,8 @@
     "what": "The companies said drone delivery averages under four minutes in other locations."
    }
   ],
-  "exclusive": true
+  "exclusive": true,
+  "edge": true
  },
  {
   "id": "ad9a3e618c12b",
@@ -1734,7 +1739,8 @@
     "what": "May see or hear drones even if their addresses are not eligible, the city said."
    }
   ],
-  "exclusive": true
+  "exclusive": true,
+  "edge": true
  },
  {
   "id": "a7038bb508363",
@@ -1902,6 +1908,10 @@
    {
     "src": "OnTrac Surcharges and rates",
     "url": "https://www.ontrac.com/surchargesandrates/"
+   },
+   {
+    "src": "OnTrac: OnTrac West Coast fuel surcharge",
+    "url": "https://www.ontrac.com/west-coast-fuel-surcharge"
    }
   ],
   "auto": true,
@@ -2401,151 +2411,8 @@
   "thread": "drone-delivery",
   "upd": 67,
   "new": "Amazon withdrew its Winfield, Illinois, drone hub application and plans a revised filing in 2027, so that site will not launch soon; this adds to local pushback seen in Nampa and Meridian, Idaho.",
-  "exclusive": true
- },
- {
-  "id": "w3457e5e0d574",
-  "date": "2026-12-23",
-  "c": [
-   "OnTrac"
-  ],
-  "title": "OnTrac posts new West fuel surcharge index effective Jan 16, 2027",
-  "sum": "OnTrac added an \"Upcoming West Fuel Surcharge Index\" table with new diesel price bands, running from 21.75% at $2.83 to 27.75% at $6.34. It takes effect January 16, 2027. The weekly rate for December 28, 2026 to January 3, 2027 is listed at 25.00%, down from 25.75% the week before.",
-  "plain": "West Coast shippers will have fuel surcharges set by the new price bands from January 16, 2027. The weekly rate drop of 0.75 points applies to the week of December 28, 2026.",
-  "imp": "watch",
-  "lvl": 2,
-  "cat": "Guide changes",
-  "act": "2027-01-16",
-  "inferred": null,
-  "detected": "2026-12-23",
-  "changes": [
-   {
-    "what": "New upcoming West fuel surcharge index (price bands and percentages)",
-    "before": null,
-    "after": "Bands run from $2.83 to $6.34, with surcharges from 21.75% to 27.75%. Above $6.34 the table extends in $0.09 steps, and below $2.83 in $0.27 steps, with the surcharge moving in 0.25% increments.",
-    "effective": "2027-01-16",
-    "who": "All shipments subject to the OnTrac West fuel surcharge",
-    "impact": "Not comparable to the current index; the full current table is not on file"
-   },
-   {
-    "what": "Extension rule for prices above the top band of the upcoming index",
-    "before": null,
-    "after": "If the diesel price reaches $6.34 or higher, the table extends in $0.09 increments and the surcharge adjusts in 0.25% increments",
-    "effective": "2027-01-16",
-    "who": "All shipments subject to the OnTrac West fuel surcharge",
-    "impact": null
-   },
-   {
-    "what": "Weekly West fuel surcharge, week of December 28, 2026",
-    "before": "25.75% (December 21-27, 2026)",
-    "after": "25.00% (December 28, 2026 to January 3, 2027)",
-    "effective": "2026-12-28",
-    "who": "West Coast shipments in that week",
-    "impact": "25.75% -> 25.00%, -0.75 percentage points"
-   }
-  ],
-  "verdict": "price change",
-  "unknowns": [
-   "The full current index (effective April 4, 2026) is only partly shown, so the effect of the new bands on a given week's rate cannot be determined",
-   "Older version not on file"
-  ],
-  "dates": [
-   {
-    "d": "2026-12-28",
-    "w": "OnTrac: Weekly West fuel surcharge, week of December 28, 2026",
-    "imp": "info"
-   },
-   {
-    "d": "2027-01-16",
-    "w": "OnTrac: New upcoming West fuel surcharge index (price bands and percentages)",
-    "imp": "info",
-    "fees": [
-     [
-      "OnTrac",
-      "Extension rule for prices above the top band of the upcoming index",
-      "If the diesel price reaches $6.34 or higher, the table extends in $0.09 increments and the surcharge adjusts in 0.25% increments"
-     ]
-    ]
-   }
-  ],
-  "kind": "Alert",
   "exclusive": true,
-  "src": "OnTrac",
-  "url": "https://www.ontrac.com/west-coast-fuel-surcharge",
-  "srcs": [
-   {
-    "src": "OnTrac: OnTrac West Coast fuel surcharge",
-    "url": "https://www.ontrac.com/west-coast-fuel-surcharge"
-   }
-  ],
-  "auto": true,
-  "audit": {
-   "verdicts": "price change",
-   "dropped": 0,
-   "compared": [
-    {
-     "new": "https://www.ontrac.com/west-coast-fuel-surcharge",
-     "old": "https://www.ontrac.com/west-coast-fuel-surcharge (previous version)"
-    }
-   ]
-  }
- },
- {
-  "id": "wc6b3068022a1",
-  "date": "2026-12-23",
-  "c": [
-   "UPS"
-  ],
-  "title": "UPS raises Additional Handling minimum billable weight from 40 to 50 pounds",
-  "sum": "UPS's Daily Rate and Service Guide now sets the Additional Handling minimum billable weight at 50 pounds, up from 40 pounds. It applies to packages determined by Length plus Girth, Length, Width, or Cubic Size. No effective date is stated in the changed text. The carrier's page doesn't state an effective date. This change was first seen on the carrier's own site on 2026-12-23, so it is treated as in effect from then.",
-  "plain": "Shippers sending oversized packages that trigger Additional Handling by dimensions are billed on at least 50 pounds instead of 40, a 10-pound increase in minimum billable weight. Packages whose weight is below 50 pounds can cost more. Packages flagged by Weight or Packaging/other, and UPS Ground with Freight Pricing packages, are not affected.",
-  "imp": "up",
-  "lvl": 2,
-  "cat": "Fees & rules",
-  "act": "2026-12-23",
-  "inferred": true,
-  "detected": "2026-12-23",
-  "changes": [
-   {
-    "what": "Additional Handling minimum billable weight for dimension-based packages (Length plus Girth, Length, Width, Cubic Size)",
-    "before": "40 pounds",
-    "after": "50 pounds",
-    "effective": null,
-    "who": "Packages assessed Additional Handling by Length plus Girth, Length, Width, or Cubic Size, excluding UPS Ground with Freight Pricing",
-    "impact": "+10 pounds minimum billable weight per affected package"
-   },
-   {
-    "what": "Guide revision code updated",
-    "before": "UPS_2027_Daily_R10_V1_121826",
-    "after": "UPS_2027_Daily_R11_V1_122226",
-    "effective": null,
-    "who": "All readers of the guide",
-    "impact": null
-   }
-  ],
-  "verdict": "rule change",
-  "unknowns": [
-   "Effective date of the new minimum billable weight is not stated",
-   "Whether the Additional Handling charge amounts changed is not shown"
-  ],
-  "dates": [],
-  "kind": "Alert",
-  "src": "UPS Daily Rate and Service Guide (spotted by Parcel Pigeon)",
-  "url": "https://assets.ups.com/adobe/assets/urn:aaid:aem:356d938a-4f0a-4c71-b50e-bdd890f50b47/original/as/daily-rates-us-en.pdf",
-  "srcs": [
-   {
-    "src": "UPS Daily Rate and Service Guide",
-    "url": "https://assets.ups.com/adobe/assets/urn:aaid:aem:356d938a-4f0a-4c71-b50e-bdd890f50b47/original/as/daily-rates-us-en.pdf"
-   }
-  ],
-  "auto": true,
-  "audit": {
-   "verdicts": "rule change",
-   "dropped": 0,
-   "compared": []
-  },
-  "exclusive": true,
-  "primary": true
+  "edge": true
  },
  {
   "id": "wd8664a2964a1",
@@ -3129,7 +2996,8 @@
     "what": "Drones fly only in daylight and favorable weather and release packages from about 13 feet above the ground."
    }
   ],
-  "exclusive": true
+  "exclusive": true,
+  "edge": true
  },
  {
   "id": "a845b2082e1ca",
@@ -3177,7 +3045,8 @@
     "what": "FAA is developing beyond-visual-line-of-sight rules; Amazon opposes making UTM mandatory in all situations."
    }
   ],
-  "exclusive": true
+  "exclusive": true,
+  "edge": true
  },
  {
   "id": "aa157a3954ce1",
@@ -3471,7 +3340,8 @@
     "what": "Wing gave no cost-per-delivery or profitability figures in its December update."
    }
   ],
-  "exclusive": true
+  "exclusive": true,
+  "edge": true
  },
  {
   "id": "w0ec6bc972b67",
@@ -3517,6 +3387,22 @@
    {
     "src": "UPS: 2026 UPS Small Business Rate Guide",
     "url": "https://assets.ups.com/adobe/assets/urn:aaid:aem:bbf2553c-15e5-4b2d-abcd-b7445b13daa0/original/as/small-business-rate-guide-us-en.pdf"
+   },
+   {
+    "src": "UPS: 2026 UPS Retail Rate and Service Guide",
+    "url": "https://assets.ups.com/adobe/assets/urn:aaid:aem:47caed8a-c6fe-41e9-b98f-63f89d3d3f6c/original/as/retail-rates-us-en.pdf"
+   },
+   {
+    "src": "UPS: UPS Daily Rates and Zone Charts page",
+    "url": "https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates/daily-rates"
+   },
+   {
+    "src": "UPS: 2026 UPS Daily Rate and Service Guide (PDF)",
+    "url": "https://assets.ups.com/adobe/assets/urn:aaid:aem:356d938a-4f0a-4c71-b50e-bdd890f50b47/original/as/daily-rates-us-en.pdf"
+   },
+   {
+    "src": "UPS: UPS Retail Rates page",
+    "url": "https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates/retail-rates"
    }
   ],
   "auto": true,
@@ -3614,72 +3500,6 @@
   "primary": true
  },
  {
-  "id": "w9d3186eab52d",
-  "date": "2026-12-22",
-  "c": [
-   "UPS"
-  ],
-  "title": "UPS raises Additional Handling minimum billable weight from 40 to 50 lb in Retail Guide",
-  "sum": "The UPS Retail Rate and Service Guide now sets the minimum billable weight at 50 pounds, up from 40 pounds, for Additional Handling packages determined by Length plus Girth, Length, Width or Cubic Size. Packages flagged by Weight or Packaging/other still have no minimum billable weight, and Ground with Freight Pricing remains excepted. No effective date is stated in the changed text. The carrier's page doesn't state an effective date. This change was first seen on the carrier's own site on 2026-12-22, so it is treated as in effect from then.",
-  "plain": "Shippers of oversized or long packages in the retail rate guide that are under 50 lb will be billed as if they weigh 50 lb, a 10 lb increase in the minimum billed weight versus before. The dollar impact depends on the rate for the service and zone, which is not shown in the changed text.",
-  "imp": "up",
-  "lvl": 2,
-  "cat": "Guide changes",
-  "act": "2026-12-22",
-  "inferred": true,
-  "detected": "2026-12-22",
-  "changes": [
-   {
-    "what": "Additional Handling minimum billable weight for Length plus Girth, Length, Width or Cubic Size packages",
-    "before": "40 pounds",
-    "after": "50 pounds",
-    "effective": null,
-    "who": "Packages (excluding UPS Ground with Freight Pricing) flagged for Additional Handling due to length plus girth, length, width or cubic size",
-    "impact": "+10 pounds minimum billable weight per affected package (40 lb -> 50 lb)"
-   }
-  ],
-  "verdict": "rule change",
-  "unknowns": [
-   "Effective date of the new minimum billable weight is not stated",
-   "Whether the same change applies to other UPS rate guides (e.g., daily rates or other service guides) is not confirmed",
-   "The document revision code changed (R6_V1_121826 to R7_V1_122226), but other revision changes were not shown"
-  ],
-  "dates": [],
-  "kind": "Alert",
-  "exclusive": true,
-  "src": "UPS",
-  "url": "https://assets.ups.com/adobe/assets/urn:aaid:aem:47caed8a-c6fe-41e9-b98f-63f89d3d3f6c/original/as/retail-rates-us-en.pdf",
-  "srcs": [
-   {
-    "src": "UPS: 2026 UPS Retail Rate and Service Guide",
-    "url": "https://assets.ups.com/adobe/assets/urn:aaid:aem:47caed8a-c6fe-41e9-b98f-63f89d3d3f6c/original/as/retail-rates-us-en.pdf"
-   },
-   {
-    "src": "UPS: UPS Daily Rates and Zone Charts page",
-    "url": "https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates/daily-rates"
-   },
-   {
-    "src": "UPS: 2026 UPS Daily Rate and Service Guide (PDF)",
-    "url": "https://assets.ups.com/adobe/assets/urn:aaid:aem:356d938a-4f0a-4c71-b50e-bdd890f50b47/original/as/daily-rates-us-en.pdf"
-   },
-   {
-    "src": "UPS: UPS Retail Rates page",
-    "url": "https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates/retail-rates"
-   }
-  ],
-  "auto": true,
-  "audit": {
-   "verdicts": "rule change",
-   "dropped": 0,
-   "compared": [
-    {
-     "new": "https://assets.ups.com/adobe/assets/urn:aaid:aem:47caed8a-c6fe-41e9-b98f-63f89d3d3f6c/original/as/retail-rates-us-en.pdf",
-     "old": "https://assets.ups.com/adobe/assets/urn:aaid:aem:47caed8a-c6fe-41e9-b98f-63f89d3d3f6c/original/as/retail-rates-us-en.pdf (previous version)"
-    }
-   ]
-  }
- },
- {
   "id": "a1266b89baf60",
   "date": "2026-12-21",
   "c": [
@@ -3773,6 +3593,10 @@
    {
     "src": "NTD News",
     "url": "https://www.ntd.com/usps-announces-almost-800-million-improvement-in-income-for-first-2-months-of-fiscal-2027-post_1193157.html"
+   },
+   {
+    "src": "FreightWaves",
+    "url": "https://www.freightwaves.com/news/us-postal-service-reports-15-6-revenue-growth-to-start-fiscal-year"
    }
   ],
   "auto": true,
@@ -3822,6 +3646,10 @@
    {
     "src": "The Star",
     "url": "https://www.thestar.com.my/tech/tech-news/2026/12/22/us-postal-service-tackles-cyber-incident-in-wake-of-hacking-group-claims"
+   },
+   {
+    "src": "Belize News and Opinion on www.breakingbelizenews.com",
+    "url": "https://www.breakingbelizenews.com/2026/12/24/international-news-u-s-postal-service-confirms-cyberattack-as-hackers-claim-theft-of-customer-and-employee-data/"
    }
   ],
   "auto": true,
@@ -3930,51 +3758,6 @@
   "edge": true
  },
  {
-  "id": "a8caaa26c6e72",
-  "date": "2026-12-21",
-  "c": [
-   "Industry"
-  ],
-  "cat": "Market reports",
-  "kind": "Analysis",
-  "title": "Industry analysis: US dry van spot rates up 52% year over year",
-  "sum": "An industry analysis of North America and Europe transportation markets identifies three trends: easing ocean rates with poor service, tight trucking capacity with rising costs, and high air freight rates tied to AI-related shipments. U.S. dry van spot rates including fuel reached $3.56 per mile, up 52% year over year.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "No direct change to parcel carrier rates or service. The analysis points to higher trucking and air freight costs and expects contract trucking rates to rise for 2027.",
-  "why": "The analysis puts U.S. truckload contract rates up 25% and air spot rates up 29% year over year, which bears on 2027 freight bids.",
-  "score": 4,
-  "tie": null,
-  "act": null,
-  "dates": [],
-  "added": "2026-12-21T19:56:45Z",
-  "src": "DC Velocity",
-  "url": "https://www.dcvelocity.com/transportation/alixpartners-three-transportation-trends-to-watch-in-2027",
-  "srcs": [
-   {
-    "src": "DC Velocity",
-    "url": "https://www.dcvelocity.com/transportation/alixpartners-three-transportation-trends-to-watch-in-2027"
-   }
-  ],
-  "auto": true,
-  "syn": "An industry analysis, a \"Supply Chain Market Update\" for North America and Europe, names three transportation trends. Shanghai to Los Angeles ocean rates fell 6% and Shanghai to New York rates fell 5% in late October, while 50.6% of sailings arrived on time in September. U.S. dry van spot rates including fuel were $3.56 per mile, up 52% year over year, and contract rates were $2.88, up 25%. The analysis expects contract rates to rise for 2027 and recommends that shippers re-evaluate mode choices and start bid planning early, as major lanes are often negotiated in Q1 or Q2.",
-  "aff": [
-   {
-    "who": "Ocean shippers",
-    "what": "Shanghai to Los Angeles rates fell 6% and Shanghai to New York rates fell 5% in late October; 50.6% of sailings were on time in September."
-   },
-   {
-    "who": "Truckload shippers",
-    "what": "U.S. dry van spot rates were $3.56 per mile, up 52%; contract rates were $2.88, up 25%; European spot rates rose 16%."
-   },
-   {
-    "who": "Air freight shippers",
-    "what": "Global air spot rates were $3.11 per kilogram in October, up 29% year over year, driven by AI-related shipments."
-   }
-  ],
-  "edge": true
- },
- {
   "id": "a9051c8c6bd5a",
   "date": "2026-12-21",
   "c": [
@@ -4029,61 +3812,6 @@
    }
   ],
   "exclusive": true
- },
- {
-  "id": "aa59a598b4fed",
-  "date": "2026-12-21",
-  "c": [
-   "USPS"
-  ],
-  "cat": "Postal",
-  "kind": "News",
-  "title": "USPS operating revenue rises 15.6% in first two months of FY2027",
-  "sum": "The U.S. Postal Service said in a Postal Regulatory Commission filing that operating revenue rose 15.6% to $15.6 billion in October and November, the first two months of fiscal 2027. Package volume rose 6.8% and package revenue rose 18%. Controllable income improved by nearly $800 million from the prior-year period.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "No immediate change to rates or service from these results. USPS intends to raise domestic and international shipping rates and surcharges on Jan. 17, according to FreightWaves.",
-  "why": "USPS package volume rose 6.8% and package revenue 18% in two months, with a first-ever fuel surcharge and new peak-season surcharges contributing to revenue.",
-  "score": 6,
-  "tie": "The filing follows USPS's projection, reported in December 2026, of 5.6% fiscal 2027 growth in shipping and packages revenue and a $7.8 billion net loss.",
-  "act": null,
-  "dates": [
-   {
-    "d": "2027-01-17",
-    "w": "USPS raises domestic and international rates and surcharges",
-    "imp": "up",
-    "fx": null
-   }
-  ],
-  "added": "2026-12-22T23:23:15Z",
-  "src": "FreightWaves",
-  "url": "https://www.freightwaves.com/news/us-postal-service-reports-15-6-revenue-growth-to-start-fiscal-year",
-  "srcs": [
-   {
-    "src": "FreightWaves",
-    "url": "https://www.freightwaves.com/news/us-postal-service-reports-15-6-revenue-growth-to-start-fiscal-year"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-12-21",
-  "thread": "usps-finances",
-  "upd": 14,
-  "new": "USPS's filing shows 6.8% package volume growth and 18% package revenue growth in October and November, after earlier coverage reported only a nearly $800 million controllable income gain; the first-ever fuel surcharge and peak surcharges contributed to revenue, and a Jan. 17 rate and surcharge increase is planned.",
-  "syn": "USPS reported preliminary results for the first two months of fiscal 2027 in a filing with the Postal Regulatory Commission. Operating revenue rose 15.6% to $15.6 billion, against a 5.6% rise in operating expenses to $16.1 billion. Package volume rose 6.8% and package revenue 18%. The net operating loss for the portion management can control was $498 million, a 54% improvement, and controllable income improved by nearly $800 million. Transportation expenses rose 13.4%. Revenue also benefited from a first-ever fuel surcharge and new peak-season surcharges, according to FreightWaves.",
-  "aff": [
-   {
-    "who": "Package shippers",
-    "what": "USPS package volume rose 6.8% and package revenue 18% in October and November."
-   },
-   {
-    "who": "USPS shippers",
-    "what": "USPS intends to raise domestic and international shipping rates and surcharges on Jan. 17."
-   },
-   {
-    "who": "Delivery times",
-    "what": "USPS scored 99% on-time during Cyber Week, up from 97.2% and 97.4% in the prior two years, per ShipMatrix."
-   }
-  ]
  },
  {
   "id": "ab0966f162926",
@@ -5025,52 +4753,6 @@
   "exclusive": true
  },
  {
-  "id": "a664cade13418",
-  "date": "2026-12-19",
-  "c": [
-   "USPS"
-  ],
-  "cat": "Technology & tools",
-  "kind": "News",
-  "title": "USPS confirms cyberattack as The Cabal claims data theft",
-  "sum": "USPS confirmed it recently experienced a cyberattack, following claims by a hacking group called The Cabal that it stole customer and employee data. According to the report, the group listed USPS on its dark web leak site on December 19. USPS said the incident was contained and operations are expected to continue through the holiday period.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "No change to rates or service. USPS said operations are expected to continue without disruption during the holiday period.",
-  "why": "USPS handles parcels for shippers nationwide; the claimed theft covers customer records, postage transactions and user credentials, though USPS has not confirmed what was taken.",
-  "score": 6,
-  "tie": null,
-  "act": null,
-  "dates": [],
-  "added": "2026-12-29T23:48:26Z",
-  "src": "Belize News and Opinion on www.breakingbelizenews.com",
-  "url": "https://www.breakingbelizenews.com/2026/12/24/international-news-u-s-postal-service-confirms-cyberattack-as-hackers-claim-theft-of-customer-and-employee-data/",
-  "srcs": [
-   {
-    "src": "Belize News and Opinion on www.breakingbelizenews.com",
-    "url": "https://www.breakingbelizenews.com/2026/12/24/international-news-u-s-postal-service-confirms-cyberattack-as-hackers-claim-theft-of-customer-and-employee-data/"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-12-19",
-  "syn": "USPS confirmed it recently experienced a cyberattack after a hacking group known as The Cabal claimed to have stolen data from the postal service. The group reportedly added USPS to its dark web leak site on December 19, citing customer records, residential addresses, employee directories, postage transactions, check payment records and user credentials. USPS told BleepingComputer it activated its cybersecurity response procedures, contained the incident and found no indication of a widespread attack on the wider network. USPS has not said when the intrusion occurred, how attackers got in or whether data was removed.",
-  "aff": [
-   {
-    "who": "Shippers",
-    "what": "No change to rates or service; USPS said operations are expected to continue through the holiday period."
-   },
-   {
-    "who": "Customer and employee data",
-    "what": "The Cabal claims it took records and credentials; USPS has not confirmed whether data was removed."
-   },
-   {
-    "who": "USPS user credentials",
-    "what": "The group alleged about 5,700 stolen credentials included passwords stored in plain text."
-   }
-  ],
-  "exclusive": true
- },
- {
   "id": "a669c370f6e40",
   "date": "2026-12-19",
   "c": [
@@ -5277,55 +4959,6 @@
   "exclusive": true
  },
  {
-  "id": "a32b036732955",
-  "date": "2026-12-18",
-  "c": [
-   "UPS",
-   "Regional"
-  ],
-  "cat": "Legal",
-  "kind": "News",
-  "title": "UPS asks court to order UniUni to release 170,000 parcels",
-  "sum": "UPS asked a federal court in the Central District of California to order bankrupt UniUni to hand over or allow access to about 170,000 UPS Mail Innovations shipments held in closed sortation facilities. UPS also seeks more than $75,000 in damages for breach of contract. It filed its original motion on Dec. 18, according to FreightWaves.",
-  "imp": "watch",
-  "lvl": 1,
-  "plain": "About 170,000 UPS Mail Innovations parcels remain inaccessible at UniUni sites, so UPS says it cannot tell clients when they will be delivered or returned. A court decision on access is pending.",
-  "why": "About 170,000 UPS Mail Innovations parcels, some containing prescription medicines, are held at UniUni facilities while retailers face missed holiday deliveries.",
-  "score": 6,
-  "tie": "UPS Mail Innovations signed its UniUni contract in September 2025, after UPS and the Postal Service reached a new last-mile delivery agreement that fall.",
-  "act": null,
-  "dates": [],
-  "added": "2026-12-29T18:20:27Z",
-  "src": "FreightWaves",
-  "url": "https://www.freightwaves.com/news/ups-seeks-court-order-to-recover-170k-stranded-parcels-from-uniuni",
-  "srcs": [
-   {
-    "src": "FreightWaves",
-    "url": "https://www.freightwaves.com/news/ups-seeks-court-order-to-recover-170k-stranded-parcels-from-uniuni"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-12-18",
-  "thread": "uniuni",
-  "upd": 23,
-  "new": "UPS has asked a federal court to order UniUni to release or allow access to about 170,000 parcels, meaning shippers' held shipments now depend on a pending court ruling alongside the receivership proceedings.",
-  "syn": "UPS filed motions in the U.S. District Court for the Central District of California seeking an order that UniUni release or allow access to about 170,000 UPS Mail Innovations shipments. The parcels have been held in shuttered sortation facilities since UniUni stopped accepting and delivering U.S. shipments on Dec. 16. UPS says UniUni breached their services agreement and seeks more than $75,000 in damages. UPS says retailers are blaming it for missed Christmas deliveries, and many parcels contain prescription medicines.",
-  "aff": [
-   {
-    "who": "UPS Mail Innovations clients",
-    "what": "About 170,000 mailers remain held at UniUni facilities; UPS says it cannot give reliable delivery or return dates."
-   },
-   {
-    "who": "Shippers using UniUni",
-    "what": "UniUni was placed in Canadian receivership on Dec. 18; its receiver seeks U.S. court protection for three U.S. entities."
-   },
-   {
-    "who": "Medicine recipients",
-    "what": "UPS said many of the held shipments contain prescription medicines ordered by consumers."
-   }
-  ]
- },
- {
   "id": "a52b21c7294e5",
   "date": "2026-12-18",
   "c": [
@@ -5450,7 +5083,8 @@
     "what": "Continues to expand from Same-Day and larger fulfilment centres; available in 14 US states."
    }
   ],
-  "exclusive": true
+  "exclusive": true,
+  "edge": true
  },
  {
   "id": "a560e5792b0e2",
@@ -5632,7 +5266,8 @@
     "what": "Wing's 12-pad hub at the Ralston Road Walmart has a Site Plan application filed; the Conditional Use application has not been filed."
    }
   ],
-  "exclusive": true
+  "exclusive": true,
+  "edge": true
  },
  {
   "id": "a7804e8f2934e",
@@ -5788,7 +5423,8 @@
     "what": "Comments on the DEP notice are accepted before Jan. 4, 2027."
    }
   ],
-  "exclusive": true
+  "exclusive": true,
+  "edge": true
  },
  {
   "id": "a95c8a54701a4",
@@ -6034,7 +5670,8 @@
     "what": "No publicly available plans for Amazon to expand there at this time, KCRG said."
    }
   ],
-  "exclusive": true
+  "exclusive": true,
+  "edge": true
  },
  {
   "id": "af47cd27afdda",
@@ -6092,162 +5729,9 @@
   "c": [
    "FedEx"
   ],
-  "title": "FedEx raises 2027 One Rate prices across all services, effective Jan. 18, 2027",
-  "sum": "FedEx's retail One Rate table now shows higher prices for every service in the Local, Regional and National zones. Examples: Express Saver's first listed price goes from $12.75 to $13.75, and its top price from $42.75 to $47.00. The rates carry the note \"Rates effective as of Jan. 18, 2027\". The 2Day and Standard Overnight delivery commitments also move later.",
-  "plain": "Shippers using FedEx One Rate flat-rate packaging face increases on every service. Entry-level prices rise about $1 to $6.45, and the highest listed prices rise up to $26.55 per package. Standard Overnight and 2Day shippers also get a later delivery-by time.",
-  "imp": "up",
-  "lvl": 3,
-  "cat": "Guide changes",
-  "act": "2027-01-18",
-  "inferred": null,
-  "detected": "2026-12-18",
-  "changes": [
-   {
-    "what": "FedEx Express Saver One Rate prices (identical in Local, Regional and National zones)",
-    "before": "First listed price $12.75; top price $42.75",
-    "after": "First listed price $13.75; top price $47.00",
-    "effective": "2027-01-18",
-    "who": "FedEx One Rate Express Saver shipments in all zones",
-    "impact": "$12.75 -> $13.75, +$1.00 on the first listed price; $42.75 -> $47.00, +$4.25 on the top price"
-   },
-   {
-    "what": "FedEx 2Day One Rate prices",
-    "before": "First listed price: Local $36.15, Regional $39.50, National $43.35. Top price: Local $58.30, Regional $74.60, National $134.60",
-    "after": "First listed price: Local $39.00, Regional $42.60, National $46.75. Top price: Local $64.05, Regional $82.00, National $147.95",
-    "effective": "2027-01-18",
-    "who": "FedEx One Rate 2Day shipments",
-    "impact": "First listed price +$2.85 Local, +$3.10 Regional, +$3.40 National; top price +$5.75 Local, +$7.40 Regional, +$13.35 National"
-   },
-   {
-    "what": "FedEx Priority Overnight One Rate prices",
-    "before": "First listed price: Local $49.50, Regional $66.05, National $81.95. Top price: Local $93.95, Regional $182.60, National $268.05",
-    "after": "First listed price: Local $53.40, Regional $71.25, National $88.40. Top price: Local $103.25, Regional $200.70, National $294.60",
-    "effective": "2027-01-18",
-    "who": "FedEx One Rate Priority Overnight shipments",
-    "impact": "First listed price +$3.90 Local, +$5.20 Regional, +$6.45 National; top price +$9.30 Local, +$18.10 Regional, +$26.55 National"
-   },
-   {
-    "what": "FedEx First Overnight One Rate prices",
-    "before": "First listed price: Local $103.50, Regional $120.05, National $135.95",
-    "after": "First listed price: Local $107.40, Regional $125.25, National $142.40",
-    "effective": "2027-01-18",
-    "who": "FedEx One Rate First Overnight shipments",
-    "impact": "+$3.90 Local, +$5.20 Regional, +$6.45 National on the first listed price"
-   },
-   {
-    "what": "FedEx Standard Overnight One Rate prices",
-    "before": "First listed price: Local $39.90, Regional $45.70, National $45.70. Top price: Local $81.30, Regional $144.60, National $144.60",
-    "after": "First listed price: Local $43.05, Regional $49.30, National $49.30. Top price: Local $89.35, Regional $158.90, National $158.90",
-    "effective": "2027-01-18",
-    "who": "FedEx One Rate Standard Overnight shipments",
-    "impact": "First listed price +$3.15 Local, +$3.60 Regional and National; top price +$8.05 Local, +$14.30 Regional and National"
-   },
-   {
-    "what": "Standard Overnight delivery commitment",
-    "before": "Next day by 3 p.m.",
-    "after": "Next day by 5 p.m.",
-    "effective": "2027-01-18",
-    "who": "FedEx One Rate Standard Overnight shipments",
-    "impact": "Delivery-by time moves 2 hours later"
-   },
-   {
-    "what": "2Day delivery commitment",
-    "before": "2nd day by 4:30 p.m. (3rd day by 4:30 p.m. in the other 2Day column)",
-    "after": "2nd day by 5 p.m. (3rd day by 5 p.m. in the other 2Day column)",
-    "effective": "2027-01-18",
-    "who": "FedEx One Rate 2Day and 2Day A.M. shipments",
-    "impact": "Delivery-by time moves 30 minutes later"
-   },
-   {
-    "what": "Effective date and preview note",
-    "before": "2027 rates for FedEx One Rate will be available for preview on Dec. 18, 2026.",
-    "after": "Rates effective as of Jan. 18, 2027.",
-    "effective": "2027-01-18",
-    "who": "All FedEx One Rate shippers",
-    "impact": null
-   }
-  ],
-  "verdict": "price change",
-  "unknowns": [
-   "Which packaging type (Envelope, Pak, Extra Small Box through Extra Large Box, Tube) each price column corresponds to is not clear from the table layout, so increases are given for the first and top listed prices in each row.",
-   "The effective date of the previous rates is not stated in the older version.",
-   "Not every row's full set of eight prices could be compared, so increases for middle columns are not itemized."
-  ],
-  "dates": [
-   {
-    "d": "2027-01-18",
-    "w": "FedEx: FedEx Express Saver One Rate prices (identical in Local, Regional and National zones)",
-    "imp": "up",
-    "fees": [
-     [
-      "FedEx",
-      "FedEx 2Day One Rate prices",
-      "First listed price +$2.85 Local, +$3.10 Regional, +$3.40 National; top price +$5.75 Local, +$7.40 Regional, +$13.35 National"
-     ],
-     [
-      "FedEx",
-      "FedEx Priority Overnight One Rate prices",
-      "First listed price +$3.90 Local, +$5.20 Regional, +$6.45 National; top price +$9.30 Local, +$18.10 Regional, +$26.55 National"
-     ],
-     [
-      "FedEx",
-      "FedEx First Overnight One Rate prices",
-      "+$3.90 Local, +$5.20 Regional, +$6.45 National on the first listed price"
-     ],
-     [
-      "FedEx",
-      "FedEx Standard Overnight One Rate prices",
-      "First listed price +$3.15 Local, +$3.60 Regional and National; top price +$8.05 Local, +$14.30 Regional and National"
-     ],
-     [
-      "FedEx",
-      "Standard Overnight delivery commitment",
-      "Delivery-by time moves 2 hours later"
-     ],
-     [
-      "FedEx",
-      "2Day delivery commitment",
-      "Delivery-by time moves 30 minutes later"
-     ],
-     [
-      "FedEx",
-      "Effective date and preview note",
-      "Rates effective as of Jan. 18, 2027."
-     ]
-    ]
-   }
-  ],
-  "kind": "Alert",
-  "exclusive": true,
-  "src": "FedEx",
-  "url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/FedEx_Retail_Rates_2027.pdf",
-  "srcs": [
-   {
-    "src": "FedEx: FedEx Retail Rates 2027",
-    "url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/FedEx_Retail_Rates_2027.pdf"
-   }
-  ],
-  "auto": true,
-  "audit": {
-   "verdicts": "price change",
-   "dropped": 0,
-   "compared": [
-    {
-     "new": "https://www.fedex.com/content/dam/fedex/us-united-states/services/FedEx_Retail_Rates_2027.pdf",
-     "old": "https://www.fedex.com/content/dam/fedex/us-united-states/services/FedEx_Retail_Rates_2027.pdf (previous version)"
-    }
-   ]
-  }
- },
- {
-  "id": "w25bbf6b13f8c",
-  "date": "2026-12-18",
-  "c": [
-   "FedEx"
-  ],
-  "title": "FedEx One Rate retail rates fall; Saver and Standard Overnight times move earlier",
-  "sum": "The FedEx One Rate retail rate sheet now shows lower prices in the Local, Regional and National zones than the earlier version, for example Local Express Saver $13.75 -> $12.75. Delivery commitments also changed: Express Saver and 2Day now list 4:30 p.m. instead of 5 p.m., and Standard Overnight lists 3 p.m. instead of 5 p.m. The old 'Rates effective as of Jan. 18, 2027' footnote is gone, replaced by a note that 2027 FedEx One Rate rates will be available for preview on Dec. 18, 2026. The carrier's page doesn't state an effective date. This change was first seen on the carrier's own site on 2026-12-18, so it is treated as in effect from then.",
-  "plain": "Shippers using FedEx One Rate flat-rate services see lower listed prices, ranging from about $1.00 on the lowest Express Saver tier to over $13 on the highest National 2Day tier. Shippers relying on 5 p.m. delivery for Express Saver, 2Day or Standard Overnight now see earlier commitment times.",
+  "title": "FedEx swaps its 2027 One Rate retail sheet: the higher Jan. 18 prices came down, a Dec. 18 preview is promised",
+  "sum": "FedEx's One Rate retail rate sheet changed twice on Dec. 18. The first copy we read showed higher prices in the Local, Regional and National zones (Local Express Saver $12.75 to $13.75, top price $42.75 to $47.00) with the note \"Rates effective as of Jan. 18, 2027\". The copy that replaced it shows lower prices (Local Express Saver back to $12.75), earlier delivery commitments (Express Saver and 2Day 4:30 p.m. instead of 5 p.m., Standard Overnight 3 p.m. instead of 5 p.m.), and no effective date. The Jan. 18 footnote is gone, replaced by a note that 2027 FedEx One Rate rates will be available for preview on Dec. 18, 2026. The 2027 One Rate prices and their effective date are not confirmed.",
+  "plain": "Treat the Jan. 18 One Rate increase as unconfirmed. FedEx showed higher One Rate prices, then replaced them with lower ones and promised a preview of the 2027 prices. Check FedEx's own sheet before planning around either set of numbers.",
   "imp": "down",
   "lvl": 2,
   "cat": "Guide changes",
@@ -6562,6 +6046,10 @@
    {
     "src": "USPS: Zone Charts",
     "url": "https://postcalc.usps.com/DomesticZoneChart"
+   },
+   {
+    "src": "USPS: Service Commitments",
+    "url": "https://postcalc.usps.com/ServiceCommitments"
    }
   ],
   "auto": true,
@@ -6623,84 +6111,8 @@
     "what": "Amazon said routes are spread more evenly and drones fly higher; WAFB gave no new altitude."
    }
   ],
-  "exclusive": true
- },
- {
-  "id": "a0f57121b1b55",
-  "date": "2026-12-17",
-  "c": [
-   "Amazon"
-  ],
-  "cat": "Regulation & trade",
-  "kind": "News",
-  "title": "NYC Council passes Delivery Protection Act 41-8; Amazon contractors weigh impact",
-  "sum": "The New York City Council voted 41-8 on Thursday to pass the Delivery Protection Act, which sets licensing requirements for certain warehouse operators and tightens limits on their use of third-party delivery companies. Amazon said about 5,000 workers could lose jobs and that fees of up to $5 per order could follow. Amazon said it will back a legal challenge.",
-  "imp": "watch",
-  "lvl": 1,
-  "plain": "The law's passage does not itself change rates or service for shippers. Amazon said it could add fees of up to $5 per order in the city and serve it from surrounding areas, and no effective date is stated in the sources.",
-  "why": "Amazon said the law could add fees of up to $5 per order in New York City; the Council cited a company-funded study estimating 15 cents per package.",
-  "score": 5,
-  "tie": "Amazon said in December 2026 that revisions to the bill had not changed its plan to serve the city from surrounding areas if it passed.",
-  "act": null,
-  "dates": [],
-  "added": "2026-12-22T11:44:27Z",
-  "src": "Yahoo",
-  "url": "https://www.yahoo.com/news/politics/articles/nyc-mamdani-backed-amazon-delivery-182201115.html",
-  "srcs": [
-   {
-    "src": "Yahoo",
-    "url": "https://www.yahoo.com/news/politics/articles/nyc-mamdani-backed-amazon-delivery-182201115.html"
-   },
-   {
-    "src": "About Amazon",
-    "url": "https://www.aboutamazon.com/news/company-news/amazon-zipline-drone-delivery-agreement"
-   },
-   {
-    "src": "Tech Brew",
-    "url": "https://www.techbrew.com/stories/a-prime-time-fight-over-amazons-delivery-drivers"
-   },
-   {
-    "src": "The Loadstar",
-    "url": "https://theloadstar.com/new-york-wants-amazon-to-control-the-parcel-not-the-driver/"
-   },
-   {
-    "src": "ABC7 New York",
-    "url": "https://abc7ny.com/post/nyc-delivery-protection-act-passes-city-council-amazon-warns-5-surcharge/20171273/?userab=abcn_article_nfy_v2-691*v2_model_enabled-3729%2Cotv_web_content_rec-539*variant_c_trending-2268%2Cotv_web_topic-580*variant_b_topic_redesign-2509%2Cfollow_abcnews_otv_on_google-654*variant_b_share_drop_down-3495%2Cotv_search_page_design_unification-546*variant_b_search_redesign-2300%2Cfollow_otv_on_google-683*variant_c_share_plus_google_button-3662%2Cotv_web_live-581*variant_b_live_redesign-2511%2Cabcn_news_for_you_exp-757*variant_b_one_article-4048%2Cotv_web_content_rec_v2-703*control-3787%2Cotvlink_abcnnav-576*variant_c_localnews-3316%2Cabcn_verts_article_entry-747*variant_c_bottom_entry-4049%2Cabcn_verts_temporal_ctx-749*variant_a_control-4003%2Cabcn_verts_carousel_pos-746*variant_a_control-3994%2Cabcn_verts_duration_badge-748*variant_b_no_badge-4002"
-   },
-   {
-    "src": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-threatens-serve-york-city-154130726.html"
-   },
-   {
-    "src": "NeoTeo",
-    "url": "https://www.neoteo.com/en/nyc-council-approves-delivery-measure-opposed-by-amazon"
-   },
-   {
-    "src": "The Daily Wire",
-    "url": "https://www.dailywire.com/news/why-your-amazon-delivery-could-cost-you-an-extra-5"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-12-17",
-  "thread": "last-mile-facility-legislation",
-  "upd": 49,
-  "new": "The Council vote is complete at 41-8, and Amazon said it will support a legal challenge; contractor owners said they cannot say whether jobs are safe, while shipper fees remain Amazon's projection of up to $5 per order.",
-  "syn": "The New York City Council voted 41-8 on Thursday to pass the Delivery Protection Act, backed by Mayor Zohran Mamdani. It would impose licensing requirements on certain warehouse operators and tighten restrictions on their use of third-party delivery companies. Amazon says about 5,000 workers would lose their jobs, more than 40 small businesses could be lost and New Yorkers could face fees of up to $5 per order. The Council points to a company-funded study that estimated a cost increase of 15 cents per package in its most likely scenario, based on an earlier version of the bill. Amazon has pledged to back a legal challenge.",
-  "aff": [
-   {
-    "who": "Amazon delivery contractors in NYC",
-    "what": "About 40 small companies employing about 5,000 workers deliver Amazon packages citywide; owners said they cannot say whether jobs are safe."
-   },
-   {
-    "who": "Amazon customers in NYC",
-    "what": "Amazon said it would likely add fees of up to $5 per order; a company-funded study estimated 15 cents per package."
-   },
-   {
-    "who": "Amazon",
-    "what": "Amazon said it expects small-business groups to challenge the law as unconstitutional and preempted by federal law, and it will support them."
-   }
-  ],
-  "exclusive": true
+  "exclusive": true,
+  "edge": true
  },
  {
   "id": "a11b35c55cb08",
@@ -6814,6 +6226,18 @@
    {
     "src": "The Manila Times",
     "url": "https://www.manilatimes.net/2026/12/19/business/foreign-business/ups-orders-20-boeing-777-freighters/2494677"
+   },
+   {
+    "src": "UPS",
+    "url": "https://about.ups.com/ca/en/newsroom/press-releases/customer-first/ups-adds-reach-and-capacity-with-20-boeing-777-aircraft-to-accel.html"
+   },
+   {
+    "src": "DC Velocity",
+    "url": "https://www.dcvelocity.com/transportation/air/air-cargo/ups-to-add-20-boeing-aircraft-to-its-cargo-fleet"
+   },
+   {
+    "src": "Kalkine Media",
+    "url": "https://kalkinemedia.com/us/stocks/bluechip/ups-nyseups-orders-twenty-giant-boeing-freighters-and-bets-on-the-long-haul"
    }
   ],
   "auto": true,
@@ -6834,47 +6258,6 @@
    }
   ],
   "edge": true
- },
- {
-  "id": "a2a23a4b29a72",
-  "date": "2026-12-17",
-  "c": [
-   "Amazon"
-  ],
-  "cat": "Labor",
-  "kind": "News",
-  "title": "NYC Council passes bill limiting Amazon's third-party delivery drivers",
-  "sum": "The New York City Council voted 41-8 on Dec. 17 to pass the Delivery Protection Act, which restricts how Amazon uses third-party delivery drivers. NPR reported that Mayor Zohran Mamdani has promised to sign it. Amazon has said fees of up to about $5 per order could follow.",
-  "imp": "watch",
-  "lvl": 1,
-  "plain": "Amazon would have to hire drivers directly, use common carriers such as UPS or USPS, or use independent third-party companies for city deliveries once the bill is signed. Amazon has said it could add a fee of up to about $5 per order; no effective date appears in the sources.",
-  "why": "The rules cover Amazon's delivery service partner model in New York City; Amazon says up to $5 per order in fees could follow.",
-  "score": 6,
-  "tie": "Amazon said in a Dec. 15, 2026 blog post that 5,000 employees would lose their jobs if the bill became law, and that it would likely add a fee of up to about $5 per order.",
-  "act": null,
-  "dates": [],
-  "added": "2026-12-23T11:35:33Z",
-  "src": "NPR",
-  "url": "https://www.npr.org/2026/12/20/nx-s1-6085179/new-york-city-council-passes-rules-restricting-amazons-use-of-third-party-drivers",
-  "srcs": [
-   {
-    "src": "NPR",
-    "url": "https://www.npr.org/2026/12/20/nx-s1-6085179/new-york-city-council-passes-rules-restricting-amazons-use-of-third-party-drivers"
-   },
-   {
-    "src": "Supply Chain Dive",
-    "url": "https://www.supplychaindive.com/news/new-york-city-passes-bill-tightening-oversight-on-amazon-delivery-model/886050/"
-   },
-   {
-    "src": "SupplyChainBrain",
-    "url": "https://www.supplychainbrain.com/general-scm/hr-labor-management/article/16582369/new-york-passes-law-improving-status-of-amazon-delivery-drivers"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-12-17",
-  "thread": "last-mile-facility-legislation",
-  "upd": 52,
-  "new": "NPR reports Mayor Mamdani has promised to sign the bill and lists the options it gives Amazon, and SupplyChainBrain reports Amazon placed warning stickers on New York packages citing fees of up to $5 per order; no effective date has been reported."
  },
  {
   "id": "a536cc293501f",
@@ -6964,67 +6347,6 @@
   ],
   "auto": true,
   "ann": "2026-12-17"
- },
- {
-  "id": "a5c7327f4dfa9",
-  "date": "2026-12-17",
-  "c": [
-   "UPS"
-  ],
-  "cat": "Network & operations",
-  "kind": "News",
-  "title": "UPS adds 20 Boeing 777 freighters to its air fleet",
-  "sum": "UPS said on Dec. 17, 2026 it will add eight Boeing 777 Freighters and 12 next-generation 777-8F aircraft, with options for eight additional 777-8F. UPS expects its first 777F in 2028, with all eight 777Fs delivered by 2029.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "No change to UPS rates or service now. The aircraft are due to arrive from 2028, adding long-range air capacity.",
-  "why": "The 20-aircraft order adds long-range air capacity for UPS's healthcare, high tech, manufacturing and automotive customers; deliveries begin in 2028.",
-  "score": 6,
-  "tie": null,
-  "act": null,
-  "dates": [],
-  "added": "2026-12-24T15:17:35Z",
-  "src": "UPS",
-  "url": "https://about.ups.com/ca/en/newsroom/press-releases/customer-first/ups-adds-reach-and-capacity-with-20-boeing-777-aircraft-to-accel.html",
-  "srcs": [
-   {
-    "src": "UPS",
-    "url": "https://about.ups.com/ca/en/newsroom/press-releases/customer-first/ups-adds-reach-and-capacity-with-20-boeing-777-aircraft-to-accel.html"
-   },
-   {
-    "src": "DC Velocity",
-    "url": "https://www.dcvelocity.com/transportation/air/air-cargo/ups-to-add-20-boeing-aircraft-to-its-cargo-fleet"
-   },
-   {
-    "src": "Reuters",
-    "url": "https://www.reuters.com/business/autos-transportation/ups-orders-20-boeing-777-freighters-support-rising-air-cargo-demand-2026-12-17/"
-   },
-   {
-    "src": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-17/ups-orders-20-boeing-777-freighters-to-expand-air-cargo-fleet"
-   },
-   {
-    "src": "The STAT Trade Times",
-    "url": "https://www.stattimes.com/air-cargo/ups-orders-20-boeing-freighters-to-expand-global-air-fleet-12919389"
-   },
-   {
-    "src": "Seeking Alpha",
-    "url": "https://seekingalpha.com/news/4683885-boeing-wins-order-for-20-ups-freighters-for-air-cargo-fleet-modernization"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-12-17",
-  "syn": "UPS said on Dec. 17, 2026 it will add 20 Boeing 777 aircraft to its fleet: eight 777 Freighters and 12 next-generation 777-8F, with options for eight more 777-8F. UPS expects its first 777F in 2028, with all eight delivered by 2029, and 777-8F deliveries to follow. UPS said the aircraft add long-range capacity and flexibility to connect major international trade lanes, for customers in healthcare, high tech, manufacturing and automotive.",
-  "aff": [
-   {
-    "who": "Healthcare, high tech, manufacturing and automotive shippers",
-    "what": "UPS said the aircraft expand long-range capacity for time-sensitive shipments and new markets."
-   },
-   {
-    "who": "Air fleet timing",
-    "what": "First 777F expected in 2028; all eight 777Fs delivered by 2029; 777-8F deliveries follow."
-   }
-  ]
  },
  {
   "id": "a60e62c85e8d9",
@@ -7123,7 +6445,8 @@
     "what": "Zipline proposed 65 drone chargers and 1,300 pick-up kiosks in each metro area."
    }
   ],
-  "exclusive": true
+  "exclusive": true,
+  "edge": true
  },
  {
   "id": "a9595ac94626f",
@@ -7167,7 +6490,8 @@
     "what": "A video headline reports a drone striking a home in Michigan; the source gives no further details."
    }
   ],
-  "exclusive": true
+  "exclusive": true,
+  "edge": true
  },
  {
   "id": "acbda3412397f",
@@ -7325,52 +6649,6 @@
   "unconf": true
  },
  {
-  "id": "aeb4d0f0791df",
-  "date": "2026-12-17",
-  "c": [
-   "UPS"
-  ],
-  "cat": "Network & operations",
-  "kind": "Analysis",
-  "title": "UPS orders twenty large Boeing twin-engine freighters",
-  "sum": "UPS ordered twenty Boeing freighters of the largest twin-engine class, according to an announcement on the seventeenth of December, as reported by Kalkine Media. The article says the older three-engine fleet was grounded after an accident in Louisville in November 2025 and that UPS later decided to retire the type.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "No change to rates or service is stated. The order concerns UPS's future air fleet, with deliveries spread across years.",
-  "why": "The order replaces a retired three-engine fleet, so it shapes UPS's long-haul air capacity for years, per Kalkine Media.",
-  "score": 5,
-  "tie": "The order follows UPS's decision, after the November 2025 Louisville accident that grounded its three-engine fleet, to retire that aircraft type.",
-  "act": null,
-  "dates": [],
-  "added": "2026-12-31T12:24:58Z",
-  "src": "Kalkine Media",
-  "url": "https://kalkinemedia.com/us/stocks/bluechip/ups-nyseups-orders-twenty-giant-boeing-freighters-and-bets-on-the-long-haul",
-  "srcs": [
-   {
-    "src": "Kalkine Media",
-    "url": "https://kalkinemedia.com/us/stocks/bluechip/ups-nyseups-orders-twenty-giant-boeing-freighters-and-bets-on-the-long-haul"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-12-17",
-  "syn": "UPS ordered twenty Boeing freighters of the largest twin-engine class, according to an announcement on the seventeenth of December, Kalkine Media reported. The article links the order to the retirement of UPS's older three-engine fleet, which was grounded after an accident in Louisville in November 2025. It says deliveries and payments stretch across years, and that two modern engines use less fuel than three old ones. The outlet adds that the annual report, expected around the end of January, should give details on aircraft payments.",
-  "aff": [
-   {
-    "who": "UPS air fleet",
-    "what": "Twenty large twin-engine Boeing freighters ordered to replace the retired three-engine type."
-   },
-   {
-    "who": "UPS finances",
-    "what": "Deliveries and payments are spread across years; the article says the cash effect should be examined in the annual report."
-   },
-   {
-    "who": "Shippers",
-    "what": "No change to rates or service is stated in the source."
-   }
-  ],
-  "exclusive": true
- },
- {
   "id": "w134affbeef98",
   "date": "2026-12-17",
   "c": [
@@ -7485,71 +6763,13 @@
   }
  },
  {
-  "id": "w2b3bc87cf38d",
-  "date": "2026-12-17",
-  "c": [
-   "FedEx"
-  ],
-  "title": "FedEx delays international Demand Surcharge increase from Dec. 4 to Dec. 14, 2026",
-  "sum": "FedEx moved the start of the increase in the Demand Surcharge for certain U.S. international services from Dec. 4, 2026 to Dec. 14, 2026, a 10-day delay. The page's update date changed from Dec. 3 to Dec. 11, 2026. The domestic schedule rows shown are unchanged.",
-  "plain": "Shippers using the affected international services pay the current Demand Surcharge for 10 more days before the higher rate begins. The size of the increase is not stated on this page.",
-  "imp": "watch",
-  "lvl": 1,
-  "cat": "Peak season",
-  "act": "2026-12-14",
-  "inferred": null,
-  "detected": "2026-12-17",
-  "changes": [
-   {
-    "what": "Start date of the increase in the Demand Surcharge for certain U.S. international services",
-    "before": "Increase begins Dec. 4, 2026",
-    "after": "Increase begins Dec. 14, 2026",
-    "effective": "2026-12-14",
-    "who": "Shipments on the international services subject to the Demand Surcharge increase (export and import)",
-    "impact": "Start of the increase pushed back 10 days"
-   },
-   {
-    "what": "Page update date",
-    "before": "Updated Dec. 3, 2026",
-    "after": "Updated Dec. 11, 2026",
-    "effective": null,
-    "who": "All readers of the page",
-    "impact": null
-   }
-  ],
-  "verdict": "price change",
-  "unknowns": [
-   "The amount of the international Demand Surcharge increase is not stated on this page; it is in the linked export and import documents.",
-   "Which international services count as 'certain' is not specified here.",
-   "Only part of the domestic surcharge schedule is shown, so changes outside the visible rows cannot be ruled out."
-  ],
-  "dates": [],
-  "kind": "Alert",
-  "src": "FedEx Demand surcharges (spotted by Parcel Pigeon)",
-  "url": "https://www.fedex.com/en-us/shipping/rate-changes/demand-surcharges.html",
-  "srcs": [
-   {
-    "src": "FedEx Demand surcharges",
-    "url": "https://www.fedex.com/en-us/shipping/rate-changes/demand-surcharges.html"
-   }
-  ],
-  "auto": true,
-  "audit": {
-   "verdicts": "price change (12-14-26_US-Export-Demand-Surcharges.pdf), price change",
-   "dropped": 0,
-   "compared": []
-  },
-  "exclusive": true,
-  "primary": true
- },
- {
   "id": "w7239b853b403",
   "date": "2026-12-17",
   "c": [
    "FedEx"
   ],
-  "title": "FedEx moves up start of international Demand Surcharge increase to Dec. 4",
-  "sum": "FedEx now says the increase to the Demand Surcharge for certain U.S. international services begins Dec. 4, 2026. It previously said Dec. 14, 2026. The U.S. domestic peak-week schedule shown is unchanged.",
+  "title": "FedEx's page gives Dec. 4, 2026 as the start of the international Demand Surcharge increase",
+  "sum": "FedEx's U.S. demand-surcharge page says the increase to the Demand Surcharge for certain U.S. international services begins Dec. 4, 2026. A copy of the page read earlier the same week showed Dec. 14, 2026 (with a Dec. 11 update date), and a third-party tracker also reported Dec. 14. FedEx's own page is the source for Dec. 4. The U.S. domestic peak-week schedule shown is unchanged.",
   "plain": "Shippers sending or receiving affected international services pay the higher Demand Surcharge 10 days earlier than previously stated. The size of the increase is in the linked export and import documents, not on this page.",
   "imp": "up",
   "lvl": 2,
@@ -7606,172 +6826,6 @@
   },
   "exclusive": true,
   "primary": true
- },
- {
-  "id": "w99f91fe3bb4a",
-  "date": "2026-12-17",
-  "c": [
-   "USPS"
-  ],
-  "title": "USPS posts Notice 123 Price List effective October 4, 2026",
-  "sum": "USPS posted its Price List (Notice 123) with an effective date of October 4, 2026. It covers domestic and international retail and commercial prices, extra services and fees. Flat Rate prices include Priority Mail Express envelopes at $38.25 to $39.25 and Priority Mail envelopes at $13.90 to $15.00.",
-  "plain": "Any shipper using USPS domestic or international services will price against this list from October 4, 2026. No earlier price list is on file, so the size of any increase or decrease cannot be measured here.",
-  "imp": "watch",
-  "lvl": 2,
-  "cat": "Guide changes",
-  "act": "2026-10-04",
-  "inferred": null,
-  "detected": "2026-12-17",
-  "changes": [
-   {
-    "what": "New USPS Price List (Notice 123) posted, covering domestic and international retail and commercial prices and fees",
-    "before": null,
-    "after": "Notice 123 effective October 4, 2026",
-    "effective": "2026-10-04",
-    "who": "All shippers using USPS domestic or international services",
-    "impact": null
-   },
-   {
-    "what": "Priority Mail Express Flat Rate Envelope retail price",
-    "before": null,
-    "after": "$38.25",
-    "effective": "2026-10-04",
-    "who": "Retail Priority Mail Express flat rate shippers",
-    "impact": null
-   },
-   {
-    "what": "Priority Mail Express Legal Flat Rate Envelope retail price",
-    "before": null,
-    "after": "$38.55",
-    "effective": "2026-10-04",
-    "who": "Retail Priority Mail Express flat rate shippers",
-    "impact": null
-   },
-   {
-    "what": "Priority Mail Express Padded Flat Rate Envelope retail price",
-    "before": null,
-    "after": "$39.25",
-    "effective": "2026-10-04",
-    "who": "Retail Priority Mail Express flat rate shippers",
-    "impact": null
-   },
-   {
-    "what": "Priority Mail Flat Rate Envelope retail price",
-    "before": null,
-    "after": "$13.90",
-    "effective": "2026-10-04",
-    "who": "Retail Priority Mail flat rate shippers",
-    "impact": null
-   },
-   {
-    "what": "Priority Mail Small Flat Rate Box retail price",
-    "before": null,
-    "after": "$14.65",
-    "effective": "2026-10-04",
-    "who": "Retail Priority Mail flat rate shippers",
-    "impact": null
-   },
-   {
-    "what": "Priority Mail Medium Flat Rate Box retail price",
-    "before": null,
-    "after": "$25.80",
-    "effective": "2026-10-04",
-    "who": "Retail Priority Mail flat rate shippers",
-    "impact": null
-   },
-   {
-    "what": "Priority Mail Large Flat Rate Box retail price",
-    "before": null,
-    "after": "$36.10",
-    "effective": "2026-10-04",
-    "who": "Retail Priority Mail flat rate shippers",
-    "impact": null
-   },
-   {
-    "what": "Priority Mail Express retail zone prices start at 0.5 lb",
-    "before": null,
-    "after": "0.5 lb: $37.05 in Zone 1 up to $72.70 in Zone 9",
-    "effective": "2026-10-04",
-    "who": "Retail Priority Mail Express shippers using weight-based pricing",
-    "impact": null
-   }
-  ],
-  "verdict": "new document",
-  "unknowns": [
-   "Only part of the price list is shown (Priority Mail Express zone table is cut off at 67 lbs), so Priority Mail, Ground Advantage, commercial and fee tables could not be reviewed",
-   "Whether the Service Commitments tool page itself changed could not be confirmed",
-   "Older version not on file"
-  ],
-  "dates": [
-   {
-    "d": "2026-10-04",
-    "w": "USPS: New USPS Price List (Notice 123) posted, covering domestic and international retail and commercial prices and fees",
-    "imp": "info",
-    "fees": [
-     [
-      "USPS",
-      "Priority Mail Express Flat Rate Envelope retail price",
-      "$38.25"
-     ],
-     [
-      "USPS",
-      "Priority Mail Express Legal Flat Rate Envelope retail price",
-      "$38.55"
-     ],
-     [
-      "USPS",
-      "Priority Mail Express Padded Flat Rate Envelope retail price",
-      "$39.25"
-     ],
-     [
-      "USPS",
-      "Priority Mail Flat Rate Envelope retail price",
-      "$13.90"
-     ],
-     [
-      "USPS",
-      "Priority Mail Small Flat Rate Box retail price",
-      "$14.65"
-     ],
-     [
-      "USPS",
-      "Priority Mail Medium Flat Rate Box retail price",
-      "$25.80"
-     ],
-     [
-      "USPS",
-      "Priority Mail Large Flat Rate Box retail price",
-      "$36.10"
-     ],
-     [
-      "USPS",
-      "Priority Mail Express retail zone prices start at 0.5 lb",
-      "0.5 lb: $37.05 in Zone 1 up to $72.70 in Zone 9"
-     ]
-    ]
-   }
-  ],
-  "kind": "Alert",
-  "exclusive": true,
-  "src": "USPS",
-  "url": "https://postcalc.usps.com/ServiceCommitments",
-  "srcs": [
-   {
-    "src": "USPS: Service Commitments",
-    "url": "https://postcalc.usps.com/ServiceCommitments"
-   }
-  ],
-  "auto": true,
-  "audit": {
-   "verdicts": "new document",
-   "dropped": 0,
-   "compared": [
-    {
-     "new": "https://postcalc.usps.com/ServiceCommitments",
-     "old": "https://postcalc.usps.com/ServiceCommitments (previous version)"
-    }
-   ]
-  }
  },
  {
   "id": "a0919f011df2f",
@@ -8066,61 +7120,6 @@
   ],
   "edge": true,
   "exclusive": true
- },
- {
-  "id": "a3f2fd3b8469f",
-  "date": "2026-12-16",
-  "c": [
-   "Regional"
-  ],
-  "cat": "Regional & alternative",
-  "kind": "News",
-  "title": "UniUni halts US pickups as backlog strands Ridge and Good Company parcels",
-  "sum": "UniUni told customers on December 16 that all US pickups, including scheduled ones, are suspended until further notice while it works through a backlog. Ridge CEO Sean Frank said about 20,000 of the company's orders were stuck in UniUni warehouses, and Ridge spent more than $1 million reshipping them. Canadian operations continue normally.",
-  "imp": "watch",
-  "lvl": 2,
-  "plain": "Shippers using UniUni in the US cannot tender new parcels or schedule pickups, and no restart date has been given. Canadian service is unaffected.",
-  "why": "UniUni's US pause strands shipper orders and pushes volume onto other low-cost carriers, which already handle about 4.5 million parcels a day at peak.",
-  "score": 5,
-  "tie": "The suspension follows the December 4 Oakmount Holdings lawsuit over a possible Gofo deal and the collapse in October of UniUni's planned listing, which was agreed with MAK Acquisition in May 2026.",
-  "act": null,
-  "dates": [],
-  "added": "2026-12-20T10:19:37Z",
-  "src": "Value Added Resource",
-  "url": "https://www.valueaddedresource.net/uniuni-shutdown/",
-  "srcs": [
-   {
-    "src": "Value Added Resource",
-    "url": "https://www.valueaddedresource.net/uniuni-shutdown/"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-12-16",
-  "thread": "uniuni",
-  "upd": 10,
-  "new": "The article adds that about 20,000 Ridge orders are stuck, other carriers are strained, and UniUni's losses and going-concern warning are detailed; shippers face a US pause with no end date.",
-  "syn": "UniUni stopped accepting new US shipments and pickups on December 16 and has given no date for US service to resume. Ridge CEO Sean Frank said about 20,000 of its orders were stuck in UniUni warehouses and that Ridge spent more than $1 million reshipping them, while Good Company reported unprocessed packages dating back to December 9. Problems are also reported at GOFO and SpeedX, as marketplaces rely more on lower-cost carriers. The article cites UniUni losses of nearly $118 million in 2025, a going-concern warning in a June filing and a court bar on a GOFO deal pending a January 11 hearing.",
-  "aff": [
-   {
-    "who": "UniUni US shippers",
-    "what": "All US pickups, including scheduled ones, suspended from Dec. 16 until further notice; no restart date."
-   },
-   {
-    "who": "Ridge",
-    "what": "About 20,000 orders stuck in UniUni warehouses; more than $1 million spent reshipping."
-   },
-   {
-    "who": "GOFO and SpeedX shippers",
-    "what": "GOFO says its US network has run at full capacity since Black Friday; SpeedX delays reported on Vinted orders."
-   },
-   {
-    "who": "Depop sellers",
-    "what": "Drop-off becomes mandatory for eligible shipments from January 5, ending the option to pause it and use USPS."
-   }
-  ],
-  "exclusive": true,
-  "tried": "2026-12-26",
-  "unconf": true
  },
  {
   "id": "a6ebf9fa8259e",
@@ -8804,7 +7803,8 @@
     "who": "Amazon Prime Air network",
     "what": "Prime Air operates at 24 sites across 12 states with FAA certification and oversight."
    }
-  ]
+  ],
+  "edge": true
  },
  {
   "id": "a2ba549ac8b03",
@@ -8851,6 +7851,10 @@
    {
     "src": "DC Velocity",
     "url": "https://www.dcvelocity.com/transportation/trucking/last-mile/amazon-expands-30-minute-delivery-to-more-than-300-cities-and-towns"
+   },
+   {
+    "src": "PPC Land",
+    "url": "https://ppc.land/amazon-now-takes-30-minute-delivery-from-a-few-dozen-towns-to-300/"
    }
   ],
   "auto": true,
@@ -8877,70 +7881,6 @@
   ],
   "edge": true,
   "exclusive": true
- },
- {
-  "id": "a2d447ee80d64",
-  "date": "2026-12-15",
-  "c": [
-   "Amazon"
-  ],
-  "cat": "Same-day & gig delivery",
-  "kind": "News",
-  "title": "Amazon Now 30-minute delivery expands to 300+ cities in 18 states",
-  "sum": "Amazon said on Dec. 15 that its Amazon Now 30-minute delivery service now reaches more than 300 U.S. cities and towns in 18 states, up from a few dozen earlier this year. Prime members pay no delivery fee on orders over $25 in most areas through Dec. 31. After that the fee is $3.99 per order, and nonmembers pay $13.99.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "No change to shipper rates or service. Consumers in newly covered areas can order 30-minute delivery, with the fee waived for Prime members on orders over $25 through Dec. 31.",
-  "why": "Amazon Now is a consumer delivery service. Its growth to 300+ communities in 18 states raises the competitive pressure on Walmart and DoorDash.",
-  "score": 6,
-  "tie": "Amazon Now launched in May in dozens of markets, according to TechCrunch, and the Dec. 15 expansion widens that footprint.",
-  "act": null,
-  "dates": [],
-  "added": "2026-12-22T23:24:00Z",
-  "src": "TechCrunch",
-  "url": "https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/",
-  "srcs": [
-   {
-    "src": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/"
-   },
-   {
-    "src": "GeekWire",
-    "url": "https://www.geekwire.com/2026/amazons-30-minute-delivery-service-reaches-300-u-s-communities-in-race-against-walmart-and-doordash/"
-   },
-   {
-    "src": "PYMNTS.com",
-    "url": "https://www.pymnts.com/news/delivery/2026/amazon-expands-30-minute-delivery-over-300-communities/"
-   },
-   {
-    "src": "PPC Land",
-    "url": "https://ppc.land/amazon-now-takes-30-minute-delivery-from-a-few-dozen-towns-to-300/"
-   },
-   {
-    "src": "DC Velocity",
-    "url": "https://www.dcvelocity.com/transportation/trucking/last-mile/amazon-expands-30-minute-delivery-to-more-than-300-cities-and-towns"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-12-15",
-  "thread": "amazon-now-quick-delivery",
-  "upd": 5,
-  "new": "This article gives Dec. 31 as the end of the Prime fee waiver, after which the $3.99 and $13.99 fees apply, and asks what became of an October 450-town figure.",
-  "syn": "Amazon said on Dec. 15 that Amazon Now, its 30-minute delivery service, now covers more than 300 U.S. cities and towns in 18 states, up from a few dozen earlier this year. Covered areas include Los Angeles, Chicago, Houston, Miami, Washington, D.C., and Nashville. In most locations the service runs 24 hours a day. Prime members pay $3.99 per order and nonmembers pay $13.99, with the Prime fee waived on orders over $25 in most areas through the end of the year. GeekWire said the expansion tightens the race with Walmart, which offered 30-minute delivery in 33 U.S. markets in May.",
-  "aff": [
-   {
-    "who": "Prime members",
-    "what": "No Amazon Now fee on orders over $25 in most areas through Dec. 31; $3.99 per order after that."
-   },
-   {
-    "who": "Non-Prime customers",
-    "what": "Pay $13.99 per Amazon Now order."
-   },
-   {
-    "who": "Customers in new areas",
-    "what": "Service now covers 300+ cities and towns in 18 states, mostly 24 hours a day."
-   }
-  ]
  },
  {
   "id": "a2e29ede8da5c",
@@ -8991,6 +7931,10 @@
    {
     "src": "TechRepublic",
     "url": "https://www.techrepublic.com/fr/article/news-boston-dynamics-spot-veho-parcel-delivery/"
+   },
+   {
+    "src": "A3 Association for Advancing Automation",
+    "url": "https://www.automate.org/robotics/industry-insights/this-christmas-delivery-robots-are-learning-to-work-alongside-the-driver"
    }
   ],
   "auto": true,
@@ -9206,7 +8150,8 @@
     "who": "Columbus merchants",
     "what": "Expansion to Columbus is planned; the release gives no date."
    }
-  ]
+  ],
+  "edge": true
  },
  {
   "id": "a5ba476452236",
@@ -9242,7 +8187,8 @@
   "auto": true,
   "thread": "drone-delivery",
   "upd": 50,
-  "new": "Amazon adds Fort Wayne as its first Indiana drone delivery site, extending Prime Air to a 13th state, with no change to carrier rates or fees."
+  "new": "Amazon adds Fort Wayne as its first Indiana drone delivery site, extending Prime Air to a 13th state, with no change to carrier rates or fees.",
+  "edge": true
  },
  {
   "id": "a6e68782ecd66",
@@ -9425,53 +8371,6 @@
   "exclusive": true,
   "tried": "2026-12-25",
   "unconf": true
- },
- {
-  "id": "ad07e58c8fc65",
-  "date": "2026-12-15",
-  "c": [
-   "Amazon",
-   "Regional"
-  ],
-  "cat": "Drones & robots",
-  "kind": "Analysis",
-  "title": "Boston Dynamics and Veho test Spot robots on residential deliveries",
-  "sum": "Boston Dynamics and parcel delivery company Veho announced a partnership to integrate Spot robots into residential deliveries, with testing underway in the Boston area, according to an A3 analysis. It says Amazon confirmed the week before that it was testing four-legged delivery robots in Austin, Texas. Both programs remain in development.",
-  "imp": "watch",
-  "lvl": 1,
-  "plain": "No change to rates or service yet; both programs are pilots. Veho customers will be able to request human-only delivery.",
-  "why": "Both pilots test whether robots can cut driver stop time during peak season, but the article says neither has shown commercial-scale gains yet.",
-  "score": 4,
-  "tie": "Amazon's trials build on its acquisition of Swiss robotics company RIVR earlier in 2026, according to the article, which also notes Amazon ended its Scout sidewalk robot program in 2022 after testing it from 2019.",
-  "act": null,
-  "dates": [],
-  "added": "2026-12-22T17:43:21Z",
-  "src": "A3 Association for Advancing Automation",
-  "url": "https://www.automate.org/robotics/industry-insights/this-christmas-delivery-robots-are-learning-to-work-alongside-the-driver",
-  "srcs": [
-   {
-    "src": "A3 Association for Advancing Automation",
-    "url": "https://www.automate.org/robotics/industry-insights/this-christmas-delivery-robots-are-learning-to-work-alongside-the-driver"
-   }
-  ],
-  "auto": true,
-  "syn": "Boston Dynamics and Veho announced a partnership to integrate Spot robots into residential deliveries, with testing underway in Boston-area neighborhoods. Driver partner training is expected in early 2027, with broader deployment anticipated later in the year. According to the A3 analysis, Amazon confirmed the week before that it was testing four-legged robots with Delivery Service Partners in Austin. The analysis says neither company has shown that the technology consistently improves delivery productivity at commercial scale.",
-  "aff": [
-   {
-    "who": "Veho customers",
-    "what": "Customers will be able to specify delivery preferences, including requesting human-only delivery."
-   },
-   {
-    "who": "Veho driver partners",
-    "what": "Driver partner training is expected in early 2027, with broader deployment anticipated later in the year."
-   },
-   {
-    "who": "Amazon Delivery Service Partners",
-    "what": "Small-scale supervised trials of robots that carry packages from vehicles to doorsteps are under way in Austin."
-   }
-  ],
-  "edge": true,
-  "exclusive": true
  },
  {
   "id": "ad8573d2ebee2",
@@ -9750,7 +8649,8 @@
     "who": "Non-Prime customers",
     "what": "Pay $4.99 for drone delivery."
    }
-  ]
+  ],
+  "edge": true
  },
  {
   "id": "a30f6e0b808f7",
@@ -9895,7 +8795,8 @@
     "what": "About 1,250 distinct delivery drones and 36,700 flight detections since May 2026."
    }
   ],
-  "exclusive": true
+  "exclusive": true,
+  "edge": true
  },
  {
   "id": "a5091d32f8712",
@@ -10295,7 +9196,8 @@
     "what": "Amazon says delivery sounds like a passing car; the FAA's Omaha assessment lists 92.1 decibels SEL at 25 feet."
    }
   ],
-  "exclusive": true
+  "exclusive": true,
+  "edge": true
  },
  {
   "id": "a9af248934543",
@@ -10334,6 +9236,10 @@
    {
     "src": "International Business Times UK",
     "url": "https://www.ibtimes.co.uk/warren-challenges-doordash-instacart-acquisition-1839170"
+   },
+   {
+    "src": "Mass Market Retailers",
+    "url": "https://massmarketretailers.com/doordash-instacart-deal-faces-scrutiny-over-grocery-competition/"
    }
   ],
   "auto": true,
@@ -10358,57 +9264,6 @@
   ],
   "edge": true,
   "exclusive": true
- },
- {
-  "id": "a9df3edf051f4",
-  "date": "2026-12-14",
-  "c": [
-   "Industry"
-  ],
-  "cat": "M&A",
-  "kind": "News",
-  "title": "Three Democrats question DoorDash on Instacart deal's effect on grocers",
-  "sum": "Sens. Elizabeth Warren and Tammy Baldwin and Rep. Becca Balint sent DoorDash CEO Tony Xu a letter dated December 14 about its proposed $17 billion acquisition of Instacart. They asked how the deal would affect commissions, advertising fees and terms for independent grocers, and requested a response by January 5, 2027.",
-  "imp": "watch",
-  "lvl": 1,
-  "plain": "No rates or service change now. The deal is not expected to close until late 2027 or the first half of 2028, subject to regulatory clearances.",
-  "why": "DoorDash and Instacart together account for three of every four online delivery dollars, per Blumenthal; the letter probes grocer fees and delivery costs.",
-  "score": 5,
-  "tie": "The letter follows the Oct. 29 announcement of the deal and a Dec. 7 call by Sen. Richard Blumenthal for Justice Department scrutiny.",
-  "act": null,
-  "dates": [],
-  "added": "2026-12-16T20:03:29Z",
-  "src": "Mass Market Retailers",
-  "url": "https://massmarketretailers.com/doordash-instacart-deal-faces-scrutiny-over-grocery-competition/",
-  "srcs": [
-   {
-    "src": "Mass Market Retailers",
-    "url": "https://massmarketretailers.com/doordash-instacart-deal-faces-scrutiny-over-grocery-competition/"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-12-14",
-  "thread": "doordash-instacart-deal",
-  "upd": 8,
-  "new": "Lawmakers' December 14 letter to Tony Xu set a January 5, 2027 deadline for answers on commissions, advertising fees, consumer prices and worker pay, with no change yet to shippers' rates or service.",
-  "syn": "Sens. Elizabeth Warren and Tammy Baldwin and Rep. Becca Balint wrote to DoorDash CEO Tony Xu on December 14 about its proposed $17 billion acquisition of Instacart. They said combining two leading grocery delivery platforms could give the company more leverage over independent grocers on commissions, advertising costs and access to retailer data. They asked for a response by January 5, 2027. DoorDash announced the deal on October 29, valuing Instacart at $65 per share, and expects it to close in late 2027 or the first half of 2028.",
-  "aff": [
-   {
-    "who": "Independent grocers",
-    "what": "Lawmakers raised the possibility of higher commissions and advertising costs; they asked DoorDash what commitments it would make."
-   },
-   {
-    "who": "Consumers and delivery workers",
-    "what": "Lawmakers asked about grocery prices, delivery fees, promotional discounts and delivery workers' compensation."
-   },
-   {
-    "who": "Retailer data",
-    "what": "Lawmakers raised concerns about the combined company's access to pricing, inventory and customer purchasing data."
-   }
-  ],
-  "edge": true,
-  "tried": "2026-12-24",
-  "unconf": true
  },
  {
   "id": "aa0e80a22c51e",
@@ -10796,7 +9651,8 @@
     "what": "Robots drop parcels at porches in a small-scale Austin pilot; staff control them by hand."
    }
   ],
-  "exclusive": true
+  "exclusive": true,
+  "edge": true
  },
  {
   "id": "a4a5451b27d3c",
@@ -11126,57 +9982,8 @@
     "what": "No change to rates or service."
    }
   ],
-  "exclusive": true
- },
- {
-  "id": "w1f4f3e2375db",
-  "date": "2026-12-12",
-  "c": [
-   "FedEx"
-  ],
-  "title": "FedEx adds G20 Summit Miami service alert with possible pickup and delivery delays",
-  "sum": "FedEx added a new active service alert for the G20 Leaders' Summit in Miami-Dade County, FL. Regional transportation impacts are expected December 10-16, 2026, with the summit itself on December 14-15. FedEx says pickups and deliveries may be temporarily delayed by heavy traffic, road closures and increased security. The Middle East service update is unchanged.",
-  "plain": "Shippers and recipients in ZIP codes near Trump National Doral Miami and other summit event locations in Miami-Dade County may see temporary pickup and delivery delays. FedEx describes the impact as limited and localized.",
-  "imp": "watch",
-  "lvl": 1,
-  "cat": "Network & operations",
-  "act": "2026-12-10",
-  "inferred": null,
-  "detected": "2026-12-12",
-  "changes": [
-   {
-    "what": "New service alert: G20 Leaders' Summit in Miami, FL, with possible temporary pickup and delivery delays",
-    "before": null,
-    "after": "Possible temporary pickup and delivery delays in Miami-Dade County, FL from December 10 through December 16, 2026, due to heavy traffic, road closures and increased security",
-    "effective": "2026-12-10",
-    "who": "Shipments picked up or delivered in ZIP/postal codes near Trump National Doral Miami and other G20 Summit event locations in Miami-Dade County, FL",
-    "impact": "Temporary delays; FedEx says impacts are expected to be limited and localized. No delay length is given."
-   }
-  ],
-  "verdict": "service change",
-  "unknowns": [
-   "Specific affected ZIP codes are not listed",
-   "The length of any delay is not stated",
-   "Older version not on file"
-  ],
-  "dates": [],
-  "kind": "Alert",
-  "src": "FedEx Service alerts (spotted by Parcel Pigeon)",
-  "url": "https://www.fedex.com/en-us/service-alerts.html",
-  "srcs": [
-   {
-    "src": "FedEx Service alerts",
-    "url": "https://www.fedex.com/en-us/service-alerts.html"
-   }
-  ],
-  "auto": true,
-  "audit": {
-   "verdicts": "service change",
-   "dropped": 0,
-   "compared": []
-  },
   "exclusive": true,
-  "primary": true
+  "edge": true
  },
  {
   "id": "a129ec5681403",
@@ -11304,7 +10111,8 @@
   "thread": "drone-delivery",
   "upd": 44,
   "new": "The Dec. 11 protest drew more than 40 people, the petition rose to 2,052 signatures from 1,609 on Dec. 3, and the planning director said he found little sign of permit noncompliance; no change to shipper rates or service.",
-  "exclusive": true
+  "exclusive": true,
+  "edge": true
  },
  {
   "id": "a2ad91a7ac24a",
@@ -11659,6 +10467,10 @@
    {
     "src": "Business Insider",
     "url": "https://markets.businessinsider.com/news-release/2026/12/10/3419648/0/en/passport-global-a-global-e-company-extends-its-capabilities-and-footprint-to-the-uk-and-eu-with-acquisition-of-uk-based-cross-border-delivery-company-starlinks-global-7sjnlu"
+   },
+   {
+    "src": "FreightWaves",
+    "url": "https://www.freightwaves.com/news/passport-global-to-acquire-uk-e-commerce-shipper-with-parent-company-help"
    }
   ],
   "auto": true,
@@ -11821,7 +10633,8 @@
     "what": "FAA draft analyzes up to 1,000 flights a day at each of three sites, including Winfield."
    }
   ],
-  "exclusive": true
+  "exclusive": true,
+  "edge": true
  },
  {
   "id": "a2743c3e61f19",
@@ -11940,6 +10753,38 @@
    {
     "src": "Mass Market Retailers",
     "url": "https://massmarketretailers.com/nyc-passes-delivery-regulations-opposed-by-amazon/"
+   },
+   {
+    "src": "Yahoo",
+    "url": "https://www.yahoo.com/news/politics/articles/nyc-mamdani-backed-amazon-delivery-182201115.html"
+   },
+   {
+    "src": "About Amazon",
+    "url": "https://www.aboutamazon.com/news/company-news/amazon-zipline-drone-delivery-agreement"
+   },
+   {
+    "src": "Tech Brew",
+    "url": "https://www.techbrew.com/stories/a-prime-time-fight-over-amazons-delivery-drivers"
+   },
+   {
+    "src": "The Loadstar",
+    "url": "https://theloadstar.com/new-york-wants-amazon-to-control-the-parcel-not-the-driver/"
+   },
+   {
+    "src": "ABC7 New York",
+    "url": "https://abc7ny.com/post/nyc-delivery-protection-act-passes-city-council-amazon-warns-5-surcharge/20171273/?userab=abcn_article_nfy_v2-691*v2_model_enabled-3729%2Cotv_web_content_rec-539*variant_c_trending-2268%2Cotv_web_topic-580*variant_b_topic_redesign-2509%2Cfollow_abcnews_otv_on_google-654*variant_b_share_drop_down-3495%2Cotv_search_page_design_unification-546*variant_b_search_redesign-2300%2Cfollow_otv_on_google-683*variant_c_share_plus_google_button-3662%2Cotv_web_live-581*variant_b_live_redesign-2511%2Cabcn_news_for_you_exp-757*variant_b_one_article-4048%2Cotv_web_content_rec_v2-703*control-3787%2Cotvlink_abcnnav-576*variant_c_localnews-3316%2Cabcn_verts_article_entry-747*variant_c_bottom_entry-4049%2Cabcn_verts_temporal_ctx-749*variant_a_control-4003%2Cabcn_verts_carousel_pos-746*variant_a_control-3994%2Cabcn_verts_duration_badge-748*variant_b_no_badge-4002"
+   },
+   {
+    "src": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-threatens-serve-york-city-154130726.html"
+   },
+   {
+    "src": "NeoTeo",
+    "url": "https://www.neoteo.com/en/nyc-council-approves-delivery-measure-opposed-by-amazon"
+   },
+   {
+    "src": "The Daily Wire",
+    "url": "https://www.dailywire.com/news/why-your-amazon-delivery-could-cost-you-an-extra-5"
    }
   ],
   "auto": true,
@@ -11994,52 +10839,6 @@
   ],
   "edge": true,
   "exclusive": true
- },
- {
-  "id": "a5f2ae5c96def",
-  "date": "2026-12-10",
-  "c": [
-   "Industry"
-  ],
-  "cat": "M&A",
-  "kind": "News",
-  "title": "Global-e to buy UK shipper Starlinks Global, place it under Passport Global",
-  "sum": "Global-e Online said Thursday it has agreed to acquire UK-based Starlinks Global and will place it under Passport Global, the California e-commerce logistics provider it bought in July. The deal is expected to close in early January, subject to customary conditions. Terms were not disclosed.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "No change to rates or service has been announced. Once the deal closes, Starlinks will be integrated into Passport Global, which is expected in early January.",
-  "why": "Adds UK and Europe delivery capacity to Passport Global, which serves cross-border e-commerce merchants; Global-e has more than 1,500 customers.",
-  "score": 4,
-  "tie": "Global-e acquired Passport Global in July, and Passport Global had begun talks with Starlinks before that purchase.",
-  "act": null,
-  "dates": [],
-  "added": "2026-12-17T16:46:29Z",
-  "src": "FreightWaves",
-  "url": "https://www.freightwaves.com/news/passport-global-to-acquire-uk-e-commerce-shipper-with-parent-company-help",
-  "srcs": [
-   {
-    "src": "FreightWaves",
-    "url": "https://www.freightwaves.com/news/passport-global-to-acquire-uk-e-commerce-shipper-with-parent-company-help"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-12-10",
-  "syn": "Global-e Online, an Israel-based cross-border e-commerce platform, announced Thursday that it will acquire UK-based Starlinks Global and place it under Passport Global, which it bought in July. Passport Global began talks with Starlinks before Global-e acquired it. After the deal closes, expected in early January, Starlinks will be integrated into Passport Global to expand its UK and Europe delivery network and value-added services for merchants. FreightWaves said the deal reflects growing M&A activity in international parcel shipping.",
-  "aff": [
-   {
-    "who": "Starlinks Global customers",
-    "what": "Starlinks will be integrated into Passport Global once the deal closes, expected in early January."
-   },
-   {
-    "who": "Passport Global merchants",
-    "what": "Gain a wider delivery network in the UK and Europe plus more value-added services."
-   },
-   {
-    "who": "Import and export shipments",
-    "what": "Starlinks will be able to support them under the Passport Global brand."
-   }
-  ],
-  "edge": true
  },
  {
   "id": "a65dd5edb3e1e",
@@ -12152,61 +10951,6 @@
   "edge": true
  },
  {
-  "id": "a75a21e37b47a",
-  "date": "2026-12-10",
-  "c": [
-   "Amazon"
-  ],
-  "cat": "Regulation & trade",
-  "kind": "News",
-  "title": "NYC revises Delivery Protection Act to allow third-party couriers",
-  "sum": "A revised version of New York City's Delivery Protection Act (Intro 518) keeps the license requirement for large last-mile facility operators but drops the bans on independent contractors and the requirement to hire delivery workers, FreightWaves reported. The City Council is set to vote on December 17.",
-  "imp": "watch",
-  "lvl": 1,
-  "plain": "No rate change yet. If the bill passes, operators of last-mile facilities of at least 40,000 square feet would need a city license and must disclose the carriers they use.",
-  "why": "Licensing would apply to last-mile facilities of at least 40,000 square feet, and a facility operator could still use independent contractor carriers under set conditions.",
-  "score": 6,
-  "tie": null,
-  "act": null,
-  "dates": [
-   {
-    "d": "2026-12-17",
-    "w": "NYC Council vote on revised Delivery Protection Act (Intro 518)",
-    "imp": "info",
-    "fx": null
-   }
-  ],
-  "added": "2026-12-10T19:49:01Z",
-  "src": "FreightWaves",
-  "url": "https://www.freightwaves.com/news/nyc-delivery-bill-allows-3rd-party-operators-raises-independent-contractor-status-question",
-  "srcs": [
-   {
-    "src": "FreightWaves",
-    "url": "https://www.freightwaves.com/news/nyc-delivery-bill-allows-3rd-party-operators-raises-independent-contractor-status-question"
-   }
-  ],
-  "auto": true,
-  "thread": "last-mile-facility-legislation",
-  "upd": 19,
-  "new": "The revised bill keeps licensing but drops the ban on independent contractors and the must-hire requirement, which lets Amazon-style DSP models continue under conditions, with a vote set for December 17.",
-  "syn": "The revised Delivery Protection Act (Intro 518) in New York City keeps the license requirement for last-mile facility operators with at least 40,000 square feet. It removes the original bans on using independent contractors and the requirement to hire their workers. FreightWaves reported the City Council vote is set for December 17, and that the bill has well over 30 co-sponsors in the 51-member council. The conditions on what counts as an independent carrier are likely to be tested in litigation, according to FreightWaves.",
-  "aff": [
-   {
-    "who": "Last-mile facility operators",
-    "what": "Need a city license if the facility is at least 40,000 square feet; must disclose carriers engaged for last-mile delivery."
-   },
-   {
-    "who": "Amazon DSPs and FedEx couriers",
-    "what": "Independent contractor carriers may still be used under conditions; earlier bans and hiring requirements are removed."
-   },
-   {
-    "who": "Delivery couriers",
-    "what": "Bill adds contract cancellation notification and safety training provisions."
-   }
-  ],
-  "edge": true
- },
- {
   "id": "a8b3066ea8f22",
   "date": "2026-12-10",
   "c": [
@@ -12309,7 +11053,8 @@
     "who": "Drone orders",
     "what": "Daylight hours generally, subject to weather, DoorDash said."
    }
-  ]
+  ],
+  "edge": true
  },
  {
   "id": "a97e2983c8518",
@@ -12467,7 +11212,8 @@
     "what": "Drones do not take off in snow or in wind gusts up to 30 mph; orders go by ground delivery."
    }
   ],
-  "exclusive": true
+  "exclusive": true,
+  "edge": true
  },
  {
   "id": "acc07113791c6",
@@ -12614,7 +11360,8 @@
     "what": "DoorDash added Wing drone delivery in metro Atlanta on April 8, starting near Tanger Outlets Locust Grove."
    }
   ],
-  "exclusive": true
+  "exclusive": true,
+  "edge": true
  },
  {
   "id": "ae4c5e300615e",
@@ -12873,7 +11620,8 @@
     "what": "No change to rates or service."
    }
   ],
-  "exclusive": true
+  "exclusive": true,
+  "edge": true
  },
  {
   "id": "a03402b38754a",
@@ -12925,7 +11673,8 @@
     "who": "Orders by drone",
     "what": "Each flight carries up to 2.75 pounds; ordering is via the Walmart app, Walmart.com or the Wing app."
    }
-  ]
+  ],
+  "edge": true
  },
  {
   "id": "a0e6464d91ce0",
@@ -13891,56 +12640,6 @@
   "exclusive": true
  },
  {
-  "id": "af090eea140b1",
-  "date": "2026-11-28",
-  "c": [
-   "Industry"
-  ],
-  "cat": "M&A",
-  "kind": "Analysis",
-  "title": "About 40% of Instacart workers also work for DoorDash, Gridwise says",
-  "sum": "Gridwise data for the third quarter show about 40% of Instacart delivery workers also work for DoorDash, Business Insider reported on Nov. 28, 2026. The overlap bears on DoorDash's planned $17 billion purchase of Instacart, announced Oct. 29. Gridwise's Brandon Sellers said workers could lose pay leverage, while DoorDash said the deal gives workers more choice.",
-  "imp": "watch",
-  "lvl": 1,
-  "plain": "No change to rates or service. The companies remain separate until the deal closes, which is expected at the end of 2027 or in the first half of 2028.",
-  "why": "The overlap bears on a planned $17 billion DoorDash–Instacart deal that would join two delivery workforces, per Gridwise and Startup Fortune.",
-  "score": 5,
-  "tie": "The companies announced the agreement on Oct. 29, 2026, with DoorDash offering $65 a share, at least 75% of it in cash.",
-  "act": null,
-  "dates": [],
-  "added": "2026-12-05T02:46:25Z",
-  "src": "Business Insider",
-  "url": "https://www.businessinsider.com/doordash-instacart-deal-could-hit-gig-workers-who-multiapp-2026-11",
-  "srcs": [
-   {
-    "src": "Business Insider",
-    "url": "https://www.businessinsider.com/doordash-instacart-deal-could-hit-gig-workers-who-multiapp-2026-11"
-   },
-   {
-    "src": "Startup Fortune",
-    "url": "https://startupfortune.com/doordashs-instacart-deal-could-cost-gig-workers-a-rival-bidder-for-their-time/"
-   }
-  ],
-  "auto": true,
-  "thread": "doordash-instacart-deal",
-  "syn": "Gridwise, a gig-earnings data company, found that about 40% of Instacart delivery workers also work for DoorDash as of the third quarter. Gridwise's Brandon Sellers said this means the deal would add fewer new workers than raw headcounts suggest, and that workers could lose leverage over pay. DoorDash said it will give workers \"greater choice, opportunities, and leverage\", and Instacart referred questions to DoorDash. DoorDash agreed on Oct. 29 to buy Instacart for $17 billion, or $65 a share, with closing expected at the end of 2027 or in the first half of 2028. Startup Fortune noted that Gridwise's public summary does not explain how the overlap figure was calculated.",
-  "aff": [
-   {
-    "who": "Instacart delivery workers",
-    "what": "About 40% also work for DoorDash, per Gridwise Q3 data; Gridwise says the deal could reduce their pay leverage."
-   },
-   {
-    "who": "Worker pay levels",
-    "what": "Gridwise: Instacart workers averaged $13.86 gross per hour and DoorDash workers $12.58."
-   },
-   {
-    "who": "Instacart shoppers",
-    "what": "DoorDash said they can choose whether to take DoorDash orders or shop only on Instacart."
-   }
-  ],
-  "edge": true
- },
- {
   "id": "a318dc3f022f7",
   "date": "2026-11-20",
   "c": [
@@ -13974,6 +12673,18 @@
    {
     "src": "LIGA.net",
     "url": "https://biz.liga.net/en/transport/news/polish-parcel-locker-operator-inpost-comes-under-control-of-a-consortium-that-includes-fedex"
+   },
+   {
+    "src": "Transport Intelligence",
+    "url": "https://ti-insight.com/consortium-of-advent-fedex-ar-and-ppf-completes-acquisition-of-inpost/"
+   },
+   {
+    "src": "Logistics Manager",
+    "url": "https://www.logisticsmanager.com/inpost-acquisition-completes-consortium-targets-european-growth/"
+   },
+   {
+    "src": "Wisevoter",
+    "url": "https://wisevoter.com/world/2026/11/30/consortium-completes-inpost-acquisition"
    }
   ],
   "auto": true,
@@ -14033,65 +12744,6 @@
     "what": "No change to rates or service."
    }
   ]
- },
- {
-  "id": "ae64a0aa88828",
-  "date": "2026-11-20",
-  "c": [
-   "FedEx",
-   "Regional"
-  ],
-  "cat": "M&A",
-  "kind": "News",
-  "title": "FedEx-led consortium completes InPost acquisition, delists it",
-  "sum": "A consortium of Advent International, FedEx subsidiary FCWB LLC, A&R Investments and PPF Group completed its acquisition of InPost, according to a FedEx-sourced announcement. InPost is now wholly owned by the consortium and has delisted from Euronext Amsterdam. Advent and FedEx each hold 37%, A&R 16% and PPF 10%.",
-  "imp": "info",
-  "lvl": 1,
-  "plain": "Selected FedEx recipients in Europe can use InPost's last-mile and out-of-home infrastructure under new commercial agreements. No rate changes are stated.",
-  "why": "FedEx now co-owns a European out-of-home network of over 100,000 locations, and selected FedEx recipients can use it.",
-  "score": 6,
-  "tie": "Leaders League reported the 37% stakes for FedEx and Advent on Dec. 10, 2026, after completion was first reported on Nov. 20, 2026.",
-  "act": null,
-  "dates": [],
-  "added": "2026-12-19T01:27:37Z",
-  "src": "Transport Intelligence",
-  "url": "https://ti-insight.com/consortium-of-advent-fedex-ar-and-ppf-completes-acquisition-of-inpost/",
-  "srcs": [
-   {
-    "src": "Transport Intelligence",
-    "url": "https://ti-insight.com/consortium-of-advent-fedex-ar-and-ppf-completes-acquisition-of-inpost/"
-   },
-   {
-    "src": "Logistics Manager",
-    "url": "https://www.logisticsmanager.com/inpost-acquisition-completes-consortium-targets-european-growth/"
-   },
-   {
-    "src": "Wisevoter",
-    "url": "https://wisevoter.com/world/2026/11/30/consortium-completes-inpost-acquisition"
-   }
-  ],
-  "auto": true,
-  "ann": "2026-11-20",
-  "thread": "fedex-inpost",
-  "upd": 6,
-  "new": "The company announcement adds the consortium's plans and the InPost-FedEx commercial agreements letting selected FedEx recipients use InPost's last-mile network in Europe.",
-  "syn": "A consortium of Advent International, FedEx subsidiary FCWB LLC, A&R Investments and PPF Group completed its acquisition of InPost, and InPost has delisted from Euronext Amsterdam. After completion, Advent holds 37%, FedEx 37%, A&R 16% and PPF 10%. InPost stays a standalone company under its brand, with headquarters in Poland and founder Rafał Brzoska as CEO. InPost and FedEx have entered into arm's-length commercial agreements enabling selected recipients to use InPost's last-mile capabilities and out-of-home infrastructure in Europe.",
-  "aff": [
-   {
-    "who": "FedEx recipients in Europe",
-    "what": "Selected recipients can use InPost's last-mile capabilities and out-of-home infrastructure under new commercial agreements."
-   },
-   {
-    "who": "FedEx merchants",
-    "what": "FedEx and InPost are exploring separate commercial opportunities to give merchants access to InPost's B2C capabilities."
-   },
-   {
-    "who": "InPost merchants and consumers",
-    "what": "The consortium plans more investment in InPost's digital offering and app, and expansion in the UK, Italy, France, Spain, Portugal and Benelux."
-   }
-  ],
-  "edge": true,
-  "exclusive": true
  },
  {
   "id": "a384a457a054b",
