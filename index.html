@@ -7982,8 +7982,8 @@ function renderToday(){
   // routine follow-ups rank lower, and every story from the last two days gets a look-in before older ones
   const pool=NEWS.filter(n=>!n.lead&&!n.bg&&daysTo(n.date)>=-21);
   const readSet=typeof MS!=='undefined'&&MS.read?MS.read:new Set();
-  const score=n=>{const age=Math.max(0,-daysTo(n.date));return (+n.lvl||1)+(n.exclusive?.7:0)+(n.kind==='Alert'?.3:0)-age*.35-(n.routine?.8:0)-(readSet.has(n.id)?1.2:0)};
-  const top=pool.map(n=>[score(n),n]).sort((a,b)=>b[0]-a[0]||b[1].date.localeCompare(a[1].date)).slice(0,12).map(x=>x[1]);
+  const score=n=>{const age=Math.max(0,-daysTo(n.date));return (+n.lvl||1)+(n.exclusive?.7:0)+(n.kind==='Alert'?.3:0)-age*.35-(n.routine?.8:0)-(n.edge?1.5:0)-(readSet.has(n.id)?1.2:0)};
+  let edgeN=0;const top=pool.map(n=>[score(n),n]).sort((a,b)=>b[0]-a[0]||b[1].date.localeCompare(a[1].date)).map(x=>x[1]).filter(n=>!n.edge||++edgeN<=1).slice(0,12);   // at most one loosely related story in the top list
   // like the News tab: anything you haven't seen yet leads (newest found first), the rest follow by importance-ranked, then date
   const fr=NEWS.filter(n=>FRESHSET.has(n.id)&&!n.bg&&!n.lead).sort(feedCmp).slice(0,12),fi=new Set(fr.map(n=>n.id));
   const rest=top.filter(n=>!fi.has(n.id)).sort((a,b)=>feedDay(b).localeCompare(feedDay(a))||String(b.added||'').localeCompare(String(a.added||''))||(+b.lvl||1)-(+a.lvl||1));
@@ -8030,7 +8030,7 @@ const lateFind=n=>{const f=foundOf(n);return f&&n.date&&f>n.date&&daysTo(f)-days
 // "Older news": we found it two or more days after it broke (usually another outlet writing it up later)
 function isLate(n){const f=foundOf(n);return !!(f&&n.date&&daysTo(f)-daysTo(n.date)>=2)}
 const feedDay=n=>{const f=lateFind(n);return f&&!isLate(n)&&daysTo(f)>=-2?f:n.date};
-const feedCmp=(a,b)=>{const fa=FRESHSET.has(a.id),fb=FRESHSET.has(b.id);if(fa!==fb)return fa?-1:1;if(fa)return stamp(b).localeCompare(stamp(a))||b.date.localeCompare(a.date);return feedDay(b).localeCompare(feedDay(a))||String(stamp(b)).localeCompare(String(stamp(a)))||b.date.localeCompare(a.date)};
+const feedCmp=(a,b)=>{const fa=FRESHSET.has(a.id),fb=FRESHSET.has(b.id);if(fa!==fb)return fa?-1:1;if(fa)return (!!a.edge-!!b.edge)||stamp(b).localeCompare(stamp(a))||b.date.localeCompare(a.date);return feedDay(b).localeCompare(feedDay(a))||(!!a.edge-!!b.edge)||String(stamp(b)).localeCompare(String(stamp(a)))||b.date.localeCompare(a.date)};   // loosely related stories (drone launches, local pilots) sit below the core stories of the same day
 const filtered=(skip)=>NEWS.filter(n=>passes(n,skip)).sort(feedCmp);
 function renderFilters(){
   const cnt=(skip,fn)=>NEWS.filter(n=>passes(n,skip)&&fn(n)).length;

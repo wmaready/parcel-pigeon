@@ -5,7 +5,7 @@ Writes data/news.json (live stories) and data/review.json (things a person shoul
 """
 import datetime as dt, difflib, email.utils, html, json, os, re, sys, urllib.parse
 import feedparser, requests, trafilatura, yaml
-from common import programs_for, program_brief, apply_benefit_rule
+from common import programs_for, program_brief, apply_benefit_rule, doc_year
 from common import dedupe_live, record_deal, deal_tokens, deals_merged, DEAL_ENDED, ROOT, load, save, h, get, claude, parse_json, numbers_supported, MODEL_FAST, MODEL_WRITE, is_primary, primary_first, clock_worthy, tier, _words, not_a_source, cycle_of, kind_of
 from scoop import is_covered, notify, PRESS, ask, big, keywords
 
@@ -132,7 +132,10 @@ never a carrier only mentioned, compared or quoted in passing; ["Industry"] if n
 "category": one of {CATEGORIES}, "kind": "News"|"Opinion"|"Analysis", "event": short key, "same_as": id or null,
 "score": 1-10 for how much the item matters to U.S. parcel shippers (10 = a dated price change from UPS, FedEx or USPS affecting most shippers; 7-9 = a big carrier network, labor, regulation or deal move; 4-6 = a regional carrier, platform or report worth knowing; 1-3 = minor or local),
 "fit": "core" if it is plainly small parcel news, "edge" if you are keeping it but it is only loosely tied to small parcel
-(general freight, trucking or ocean, broad retail or economy, tech not specific to shipping, a local story),
+(general freight, trucking or ocean, broad retail or economy, tech not specific to shipping, a local story). Drone and robot delivery is "edge"
+with a score of 3 or less unless a parcel carrier (UPS, FedEx, USPS, DHL, OnTrac, Amazon Logistics) runs it in its network, or it is a national rule
+(FAA Part 108, a federal or state law) or a deal that changes who delivers parcels. A new city launch, a permit vote, a resident reaction or a pilot with a
+restaurant or retail chain is "edge",
 "thread": the key of the ACTIVE STORYLINE it belongs to, or a new short lowercase key (e.g. "ups-teamsters-contract",
 "usps-delivering-for-america", "de-minimis-end", "fedex-network-2", "ups-amazon-glide-down", "2027-gri") when it is part of a
 subject likely to keep developing (labor talks, lawsuits and rulings, regulation, network overhauls, pending deals, a rate
@@ -1127,10 +1130,12 @@ def publish_extras(story, s, live=()):
         for dd in s["docs"]:
             report = story["cat"] == "Market reports"
             if dd.get("u") in src_urls and (is_primary(dd["u"]) or report) and not any(x.get("u") == dd["u"] for x in lib):
-                lib.append({"c": "Reports" if report else (dd.get("c") or story["c"][0]), "t": "Market report" if report else (dd.get("t") or "Rate guide"), "n": dd.get("n") or story["title"],
-                            "y": dd.get("y"), "eff": dd.get("eff"), "u": dd["u"], "d": f"Found with: {story['title']}",
-                            "cur": True, "added": story["date"],
-                            "why": {"how": "story", "story": story["id"], "title": story["title"], "when": story["date"]}})
+                entry = {"c": "Reports" if report else (dd.get("c") or story["c"][0]), "t": "Market report" if report else (dd.get("t") or "Rate guide"), "n": dd.get("n") or story["title"],
+                         "y": dd.get("y"), "eff": dd.get("eff"), "u": dd["u"], "d": f"Found with: {story['title']}",
+                         "cur": True, "added": story["date"],
+                         "why": {"how": "story", "story": story["id"], "title": story["title"], "when": story["date"]}}
+                entry["y"] = doc_year(entry) or entry["y"]      # the year the library groups it under (a 2027 docket filed in December 2026 is 2027)
+                lib.append(entry)
         save("docs.json", lib)
     try:
         add_candidates(s.get("orgs") or [], story)
@@ -1253,6 +1258,24 @@ def breaking_pick(batch, st):
     pick.sort(key=lambda b: (0 if PRICE_RX.search(b["title"] + " " + b.get("summary", "")[:200]) else 1, b.get("tier", 3),
                              -int((b.get("date") or "0000-00-00").replace("-", ""))))
     return pick[:BREAKING_SCREEN]
+
+
+PARCEL_CARRIERS = {"UPS", "FedEx", "USPS", "DHL", "OnTrac"}
+DRONE_RULES = re.compile(r"\b(Part 108|BVLOS|Congress|Senate|federal|national rule|rulemaking|regulat\w*|bill|law|acquir\w*|acquisition|to buy|merger)\b", re.I)
+DRONE_CARRIERS = re.compile(r"\b(UPS|FedEx|USPS|Postal Service|DHL|OnTrac)\b")
+
+
+def drone_noise(story, v):
+    """Drone and robot delivery is a small part of small-parcel news. It stays prominent only when a parcel carrier runs it, a
+    national rule or law moves, or a deal changes who delivers parcels; one more city launch, permit, resident reaction or retailer pilot
+    is loose-fit background (level 1, ranked low), whatever score the model gave it."""
+    if (story.get("cat") or v.get("category")) != "Drones & robots":
+        return False
+    if set(story.get("c") or v.get("carriers") or []) & PARCEL_CARRIERS:
+        return False
+    if DRONE_CARRIERS.search(story.get("title") or "") or DRONE_RULES.search(story.get("title") or ""):
+        return False
+    return True
 
 
 def breaking_worthy(v, item):
@@ -1591,6 +1614,8 @@ def _screen_and_write(cfg, live, review, seen, threads, batch, primary_only, lan
                     print(f"  dropped (numbers not in sources: {', '.join(missing)}): {story['title'][:70]}")
                     written += 1
                     continue
+            if drone_noise(story, v):
+                v["fit"] = "edge"
             if v.get("fit") == "edge":
                 story["edge"] = True
                 story["lvl"] = 1
@@ -1850,8 +1875,9 @@ published story decide:
 "drop"  - routine hyper-local items (one post office's hours or temporary closure, local deadline reminders, a petty
           local crime), a non-story (a site adding its own guides, a listicle, a promotion), a late re-report of an older
           event already covered, or not really about parcel.
-Keep local stories that are industry news (a service like drone delivery starting in a town, a federal raid, a fraud or theft
-ring, a closure under a named national program). A "not yet announced" story stays when the wait matters to shippers (a
+Keep local stories that are industry news (a federal raid, a fraud or theft ring, a closure under a named national program).
+Drop city-by-city drone and robot items (a launch in one more town, a council permit, residents' reactions, a pilot with one retailer or restaurant chain);
+keep drone or robot news only when a parcel carrier runs it in its network, a national rule or law moves, or a deal changes who delivers parcels. A "not yet announced" story stays when the wait matters to shippers (a
 carrier announcing its rate increase late). When genuinely unsure, keep.
 A story marked [DEAL] is also a card in the app's M&A tab and always stays in the news: every M&A story is shown in regular
 news, tied back to its card. Mark it "keep".

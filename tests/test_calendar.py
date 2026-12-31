@@ -168,8 +168,15 @@ def test_story_date_sub_items_reach_the_calendar(data_dir):
 
 
 def test_weekly_brief_pdf_lists_the_clock_and_fuel_and_is_one_page(tmp_path, data_dir):
-    import weeklybrief
+    import common, weeklybrief
     from pypdf import PdfReader
+    # the live news forgets old stories, so the brief's UPS line is pinned with its own story instead of whatever is still on the site
+    news = common.load("news.json", [])
+    news.insert(0, {"id": "zzbrief1", "date": "2026-10-23", "c": ["UPS"], "cat": "Pricing & GRI", "kind": "News", "lvl": 3, "imp": "up",
+                    "title": "UPS announces 5.9% average rate increase effective Dec. 21, 2026", "sum": "x", "plain": "x",
+                    "url": "https://example.com/ups", "srcs": [{"src": "UPS", "url": "https://example.com/ups"}],
+                    "dates": [{"d": "2026-12-21", "w": "UPS 5.9% average rate increase takes effect", "imp": "up"}]})
+    common.save("news.json", news)
     p = weeklybrief.build(today="2026-12-07", path=str(tmp_path / "b.pdf"))
     r = PdfReader(p)
     text = r.pages[0].extract_text()

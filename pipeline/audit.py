@@ -201,7 +201,8 @@ def main():
 
     # 1. price story with no date
     for s in stories.values():
-        if s.get("cat") in PRICE_CATS and s.get("imp") == "up" and not s.get("act") and not s.get("dates") and not s.get("inferred") and s["id"] not in linked:
+        # analysis and opinion pieces comment on a change that has its own story and date; they have none of their own to put on the clock
+        if s.get("cat") in PRICE_CATS and s.get("imp") == "up" and s.get("kind") not in ("Analysis", "Opinion") and not s.get("act") and not s.get("dates") and not s.get("inferred") and s["id"] not in linked:
             issue("high", "price-no-date", f"Price increase has no effective date, so it is not on the rate clock: \"{s['title']}\"", [s["id"]])
 
     # 2. future effective date with no clock entry
