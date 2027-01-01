@@ -1,20 +1,11 @@
 [
  {
   "type": "headline-only",
-  "title": "Amazon Prime drone delivery service has started from Bondurant",
-  "url": "https://www.desmoinesregister.com/story/news/local/2027/01/01/amazon-drone-delivery-bondurant-iowa/93439527007/",
-  "src": "The Des Moines Register",
-  "date": "2027-01-01",
-  "retried": false,
-  "note": "Couldn't read the article automatically. Write it up by hand or delete this entry."
- },
- {
-  "type": "headline-only",
   "title": "Where’s my package? Dozens wait on SpeedX deliveries",
   "url": "https://www.11alive.com/video/news/community/wheres-my-package-dozens-wait-on-speedx-deliveries/85-4c653444-bed6-4ee0-8a5f-66e8804f79e4",
   "src": "11Alive.com",
   "date": "2026-12-29",
-  "retried": false,
+  "retried": true,
   "note": "Couldn't read the article automatically. Write it up by hand or delete this entry."
  },
  {
@@ -1583,5 +1574,12 @@
   "url": "https://www.fedex.com/en-us/shipping/historical-fuel-surcharge.html",
   "date": "2026-12-08",
   "note": "Doc watch didn't save a picture of this page (page text under 500 characters). The previous picture is kept. Check the page by hand."
+ },
+ {
+  "type": "fuel-event",
+  "key": "fuel-event-flat|2020-03-11|COVID-19 declared a pandemic",
+  "event": "COVID-19 declared a pandemic",
+  "d": "2020-03-11",
+  "note": "No diesel move of $0.25 within 28 days of this event. Check it still belongs on the chart."
  }
 ]
