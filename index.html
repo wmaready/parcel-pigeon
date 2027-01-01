@@ -3489,6 +3489,7 @@ const earnDone=x=>EARN.some(e=>e.company===x.c&&e.q===x.q);let EARN_MKT={"year":
    {id:'e11',d:'2027-01-15',end:'2027-01-17',w:'Peak season ends for every carrier',c:'OnTrac · UPS · Amazon · FedEx · USPS',imp:'down',news:['01','06'],note:'Last day: OnTrac Jan 15, UPS and Amazon Jan 16, FedEx and USPS holiday prices Jan 17.'},
    {id:'e12',d:'2027-01-18',w:'FedEx paper trade-document fee starts',c:'FedEx',imp:'up',news:['12']},
    {id:'e13',d:'2027-02-01',w:'FedEx zones change for select U.S. domestic ZIP pairs',c:'FedEx',imp:'up',news:['12']},
+   {id:'e16',d:'2027-01-04',w:'UPS 2027 increase: January fee and rule changes',c:'UPS',imp:'up',news:['w310d6a6beaf6']},
    {id:'e14',d:'2028-07-31',w:'UPS–Teamsters contract expires',c:'UPS',imp:'info',news:['35','50'],note:'The West Coast port labor contract expires at the same time.'}
   );
 })();
@@ -4386,8 +4387,10 @@ const PSITE={ups:'ups.com',fedex:'fedex.com',usps:'usps.com',amzship:'shipping.a
   Object.assign(D('e06'),{note:'OnTrac Oct 24, UPS and Amazon Oct 25, FedEx Oct 26. Amazon charges per package, with no separate residential surcharge. UPS and FedEx shippers above 20,000 residential packages a week pay higher tiered charges.'});
   Object.assign(D('e07'),{note:'Expected dates from earnings calendars: UPS third quarter before the open Oct 27; FedEx the quarter ended Sep 30, after the close Oct 28. FedEx moved to a calendar fiscal year on June 1. Check each company\'s investor site for confirmation.'});
   Object.assign(D('e11'),{note:'Last day: OnTrac Jan 15, UPS, Amazon and USPS holiday prices Jan 16, FedEx Jan 17.'});
-  Object.assign(D('e12'),{w:'FedEx paper document fees start',note:'$25 Paper Document Fee when international trade documents aren\'t sent electronically; $5 Paper Air Waybill Fee on U.S. and export shipments started on a paper airbill.'});
+  Object.assign(D('e12'),{w:'FedEx 2027 increase: Jan 18 fee and rule changes',note:'Paper document fees start: \$25 when international trade documents aren\'t sent electronically, \$5 Paper Air Waybill Fee on U.S. and export shipments started on a paper airbill. Also Jan 18: Additional Handling minimum billable weight goes from 40 to 50 lb, and the residential charge reaches more destination countries. (Secondary sources: TransImpact\'s 2027 rate guide and trade press; the carrier notices themselves have not been read here.)'});
   Object.assign(D('e13'),{w:'FedEx zones change for select U.S. domestic ZIP pairs',note:'FedEx reclassifies zones for select U.S. domestic origin-destination ZIP code pairs.'});
+  Object.assign(D('e10'),{note:'Part of the 2027 increase: more than 2,500 ZIP codes move from extended to remote for residential (remote-area fee $8.80 to $17.75), and the duty and tax forwarding fee becomes the greater of $31 or 2.5%. More changes follow Jan 18 and Feb 1. (Secondary sources: TransImpact\'s 2027 rate guide and trade press; the carrier notices themselves have not been read here.)'});
+  Object.assign(D('e16'),{note:'Part of the 2027 increase that began Dec 21: paper Air and Ground shipping documents end Jan 4 (\$5 or \$10 surcharge if still used), and a \$3 Ground Saver Missing Dimensions Fee starts Jan 18. (Secondary sources: TransImpact\'s 2027 rate guide and trade press; the carrier notices themselves have not been read here.)'});
   Object.assign(D('e14'),{note:'The West Coast port labor contract expires a month earlier, July 1, 2028.'});
 
   /* --- deals --- */
