@@ -2864,6 +2864,9 @@ details.chg[open]>summary{border-bottom:1px solid var(--grid)}
 .chip.fcquick{font-weight:600}.chip.fcquick[aria-pressed="true"]{border-color:var(--accent);color:var(--accent)}
 #fcSeries{justify-content:flex-start!important;align-self:flex-start!important;margin-left:0!important}
 </style>
+<style>/* hold back the empty shell until the first render, so nothing jumps; the animation shows it anyway after 2.5s if a script fails */
+html:not(.ready) main.wrap,html:not(.ready) .foot{visibility:hidden;animation:ppshow 0s 2.5s forwards}@keyframes ppshow{to{visibility:visible}}</style>
+<link rel="stylesheet" href="mx.css">
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -10078,11 +10081,13 @@ const NEWS_ALIAS={},CLOCK_ALIAS={};
 const OO_SVC=['Ground Saver','Ground Advantage','Ground Economy','Home Delivery','Priority Mail Express','Priority Mail','SurePost','Next Day Air','2nd Day Air','Ground','Air','Express','Freight','International'];
 const OO_SKIP=new Set('amazon prime ups fedex usps dhl ontrac jan feb mar apr may jun jul aug sep sept oct nov dec the and new retailers small shippers sellers residents'.split(' '));
 const OO_STOP=new Set('the and for its with now new posts page files on list lists'.split(' '));
-const ooWords=t=>new Set((String(t||'').toLowerCase().match(/[a-z0-9$%]+/g)||[]).filter(w=>w.length>2&&!OO_STOP.has(w)));
-const ooSvc=t=>{let x=String(t||'');const o=new Set();OO_SVC.forEach(sv=>{const re=new RegExp('\\b'+sv.replace(/ /g,'\\s')+'\\b','i');if(re.test(x)){o.add(sv.toLowerCase());x=x.replace(new RegExp(re.source,'gi'),' ')}});return o};
-const ooNames=t=>{let x=String(t||'');OO_SVC.forEach(sv=>{x=x.replace(new RegExp('\\b'+sv.replace(/ /g,'\\s')+'\\b','gi'),' ')});
-  return new Set((x.match(/[A-Za-z][A-Za-z.'-]*/g)||[]).filter(w=>/^[A-Z]/.test(w)&&w.replace(/\./g,'').length>2&&!OO_SKIP.has(w.toLowerCase().replace(/\./g,''))).map(w=>w.replace(/^[.']+|[.']+$/g,'').toLowerCase().slice(0,3)))};
-const ooFigs=t=>{const o=new Set();String(t||'').replace(/\$\s?(\d[\d,]*(?:\.\d+)?)(?:\s*(billion|bn|million|mn|b|m|k)\b)?|(\d+(?:\.\d+)?)\s?%/gi,(m,a,u,p)=>{let n=(a||p).replace(/,/g,'');if(n.includes('.'))n=n.replace(/0+$/,'').replace(/\.$/,'');o.add(p?n+'%':'$'+n+(u||'').toLowerCase().slice(0,1));return m});return o};
+const ooMemo=f=>{const m=new Map();return t=>{t=String(t||'');let r=m.get(t);if(r===undefined){r=f(t);m.set(t,r)}return r}};   // the sets are read-only, so one answer per title is shared
+const OO_RE=OO_SVC.map(sv=>{const src='\\b'+sv.replace(/ /g,'\\s')+'\\b';return[sv.toLowerCase(),new RegExp(src,'i'),new RegExp(src,'gi')]});
+const ooWords=ooMemo(t=>new Set((String(t||'').toLowerCase().match(/[a-z0-9$%]+/g)||[]).filter(w=>w.length>2&&!OO_STOP.has(w))));
+const ooSvc=ooMemo(x=>{const o=new Set();OO_RE.forEach(([n,re,g])=>{if(re.test(x)){o.add(n);x=x.replace(g,' ')}});return o});
+const ooNames=ooMemo(x=>{OO_RE.forEach(([n,re,g])=>{x=x.replace(g,' ')});
+  return new Set((x.match(/[A-Za-z][A-Za-z.'-]*/g)||[]).filter(w=>/^[A-Z]/.test(w)&&w.replace(/\./g,'').length>2&&!OO_SKIP.has(w.toLowerCase().replace(/\./g,''))).map(w=>w.replace(/^[.']+|[.']+$/g,'').toLowerCase().slice(0,3)))});
+const ooFigs=ooMemo(t=>{const o=new Set();t.replace(/\$\s?(\d[\d,]*(?:\.\d+)?)(?:\s*(billion|bn|million|mn|b|m|k)\b)?|(\d+(?:\.\d+)?)\s?%/gi,(m,a,u,p)=>{let n=(a||p).replace(/,/g,'');if(n.includes('.'))n=n.replace(/0+$/,'').replace(/\.$/,'');o.add(p?n+'%':'$'+n+(u||'').toLowerCase().slice(0,1));return m});return o});
 const MON={jan:1,feb:2,mar:3,apr:4,may:5,jun:6,jul:7,aug:8,sep:9,oct:10,nov:11,dec:12};
 const ooEff=n=>{if(/^\d{4}-\d{2}-\d{2}$/.test(String(n.act||'')))return n.act.slice(5);const m=/\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+(\d{1,2})\b/i.exec(n.title||'');return m?String(MON[m[1].toLowerCase()]).padStart(2,'0')+'-'+m[2].padStart(2,'0'):null};
 const ooUrl=n=>String(((n.srcs||[])[0]||{}).url||n.url||'').replace(/^https?:\/\/(www\.)?/,'').replace(/[?#].*$/,'').replace(/\/$/,'').toLowerCase();
@@ -10800,9 +10805,9 @@ if(/^#alerts?$/.test(location.hash))setTimeout(()=>goTo('docs','alerts'),300);
    bd.addEventListener('click',e=>{if(e.target.closest('[data-biox]'))closeBio()});
    addEventListener('keydown',e=>{if(e.key==='Escape'&&!bd.hidden)closeBio()});}}
 </script>
-<link rel="stylesheet" href="mx.css">
 <script src="company-search.js"></script>
 <script src="mx.js"></script>
 <script src="ask.js"></script>
+<script>requestAnimationFrame(()=>document.documentElement.classList.add('ready'))</script>
 </body>
 </html>
