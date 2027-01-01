@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:e15@parcel-pigeon
-DTSTAMP:20261231T220623Z
+DTSTAMP:20270101T002221Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:▲ DHL Express 2027 rate increase for U.S. accounts: 5.9% average
@@ -26,7 +26,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:e10@parcel-pigeon
-DTSTAMP:20261231T220623Z
+DTSTAMP:20270101T002221Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:▲ FedEx 2027 general rate increase: 5.9% average
@@ -38,8 +38,22 @@ TRANSP:TRANSPARENT
 CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
+UID:e17@parcel-pigeon
+DTSTAMP:20270101T002221Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:▲ UPS ends paper Air and Ground shipping documents
+DESCRIPTION:Any paper document still used carries a $5.00 or $10.00 surchar
+ ge. Source: TransImpact plain-English 2027 rate guide\; the carrier notice
+  itself has not been read here.\nCarriers: UPS\nTakes effect Jan 4\, 2027.
+ \nOn Parcel Pigeon: https://wmaready.github.io/parcel-pigeon/
+URL:https://wmaready.github.io/parcel-pigeon/
+TRANSP:TRANSPARENT
+CATEGORIES:Rate change
+END:VEVENT
+BEGIN:VEVENT
 UID:xacc0cab147b980@parcel-pigeon
-DTSTAMP:20261231T220623Z
+DTSTAMP:20270101T002221Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:▲ Gofo 5.2% average U.S. general rate increase takes effect
@@ -52,7 +66,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:xa3f96b68455b00@parcel-pigeon
-DTSTAMP:20261231T220623Z
+DTSTAMP:20270101T002221Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:▲ Amazon Shipping base rate and fee increases take effect
@@ -65,7 +79,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:e11@parcel-pigeon
-DTSTAMP:20261231T220623Z
+DTSTAMP:20270101T002221Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270118
 SUMMARY:▼ Peak surcharges end at every major carrier\; USPS holiday price
@@ -82,7 +96,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:xa785046b58f960@parcel-pigeon
-DTSTAMP:20261231T220623Z
+DTSTAMP:20270101T002221Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:▲ USPS fuel surcharge on package services rises from 8% to 11%
@@ -96,7 +110,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:xa785046b58f960-ann@parcel-pigeon
-DTSTAMP:20261231T220623Z
+DTSTAMP:20270101T002221Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Announced: USPS fuel surcharge on package services rises from 8% to
@@ -109,7 +123,7 @@ CATEGORIES:Announcement
 END:VEVENT
 BEGIN:VEVENT
 UID:e12@parcel-pigeon
-DTSTAMP:20261231T220623Z
+DTSTAMP:20270101T002221Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:▲ FedEx paper document fees start
@@ -123,8 +137,50 @@ TRANSP:TRANSPARENT
 CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
+UID:e20@parcel-pigeon
+DTSTAMP:20270101T002221Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:▲ FedEx Additional Handling minimum billable weight goes from 40 
+ to 50 lb
+DESCRIPTION:The same change UPS made Dec 21\, for packages that trigger Add
+ itional Handling by dimensions.\nCarriers: FedEx\nTakes effect Jan 18\, 20
+ 27.\nOn Parcel Pigeon: https://wmaready.github.io/parcel-pigeon/
+URL:https://wmaready.github.io/parcel-pigeon/
+TRANSP:TRANSPARENT
+CATEGORIES:Rate change
+END:VEVENT
+BEGIN:VEVENT
+UID:e21@parcel-pigeon
+DTSTAMP:20270101T002221Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:▲ UPS Ground Saver Missing Dimensions Fee: $3.00 per package
+DESCRIPTION:Charged when shipment data lacks length\, width and height. Sou
+ rce: TransImpact plain-English 2027 rate guide\; the carrier notice itself
+  has not been read here.\nCarriers: UPS\nTakes effect Jan 18\, 2027.\nOn P
+ arcel Pigeon: https://wmaready.github.io/parcel-pigeon/
+URL:https://wmaready.github.io/parcel-pigeon/
+TRANSP:TRANSPARENT
+CATEGORIES:Rate change
+END:VEVENT
+BEGIN:VEVENT
+UID:e22@parcel-pigeon
+DTSTAMP:20270101T002221Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:▲ FedEx residential charge reaches more destination countries
+DESCRIPTION:Before this it covered shipments to Canada and U.S. imports. So
+ urce: TransImpact plain-English 2027 rate guide\; the carrier notice itsel
+ f has not been read here.\nCarriers: FedEx\nTakes effect Jan 18\, 2027.\nO
+ n Parcel Pigeon: https://wmaready.github.io/parcel-pigeon/
+URL:https://wmaready.github.io/parcel-pigeon/
+TRANSP:TRANSPARENT
+CATEGORIES:Rate change
+END:VEVENT
+BEGIN:VEVENT
 UID:e13@parcel-pigeon
-DTSTAMP:20261231T220623Z
+DTSTAMP:20270101T002221Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:▲ FedEx zones change for select U.S. domestic ZIP pairs
@@ -138,7 +194,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:xaa9b11e97a7f01@parcel-pigeon
-DTSTAMP:20261231T220623Z
+DTSTAMP:20270101T002221Z
 DTSTART;VALUE=DATE:20270711
 DTEND;VALUE=DATE:20270712
 SUMMARY:▲ Proposed Pickup on Demand documentation requirement takes effec
@@ -153,7 +209,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:xaa9b11e97a7f01-ann@parcel-pigeon
-DTSTAMP:20261231T220623Z
+DTSTAMP:20270101T002221Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Announced: Proposed Pickup on Demand documentation requirement take

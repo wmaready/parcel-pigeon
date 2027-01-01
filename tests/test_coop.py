@@ -96,8 +96,8 @@ def test_ask_coop_answers_from_history_facts_and_stories(site):  # noqa: F811
         assert f"Announced: {ann} · Takes effect: {eff}" in a["h"]
         assert any(f"Takes effect: {eff}" in c and f"Announced: {ann}" in c for c in a["ctx"])
 
-        # off-cycle this year: only off-cycle changes, only FedEx, only this year
-        a = pg.evaluate(ASK, "What off-cycle changes has FedEx made this year?")
+        # off-cycle in 2026: only off-cycle changes, only FedEx, only this year
+        a = pg.evaluate(ASK, "What off-cycle changes has FedEx made in 2026?")
         assert a["al"] or a["ns"], "nothing off-cycle found for FedEx"
         for e in a["al"]:
             assert e["carrier"] == "FedEx"
