@@ -1,5 +1,5 @@
 {
- "cursor": 53,
+ "cursor": 68,
  "docs": {
   "https://m.media-amazon.com/images/G/01/amazonshipping/Guides/US_Service_Guide.pdf": {
    "hash": "2b6d3ac0bc55",
@@ -347,7 +347,7 @@
    "first": "2026-10-21",
    "n": "LETTER%20-%20UNBOXED%20AND%20ANIMAL%20SHIPPING.pdf",
    "hash": "468e0a6a5046",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "snap": {
     "d": "2026-11-13",
     "pdf": "http://www.speedeedelivery.com/files/LETTER%20-%20UNBOXED%20AND%20ANIMAL%20SHIPPING.pdf",
@@ -621,16 +621,16 @@
     "pdf": "https://speedeedelivery.com/wp-content/uploads/2025/08/Spee-Dee-Deliver_HOT-SOLUTIONS-COMPANIES.pdf",
     "txt": "data/snapshots/c15e294843c0/2026-10-26.txt"
    },
-   "fails": 2,
+   "fails": 3,
    "err": "404 Client Error: Not Found for url: https://speedeedelivery.com/wp-content/uploads/2025/08/Spee-Dee-Deliver_HOT-SOLUTIONS-COMPANIES.pdf",
    "blocked": false,
-   "last_try": "2026-12-31"
+   "last_try": "2027-01-01"
   },
   "https://speedeedelivery.com/wp-content/uploads/2025/08/Spee-Dee-Delivery_PRESS-RELEASE-shipit.pdf": {
    "first": "2026-10-21",
    "n": "Spee-Dee-Delivery_PRESS-RELEASE-shipit.pdf",
    "hash": "23ab895007fa",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "snap": {
     "d": "2026-10-26",
     "pdf": "https://speedeedelivery.com/wp-content/uploads/2025/08/Spee-Dee-Delivery_PRESS-RELEASE-shipit.pdf",
@@ -1229,7 +1229,7 @@
   "https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates/ups-ground-saver": {
    "hash": "a9929da87903",
    "first": "2026-10-25",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "n": "UPS Ground Saver page",
    "snap": {
     "d": "2026-12-21",
@@ -1242,15 +1242,15 @@
   "https://www.ups.com/us/en/services/shipping/simple-rate": {
    "hash": "0891bcac2bee",
    "first": "2026-10-25",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "n": "UPS Simple Rate page",
-   "pic_try": "2026-12-31",
+   "pic_try": "2027-01-01",
    "changed": "2026-11-02"
   },
   "https://www.ups.com/us/en/shipping/zones-and-rates/small-business-rates": {
    "hash": "78dbb0379d90",
    "first": "2026-10-25",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "n": "UPS Small Business Rates page",
    "snap": {
     "d": "2026-12-22",
@@ -1276,7 +1276,7 @@
   "https://about.usps.com/newsroom/national-releases/2026/0825-usps-announces-temporary-price-change-for-2026-holiday-shipping-season.htm": {
    "hash": "8d1ffdf3d98c",
    "first": "2026-10-25",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "n": "USPS 2026 holiday price change announcement",
    "snap": {
     "d": "2026-11-13",
@@ -1288,13 +1288,13 @@
   },
   "https://www.dhl.com/content/dam/dhl/local/us/dhl-ecommerce/documents/docs/dec-us-das-zip-20260118.xlsx": {
    "n": "DHL eCommerce delivery area ZIP list, effective Jan 18, 2026",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "skip": "spreadsheet"
   },
   "https://www.fedex.com/content/dam/fedex/us-united-states/services/FGE_DAS_Contiguous_Extended_Alaska_Hawaii_2026.pdf": {
    "hash": "cf9c8e816391",
    "first": "2026-10-25",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "n": "2026 FedEx Ground Economy delivery area ZIP list",
    "snap": {
     "d": "2026-11-13",
@@ -1306,7 +1306,7 @@
   },
   "https://www.fedex.com/content/dam/fedex/us-united-states/services/DAS_Contiguous_Extended_Remote_Alaska_Hawaii_2026.xlsx": {
    "n": "2026 FedEx delivery area ZIP list (Excel)",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "skip": "spreadsheet"
   },
   "https://www.fedex.com/ratetools/RateToolsMain.do?locale=US_en": {
@@ -1514,14 +1514,17 @@
    "n": "UPS_Ship_API_EU_PID_Requirements_v1.1.pdf",
    "hash": "b9c9c052a073",
    "checked": "2026-12-31",
-   "last_try": "2026-12-30",
+   "last_try": "2027-01-01",
    "snap": {
     "d": "2026-11-08",
     "pdf": "https://developer.ups.com/assets/resources/pdf/UPS_Ship_API_EU_PID_Requirements_v1.1.pdf",
     "txt": "data/snapshots/04e3e48834d1/2026-11-08.txt",
     "prev_d": "2026-11-07"
    },
-   "changed": "2026-11-08"
+   "changed": "2026-11-08",
+   "fails": 1,
+   "err": "blocked by the carrier's site (plain: refused; impersonate: refused; browser: refused; proxy: refused; archive: ConnectTimeout)",
+   "blocked": true
   },
   "https://delivery-p55671-e392469.adobeaemcloud.com/adobe/assets/urn:aaid:aem:12c2ff94-f16f-4549-a475-8b7299b5070c/original/as/preview-ups-hundredweight-service-package-rates.pdf": {
    "first": "2026-10-30",
@@ -2441,14 +2444,14 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 110626 - Postage Statement Draft Redlines.zip": {
    "n": "January 2027 Postage Statements Redlines",
-   "fails": 794,
+   "fails": 795,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2027-01-01"
   },
   "https://pe.usps.com/resources/PriceChange/July 2026 - 062626 - Final Postage Statements.zip": {
    "n": "July 2026 Postage Statements",
-   "fails": 794,
+   "fails": 795,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2027-01-01"
@@ -2527,7 +2530,7 @@
   "https://about.usps.com/newsroom/national-releases/2026/1112-usps-recommends-shipping-price-adjustments-for-2027.htm": {
    "hash": "6792561239a6",
    "first": "2026-11-13",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "n": "USPS Recommends Shipping Price Adjustments for 2027 (Nov. 12 news release)",
    "snap": {
     "d": "2026-11-13",
@@ -2544,7 +2547,7 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 11122026 - SKU Price Files - Piped.zip": {
    "n": "January 2027 Price Change - SKU Price Files - Pipe-Delimited",
-   "fails": 712,
+   "fails": 713,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2027-01-01"
@@ -2556,7 +2559,7 @@
   },
   "https://pe.usps.com/resources/PriceChange/January 2027 Price Change - 11122026 - Notice 123.zip": {
    "n": "January 2027 Price Files - CSV",
-   "fails": 712,
+   "fails": 713,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2027-01-01"
@@ -2750,7 +2753,7 @@
    "first": "2026-12-05",
    "n": "USPS SKU User Guide - January 2027.pdf",
    "hash": "bb0217996c9f",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "snap": {
     "d": "2026-12-07",
     "pdf": "https://pe.usps.com/resources/PriceChange/USPS SKU User Guide - January 2027.pdf",
@@ -2804,7 +2807,7 @@
   },
   "https://speedeedelivery.com/files/2027/Rates/SPDY2027.zip": {
    "n": "2027 Complete Rate Package",
-   "fails": 624,
+   "fails": 625,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2027-01-01"
@@ -2870,17 +2873,17 @@
   },
   "https://edge.prnewswire.com/c/link/?amp%3Bl=en&amp%3Bo=4841050-1&amp%3Bh=680321969&amp%3Bu=https%3A%2F%2Fwww.ups.com%2Fus%2Fen%2Fsupport%2Fshipping-support%2Fshipping-costs-rates&amp%3Ba=United+Parcel+Service": {
    "n": "UPS Shipping Costs & Rates",
-   "fails": 526,
+   "fails": 527,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
    "last_try": "2027-01-01"
   },
   "https://edge.prnewswire.com/c/link/?amp%3Bl=en&amp%3Bo=4841050-1&amp%3Bh=2437990425&amp%3Bu=https%3A%2F%2Fabout.usps.com%2Fnewsroom%2Fnational-releases%2F2026%2F1112-usps-recommends-shipping-price-adjustments-for-2027.htm&amp%3Ba=United+States+Postal+Service": {
    "n": "USPS Recommends Shipping Price Adjustments for 2027",
-   "fails": 46,
+   "fails": 47,
    "err": "page is blank or blocked; snapshot kept as-is",
    "blocked": false,
-   "last_try": "2026-12-31"
+   "last_try": "2027-01-01"
   },
   "https://www.federalregister.gov/documents/2026/12/14/2026-25393/pickup-on-demand-service-documentation": {
    "hash": "30b1166a8147",
@@ -3014,7 +3017,7 @@
    "first": "2026-12-29",
    "n": "UPS_Ship_API_EU_PID_Requirements_v1.3.pdf",
    "hash": "d3d70ec4676b",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "snap": {
     "d": "2026-12-30",
     "pdf": "https://developer.ups.com/assets/resources/pdf/UPS_Ship_API_EU_PID_Requirements_v1.3.pdf",
