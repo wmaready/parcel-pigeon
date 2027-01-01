@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:e15@parcel-pigeon
-DTSTAMP:20270101T002137Z
+DTSTAMP:20270101T021922Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:▲ DHL Express 2027 rate increase for U.S. accounts: 5.9% average
@@ -26,7 +26,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:e10@parcel-pigeon
-DTSTAMP:20270101T002137Z
+DTSTAMP:20270101T021922Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:▲ FedEx 2027 general rate increase: 5.9% average
@@ -38,28 +38,26 @@ TRANSP:TRANSPARENT
 CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
-UID:xwe01981488fe30@parcel-pigeon
-DTSTAMP:20270101T002137Z
+UID:xw7e7c0df3fd3f0@parcel-pigeon
+DTSTAMP:20270101T021922Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
-SUMMARY:▲ FedEx: Effective date of the Ground Economy by-ounce rate table
-DESCRIPTION:Carriers: FedEx\nTakes effect Jan 4\, 2027.\nFedEx · U.S. pack
- age rates\, Zone 2: first row of the first rate column: +$3.12 per package
- \nFedEx · U.S. package rates\, Zone 2: first row of a lower-priced column
- : +$3.12 per package\nFedEx · U.S. package rates\, Zone 2: first row of a
-  further rate column: +$2.40 per package\nFedEx · U.S. package rates\, Zo
- ne 2: first row of a higher-priced column in the continued table: +$10.99 
- per package\nFedEx · U.S. package rates\, Zone 2: first row of another co
- lumn in the continued table: +$10.99 per package\nStory: FedEx raises stan
- dard list rates in new edition effective Jan. 4\, 2027\nOn Parcel Pigeon: 
- https://wmaready.github.io/parcel-pigeon/#s=we01981488fe3
-URL:https://wmaready.github.io/parcel-pigeon/#s=we01981488fe3
+SUMMARY:▲ FedEx: Effective date of FedEx standard list rates in the Servi
+ ce Guide
+DESCRIPTION:Carriers: FedEx\nTakes effect Jan 4\, 2027.\nFedEx · List rate
+ s\, first seven rate columns (1 oz row\; identical for 2–16 oz): +$0.71\
+ , +$0.77\, +$0.86\, +$0.91\, +$0.94\, +$0.99\, +$1.01 per package\, respec
+ tively\nFedEx · List rates\, last five rate columns (1 oz row\; identical
+  for 2–16 oz): $28.31 -> $30.57\, +$2.26 per package\nStory: FedEx Groun
+ d Economy (1–16 oz) list rates rise for Jan. 4\, 2027\nOn Parcel Pigeon:
+  https://wmaready.github.io/parcel-pigeon/#s=w7e7c0df3fd3f
+URL:https://wmaready.github.io/parcel-pigeon/#s=w7e7c0df3fd3f
 TRANSP:TRANSPARENT
 CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:xacc0cab147b980@parcel-pigeon
-DTSTAMP:20270101T002137Z
+DTSTAMP:20270101T021922Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:▲ Gofo 5.2% average U.S. general rate increase takes effect
@@ -72,7 +70,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:xa3f96b68455b00@parcel-pigeon
-DTSTAMP:20270101T002137Z
+DTSTAMP:20270101T021922Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:▲ Amazon Shipping base rate and fee increases take effect
@@ -85,7 +83,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:e11@parcel-pigeon
-DTSTAMP:20270101T002137Z
+DTSTAMP:20270101T021922Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270118
 SUMMARY:▼ Peak surcharges end at every major carrier\; USPS holiday price
@@ -102,7 +100,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:xa785046b58f960@parcel-pigeon
-DTSTAMP:20270101T002137Z
+DTSTAMP:20270101T021922Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:▲ USPS fuel surcharge on package services rises from 8% to 11%
@@ -116,7 +114,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:xa785046b58f960-ann@parcel-pigeon
-DTSTAMP:20270101T002137Z
+DTSTAMP:20270101T021922Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Announced: USPS fuel surcharge on package services rises from 8% to
@@ -129,7 +127,7 @@ CATEGORIES:Announcement
 END:VEVENT
 BEGIN:VEVENT
 UID:e12@parcel-pigeon
-DTSTAMP:20270101T002137Z
+DTSTAMP:20270101T021922Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:▲ FedEx paper document fees start
@@ -144,7 +142,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:e13@parcel-pigeon
-DTSTAMP:20270101T002137Z
+DTSTAMP:20270101T021922Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:▲ FedEx zones change for select U.S. domestic ZIP pairs
@@ -158,7 +156,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:xaa9b11e97a7f01@parcel-pigeon
-DTSTAMP:20270101T002137Z
+DTSTAMP:20270101T021922Z
 DTSTART;VALUE=DATE:20270711
 DTEND;VALUE=DATE:20270712
 SUMMARY:▲ Proposed Pickup on Demand documentation requirement takes effec
@@ -173,7 +171,7 @@ CATEGORIES:Rate change
 END:VEVENT
 BEGIN:VEVENT
 UID:xaa9b11e97a7f01-ann@parcel-pigeon
-DTSTAMP:20270101T002137Z
+DTSTAMP:20270101T021922Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Announced: Proposed Pickup on Demand documentation requirement take
