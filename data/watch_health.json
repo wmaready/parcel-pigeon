@@ -68,7 +68,7 @@
   "carrier": "UPS",
   "name": "Developer portal",
   "fails": 0,
-  "thin": 843,
+  "thin": 844,
   "err": null,
   "last_try": "2027-01-01",
   "blocked": false,
@@ -82,7 +82,7 @@
  "https://www.fedex.com/en-us/service-guide.html": {
   "carrier": "FedEx",
   "name": "Service Guide",
-  "fails": 182,
+  "fails": 183,
   "thin": 0,
   "err": "blocked by the carrier's site (block page after rendering; no proxy or archive copy)",
   "last_try": "2027-01-01",
@@ -95,7 +95,7 @@
  "https://www.fedex.com/en-us/shipping/rate-changes/additional-shipping-fees.html": {
   "carrier": "FedEx",
   "name": "Surcharges and fees",
-  "fails": 1242,
+  "fails": 1243,
   "thin": 0,
   "err": "blocked by the carrier's site (block page after rendering; no proxy or archive copy)",
   "last_try": "2027-01-01",
@@ -132,7 +132,7 @@
  "https://www.fedex.com/en-us/service-alerts.html": {
   "carrier": "FedEx",
   "name": "Service alerts",
-  "fails": 261,
+  "fails": 262,
   "thin": 0,
   "err": "blocked by the carrier's site (block page after rendering; no proxy or archive copy)",
   "last_try": "2027-01-01",
@@ -307,7 +307,7 @@
   "chars": 11606,
   "last_ok": "2027-01-01",
   "blocked": false,
-  "via": "direct",
+  "via": "chrome-tls",
   "copy_of": null
  },
  "https://ontrac.sirv.com/pdf/ontrac-area-surcharge-zip-codes.pdf": {
