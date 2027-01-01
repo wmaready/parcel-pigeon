@@ -1,5 +1,369 @@
 [
  {
+  "id": "we01981488fe3",
+  "date": "2027-01-01",
+  "c": [
+   "FedEx"
+  ],
+  "title": "FedEx raises standard list rates in new edition effective Jan. 4, 2027",
+  "sum": "FedEx replaced its Standard List Rates edition (effective January 5, 2026, updated June 1, 2026) with one effective January 4, 2027. Zone 2 U.S. package rates in the new edition are higher at each spot checked, for example $76.22 -> $79.34 and $199.94 -> $210.93 in the first rows of the rate tables. The index page numbers also shifted, and the June 1, 2026 update line is gone.",
+  "plain": "Shippers paying list rates on U.S. packages would see increases starting January 4, 2027. The Zone 2 rows checked rose by about $2.40 to $11 per package, depending on the column. Discounted or contract rates are not shown in this document.",
+  "imp": "up",
+  "lvl": 3,
+  "cat": "Guide changes",
+  "act": "2027-01-04",
+  "inferred": null,
+  "detected": "2027-01-01",
+  "changes": [
+   {
+    "what": "New rate edition date for FedEx Standard List Rates",
+    "before": "Effective January 5, 2026 (updated June 1, 2026)",
+    "after": "Effective January 4, 2027",
+    "effective": "2027-01-04",
+    "who": "All shippers using FedEx standard list rates",
+    "impact": "New annual edition replaces the 2026 list rates"
+   },
+   {
+    "what": "U.S. package rates, Zone 2: first row of the first rate column",
+    "before": "$76.22",
+    "after": "$79.34",
+    "effective": "2027-01-04",
+    "who": "U.S. packages shipped in Zone 2 at the rate in this column and weight row",
+    "impact": "+$3.12 per package"
+   },
+   {
+    "what": "U.S. package rates, Zone 2: first row of a lower-priced column",
+    "before": "$45.22",
+    "after": "$48.34",
+    "effective": "2027-01-04",
+    "who": "U.S. packages shipped in Zone 2 at the rate in this column and weight row",
+    "impact": "+$3.12 per package"
+   },
+   {
+    "what": "U.S. package rates, Zone 2: first row of a further rate column",
+    "before": "$40.82",
+    "after": "$43.22",
+    "effective": "2027-01-04",
+    "who": "U.S. packages shipped in Zone 2 at the rate in this column and weight row",
+    "impact": "+$2.40 per package"
+   },
+   {
+    "what": "U.S. package rates, Zone 2: first row of a higher-priced column in the continued table",
+    "before": "$199.94",
+    "after": "$210.93",
+    "effective": "2027-01-04",
+    "who": "U.S. packages shipped in Zone 2 at the rate in this column and weight row",
+    "impact": "+$10.99 per package"
+   },
+   {
+    "what": "U.S. package rates, Zone 2: first row of another column in the continued table",
+    "before": "$168.94",
+    "after": "$179.93",
+    "effective": "2027-01-04",
+    "who": "U.S. packages shipped in Zone 2 at the rate in this column and weight row",
+    "impact": "+$10.99 per package"
+   },
+   {
+    "what": "Contents page numbers shifted for international and Ground sections; the 'Updated June 1, 2026' line and phone numbers in the footer were removed",
+    "before": "FedEx International Ground rates: Canada on page 111; Zones 2-8 on pages 105-107",
+    "after": "FedEx International Ground rates: Canada on page 113; Zones 2-8 on pages 107-109",
+    "effective": null,
+    "who": "Anyone navigating the document",
+    "impact": null
+   }
+  ],
+  "verdict": "price change",
+  "unknowns": [
+   "Service names, weight breaks, and zones for each rate column could not be fully matched, so the percentage increase across the whole table is unconfirmed",
+   "Only Zone 2 U.S. package rates could be compared; Ground, Home Delivery, Alaska/Hawaii, and international rates were not shown",
+   "Whether accessorial fees, surcharges, or fuel tables changed could not be confirmed"
+  ],
+  "dates": [
+   {
+    "d": "2027-01-04",
+    "w": "FedEx: New rate edition date for FedEx Standard List Rates",
+    "imp": "up",
+    "fees": [
+     [
+      "FedEx",
+      "U.S. package rates, Zone 2: first row of the first rate column",
+      "+$3.12 per package"
+     ],
+     [
+      "FedEx",
+      "U.S. package rates, Zone 2: first row of a lower-priced column",
+      "+$3.12 per package"
+     ],
+     [
+      "FedEx",
+      "U.S. package rates, Zone 2: first row of a further rate column",
+      "+$2.40 per package"
+     ],
+     [
+      "FedEx",
+      "U.S. package rates, Zone 2: first row of a higher-priced column in the continued table",
+      "+$10.99 per package"
+     ],
+     [
+      "FedEx",
+      "U.S. package rates, Zone 2: first row of another column in the continued table",
+      "+$10.99 per package"
+     ]
+    ]
+   }
+  ],
+  "kind": "Alert",
+  "exclusive": true,
+  "src": "FedEx",
+  "url": "https://www.fedex.com/en-us/shipping/rate-changes.html",
+  "srcs": [
+   {
+    "src": "FedEx: FedEx rate changes page",
+    "url": "https://www.fedex.com/en-us/shipping/rate-changes.html"
+   }
+  ],
+  "auto": true,
+  "audit": {
+   "verdicts": "price change",
+   "dropped": 0,
+   "compared": [
+    {
+     "new": "https://www.fedex.com/en-us/shipping/rate-changes.html",
+     "old": "https://www.fedex.com/en-us/shipping/rate-changes.html (previous version)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w88e63e5423dd",
+  "date": "2027-01-01",
+  "c": [
+   "FedEx"
+  ],
+  "title": "FedEx posts 2027 Service Guide: higher list rates and Home Delivery residential surcharge",
+  "sum": "FedEx replaced its January 5, 2026 Service Guide with a new edition effective January 4, 2027. The FedEx Home Delivery residential surcharge rises from $6.45 to $6.90 per package, and the sampled U.S. express package list rates are higher than in the prior guide. Page numbers also shifted, with the fees section now starting on p. 126 instead of p. 124.",
+  "plain": "Shippers paying FedEx standard list rates, especially residential FedEx Home Delivery senders, face higher base charges from January 4, 2027. The sampled express rates rose by about $2 to $11 per package, and the Home Delivery surcharge rose $0.45 per package.",
+  "imp": "up",
+  "lvl": 3,
+  "cat": "Guide changes",
+  "act": "2027-01-04",
+  "inferred": null,
+  "detected": "2027-01-01",
+  "changes": [
+   {
+    "what": "Effective date of FedEx standard list rates in the Service Guide",
+    "before": "January 5, 2026",
+    "after": "January 4, 2027",
+    "effective": "2027-01-04",
+    "who": "All shippers on FedEx standard list rates for U.S., U.S. export and U.S. import services",
+    "impact": "New annual rate edition replaces the January 5, 2026 edition"
+   },
+   {
+    "what": "FedEx Home Delivery residential surcharge per package",
+    "before": "$6.45 per package",
+    "after": "$6.90 per package",
+    "effective": "2027-01-04",
+    "who": "Packages shipped by FedEx Home Delivery",
+    "impact": "+$0.45 per package"
+   },
+   {
+    "what": "U.S. express package rate, first entry in the table column headed 'Next day by 10:30 a.m. or 11 a.m.'",
+    "before": "$76.22",
+    "after": "$79.34",
+    "effective": "2027-01-04",
+    "who": "U.S. express package shippers using FedEx standard list rates",
+    "impact": "+$3.12 per package"
+   },
+   {
+    "what": "U.S. express package rate, first entry in the next rate column",
+    "before": "$45.22",
+    "after": "$48.34",
+    "effective": "2027-01-04",
+    "who": "U.S. express package shippers using FedEx standard list rates",
+    "impact": "+$3.12 per package"
+   },
+   {
+    "what": "U.S. express package rate, first entry in a lower-priced rate column",
+    "before": "$40.82",
+    "after": "$43.22",
+    "effective": "2027-01-04",
+    "who": "U.S. express package shippers using FedEx standard list rates",
+    "impact": "+$2.40 per package"
+   },
+   {
+    "what": "Rate in the second U.S. express package table, first entry of the 'Next day by 10:30 a.m. or 11 a.m.' column",
+    "before": "$199.94",
+    "after": "$210.93",
+    "effective": "2027-01-04",
+    "who": "U.S. express package shippers using FedEx standard list rates",
+    "impact": "+$10.99 per package"
+   },
+   {
+    "what": "Superseded guide named in the rate notice",
+    "before": "Supersedes the January 6, 2025 Service Guide",
+    "after": "Supersedes the January 5, 2026 Service Guide",
+    "effective": "2027-01-04",
+    "who": "All shippers referencing the Service Guide",
+    "impact": null
+   }
+  ],
+  "verdict": "price change",
+  "unknowns": [
+   "The service, zone and weight break for each sampled rate could not be confirmed, so the per-package increases shown are examples, not an overall average.",
+   "The full set of rate and fee changes across the whole guide, including Ground, Alaska/Hawaii, Canada and international tables, could not be compared.",
+   "The fees section now starts on p. 126 instead of p. 124, and the Terms section on p. 146 instead of p. 144. What was added in the earlier pages could not be confirmed.",
+   "Whether any terms, conditions or other fees changed could not be confirmed."
+  ],
+  "dates": [
+   {
+    "d": "2027-01-04",
+    "w": "FedEx: Effective date of FedEx standard list rates in the Service Guide",
+    "imp": "up",
+    "fees": [
+     [
+      "FedEx",
+      "FedEx Home Delivery residential surcharge per package",
+      "+$0.45 per package"
+     ],
+     [
+      "FedEx",
+      "U.S. express package rate, first entry in the table column headed 'Next day by 10:30 a.m. or 11 a.m.'",
+      "+$3.12 per package"
+     ],
+     [
+      "FedEx",
+      "U.S. express package rate, first entry in the next rate column",
+      "+$3.12 per package"
+     ],
+     [
+      "FedEx",
+      "U.S. express package rate, first entry in a lower-priced rate column",
+      "+$2.40 per package"
+     ],
+     [
+      "FedEx",
+      "Rate in the second U.S. express package table, first entry of the 'Next day by 10:30 a.m. or 11 a.m.' column",
+      "+$10.99 per package"
+     ],
+     [
+      "FedEx",
+      "Superseded guide named in the rate notice",
+      "Supersedes the January 5, 2026 Service Guide"
+     ]
+    ]
+   }
+  ],
+  "kind": "Alert",
+  "exclusive": true,
+  "src": "FedEx",
+  "url": "https://www.fedex.com/en-us/service-guide.html",
+  "srcs": [
+   {
+    "src": "FedEx: FedEx Service Guide page",
+    "url": "https://www.fedex.com/en-us/service-guide.html"
+   }
+  ],
+  "auto": true,
+  "audit": {
+   "verdicts": "price change",
+   "dropped": 0,
+   "compared": [
+    {
+     "new": "https://www.fedex.com/en-us/service-guide.html",
+     "old": "https://www.fedex.com/en-us/service-guide.html (previous version)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w7e7c0df3fd3f",
+  "date": "2027-01-01",
+  "c": [
+   "FedEx"
+  ],
+  "title": "FedEx Ground Economy (1–16 oz) list rates rise for Jan. 4, 2027",
+  "sum": "FedEx's Ground Economy by-ounce (1–16 oz) list rates rise in every column of the rate table. The first seven columns go up $0.71 to $1.01 per package, and the last five columns go from $28.31 to $30.57. The new table is effective January 4, 2027, replacing the one effective January 5, 2026.",
+  "plain": "Shippers sending 1–16 oz parcels via Ground Economy at list rates pay more on every lane. Increases are $0.71–$1.01 per package on the first seven columns and $2.26 per package on the last five, which include the Hawaii, Puerto Rico, Alaska and Military columns. Every weight from 1 to 16 oz carries the same price within a column.",
+  "imp": "up",
+  "lvl": 2,
+  "cat": "Guide changes",
+  "act": "2027-01-04",
+  "inferred": null,
+  "detected": "2027-01-01",
+  "changes": [
+   {
+    "what": "Effective date of the Ground Economy by-ounce rate table",
+    "before": "January 5, 2026",
+    "after": "January 4, 2027",
+    "effective": "2027-01-04",
+    "who": "All FedEx Ground Economy 1–16 oz shipments at list rates",
+    "impact": "New rate table takes effect one year after the prior one"
+   },
+   {
+    "what": "List rates, first seven rate columns (1 oz row; identical for 2–16 oz)",
+    "before": "$11.99 / $12.21 / $13.26 / $14.00 / $14.47 / $14.75 / $15.01",
+    "after": "$12.70 / $12.98 / $14.12 / $14.91 / $15.41 / $15.74 / $16.02",
+    "effective": "2027-01-04",
+    "who": "Ground Economy 1–16 oz parcels in the lower-priced columns (contiguous-U.S. zone columns)",
+    "impact": "+$0.71, +$0.77, +$0.86, +$0.91, +$0.94, +$0.99, +$1.01 per package, respectively"
+   },
+   {
+    "what": "List rates, last five rate columns (1 oz row; identical for 2–16 oz)",
+    "before": "$28.31 in each of the five columns",
+    "after": "$30.57 in each of the five columns",
+    "effective": "2027-01-04",
+    "who": "Ground Economy 1–16 oz parcels in the five highest-priced columns, which include Hawaii, Puerto Rico, Alaska and Military",
+    "impact": "$28.31 -> $30.57, +$2.26 per package"
+   }
+  ],
+  "verdict": "price change",
+  "unknowns": [
+   "Zone names for each rate column are not shown, so the exact zone-to-column mapping could not be confirmed.",
+   "Whether ZIP-code-to-zone assignments changed could not be confirmed; the zone listing is only partly shown.",
+   "Discounts, surcharges and contract rates are not covered; only standard list rates are shown."
+  ],
+  "dates": [
+   {
+    "d": "2027-01-04",
+    "w": "FedEx: Effective date of the Ground Economy by-ounce rate table",
+    "imp": "up",
+    "fees": [
+     [
+      "FedEx",
+      "List rates, first seven rate columns (1 oz row; identical for 2–16 oz)",
+      "+$0.71, +$0.77, +$0.86, +$0.91, +$0.94, +$0.99, +$1.01 per package, respectively"
+     ],
+     [
+      "FedEx",
+      "List rates, last five rate columns (1 oz row; identical for 2–16 oz)",
+      "$28.31 -> $30.57, +$2.26 per package"
+     ]
+    ]
+   }
+  ],
+  "kind": "Alert",
+  "exclusive": true,
+  "src": "FedEx",
+  "url": "https://www.fedex.com/en-us/shipping/fedex-smartpost/rates-zones/chart.html",
+  "srcs": [
+   {
+    "src": "FedEx: FedEx Ground Economy rates and zones page",
+    "url": "https://www.fedex.com/en-us/shipping/fedex-smartpost/rates-zones/chart.html"
+   }
+  ],
+  "auto": true,
+  "audit": {
+   "verdicts": "price change",
+   "dropped": 0,
+   "compared": [
+    {
+     "new": "https://www.fedex.com/en-us/shipping/fedex-smartpost/rates-zones/chart.html",
+     "old": "https://www.fedex.com/en-us/shipping/fedex-smartpost/rates-zones/chart.html (previous version)"
+    }
+   ]
+  }
+ },
+ {
   "id": "a3f913e30eec8",
   "date": "2026-12-31",
   "c": [
