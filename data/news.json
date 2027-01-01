@@ -1,5 +1,57 @@
 [
  {
+  "id": "a265fc01b5c18",
+  "date": "2027-01-01",
+  "c": [
+   "USPS"
+  ],
+  "cat": "Postal",
+  "kind": "Analysis",
+  "title": "USPS shipping weight flat since 2019 as share nears two-thirds",
+  "sum": "An analysis of USPS annual report data says the Postal Service handled 12.57 billion pounds of shipping in 2019 and 12.60 billion in 2026, while shipping's share of total weight rose from just over half to nearly two-thirds. In fiscal 2026, Shipping and Packages was 6.1% of pieces, 64.5% of weight and 41.1% of operating revenue.",
+  "imp": "info",
+  "lvl": 1,
+  "plain": "No change to rates or service. The analysis describes how USPS's product mix and average revenue per shipping piece changed in fiscal 2026.",
+  "why": "Shows USPS revenue per shipping piece rose about 11% in fiscal 2026 on a product-mix shift, with 359 million fewer pieces.",
+  "score": 5,
+  "tie": "The analysis follows USPS's December 2026 preliminary results, which put November average revenue per package at $5.80, up from $5.29 a year earlier.",
+  "act": null,
+  "dates": [],
+  "added": "2027-01-01T12:53:30Z",
+  "src": "Global Trade Magazine",
+  "url": "https://www.globaltrademag.com/why-shipping-now-accounts-for-nearly-two-thirds-of-usps-weight/",
+  "srcs": [
+   {
+    "src": "Global Trade Magazine",
+    "url": "https://www.globaltrademag.com/why-shipping-now-accounts-for-nearly-two-thirds-of-usps-weight/"
+   }
+  ],
+  "auto": true,
+  "thread": "usps-finances",
+  "upd": 11,
+  "new": "A year-end analysis of USPS annual reports finds shipping weight flat since 2019 and fiscal 2026 revenue per piece up about 11% on a shift toward Ground Advantage, with 359 million fewer pieces.",
+  "syn": "An analysis published by Global Trade Magazine on Dec. 31, 2026, using USPS annual reports, says USPS shipping weight was almost unchanged between 2019 (12.57 billion pounds) and 2026 (12.60 billion). Shipping's share of total weight still rose because other mail weight fell from 11.86 billion pounds to 6.94 billion. From fiscal 2025 to 2026, USPS handled 359 million fewer Shipping and Packages pieces while category revenue rose $1.67 billion, lifting average revenue per piece from $4.76 to $5.28. The analysis attributes this to a shift toward Ground Advantage, which earned about $6.01 per piece versus $3.30 for the group that includes Parcel Select.",
+  "aff": [
+   {
+    "who": "Shipping and Packages category",
+    "what": "Fiscal 2026: 6.1% of USPS pieces, 64.5% of weight and 41.1% of operating revenue."
+   },
+   {
+    "who": "Average revenue per piece",
+    "what": "Rose about 11%, from $4.76 in fiscal 2025 to $5.28 in fiscal 2026, on 359 million fewer pieces."
+   },
+   {
+    "who": "Ground Advantage",
+    "what": "Gained 340 million pieces and $3.35 billion in revenue; about $6.01 per piece in 2026."
+   },
+   {
+    "who": "Parcel Select group and Priority Mail",
+    "what": "The Parcel Select, Connect Local and Marketing Mail Parcels group lost 522 million pieces; Priority Mail lost 123 million."
+   }
+  ],
+  "exclusive": true
+ },
+ {
   "id": "w7e7c0df3fd3f",
   "date": "2027-01-01",
   "c": [
@@ -463,7 +515,7 @@
     "what": "What happens to people now working for Amazon subcontractors remains an open question, the article said."
    }
   ],
-  "tried": "2026-12-31",
+  "tried": "2027-01-01",
   "unconf": true
  },
  {
@@ -922,6 +974,44 @@
   "exclusive": true
  },
  {
+  "id": "a7694adef8f6e",
+  "date": "2026-12-29",
+  "c": [
+   "Amazon"
+  ],
+  "cat": "Drones & robots",
+  "kind": "News",
+  "title": "Amazon tests Rivr stair-climbing delivery robots, GeekWire reports",
+  "sum": "Amazon has confirmed it is testing four-wheeled delivery robots from Rivr that can climb stairs, according to a Digg summary of GeekWire reporting. The report says Amazon acquired Rivr, a Zurich-based robotics startup, in March.",
+  "imp": "info",
+  "lvl": 1,
+  "plain": "No change to rates or service. The report describes a test and gives no rollout date or locations.",
+  "why": "Amazon is testing stair-climbing robots from a company it acquired, a step in its robot delivery work; the report gives no scale or timeline.",
+  "score": 4,
+  "tie": "The report says Amazon acquired Rivr in March, and the robots now being tested come from that Swiss startup.",
+  "act": null,
+  "dates": [],
+  "added": "2027-01-01T12:54:33Z",
+  "src": "Digg",
+  "url": "https://digg.com/tech/cnv1vidk",
+  "srcs": [
+   {
+    "src": "Digg",
+    "url": "https://digg.com/tech/cnv1vidk"
+   }
+  ],
+  "auto": true,
+  "syn": "Amazon has confirmed it is testing stair-climbing delivery robots from Rivr, a Zurich-based autonomous robotics startup, according to a Digg summary of GeekWire reporting. The robots have four wheels. The report says Amazon acquired Rivr in March. It gives no details on test locations, scale or a rollout date.",
+  "aff": [
+   {
+    "who": "Shippers",
+    "what": "No change to rates or service; the robots are being tested."
+   }
+  ],
+  "edge": true,
+  "exclusive": true
+ },
+ {
   "id": "a92c05f7eaf8a",
   "date": "2026-12-29",
   "c": [
@@ -1008,7 +1098,7 @@
    }
   ],
   "exclusive": true,
-  "tried": "2026-12-31",
+  "tried": "2027-01-01",
   "unconf": true
  },
  {
@@ -1456,7 +1546,7 @@
    }
   ],
   "exclusive": true,
-  "tried": "2026-12-31",
+  "tried": "2027-01-01",
   "unconf": true
  },
  {
@@ -1591,7 +1681,7 @@
    }
   ],
   "exclusive": true,
-  "tried": "2026-12-31",
+  "tried": "2027-01-01",
   "unconf": true
  },
  {
@@ -1961,7 +2051,7 @@
   ],
   "edge": true,
   "exclusive": true,
-  "tried": "2026-12-31",
+  "tried": "2027-01-01",
   "unconf": true
  },
  {
@@ -3553,6 +3643,52 @@
   ],
   "exclusive": true,
   "edge": true
+ },
+ {
+  "id": "a907bb2fec914",
+  "date": "2026-12-22",
+  "c": [
+   "USPS"
+  ],
+  "cat": "Postal",
+  "kind": "News",
+  "title": "USPS confirms cyberattack, says incident is contained",
+  "sum": "The U.S. Postal Service confirmed a cyberattack in a December 22 statement and said it is contained. USPS did not say whether data was taken. A group calling itself The Cabal claims it stole USPS databases, a claim that has not been verified.",
+  "imp": "watch",
+  "lvl": 1,
+  "plain": "USPS says mail systems remain available and operational through the holiday season. It has not said whether any data was taken, and it has not told customers to take any action in the statements cited.",
+  "why": "USPS says systems stay operational through the holiday season, but it has not said whether data was taken, and the gang's claim is unverified.",
+  "score": 5,
+  "tie": null,
+  "act": null,
+  "dates": [],
+  "added": "2027-01-01T12:53:55Z",
+  "src": "Digital Boom",
+  "url": "https://adigitalboom.com/news/usps-cyber-attack/",
+  "srcs": [
+   {
+    "src": "Digital Boom",
+    "url": "https://adigitalboom.com/news/usps-cyber-attack/"
+   }
+  ],
+  "auto": true,
+  "ann": "2026-12-22",
+  "syn": "The U.S. Postal Service confirmed a cyberattack in a December 22 statement to CyberScoop and said the incident has been contained and remediation measures implemented. USPS said investigators found no indication of a widespread attack and that systems remain available and operational through the holiday season. It did not say whether data was taken, or when the intrusion happened. A group calling itself The Cabal listed USPS on its extortion site and claims to hold full databases; that claim has not been verified.",
+  "aff": [
+   {
+    "who": "Mail and USPS systems",
+    "what": "USPS says systems remain available and operational through the holiday season."
+   },
+   {
+    "who": "Business mailers and USPS staff",
+    "what": "The gang claims it holds their data, plus verified addresses and postage payments. USPS did not address this; the claim is unverified."
+   },
+   {
+    "who": "Customers",
+    "what": "USPS has not told customers to take any action in the statements cited."
+   }
+  ],
+  "exclusive": true
  },
  {
   "id": "aa157a3954ce1",

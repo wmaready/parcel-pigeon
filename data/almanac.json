@@ -87,6 +87,28 @@
  {
   "carrier": "FedEx",
   "year": 2027,
+  "kind": "price_change",
+  "announced": null,
+  "effective": "2027-01-04",
+  "pct": null,
+  "headline": "FedEx Ground Economy 1-16 oz list rates rise in every column effective Jan. 4, 2027",
+  "details": [
+   "First seven columns increase $0.71 to $1.01 per package",
+   "Last five columns (incl. Hawaii, Puerto Rico, Alaska, Military) rise from $28.31 to $30.57, or $2.26 per package",
+   "New table effective January 4, 2027, replacing the table effective January 5, 2026",
+   "Every weight from 1 to 16 oz carries the same price within a column"
+  ],
+  "id": "fedex-2027-price-change-2027-01-04",
+  "sources": [
+   "https://www.fedex.com/en-us/shipping/fedex-smartpost/rates-zones/chart.html"
+  ],
+  "story": "w7e7c0df3fd3f",
+  "conf": "confirmed",
+  "auto": true
+ },
+ {
+  "carrier": "FedEx",
+  "year": 2027,
   "kind": "program",
   "announced": null,
   "effective": "2027-02-01",
