@@ -16298,15 +16298,17 @@
  "health": {
   "UPS": {
    "ok": false,
-   "why": "403 Client Error: Forbidden for url: https://api.oilpriceapi.com/v1/fuel-surcharge/parcel/ups/latest",
-   "at": "2026-12-31T23:43Z",
-   "last_ok": "2026-12-31T17:58Z"
+   "via": "page",
+   "why": "could not render the page: Page.goto: Download is starting",
+   "at": "2027-01-01T03:09Z",
+   "last_ok": "2026-12-31T17:58Z",
+   "latest": null
   },
   "FedEx": {
    "ok": true,
    "via": "page",
-   "at": "2026-12-31T23:09Z",
-   "last_ok": "2026-12-31T23:09Z",
+   "at": "2027-01-01T03:09Z",
+   "last_ok": "2027-01-01T03:09Z",
    "latest": "2026-12-28"
   },
   "diesel": {
