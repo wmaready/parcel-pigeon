@@ -5640,6 +5640,68 @@
     "https://finance.yahoo.com/small-business/articles/uniuni-receiver-winds-down-carrier-170247458.html"
    ],
    "enriched": "2026-12-30"
+  },
+  {
+   "id": "whatnot",
+   "n": "Whatnot",
+   "realm": "retail",
+   "own": "private",
+   "tk": null,
+   "parent": null,
+   "hq": "Los Angeles, CA, USA",
+   "yr": "2019",
+   "s": "Whatnot is a livestream-auction marketplace that generates prepaid USPS labels (and UPS Ground Saver labels in a pilot) for its U.S. sellers' orders, and it passes USPS weight-adjustment charges on to sellers.",
+   "al": [
+    "Whatnot Inc."
+   ],
+   "src": "https://help.whatnot.com/hc/en-us/articles/46768886074765-Shipping-for-sellers-in-the-US",
+   "auto": true,
+   "pending": false,
+   "added": "2026-12-31",
+   "story": "a056c21ced4af",
+   "site": "whatnot.com",
+   "geo": [
+    -118.244,
+    34.052
+   ],
+   "srcs": [
+    "https://help.whatnot.com/hc/en-us/articles/46768886074765-Shipping-for-sellers-in-the-US",
+    "https://www.valueaddedresource.net/whatnot-usps-weight-adjustments/",
+    "https://www.cnbc.com/2026/08/07/whatnot-live-shopping-valuation-20-billion.html"
+   ],
+   "enriched": "2027-01-02"
+  },
+  {
+   "id": "instacartmaple2",
+   "n": "Instacart (Maplebear Inc.)",
+   "realm": "gig",
+   "own": "public",
+   "tk": "CART",
+   "parent": null,
+   "hq": "San Francisco, CA, USA",
+   "yr": "2012",
+   "s": "Instacart runs a grocery delivery and pickup marketplace in the U.S. and Canada, where independent contractor shoppers pick and deliver retailers' orders, and it also sells e-commerce software to grocers.",
+   "al": [
+    "Instacart",
+    "Maplebear",
+    "Maplebear Inc."
+   ],
+   "src": "https://www.sec.gov/Archives/edgar/data/1579091/000157909126000018/cart-20251231.htm",
+   "auto": true,
+   "pending": false,
+   "added": "2026-12-22",
+   "story": "a8e8c0e381fe0",
+   "site": "instacart.com",
+   "geo": [
+    -122.419,
+    37.775
+   ],
+   "srcs": [
+    "https://www.sec.gov/Archives/edgar/data/1579091/000157909126000018/cart-20251231.htm",
+    "https://www.sec.gov/Archives/edgar/data/1579091/000157909125000015/Financial_Report.xlsx",
+    "https://techcrunch.com/2026/10/29/doordash-to-acquire-instacart-for-17b/"
+   ],
+   "enriched": "2027-01-02"
   }
  ],
  "edges": [
@@ -9701,6 +9763,96 @@
    "t": "TikTok Shop is a marketplace customer of GOFO's last-mile delivery",
    "url": "https://www.freightwaves.com/news/sen-cotton-urges-doj-investigation-of-china-backed-parcel-carriers",
    "story": "a2eb2f846bbfa"
+  },
+  {
+   "a": "doordash",
+   "b": "instacart",
+   "k": "acquired",
+   "y": "2026",
+   "t": "DoorDash agrees to buy Instacart for about $17 billion",
+   "url": "https://www.tikr.com/blog/trumps-justice-department-wants-more-on-doordashs-17-billion-instacart-deal-that-delays-doordashs-grocery-payoff",
+   "story": "a8e8c0e381fe0"
+  },
+  {
+   "a": "alphabet",
+   "b": "whatnot",
+   "k": "invested",
+   "y": "2021",
+   "t": "CapitalG (Alphabet's growth fund) investor since Series C",
+   "url": "https://techfundingnews.com/whatnot-lands-225m-at-11-5b-valuation-to-redefine-the-future-of-live-shopping/",
+   "story": "a056c21ced4af"
+  },
+  {
+   "a": "a16z",
+   "b": "whatnot",
+   "k": "invested",
+   "y": "2021",
+   "t": "Investor from Series A through Series G",
+   "url": "https://app.dealroom.co/companies/whatnot",
+   "story": "a056c21ced4af"
+  },
+  {
+   "a": "whatnot",
+   "b": "shopify",
+   "k": "partner",
+   "y": "2026",
+   "t": "Shopify sales-channel integration syncing products, inventory and orders",
+   "url": "https://blog.teamwhatnot.com/unitedstates/shopify-integration",
+   "story": "a056c21ced4af"
+  },
+  {
+   "a": "whatnot",
+   "b": "usps",
+   "k": "partner",
+   "y": null,
+   "t": "USPS is the default carrier for Whatnot-generated labels",
+   "url": "https://help.whatnot.com/hc/en-us/articles/46768886074765-Shipping-for-sellers-in-the-US",
+   "story": "a056c21ced4af"
+  },
+  {
+   "a": "whatnot",
+   "b": "ups",
+   "k": "partner",
+   "y": "2026",
+   "t": "UPS Ground Saver pilot for packages over 5 lbs",
+   "url": "https://help.whatnot.com/hc/en-us/articles/46768886074765-Shipping-for-sellers-in-the-US",
+   "story": "a056c21ced4af"
+  },
+  {
+   "a": "doordash",
+   "b": "instacartmaple2",
+   "k": "acquired",
+   "y": "2026",
+   "t": "DoorDash agreed to acquire Instacart for about $17B (announced Oct 2026, pending)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001792789/000179278926000062/proddashex991-pressrelease.htm",
+   "story": "a8e8c0e381fe0"
+  },
+  {
+   "a": "instacartmaple2",
+   "b": "ubereats",
+   "k": "partner",
+   "y": "2024",
+   "t": "Uber Eats powers U.S. restaurant delivery inside the Instacart app",
+   "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315124000024/uberq224earningspressrelea.htm",
+   "story": "a8e8c0e381fe0"
+  },
+  {
+   "a": "instacartmaple2",
+   "b": "kroger",
+   "k": "partner",
+   "y": "2024",
+   "t": "Grocery delivery, enterprise tech and Caper Cart partner",
+   "url": "https://www.sec.gov/Archives/edgar/data/1579091/000157909124000056/cartfirstquarter2024shar.htm",
+   "story": "a8e8c0e381fe0"
+  },
+  {
+   "a": "instacartmaple2",
+   "b": "costco",
+   "k": "partner",
+   "y": "2024",
+   "t": "Costco is a retail partner on Instacart, including EBT SNAP ordering",
+   "url": "https://www.sec.gov/Archives/edgar/data/1579091/000157909124000056/cartfirstquarter2024shar.htm",
+   "story": "a8e8c0e381fe0"
   }
  ],
  "moves": [
@@ -10238,7 +10390,9 @@
   "greatvisionexp": "2026-12-28",
   "nrsinc": "2026-12-29",
   "upsmailinnovat": "2026-12-29",
-  "gofoinc": "2026-12-30"
+  "gofoinc": "2026-12-30",
+  "whatnot": "2027-01-02",
+  "instacartmaple2": "2027-01-02"
  },
  "facts": {
   "ups": {

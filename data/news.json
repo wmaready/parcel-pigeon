@@ -416,6 +416,86 @@
   }
  },
  {
+  "id": "a056c21ced4af",
+  "date": "2026-12-31",
+  "c": [
+   "USPS"
+  ],
+  "cat": "Fees & rules",
+  "kind": "News",
+  "title": "USPS holds 20% repricing fee, keeps auto refunds over $5",
+  "sum": "In a December 31 Industry Alert, USPS said it will not assess the 20% repricing fee on overpaid and shortpaid packages \"at this time\" and will keep automatically refunding overpayments above $5. It confirmed the $3 Dimension and Weight Noncompliance Fee will apply to commercial parcels of all sizes missing weight or dimension information from January 17, 2027.",
+  "imp": "watch",
+  "lvl": 2,
+  "plain": "Overpayments above $5 will keep being refunded automatically, and the 20% repricing fee is not being charged for now. Commercial parcels of any size missing weight or dimension data face the $3 fee from January 17, 2027.",
+  "why": "Commercial shippers face the $3 fee from Jan. 17, 2027, while the repricing fee and manual refund requirement are paused with no stated restart date.",
+  "score": 6,
+  "tie": "USPS earlier this year phased in dimension reporting, expanding requirements July 12 and delaying the $3 fee for smaller packages until early 2027, according to the March 31 final rule.",
+  "act": "2027-01-17",
+  "dates": [
+   {
+    "d": "2027-01-04",
+    "w": "USPS uses scans closest to shipper-stated dimensions",
+    "imp": "info",
+    "fx": null
+   },
+   {
+    "d": "2027-01-17",
+    "w": "$3 noncompliance fee expands to commercial parcels of all sizes",
+    "imp": "up",
+    "fx": {
+     "t": "fee",
+     "car": "USPS",
+     "items": [
+      [
+       "Dimension and Weight Noncompliance Fee",
+       "$3.00",
+       3
+      ]
+     ]
+    }
+   }
+  ],
+  "added": "2027-01-02T11:33:23Z",
+  "src": "Value Added Resource",
+  "url": "https://www.valueaddedresource.net/usps-postage-error-fee-on-hold/",
+  "srcs": [
+   {
+    "src": "USPS",
+    "url": "https://postcalc.usps.com/DomesticZoneChart"
+   },
+   {
+    "src": "Value Added Resource",
+    "url": "https://www.valueaddedresource.net/usps-postage-error-fee-on-hold/"
+   }
+  ],
+  "auto": true,
+  "ann": "2026-12-31",
+  "thread": "usps-postage-error-fee",
+  "syn": "USPS said in a December 31 Industry Alert that it is changing two parts of the final rule published in the Federal Register on November 19. Overpaid amounts above $5 will continue to be refunded automatically rather than on request, and the 20% repricing fee on overpaid and shortpaid packages will not be assessed at this time. The changes followed comments to the Postal Regulatory Commission from a coalition representing eBay, Etsy, Poshmark, Mercari, OfferUp and Whatnot. The $3 noncompliance fee still expands to commercial parcels of all sizes missing required data on January 17, 2027, and USPS has not said when or whether it will move forward with the paused items.",
+  "aff": [
+   {
+    "who": "Commercial shippers",
+    "what": "The $3 Dimension and Weight Noncompliance Fee applies to parcels of all sizes missing weight or dimension data from January 17, 2027."
+   },
+   {
+    "who": "Shippers using USPS Ship or PC Postage",
+    "what": "Overpayments above $5 keep being refunded automatically; overpayments of $5 or less are not refunded."
+   },
+   {
+    "who": "Sellers with underpaid postage",
+    "what": "The 20% repricing fee is on hold; USPS has not said when or whether it will proceed."
+   },
+   {
+    "who": "Package measurement disputes",
+    "what": "From January 4, USPS will use the qualifying measurements closest to the shipper's stated dimensions."
+   }
+  ],
+  "exclusive": true,
+  "tried": "2027-01-02",
+  "unconf": true
+ },
+ {
   "id": "a3f913e30eec8",
   "date": "2026-12-31",
   "c": [
@@ -819,6 +899,64 @@
   ]
  },
  {
+  "id": "a402e2991172f",
+  "date": "2026-12-29",
+  "c": [
+   "USPS",
+   "Regional"
+  ],
+  "cat": "Regional & alternative",
+  "kind": "News",
+  "title": "Small businesses shift to SpeedX, UniUni as USPS costs rise, CNN reports",
+  "sum": "CNN reported that small businesses using third-party fulfillment firms are seeing packages routed to startups such as SpeedX and UniUni instead of USPS. UniUni entered a court-appointed receivership less than two weeks before Christmas. USPS said in an October analysis that these carriers charge 10 to 40 percent less than traditional national carriers.",
+  "imp": "watch",
+  "lvl": 2,
+  "plain": "Small businesses that ship through third-party warehouses may find their parcels handled by SpeedX or UniUni rather than USPS. USPS is adding an 11% fuel surcharge on the base postage of many packages beginning in January, according to CNN.",
+  "why": "Small sellers using fulfillment partners face lower rates from SpeedX and UniUni, but one seller reports about 50 pending claims for lost or delayed packages.",
+  "score": 4,
+  "tie": null,
+  "act": null,
+  "dates": [],
+  "added": "2027-01-02T11:34:01Z",
+  "src": "WAOW",
+  "url": "https://www.waow.com/news/customers-hate-using-speedx-and-uniuni-small-businesses-say-they-have-no-choice/article_b19d2ac5-0935-541c-8d5b-ef4b2a628563.html",
+  "srcs": [
+   {
+    "src": "WAOW",
+    "url": "https://www.waow.com/news/customers-hate-using-speedx-and-uniuni-small-businesses-say-they-have-no-choice/article_b19d2ac5-0935-541c-8d5b-ef4b2a628563.html"
+   },
+   {
+    "src": "CNN",
+    "url": "https://www.cnn.com/2026/12/29/business/speedx-uniuni-small-businesses-shipping"
+   },
+   {
+    "src": "KVIA",
+    "url": "https://kvia.com/news/business-technology/cnn-business-consumer/2026/12/29/customers-hate-using-speedx-and-uniuni-small-businesses-say-they-have-no-choice/"
+   }
+  ],
+  "auto": true,
+  "syn": "CNN reported that small businesses are seeing third-party fulfillment companies move parcels from USPS to startups such as SpeedX and UniUni, which charge 10 to 40 percent less than traditional national carriers, according to an October USPS analysis. One seller said her cross-country rate on a manicure set went from $3.50 in 2020 to about $11. She estimated about 50 pending claims for lost or delayed packages on alternative carriers, nearly three times her normal rate. UniUni entered a court-appointed receivership less than two weeks before Christmas, leaving millions of packages in limbo, CNN said. USPS ended discounts for consolidators in 2024 and for parcels under a pound, and will add an 11% fuel surcharge on the base postage of many packages beginning in January.",
+  "aff": [
+   {
+    "who": "Small businesses using third-party fulfillment",
+    "what": "Warehouses are routing parcels to SpeedX and UniUni, which charge 10 to 40 percent less than national carriers, per USPS."
+   },
+   {
+    "who": "Sellers with lost or delayed parcels",
+    "what": "One seller reported about 50 pending claims, nearly three times her normal rate."
+   },
+   {
+    "who": "USPS shippers",
+    "what": "An 11% fuel surcharge on the base postage of many packages starts in January, CNN reported."
+   },
+   {
+    "who": "UniUni parcels",
+    "what": "UniUni entered court-appointed receivership less than two weeks before Christmas, leaving millions of packages in limbo."
+   }
+  ],
+  "exclusive": true
+ },
+ {
   "id": "a4d69c4f52a89",
   "date": "2026-12-29",
   "c": [
@@ -1174,63 +1312,6 @@
    {
     "who": "Sort center capacity",
     "what": "Columbus, Ohio, and Ontario, California, sort centers set new single-day processing records."
-   }
-  ],
-  "exclusive": true
- },
- {
-  "id": "ab0470e2dd61d",
-  "date": "2026-12-29",
-  "c": [
-   "USPS",
-   "Regional"
-  ],
-  "cat": "Regional & alternative",
-  "kind": "News",
-  "title": "Small sellers turn to SpeedX, UniUni as USPS rates rise, CNN reports",
-  "sum": "CNN reported that small businesses are being moved to budget carriers such as SpeedX and UniUni as USPS rates rise, despite customer complaints. USPS will add an 11% fuel surcharge on the base postage of many packages in January. UniUni went into court-appointed receivership less than two weeks before Christmas.",
-  "imp": "up",
-  "lvl": 2,
-  "plain": "USPS will add an 11% fuel surcharge on the base postage of many packages in January. Sellers who ship through third-party warehouses say their parcels are increasingly handled by SpeedX and UniUni instead of USPS.",
-  "why": "USPS's 11% January fuel surcharge and the end of consolidator discounts push small shippers toward carriers that charge 10 to 40 percent less.",
-  "score": 5,
-  "tie": "UniUni's receivership follows its December 2026 wind-down under receiver FTI Consulting Canada, which earlier coverage reported.",
-  "act": null,
-  "dates": [],
-  "added": "2026-12-30T23:47:21Z",
-  "src": "CNN",
-  "url": "https://www.cnn.com/2026/12/29/business/speedx-uniuni-small-businesses-shipping",
-  "srcs": [
-   {
-    "src": "CNN",
-    "url": "https://www.cnn.com/2026/12/29/business/speedx-uniuni-small-businesses-shipping"
-   },
-   {
-    "src": "KVIA",
-    "url": "https://kvia.com/news/business-technology/cnn-business-consumer/2026/12/29/customers-hate-using-speedx-and-uniuni-small-businesses-say-they-have-no-choice/"
-   }
-  ],
-  "auto": true,
-  "thread": "uniuni",
-  "upd": 26,
-  "new": "CNN adds the small-business view: USPS's 11% January fuel surcharge and the end of consolidator discounts are pushing sellers to budget carriers, which USPS's October analysis says charge 10 to 40 percent less.",
-  "syn": "CNN reported that small businesses are being pushed toward budget carriers such as SpeedX and UniUni as USPS rates rise. One seller said shipping that cost $3.50 in 2020 now costs about $11. USPS stopped offering discounts for consolidators in 2024 and will add an 11% fuel surcharge on the base postage of many packages in January. UniUni went into court-appointed receivership less than two weeks before Christmas, and CNN said millions of packages were left in limbo.",
-  "aff": [
-   {
-    "who": "Small businesses using third-party shippers",
-    "what": "One seller says her warehouse now uses SpeedX and UniUni; she has about 50 claims pending, nearly three times her normal rate."
-   },
-   {
-    "who": "Many USPS packages",
-    "what": "An 11% fuel surcharge applies to the base postage from January, according to CNN."
-   },
-   {
-    "who": "Light parcels",
-    "what": "USPS ended discounts for parcels under a pound and for packages handed off closer to their destination."
-   },
-   {
-    "who": "Budget carrier customers",
-    "what": "USPS's October analysis found these carriers charge 10 to 40 percent less than traditional national carriers."
    }
   ],
   "exclusive": true
@@ -2312,7 +2393,7 @@
   "upd": 8,
   "new": "Hawaii News Now reports a 17-day test shipment and delays for businesses and medical supplies, and says USPS declined public comment, while the issue also reaches Alaska and U.S. territories.",
   "exclusive": true,
-  "tried": "2027-01-01",
+  "tried": "2027-01-02",
   "unconf": true
  },
  {
@@ -2476,7 +2557,7 @@
    }
   ],
   "exclusive": true,
-  "tried": "2027-01-01",
+  "tried": "2027-01-02",
   "unconf": true
  },
  {
@@ -2837,7 +2918,7 @@
    }
   ],
   "exclusive": true,
-  "tried": "2027-01-01",
+  "tried": "2027-01-02",
   "unconf": true
  },
  {
@@ -2959,7 +3040,7 @@
    }
   ],
   "exclusive": true,
-  "tried": "2027-01-01",
+  "tried": "2027-01-02",
   "unconf": true
  },
  {
@@ -3261,6 +3342,10 @@
    {
     "src": "Seeking Alpha",
     "url": "https://seekingalpha.com/news/4685835-doj-asks-for-more-info-on-doordashinstacart-deal---report"
+   },
+   {
+    "src": "TIKR.com",
+    "url": "https://www.tikr.com/blog/trumps-justice-department-wants-more-on-doordashs-17-billion-instacart-deal-that-delays-doordashs-grocery-payoff"
    }
   ],
   "auto": true,
